@@ -153,52 +153,104 @@ export default function AboutUs() {
 
   const moaActivities = [
     {
-      title: 'Integrated Facility Management',
+      num: '01',
+      title: 'Integrated Facility Management Services',
       tag: 'Core Offering',
       desc: 'Single-point accountability for engineering, soft services, safety, and administrative operations under unified SLA governance.',
-      link: '/services/facilities-management',
-      image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80',
+      link: '/services/integrated-facility-management',
+      image: 'https://images.unsplash.com/photo-1657524433787-a30cefc92661?auto=format&fit=crop&w=800&q=80',
+      badgeColor: 'bg-blue-600',
       bullets: ['Hard & Soft FM integration', 'Single SLA & vendor management', '24/7 helpdesk & escalation']
     },
     {
-      title: 'Hospital Facility Management',
-      tag: 'Critical Care',
-      desc: 'Infection prevention, sterile OT & ICU maintenance, biomedical waste coordination, and 24/7 technical continuity for healthcare campuses.',
-      link: '/sectors/healthcare',
-      image: '/assets/sectors/sector-healthcare.jpg',
-      bullets: ['NABH-aligned hygiene protocols', 'Medical gas & electrical uptime', 'Biomedical waste management']
-    },
-    {
-      title: 'Pharmaceutical Cleanroom Operations',
+      num: '02',
+      title: 'Pharmaceutical Facility Management',
       tag: 'Life Sciences',
       desc: 'Contamination-free cleanroom environments, cGMP compliance, HVAC differential pressure monitoring, and sterile formulation support.',
-      link: '/sectors/manufacturing',
+      link: '/services/pharmaceutical-facility-management',
       image: '/assets/pharma/pharma-cleanroom-technician.jpg',
+      badgeColor: 'bg-teal-600',
       bullets: ['ISO-classified cleanroom upkeep', 'cGMP statutory compliance', 'Airflow & HEPA filter monitoring']
     },
     {
-      title: 'Hotel & Hospitality Management',
+      num: '03',
+      title: 'Hospital Facility Management',
+      tag: 'Critical Care',
+      desc: 'Infection prevention, sterile OT & ICU maintenance, biomedical waste coordination, and 24/7 technical continuity for healthcare campuses.',
+      link: '/services/hospital-facility-management',
+      image: '/assets/sectors/sector-healthcare.jpg',
+      badgeColor: 'bg-[#F58220]',
+      bullets: ['NABH-aligned hygiene protocols', 'Medical gas & electrical uptime', 'Biomedical waste management']
+    },
+    {
+      num: '04',
+      title: 'Hotel Facility Management',
       tag: 'Luxury Standards',
       desc: 'Pristine 5-star housekeeping, round-the-clock MEP reliability, front-of-house concierge, and guest-experience engineering.',
-      link: '/sectors/hospitality',
+      link: '/services/hotel-facility-management',
       image: '/assets/hotel/hotel-grand-luxury-lobby.jpg',
+      badgeColor: 'bg-purple-600',
       bullets: ['Luxury guest-room upkeep', 'Public area & banquet maintenance', 'Kitchen exhaust & chiller operations']
     },
     {
-      title: 'HVAC & Engineering Services',
-      tag: 'Hard FM',
-      desc: 'Central water-cooled chiller plant operations, LT/HT electrical panels, mechanical pumps, and predictive maintenance.',
-      link: '/services/hard-fm-engineering',
-      image: 'https://images.unsplash.com/photo-1581094288338-2314dddb7ece?auto=format&fit=crop&w=800&q=80',
-      bullets: ['Central chiller & AHU management', 'Electrical switchgear maintenance', 'Statutory equipment safety audits']
+      num: '05',
+      title: 'Industrial and Commercial Facility Management',
+      tag: 'Enterprise & Plants',
+      desc: 'Integrated management of corporate towers, production facilities, high-bay warehouses, and multi-tenant business parks.',
+      link: '/services/industrial-commercial-facility-management',
+      image: 'https://images.unsplash.com/photo-1697530152990-2c47d3cf7d7a?auto=format&fit=crop&w=800&q=80',
+      badgeColor: 'bg-emerald-600',
+      bullets: ['Heavy industrial plant uptime', 'Commercial Grade-A tower FM', 'Zero-Harm HSE governance']
     },
     {
-      title: 'Cleaning, Sanitisation & Hygiene',
-      tag: 'Soft Services',
-      desc: 'Structured cleaning programmes designed around facility traffic, specialized floor-care machines, washroom hygiene, and waste segregation.',
-      link: '/services/cleaning',
+      num: '06',
+      title: 'Housekeeping and Technical Maintenance',
+      tag: 'Workplace Upkeep',
+      desc: 'Daily routine upkeep, mechanized floor scrubbing, high-touch point sanitisation, and first-line technical asset maintenance.',
+      link: '/services/housekeeping-technical-maintenance',
       image: '/assets/housekeeping/housekeeping-commercial-cleaner.jpg',
-      bullets: ['Routine & deep sanitisation', 'Touchpoint disinfection regimes', 'Facade & specialised floor care']
+      badgeColor: 'bg-cyan-600',
+      bullets: ['Scheduled housekeeping cycles', 'First-line technical response', 'Restroom & consumable management']
+    },
+    {
+      num: '07',
+      title: 'HVAC, Electrical and Mechanical Maintenance',
+      tag: 'Critical MEP',
+      desc: 'Central water-cooled chiller plants, AHUs, LT/HT switchgear, DG sets, pumping cascades, and predictive vibration diagnostics.',
+      link: '/services/hvac-electrical-mechanical-maintenance',
+      image: 'https://images.unsplash.com/photo-1734067508667-f005bffaf01c?auto=format&fit=crop&w=800&q=80',
+      badgeColor: 'bg-blue-700',
+      bullets: ['Central chiller & AHU management', 'Electrical substation maintenance', 'Statutory equipment safety audits']
+    },
+    {
+      num: '08',
+      title: 'Engineering Services and Project Management',
+      tag: 'Capital Projects',
+      desc: 'Turnkey plant replacements, energy retrofit projects, workspace fit-outs, and capital equipment modernisation.',
+      link: '/services/engineering-services-project-management',
+      image: 'https://images.unsplash.com/photo-1591088398332-8a7791972843?auto=format&fit=crop&w=800&q=80',
+      badgeColor: 'bg-emerald-700',
+      bullets: ['Turnkey MEP capital works', 'Decarbonisation retrofits', 'PMO & vendor supervision']
+    },
+    {
+      num: '09',
+      title: 'Cleaning, Sanitisation and Hygiene Services',
+      tag: 'Hygiene Science',
+      desc: 'Clinical disinfection regimes, autonomous robotic scrubbers, high-rise external façade glazing cleaning, and deep sanitisation.',
+      link: '/services/cleaning-sanitisation-hygiene',
+      image: 'https://images.unsplash.com/photo-1733758036781-91f32a366982?auto=format&fit=crop&w=800&q=80',
+      badgeColor: 'bg-[#F58220]',
+      bullets: ['Deep disinfection programmes', 'Specialized floor care & polishing', 'Façade & external access cleaning']
+    },
+    {
+      num: '10',
+      title: 'Consultancy and Facility Operations Management',
+      tag: 'Advisory & Audits',
+      desc: 'Facility operational due diligence, ESG carbon reduction roadmaps, CAFM PropTech integration, and transition management.',
+      link: '/services/consultancy-facility-operations',
+      image: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80',
+      badgeColor: 'bg-purple-700',
+      bullets: ['Operational due diligence & SOPs', 'ESG & energy efficiency roadmaps', 'Transition & vendor governance']
     }
   ];
 
@@ -506,13 +558,13 @@ export default function AboutUs() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
             {moaActivities.map((act, idx) => (
               <div
                 key={idx}
                 className="bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-md hover:shadow-xl transition-all duration-300 flex flex-col group hover:-translate-y-1.5"
               >
-                {/* Real High-Resolution Photography with Tag */}
+                {/* Real High-Resolution Photography with Tag & Number */}
                 <div className="relative h-48 sm:h-52 overflow-hidden">
                   <img
                     src={act.image}
@@ -521,14 +573,17 @@ export default function AboutUs() {
                     loading="lazy"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#0B1B3D]/80 via-transparent to-transparent" />
-                  <span className="absolute top-4 left-4 px-3 py-1 rounded-full text-[10px] font-heading font-extrabold uppercase tracking-wider text-white bg-brand-navy/80 backdrop-blur-md border border-white/20">
-                    {act.tag}
+                  <span className={`absolute top-4 left-4 px-3 py-1 rounded-full text-[11px] font-heading font-black uppercase tracking-wider text-white ${act.badgeColor} shadow-md border border-white/20`}>
+                    {act.num} • {act.tag}
                   </span>
                 </div>
 
                 {/* Card Body */}
                 <div className="p-6 sm:p-7 flex-1 flex flex-col justify-between space-y-4">
                   <div>
+                    <div className="flex items-center space-x-2 mb-1.5">
+                      <span className="text-xs font-mono font-black text-slate-400">OBJECT {act.num}</span>
+                    </div>
                     <h3 className="text-xl font-heading font-bold text-[#0B1B3D] group-hover:text-brand-orange transition-colors">
                       {act.title}
                     </h3>

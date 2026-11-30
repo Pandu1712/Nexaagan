@@ -301,82 +301,80 @@ export default function AboutUs() {
     <div className="w-full flex flex-col flex-1 bg-white">
       <Breadcrumbs items={[{ label: 'About Us' }]} />
 
-      {/* ULTRA-PREMIUM EXECUTIVE HERO SECTION */}
-      <section className="relative bg-gradient-to-br from-[#0B1B3D] via-[#160A2A] to-[#0B1B3D] text-white py-16 sm:py-24 lg:py-28 overflow-hidden">
-        {/* Subtle Ambient Lighting Accents */}
-        <div className="absolute top-0 right-0 w-96 h-96 bg-purple-600/15 rounded-full blur-3xl pointer-events-none" />
-        <div className="absolute bottom-0 left-0 w-96 h-96 bg-amber-500/10 rounded-full blur-3xl pointer-events-none" />
+      {/* ULTRA-PREMIUM EXECUTIVE HERO SECTION (Equal to Navbar Width) */}
+      <section className="w-full py-2 sm:py-3.5 bg-transparent overflow-hidden">
+        <div className="container-custom">
+          <div className="relative w-full rounded-2xl sm:rounded-[28px] lg:rounded-[36px] overflow-hidden bg-gradient-to-br from-[#0B1B3D] via-[#160A2A] to-[#0B1B3D] text-white p-6 sm:p-10 lg:p-12 shadow-xl border border-purple-500/20">
+            {/* Subtle Ambient Lighting Accents */}
+            <div className="absolute top-0 right-0 w-96 h-96 bg-purple-600/15 rounded-full blur-3xl pointer-events-none" />
+            <div className="absolute bottom-0 left-0 w-96 h-96 bg-amber-500/10 rounded-full blur-3xl pointer-events-none" />
 
-        <div className="container-custom relative z-10">
-          <div className="max-w-4xl mx-auto text-center space-y-6 sm:space-y-8">
-            
-            {/* Official Logo Banner Badge */}
-            <div className="inline-flex items-center justify-center">
-              <img
-                src="/assets/logo/nexaagen-logo-banner.jpg"
-                alt="Nexaagen Integrated Facility Management"
-                className="h-14 sm:h-16 md:h-20 w-auto object-contain rounded-2xl shadow-2xl border border-purple-500/30 backdrop-blur-md"
-              />
-            </div>
-
-            {/* Corporate Profile Pill */}
-            <div>
-              <span className="inline-block px-4 py-1.5 rounded-full text-[11px] sm:text-xs font-heading font-extrabold tracking-widest text-[#F58220] bg-orange-500/10 border border-orange-500/20 uppercase">
-                Corporate Profile | Proposed Business Activities
-              </span>
-            </div>
-
-            {/* Company Legal Title */}
-            <h1 className="text-3xl sm:text-5xl lg:text-6xl font-heading font-black tracking-tight leading-[1.15] text-white">
-              Nexaagen Integrated Facility Management Services Private Limited
-            </h1>
-
-            {/* Tagline */}
-            <p className="text-lg sm:text-2xl font-heading font-bold text-[#00A3E0] tracking-wider uppercase">
-              SMARTER SPACES. SEAMLESS OPERATIONS.
-            </p>
-
-            {/* Executive Summary */}
-            <p className="text-sm sm:text-base lg:text-lg text-slate-300 font-normal leading-relaxed max-w-3xl mx-auto">
-              An integrated facility management partner proposed for specialized and everyday operating environments, delivering safe, efficient, and dependable operations across corporate, healthcare, pharmaceutical, hospitality, and industrial sectors.
-            </p>
-
-            {/* Executive Stats Pills */}
-            <div className="pt-4 grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-3xl mx-auto text-left">
-              <div className="p-4 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm">
-                <span className="text-2xl font-black text-[#F58220] block">04</span>
-                <span className="text-xs text-slate-300 font-medium">Strategic Pillars</span>
+            <div className="relative z-10 w-full space-y-6 sm:space-y-8">
+              
+              {/* Header Row: Official Logo + Corporate Profile Badge */}
+              <div className="flex flex-wrap items-center justify-between gap-4">
+                <div className="inline-flex items-center">
+                  <img
+                    src="/assets/logo/nexaagen-logo-banner.jpg"
+                    alt="Nexaagen Integrated Facility Management"
+                    className="h-12 sm:h-14 md:h-16 w-auto object-contain rounded-2xl shadow-xl border border-purple-500/30 backdrop-blur-md"
+                  />
+                </div>
+                <span className="inline-block px-4 py-1.5 rounded-full text-[11px] sm:text-xs font-heading font-extrabold tracking-widest text-[#F58220] bg-orange-500/10 border border-orange-500/20 uppercase">
+                  Corporate Profile | Proposed Business Activities
+                </span>
               </div>
-              <div className="p-4 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm">
-                <span className="text-2xl font-black text-[#00A3E0] block">05</span>
-                <span className="text-xs text-slate-300 font-medium">Delivery Stages</span>
-              </div>
-              <div className="p-4 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm">
-                <span className="text-2xl font-black text-emerald-400 block">07</span>
-                <span className="text-xs text-slate-300 font-medium">Core Values</span>
-              </div>
-              <div className="p-4 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm">
-                <span className="text-2xl font-black text-purple-400 block">24/7</span>
-                <span className="text-xs text-slate-300 font-medium">Critical Support</span>
-              </div>
-            </div>
 
-            {/* CTAs */}
-            <div className="pt-4 flex flex-wrap items-center justify-center gap-4">
-              <a
-                href="#strategic-pillars"
-                className="px-6 py-3 rounded-full text-xs sm:text-sm font-bold text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/30 transition-all"
-              >
-                Explore Operating Model
-              </a>
-              <a
-                href="#capabilities"
-                className="px-6 py-3 rounded-full text-xs sm:text-sm font-bold text-white bg-white/10 hover:bg-white/20 border border-white/20 transition-all"
-              >
-                Proposed Activities
-              </a>
-            </div>
+              {/* Title & Tagline */}
+              <div className="space-y-2 max-w-4xl text-left">
+                <h1 className="text-2xl sm:text-4xl lg:text-5xl font-heading font-black tracking-tight leading-[1.15] text-white">
+                  Nexaagen Integrated Facility Management Services Private Limited
+                </h1>
+                <p className="text-base sm:text-xl font-heading font-bold text-[#00A3E0] tracking-wider uppercase">
+                  SMARTER SPACES. SEAMLESS OPERATIONS.
+                </p>
+                <p className="text-xs sm:text-sm lg:text-base text-slate-300 font-normal leading-relaxed pt-1">
+                  An integrated facility management partner proposed for specialized and everyday operating environments, delivering safe, efficient, and dependable operations across corporate, healthcare, pharmaceutical, hospitality, and industrial sectors.
+                </p>
+              </div>
 
+              {/* Executive Stats Pills Grid (Spanning full width equal to navbar) */}
+              <div className="pt-2 grid grid-cols-2 sm:grid-cols-4 gap-4 w-full text-left">
+                <div className="p-4 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm">
+                  <span className="text-2xl sm:text-3xl font-black text-[#F58220] block">04</span>
+                  <span className="text-xs text-slate-300 font-medium">Strategic Pillars</span>
+                </div>
+                <div className="p-4 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm">
+                  <span className="text-2xl sm:text-3xl font-black text-[#00A3E0] block">05</span>
+                  <span className="text-xs text-slate-300 font-medium">Delivery Stages</span>
+                </div>
+                <div className="p-4 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm">
+                  <span className="text-2xl sm:text-3xl font-black text-emerald-400 block">07</span>
+                  <span className="text-xs text-slate-300 font-medium">Core Values</span>
+                </div>
+                <div className="p-4 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm">
+                  <span className="text-2xl sm:text-3xl font-black text-purple-400 block">10</span>
+                  <span className="text-xs text-slate-300 font-medium">Proposed MOA Activities</span>
+                </div>
+              </div>
+
+              {/* CTAs */}
+              <div className="pt-2 flex flex-wrap items-center gap-4">
+                <a
+                  href="#strategic-pillars"
+                  className="px-6 py-3 rounded-full text-xs sm:text-sm font-bold text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/30 transition-all"
+                >
+                  Explore Operating Model
+                </a>
+                <a
+                  href="#capabilities"
+                  className="px-6 py-3 rounded-full text-xs sm:text-sm font-bold text-white bg-white/10 hover:bg-white/20 border border-white/20 transition-all"
+                >
+                  Proposed Activities (10 Objects)
+                </a>
+              </div>
+
+            </div>
           </div>
         </div>
       </section>
@@ -452,7 +450,7 @@ export default function AboutUs() {
       <section className="py-16 sm:py-24 bg-white border-b border-slate-200/80">
         <div className="container-custom">
           
-          <div className="max-w-3xl mx-auto text-center mb-14">
+          <div className="w-full mb-10 sm:mb-12 text-left">
             <span className="text-xs font-heading font-extrabold tracking-widest text-[#0066CC] uppercase block mb-2">
               Our Compass
             </span>
@@ -507,7 +505,7 @@ export default function AboutUs() {
 
           {/* Core Values 7-Card Grid */}
           <div>
-            <div className="text-center mb-8">
+            <div className="w-full text-left mb-8">
               <span className="text-xs font-heading font-bold text-[#F58220] tracking-wider uppercase">
                 THE 7 FOUNDATIONAL PILLARS
               </span>
@@ -677,7 +675,7 @@ export default function AboutUs() {
             ))}
           </div>
 
-          <div className="mt-10 p-5 rounded-2xl bg-blue-50/60 border border-blue-200/60 text-center max-w-3xl mx-auto">
+          <div className="mt-10 p-5 rounded-2xl bg-blue-50/60 border border-blue-200/60 text-left w-full">
             <p className="text-xs sm:text-sm text-slate-700 font-medium leading-relaxed">
               <strong>Note:</strong> Service levels, staffing, deliverables, and reporting frequency will be finalized in the client-specific scope of work.
             </p>
@@ -690,7 +688,7 @@ export default function AboutUs() {
       <section className="py-16 sm:py-24 bg-slate-50 border-b border-slate-200/80">
         <div className="container-custom">
           
-          <div className="max-w-3xl mx-auto text-center mb-14">
+          <div className="w-full mb-10 sm:mb-12 text-left">
             <span className="text-xs font-heading font-extrabold tracking-widest text-[#0066CC] uppercase block mb-2">
               Operational Assurance
             </span>

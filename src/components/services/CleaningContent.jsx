@@ -70,6 +70,46 @@ export default function CleaningContent({ service }) {
     'Consumables'
   ];
 
+  // Section 3B: Structured Cleaning Programmes (Slide 12 Technical Framework)
+  const structuredProgrammes = [
+    {
+      num: '01',
+      title: 'Routine Daily Cleaning',
+      desc: 'High-footfall surface upkeep, workstation wiping, cafeteria turnover, and corridor sanitisation executed on scheduled daily rotations.',
+      icon: Sparkles
+    },
+    {
+      num: '02',
+      title: 'Deep Sanitisation Regimes',
+      desc: 'Periodic steam extraction, carpet restoration, high-level ceiling duct vacuuming, and terminal disinfection for audited spaces.',
+      icon: ShieldCheck
+    },
+    {
+      num: '03',
+      title: 'High-Touch Disinfection',
+      desc: 'Frequent antimicrobial barrier treatments for door hardware, elevator push-panels, handrails, and biometric turnstiles.',
+      icon: CheckCircle2
+    },
+    {
+      num: '04',
+      title: 'Specialized Floor Care',
+      desc: 'Diamond pad marble crystallisation, industrial auto-scrubbing, epoxy protective sealing, and anti-slip treatments.',
+      icon: Building2
+    },
+    {
+      num: '05',
+      title: 'Washroom Hygiene & Odour Control',
+      desc: 'Microbiological descaling, sensor-activated touchless fixtures, automated aerosol odour neutralisation, and continuous replenishment.',
+      icon: Award
+    },
+    {
+      num: '06',
+      title: 'Waste Segregation & Green Disposal',
+      desc: 'Source-segregated color-coded waste streams (dry, wet, recyclable, hazardous) aligned with statutory SWM guidelines and ESG zero-landfill goals.',
+      icon: Recycle
+    }
+  ];
+
   // Section 7: Customer Success Stories (Screenshot 7)
   const customerStories = [
     {
@@ -322,6 +362,61 @@ export default function CleaningContent({ service }) {
                 </div>
               ))}
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ============================================================== */}
+      {/* SECTION 3B: STRUCTURED CLEANING PROGRAMMES                     */}
+      {/* ============================================================== */}
+      <section className="py-12 sm:py-16 bg-slate-50/80 border-y border-slate-200/60">
+        <div className="container-custom">
+          <div className="max-w-3xl mx-auto text-center mb-12">
+            <span className="inline-block px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-widest text-brand-orange bg-orange-500/10 border border-orange-500/20 mb-3">
+              Standardized Methodologies
+            </span>
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
+              Structured Cleaning Programmes
+            </h2>
+            <p className="mt-2 text-slate-600 text-sm sm:text-base leading-relaxed">
+              Every facility space demands a tailored approach. Our six standardized cleaning regimes guarantee consistent, verifiable hygiene across critical environments.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {structuredProgrammes.map((prog) => {
+              const IconComp = prog.icon;
+              return (
+                <div
+                  key={prog.num}
+                  className="p-7 rounded-3xl bg-white border border-slate-200/80 shadow-card-subtle hover:shadow-card-hover hover:border-brand-orange/30 transition-all duration-300 flex flex-col justify-between group"
+                >
+                  <div className="space-y-4">
+                    <div className="flex items-center justify-between">
+                      <div className="w-12 h-12 rounded-2xl bg-orange-500/10 text-brand-orange flex items-center justify-center font-bold">
+                        <IconComp className="w-6 h-6" />
+                      </div>
+                      <span className="text-xs font-bold text-slate-400">
+                        PROGRAMME {prog.num}
+                      </span>
+                    </div>
+
+                    <div>
+                      <h3 className="text-lg font-bold font-heading text-brand-navy group-hover:text-brand-orange transition-colors">
+                        {prog.title}
+                      </h3>
+                      <p className="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed font-normal">
+                        {prog.desc}
+                      </p>
+                    </div>
+                  </div>
+
+                  <div className="mt-6 pt-3 border-t border-slate-100 flex items-center text-xs font-semibold text-brand-orange">
+                    <span>Self-Delivered • BICSc Aligned</span>
+                  </div>
+                </div>
+              );
+            })}
           </div>
         </div>
       </section>

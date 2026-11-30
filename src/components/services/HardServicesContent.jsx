@@ -18,7 +18,9 @@ import {
   Clock,
   Send,
   AlertCircle,
-  MessageCircle
+  MessageCircle,
+  Wind,
+  Activity
 } from 'lucide-react';
 
 export default function HardServicesContent({ service }) {
@@ -69,11 +71,11 @@ export default function HardServicesContent({ service }) {
       `*Company:* ${formData.company}`.trim(),
       `*Email:* ${formData.email}`.trim(),
       `*Phone:* ${formData.phone}`.trim(),
-      `*Postcode:* ${formData.postcode}`.trim(),
-      `*Services:* ${formData.services.join(', ')}`.trim(),
-      `*Square Footage:* ${formData.sqft}`.trim(),
-      `*Timeline:* ${formData.timeline}`.trim(),
-      `*Notes:* ${formData.notes}`.trim(),
+      `*Postcode:* ${formData.postCode || formData.postcode || 'N/A'}`.trim(),
+      `*Services:* ${Array.isArray(formData.services) ? formData.services.join(', ') : 'Hard Services & Engineering'}`.trim(),
+      formData.sqft ? `*Square Footage:* ${formData.sqft}`.trim() : '',
+      formData.timeline ? `*Timeline:* ${formData.timeline}`.trim() : '',
+      formData.message ? `*Message:* ${formData.message}`.trim() : '',
     ];
     const message = lines.filter(Boolean).join('\n');
     const waUrl = `https://wa.me/919988331575?text=${encodeURIComponent(message)}`;
@@ -142,6 +144,50 @@ export default function HardServicesContent({ service }) {
       title: 'Technology-Enabled Performance',
       image: 'https://images.unsplash.com/photo-1744686959591-eaaec00c999c?auto=format&fit=crop&w=800&q=80',
       description: 'Integrated CAFM/BMS, real time monitoring and reporting for performance and compliance.'
+    }
+  ];
+
+  // Core Engineering & HVAC Plant Disciplines
+  const hvacDisciplines = [
+    {
+      step: '01',
+      title: 'Central Chiller Plants & Heat Exchangers',
+      tagline: 'Centrifugal & screw chillers, water-cooled condenser loops, cooling towers, and continuous COP efficiency optimization.',
+      icon: Cpu,
+      stats: '99.98% Plant Uptime',
+      deliverables: ['Chilled water pumping cascades', 'Automated chemical scale & Legionella treatment', 'Compressor oil analysis & refrigerant leak testing']
+    },
+    {
+      step: '02',
+      title: 'Air Handling Units (AHUs) & Indoor Air Quality',
+      tagline: 'Precision ventilation, dynamic CFM static pressure balancing, HEPA & MERV-13 filtration, UVGI coils, and real-time IAQ telemetry.',
+      icon: Wind,
+      stats: 'ISO 14644 Standard',
+      deliverables: ['Motor belt & VFD alignment audits', 'Coil sanitisation & condensation tray treatments', 'Real-time VOC, CO2, and PM2.5 monitoring']
+    },
+    {
+      step: '03',
+      title: 'LT / HT Electrical Switchgear & Power Continuity',
+      tagline: 'Substation maintenance, transformer oil testing, automatic transfer switches (ATS), diesel generator synchronisation, and power factor correction.',
+      icon: Zap,
+      stats: 'Sub-second Failover',
+      deliverables: ['LT/HT vacuum circuit breaker servicing', 'Synchronised DG captive generation loads', 'CEIG statutory safety certification']
+    },
+    {
+      step: '04',
+      title: 'Predictive PPM & Ultrasound Thermography',
+      tagline: 'Condition-based monitoring (CBM) avoiding unplanned downtime with high-resolution infrared thermal imaging and bearing vibration analysis.',
+      icon: Activity,
+      stats: 'Zero Unplanned Downtime',
+      deliverables: ['FLIR calibrated thermal thermography logs', 'Ultrasound motor bearing lubrication analysis', 'Digital CMMS preventative work-order logging']
+    },
+    {
+      step: '05',
+      title: 'Statutory Safety & Energy Efficiency Audits',
+      tagline: 'Rigorous regulatory governance, CEIG electrical clearances, BEE energy conservation compliance, and fire suppression system interlocks.',
+      icon: ShieldCheck,
+      stats: '100% Audit Readiness',
+      deliverables: ['Statutory form filing & audit dossiers', 'BEE benchmarked energy conservation metrics', 'Fire damper & smoke evacuation interlock testing']
     }
   ];
 
@@ -341,6 +387,75 @@ export default function HardServicesContent({ service }) {
                 </div>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ============================================================== */}
+      {/* SECTION 3B: CORE ENGINEERING DISCIPLINES & HVAC OPERATIONS     */}
+      {/* ============================================================== */}
+      <section className="section-padding bg-slate-900 text-white relative overflow-hidden">
+        {/* Subtle decorative glow */}
+        <div className="absolute top-0 right-1/4 w-96 h-96 bg-brand-orange/10 rounded-full blur-3xl pointer-events-none" />
+        <div className="absolute bottom-0 left-10 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl pointer-events-none" />
+
+        <div className="container-custom relative z-10">
+          <div className="max-w-3xl mb-12">
+            <span className="inline-block px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-widest text-brand-orange bg-orange-500/10 border border-orange-500/20 mb-3">
+              Specialized MEP Infrastructure
+            </span>
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-black tracking-tight leading-tight text-white">
+              Core Engineering Disciplines & Plant Operations
+            </h2>
+            <p className="mt-3 text-slate-300 text-sm sm:text-base leading-relaxed">
+              Industrial-grade precision, certified technicians, and planned preventative maintenance protocols ensuring maximum uptime across central plant equipment, electrical switchgear, and environmental systems.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {hvacDisciplines.map((item) => {
+              const IconComp = item.icon;
+              return (
+                <div
+                  key={item.step}
+                  className="rounded-3xl bg-white/5 border border-white/10 p-6 sm:p-7 backdrop-blur-sm hover:bg-white/10 hover:border-white/20 transition-all duration-300 flex flex-col justify-between group"
+                >
+                  <div className="space-y-4">
+                    <div className="flex items-center justify-between">
+                      <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-brand-orange to-red-600 text-white flex items-center justify-center font-bold shadow-lg">
+                        <IconComp className="w-6 h-6" />
+                      </div>
+                      <span className="text-xs font-bold text-slate-400 tracking-wider">
+                        DISCIPLINE {item.step}
+                      </span>
+                    </div>
+
+                    <div>
+                      <h3 className="text-lg font-bold font-heading text-white group-hover:text-brand-orange transition-colors">
+                        {item.title}
+                      </h3>
+                      <p className="text-xs sm:text-sm text-slate-300 mt-2 leading-relaxed">
+                        {item.tagline}
+                      </p>
+                    </div>
+
+                    <div className="pt-2 space-y-2 border-t border-white/10">
+                      {item.deliverables.map((del, dIdx) => (
+                        <div key={dIdx} className="flex items-start space-x-2 text-xs text-slate-300">
+                          <CheckCircle2 className="w-3.5 h-3.5 text-cyan-400 flex-shrink-0 mt-0.5" />
+                          <span>{del}</span>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+
+                  <div className="mt-6 pt-3 border-t border-white/10 flex items-center justify-between">
+                    <span className="text-xs font-semibold text-slate-400">Target SLA:</span>
+                    <span className="text-xs font-bold text-cyan-400">{item.stats}</span>
+                  </div>
+                </div>
+              );
+            })}
           </div>
         </div>
       </section>

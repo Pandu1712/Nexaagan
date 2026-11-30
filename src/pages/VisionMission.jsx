@@ -20,8 +20,6 @@ import {
   Users
 } from 'lucide-react';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
-// Vision photo
-import VisionMissionValuesSlide from '../components/sections/VisionMissionValuesSlide';
 
 export default function VisionMission() {
   const [selectedStory, setSelectedStory] = useState(null);
@@ -126,10 +124,7 @@ export default function VisionMission() {
         ]}
       />
 
-      {/* ========================================================================= */}
-      {/* SECTION 1: VISION, MISSION & VALUES SLIDE (Slide 03 Exact Implementation) */}
-      {/* ========================================================================= */}
-      <VisionMissionValuesSlide />
+
 
       {/* ========================================================================= */}
       {/* SECTION 2: VISION - BECOMING THE BEST (Screenshot 2)                      */}

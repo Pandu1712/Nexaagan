@@ -1,138 +1,727 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
   ShieldCheck,
   Users,
-  Globe2,
   Award,
   CheckCircle2,
   ArrowRight,
   Building2,
-  HeartHandshake,
-  Sparkles
+  Sparkles,
+  Target,
+  Activity,
+  FileText,
+  BarChart3,
+  Phone,
+  Mail,
+  MapPin,
+  Compass,
+  Stethoscope,
+  Hotel,
+  Cpu,
+  Layers,
+  Wrench,
+  Sparkle,
+  Clock,
+  Eye,
+  CheckCircle,
+  TrendingUp,
+  AlertTriangle
 } from 'lucide-react';
 import { companyData } from '../data/companyData';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
-import PageHero from '../components/layout/PageHero';
 import SectionTitle from '../components/common/SectionTitle';
 import ContactForm from '../components/sections/ContactForm';
-import PresentationCoverSlide from '../components/sections/PresentationCoverSlide';
-import CompanyOverviewSlide from '../components/sections/CompanyOverviewSlide';
-import VisionMissionValuesSlide from '../components/sections/VisionMissionValuesSlide';
-import ProposedMOABusinessActivitiesSlide from '../components/sections/ProposedMOABusinessActivitiesSlide';
-import IntegratedFacilityManagementSlide from '../components/sections/IntegratedFacilityManagementSlide';
-import PharmaceuticalFacilityManagementSlide from '../components/sections/PharmaceuticalFacilityManagementSlide';
-import HospitalFacilityManagementSlide from '../components/sections/HospitalFacilityManagementSlide';
-import HotelFacilityManagementSlide from '../components/sections/HotelFacilityManagementSlide';
-import IndustrialCommercialFacilityManagementSlide from '../components/sections/IndustrialCommercialFacilityManagementSlide';
-import HVACMechanicalEngineeringSlide from '../components/sections/HVACMechanicalEngineeringSlide';
-import CleaningSanitisationHygieneSlide from '../components/sections/CleaningSanitisationHygieneSlide';
-import ConsultancyFacilityOperationsSlide from '../components/sections/ConsultancyFacilityOperationsSlide';
-import ServiceDeliveryFrameworkSlide from '../components/sections/ServiceDeliveryFrameworkSlide';
-import PeopleSafetyServiceQualitySlide from '../components/sections/PeopleSafetyServiceQualitySlide';
-import ThankYouSlide from '../components/sections/ThankYouSlide';
 
 export default function AboutUs() {
+  const [activeTab, setActiveTab] = useState('all');
+
+  const strategicPillars = [
+    {
+      id: 'people',
+      title: 'People',
+      subtitle: 'Capable Teams & Active Supervision',
+      icon: Users,
+      color: 'from-blue-600 to-indigo-700',
+      textColor: 'text-blue-500',
+      description: 'Skilled, vetted, and safety-trained personnel deployed with clear role definitions, site induction, and active supervisory oversight.',
+      points: [
+        'Role-based deployment tailored to facility criticality',
+        'Mandatory site induction and safety orientation',
+        'Continuous technical and task-specific training programmes',
+        'Dedicated on-site supervisors ensuring quality execution'
+      ]
+    },
+    {
+      id: 'processes',
+      title: 'Processes',
+      subtitle: 'Structured SOPs & Digital Checklists',
+      icon: Layers,
+      color: 'from-teal-600 to-cyan-700',
+      textColor: 'text-teal-500',
+      description: 'Standardised operating procedures, daily inspection checklists, and structured maintenance calendars ensuring consistency across sites.',
+      points: [
+        'Site-specific SOPs, task checklists, and maintenance schedules',
+        'Standardised escalation matrices and incident protocols',
+        'Digital inspection logs and compliance records',
+        'Consumable tracking and cost-control mechanisms'
+      ]
+    },
+    {
+      id: 'assets',
+      title: 'Assets',
+      subtitle: 'Preventative Care & Statutory Compliance',
+      icon: Wrench,
+      color: 'from-amber-500 to-orange-600',
+      textColor: 'text-amber-500',
+      description: 'Safeguarding MEP infrastructure, central plant equipment, and physical facilities through rigorous planned preventative maintenance (PPM).',
+      points: [
+        'Complete asset register, tagging, and condition assessments',
+        'Planned preventative maintenance to avoid unplanned downtime',
+        'Strict statutory compliance for electrical, HVAC, and fire systems',
+        'Vendor coordination and OEM service performance management'
+      ]
+    },
+    {
+      id: 'performance',
+      title: 'Performance',
+      subtitle: 'Measurable SLAs & Transparent Review',
+      icon: TrendingUp,
+      color: 'from-purple-600 to-pink-700',
+      textColor: 'text-purple-500',
+      description: 'Objective KPI tracking, regular client review meetings, and continuous process optimisation to maximise operational value.',
+      points: [
+        'Transparent KPI dashboards and monthly operational reporting',
+        'Formal client governance meetings and review cadence',
+        'Complaint tracking, root-cause analysis, and prompt closure',
+        'Continuous improvement initiatives and cost-optimisation'
+      ]
+    }
+  ];
+
+  const coreValues = [
+    {
+      title: 'Integrity',
+      desc: 'Doing the right things in the right way — uncompromised honesty and ethical governance in every client partnership.',
+      icon: ShieldCheck,
+      color: 'text-blue-600',
+      bg: 'bg-blue-50'
+    },
+    {
+      title: 'Safety',
+      desc: 'Zero-harm mindset with active hazard identification, mandatory PPE, and empowering every colleague with STOP authority.',
+      icon: AlertTriangle,
+      color: 'text-amber-600',
+      bg: 'bg-amber-50'
+    },
+    {
+      title: 'Ownership',
+      desc: 'Taking personal responsibility for facility uptime, spotless hygiene, and seamless operational delivery.',
+      icon: Target,
+      color: 'text-purple-600',
+      bg: 'bg-purple-50'
+    },
+    {
+      title: 'Professionalism',
+      desc: 'Exemplary conduct, immaculate grooming, punctual delivery, and courteous stakeholder communication.',
+      icon: Award,
+      color: 'text-emerald-600',
+      bg: 'bg-emerald-50'
+    },
+    {
+      title: 'Accountability',
+      desc: 'Transparent reporting, rigorous SLA tracking, and standing firmly behind our commitments and deliverables.',
+      icon: Activity,
+      color: 'text-indigo-600',
+      bg: 'bg-indigo-50'
+    },
+    {
+      title: 'Quality',
+      desc: 'Uncompromising attention to detail across technical maintenance, deep sanitisation, and facility aesthetics.',
+      icon: CheckCircle2,
+      color: 'text-rose-600',
+      bg: 'bg-rose-50'
+    },
+    {
+      title: 'Continuous Improvement',
+      desc: 'Adopting modern cleaning technologies, smart IoT diagnostics, and ongoing process innovations to raise standards.',
+      icon: TrendingUp,
+      color: 'text-teal-600',
+      bg: 'bg-teal-50'
+    }
+  ];
+
+  const moaActivities = [
+    {
+      title: 'Integrated Facility Management',
+      tag: 'Core Offering',
+      desc: 'Single-point accountability for engineering, soft services, safety, and administrative operations under unified SLA governance.',
+      link: '/services/facilities-management',
+      image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80',
+      bullets: ['Hard & Soft FM integration', 'Single SLA & vendor management', '24/7 helpdesk & escalation']
+    },
+    {
+      title: 'Hospital Facility Management',
+      tag: 'Critical Care',
+      desc: 'Infection prevention, sterile OT & ICU maintenance, biomedical waste coordination, and 24/7 technical continuity for healthcare campuses.',
+      link: '/sectors/healthcare',
+      image: '/assets/sectors/sector-healthcare.jpg',
+      bullets: ['NABH-aligned hygiene protocols', 'Medical gas & electrical uptime', 'Biomedical waste management']
+    },
+    {
+      title: 'Pharmaceutical Cleanroom Operations',
+      tag: 'Life Sciences',
+      desc: 'Contamination-free cleanroom environments, cGMP compliance, HVAC differential pressure monitoring, and sterile formulation support.',
+      link: '/sectors/manufacturing',
+      image: '/assets/pharma/pharma-cleanroom-technician.jpg',
+      bullets: ['ISO-classified cleanroom upkeep', 'cGMP statutory compliance', 'Airflow & HEPA filter monitoring']
+    },
+    {
+      title: 'Hotel & Hospitality Management',
+      tag: 'Luxury Standards',
+      desc: 'Pristine 5-star housekeeping, round-the-clock MEP reliability, front-of-house concierge, and guest-experience engineering.',
+      link: '/sectors/hospitality',
+      image: '/assets/hotel/hotel-grand-luxury-lobby.jpg',
+      bullets: ['Luxury guest-room upkeep', 'Public area & banquet maintenance', 'Kitchen exhaust & chiller operations']
+    },
+    {
+      title: 'HVAC & Engineering Services',
+      tag: 'Hard FM',
+      desc: 'Central water-cooled chiller plant operations, LT/HT electrical panels, mechanical pumps, and predictive maintenance.',
+      link: '/services/hard-fm-engineering',
+      image: 'https://images.unsplash.com/photo-1581094288338-2314dddb7ece?auto=format&fit=crop&w=800&q=80',
+      bullets: ['Central chiller & AHU management', 'Electrical switchgear maintenance', 'Statutory equipment safety audits']
+    },
+    {
+      title: 'Cleaning, Sanitisation & Hygiene',
+      tag: 'Soft Services',
+      desc: 'Structured cleaning programmes designed around facility traffic, specialized floor-care machines, washroom hygiene, and waste segregation.',
+      link: '/services/cleaning',
+      image: '/assets/housekeeping/housekeeping-commercial-cleaner.jpg',
+      bullets: ['Routine & deep sanitisation', 'Touchpoint disinfection regimes', 'Facade & specialised floor care']
+    }
+  ];
+
+  const deliverySteps = [
+    {
+      step: '01',
+      name: 'ASSESS',
+      title: 'Site Survey & Operational Gap Review',
+      desc: 'Thorough on-site evaluation of facility infrastructure, current vendor scopes, operational gaps, and statutory compliance status.',
+      deliverables: ['Baseline audit report', 'Asset condition survey', 'Compliance gap analysis'],
+      badgeColor: 'bg-blue-600'
+    },
+    {
+      step: '02',
+      name: 'PLAN',
+      title: 'Resources, SOPs & Governance Design',
+      desc: 'Developing tailored manpower deployment models, site-specific SOPs, maintenance calendars, SLA matrices, and consumable budgets.',
+      deliverables: ['Customized SOP manuals', 'Manpower allocation plan', 'PPM maintenance calendar'],
+      badgeColor: 'bg-teal-600'
+    },
+    {
+      step: '03',
+      name: 'MOBILISE',
+      title: 'Team Induction & Tooling Readiness',
+      desc: 'Seamless transition management including staff site-induction, safety training, tooling deployment, and digital system integration.',
+      deliverables: ['Induction completion sign-off', 'PPE & machine readiness', 'Helpdesk system setup'],
+      badgeColor: 'bg-amber-500'
+    },
+    {
+      step: '04',
+      name: 'DELIVER',
+      title: 'SLA-Governed Daily Operations',
+      desc: 'Executing round-the-clock facility operations with active supervisory oversight, daily checklists, and real-time response.',
+      deliverables: ['Daily inspection logs', '24/7 escalation response', 'Consumable inventory control'],
+      badgeColor: 'bg-purple-600'
+    },
+    {
+      step: '05',
+      name: 'REVIEW',
+      title: 'KPI Reporting & Continuous Optimisation',
+      desc: 'Structured monthly governance meetings, transparent KPI reporting, cost-saving initiatives, and process enhancements.',
+      deliverables: ['Monthly executive report', 'SLA compliance scorecard', 'Continuous improvement roadmap'],
+      badgeColor: 'bg-emerald-600'
+    }
+  ];
+
   return (
-    <div className="w-full flex flex-col flex-1">
+    <div className="w-full flex flex-col flex-1 bg-white">
       <Breadcrumbs items={[{ label: 'About Us' }]} />
 
-      {/* Signature OCS Enterprise Hero with Premium Photography & Floating Card */}
-      <PageHero
-        badge="About NEXAAGEN"
-        badgeLinkText="Our Services"
-        badgeLinkUrl="/services"
-        title="Nexaagen Integrated Facility Management Services Private Limited"
-        description={companyData.description}
-        image="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?auto=format&fit=crop&w=1200&q=80"
-        imageAlt="NEXAAGEN Executive Operations Team"
-        stats={[
-          { value: "10+", label: "Core Practices" },
-          { value: "100%", label: "Direct Governance" },
-          { value: "24/7/365", label: "Operations Desk" }
-        ]}
-        primaryCta={{
-          text: "Meet Executive Leadership",
-          url: "#leadership",
-          isAnchor: true
-        }}
-        secondaryCta={{
-          text: "Our Core Values",
-          url: "#values",
-          isAnchor: true
-        }}
-      />
+      {/* ULTRA-PREMIUM EXECUTIVE HERO SECTION */}
+      <section className="relative bg-gradient-to-br from-[#0B1B3D] via-[#160A2A] to-[#0B1B3D] text-white py-16 sm:py-24 lg:py-28 overflow-hidden">
+        {/* Subtle Ambient Lighting Accents */}
+        <div className="absolute top-0 right-0 w-96 h-96 bg-purple-600/15 rounded-full blur-3xl pointer-events-none" />
+        <div className="absolute bottom-0 left-0 w-96 h-96 bg-amber-500/10 rounded-full blur-3xl pointer-events-none" />
 
-      {/* Stats Counter Bar */}
-      <section className="bg-brand-navy-dark text-white py-6 sm:py-8 border-b border-slate-800">
-        <div className="container-custom">
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 text-center">
-            {companyData.stats.map((st, idx) => (
-              <div key={idx} className="p-4 bg-white/5 rounded-2xl border border-white/5">
-                <div className="text-2xl sm:text-3xl font-heading font-extrabold text-brand-orange">
-                  {st.value}
-                </div>
-                <div className="text-xs text-slate-300 font-semibold mt-1">
-                  {st.label}
-                </div>
+        <div className="container-custom relative z-10">
+          <div className="max-w-4xl mx-auto text-center space-y-6 sm:space-y-8">
+            
+            {/* Official Logo Banner Badge */}
+            <div className="inline-flex items-center justify-center">
+              <img
+                src="/assets/logo/nexaagen-logo-banner.jpg"
+                alt="Nexaagen Integrated Facility Management"
+                className="h-14 sm:h-16 md:h-20 w-auto object-contain rounded-2xl shadow-2xl border border-purple-500/30 backdrop-blur-md"
+              />
+            </div>
+
+            {/* Corporate Profile Pill */}
+            <div>
+              <span className="inline-block px-4 py-1.5 rounded-full text-[11px] sm:text-xs font-heading font-extrabold tracking-widest text-[#F58220] bg-orange-500/10 border border-orange-500/20 uppercase">
+                Corporate Profile | Proposed Business Activities
+              </span>
+            </div>
+
+            {/* Company Legal Title */}
+            <h1 className="text-3xl sm:text-5xl lg:text-6xl font-heading font-black tracking-tight leading-[1.15] text-white">
+              Nexaagen Integrated Facility Management Services Private Limited
+            </h1>
+
+            {/* Tagline */}
+            <p className="text-lg sm:text-2xl font-heading font-bold text-[#00A3E0] tracking-wider uppercase">
+              SMARTER SPACES. SEAMLESS OPERATIONS.
+            </p>
+
+            {/* Executive Summary */}
+            <p className="text-sm sm:text-base lg:text-lg text-slate-300 font-normal leading-relaxed max-w-3xl mx-auto">
+              An integrated facility management partner proposed for specialized and everyday operating environments, delivering safe, efficient, and dependable operations across corporate, healthcare, pharmaceutical, hospitality, and industrial sectors.
+            </p>
+
+            {/* Executive Stats Pills */}
+            <div className="pt-4 grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-3xl mx-auto text-left">
+              <div className="p-4 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm">
+                <span className="text-2xl font-black text-[#F58220] block">04</span>
+                <span className="text-xs text-slate-300 font-medium">Strategic Pillars</span>
               </div>
-            ))}
+              <div className="p-4 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm">
+                <span className="text-2xl font-black text-[#00A3E0] block">05</span>
+                <span className="text-xs text-slate-300 font-medium">Delivery Stages</span>
+              </div>
+              <div className="p-4 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm">
+                <span className="text-2xl font-black text-emerald-400 block">07</span>
+                <span className="text-xs text-slate-300 font-medium">Core Values</span>
+              </div>
+              <div className="p-4 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm">
+                <span className="text-2xl font-black text-purple-400 block">24/7</span>
+                <span className="text-xs text-slate-300 font-medium">Critical Support</span>
+              </div>
+            </div>
+
+            {/* CTAs */}
+            <div className="pt-4 flex flex-wrap items-center justify-center gap-4">
+              <a
+                href="#strategic-pillars"
+                className="px-6 py-3 rounded-full text-xs sm:text-sm font-bold text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/30 transition-all"
+              >
+                Explore Operating Model
+              </a>
+              <a
+                href="#capabilities"
+                className="px-6 py-3 rounded-full text-xs sm:text-sm font-bold text-white bg-white/10 hover:bg-white/20 border border-white/20 transition-all"
+              >
+                Proposed Activities
+              </a>
+            </div>
+
           </div>
         </div>
       </section>
 
-      {/* PRESENTATION COVER SLIDE (Exact Slide 01 Implementation) */}
-      <PresentationCoverSlide />
+      {/* SECTION 1: COMPANY OVERVIEW & 4 STRATEGIC PILLARS */}
+      <section id="strategic-pillars" className="py-16 sm:py-24 bg-slate-50 border-b border-slate-200/80">
+        <div className="container-custom">
+          
+          <div className="max-w-3xl mx-auto text-center mb-14 sm:mb-16">
+            <span className="text-xs font-heading font-extrabold tracking-widest text-[#0066CC] uppercase block mb-2">
+              Our Operating Philosophy
+            </span>
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-heading font-black text-[#0B1B3D] tracking-tight">
+              Company Overview & Strategic Pillars
+            </h2>
+            <p className="text-sm sm:text-base text-slate-600 mt-3 leading-relaxed">
+              Consistent, high-performance facility operations depend on the harmonic coordination of capable people, standardized processes, well-maintained physical assets, and transparent performance management.
+            </p>
+          </div>
 
-      {/* COMPANY OVERVIEW SLIDE (Exact Slide 02 Implementation) */}
-      <CompanyOverviewSlide />
+          {/* 4 Pillars Interactive Cards */}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+            {strategicPillars.map((pillar) => {
+              const IconComponent = pillar.icon;
+              return (
+                <div
+                  key={pillar.id}
+                  className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/80 shadow-md hover:shadow-xl transition-all duration-300 flex flex-col justify-between group hover:-translate-y-1"
+                >
+                  <div>
+                    {/* Pillar Icon & Badge */}
+                    <div className="flex items-center justify-between mb-6">
+                      <div className={`w-14 h-14 rounded-2xl bg-gradient-to-br ${pillar.color} text-white flex items-center justify-center shadow-lg`}>
+                        <IconComponent className="w-7 h-7" />
+                      </div>
+                      <span className="text-xs font-heading font-extrabold text-slate-400 uppercase tracking-widest">
+                        PILLAR
+                      </span>
+                    </div>
 
-      {/* VISION, MISSION & VALUES SLIDE (Exact Slide 03 Implementation) */}
-      <VisionMissionValuesSlide />
+                    {/* Title & Subtitle */}
+                    <h3 className="text-2xl font-heading font-black text-[#0B1B3D] group-hover:text-brand-orange transition-colors mb-1">
+                      {pillar.title}
+                    </h3>
+                    <p className={`text-xs font-semibold ${pillar.textColor} mb-4`}>
+                      {pillar.subtitle}
+                    </p>
 
-      {/* PROPOSED MOA BUSINESS ACTIVITIES SLIDE (Exact Slide 04 Implementation) */}
-      <ProposedMOABusinessActivitiesSlide />
+                    {/* Description */}
+                    <p className="text-xs sm:text-sm text-slate-600 leading-relaxed mb-6">
+                      {pillar.description}
+                    </p>
 
-      {/* INTEGRATED FACILITY MANAGEMENT SLIDE (Exact Slide 05 Implementation) */}
-      <IntegratedFacilityManagementSlide />
+                    {/* Bullet Points */}
+                    <ul className="space-y-2.5 pt-4 border-t border-slate-100">
+                      {pillar.points.map((pt, pIdx) => (
+                        <li key={pIdx} className="flex items-start text-xs text-slate-700 leading-snug">
+                          <CheckCircle className={`w-4 h-4 ${pillar.textColor} mr-2 flex-shrink-0 mt-0.5`} />
+                          <span>{pt}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
 
-      {/* PHARMACEUTICAL FACILITY MANAGEMENT SLIDE (Exact Slide 06 Implementation) */}
-      <PharmaceuticalFacilityManagementSlide />
+        </div>
+      </section>
 
-      {/* HOSPITAL FACILITY MANAGEMENT SLIDE (Exact Slide 07 Implementation) */}
-      <HospitalFacilityManagementSlide />
+      {/* SECTION 2: VISION, MISSION & VALUES SHOWCASE */}
+      <section className="py-16 sm:py-24 bg-white border-b border-slate-200/80">
+        <div className="container-custom">
+          
+          <div className="max-w-3xl mx-auto text-center mb-14">
+            <span className="text-xs font-heading font-extrabold tracking-widest text-[#0066CC] uppercase block mb-2">
+              Our Compass
+            </span>
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-heading font-black text-[#0B1B3D] tracking-tight">
+              Vision, Mission & Core Values
+            </h2>
+            <p className="text-sm sm:text-base text-slate-600 mt-3 leading-relaxed">
+              A clear direction built on reliability, accountability, and continuous operational improvement.
+            </p>
+          </div>
 
-      {/* HOTEL FACILITY MANAGEMENT SLIDE (Exact Slide 08 Implementation) */}
-      <HotelFacilityManagementSlide />
+          {/* Vision & Mission Side-by-Side Luxury Cards */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-14">
+            {/* Vision Card */}
+            <div className="relative rounded-3xl p-8 sm:p-10 bg-gradient-to-br from-[#0B1B3D] to-[#1E3A8A] text-white overflow-hidden shadow-xl">
+              <div className="absolute top-0 right-0 w-64 h-64 bg-cyan-500/10 rounded-full blur-2xl" />
+              <div className="relative z-10 space-y-4">
+                <div className="w-12 h-12 rounded-xl bg-cyan-500/20 text-[#00A3E0] flex items-center justify-center font-bold">
+                  <Compass className="w-6 h-6" />
+                </div>
+                <span className="text-xs font-heading font-extrabold tracking-widest text-[#00A3E0] uppercase block">
+                  OUR VISION
+                </span>
+                <h3 className="text-xl sm:text-2xl font-heading font-black leading-snug">
+                  "To become a trusted integrated facility management and engineering services partner across key operating sectors."
+                </h3>
+                <p className="text-xs sm:text-sm text-slate-300 leading-relaxed pt-2">
+                  We aspire to set the benchmark for client satisfaction, asset longevity, and workplace experience through innovative service models and uncompromised statutory compliance.
+                </p>
+              </div>
+            </div>
 
-      {/* INDUSTRIAL & COMMERCIAL FACILITY MANAGEMENT SLIDE (Exact Slide 09 Implementation) */}
-      <IndustrialCommercialFacilityManagementSlide />
+            {/* Mission Card */}
+            <div className="relative rounded-3xl p-8 sm:p-10 bg-gradient-to-br from-[#0B1B3D] to-[#047857] text-white overflow-hidden shadow-xl">
+              <div className="absolute top-0 right-0 w-64 h-64 bg-emerald-500/10 rounded-full blur-2xl" />
+              <div className="relative z-10 space-y-4">
+                <div className="w-12 h-12 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center font-bold">
+                  <Target className="w-6 h-6" />
+                </div>
+                <span className="text-xs font-heading font-extrabold tracking-widest text-emerald-400 uppercase block">
+                  OUR MISSION
+                </span>
+                <h3 className="text-xl sm:text-2xl font-heading font-black leading-snug">
+                  "To deliver safe, efficient and dependable facility operations through skilled teams, structured processes and responsive management."
+                </h3>
+                <p className="text-xs sm:text-sm text-slate-300 leading-relaxed pt-2">
+                  Every deployment is anchored in disciplined preventive maintenance, rigorous safety standards, and transparent reporting that gives clients absolute peace of mind.
+                </p>
+              </div>
+            </div>
+          </div>
 
-      {/* HVAC, ELECTRICAL, MECHANICAL & ENGINEERING SERVICES SLIDE (Exact Slide 11 Implementation) */}
-      <HVACMechanicalEngineeringSlide />
+          {/* Core Values 7-Card Grid */}
+          <div>
+            <div className="text-center mb-8">
+              <span className="text-xs font-heading font-bold text-[#F58220] tracking-wider uppercase">
+                THE 7 FOUNDATIONAL PILLARS
+              </span>
+              <h3 className="text-2xl sm:text-3xl font-heading font-bold text-[#0B1B3D] mt-1">
+                Our Core Values
+              </h3>
+            </div>
 
-      {/* CLEANING, SANITISATION & HYGIENE SERVICES SLIDE (Exact Slide 12 Implementation) */}
-      <CleaningSanitisationHygieneSlide />
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+              {coreValues.map((val, idx) => {
+                const IconComp = val.icon;
+                return (
+                  <div
+                    key={idx}
+                    className="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-brand-orange/40 hover:bg-white transition-all shadow-sm group hover:-translate-y-1"
+                  >
+                    <div className={`w-10 h-10 rounded-xl ${val.bg} ${val.color} flex items-center justify-center mb-4`}>
+                      <IconComp className="w-5 h-5" />
+                    </div>
+                    <h4 className="text-lg font-heading font-bold text-[#0B1B3D] group-hover:text-brand-orange transition-colors mb-2">
+                      {val.title}
+                    </h4>
+                    <p className="text-xs text-slate-600 leading-relaxed">
+                      {val.desc}
+                    </p>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
 
-      {/* CONSULTANCY & FACILITY OPERATIONS MANAGEMENT SLIDE (Exact Slide 13 Implementation) */}
-      <ConsultancyFacilityOperationsSlide />
+        </div>
+      </section>
 
-      {/* SERVICE DELIVERY FRAMEWORK SLIDE (Exact Slide 14 Implementation) */}
-      <ServiceDeliveryFrameworkSlide />
+      {/* SECTION 3: PROPOSED MOA BUSINESS ACTIVITIES */}
+      <section id="capabilities" className="py-16 sm:py-24 bg-slate-50 border-b border-slate-200/80">
+        <div className="container-custom">
+          
+          <div className="max-w-3xl mx-auto text-center mb-14">
+            <span className="text-xs font-heading font-extrabold tracking-widest text-[#0066CC] uppercase block mb-2">
+              Comprehensive Service Matrix
+            </span>
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-heading font-black text-[#0B1B3D] tracking-tight">
+              Proposed MOA Business Activities
+            </h2>
+            <p className="text-sm sm:text-base text-slate-600 mt-3 leading-relaxed">
+              Core business streams proposed for NEXAAGEN in its Memorandum of Association, spanning specialized and everyday facility operations.
+            </p>
+          </div>
 
-      {/* PEOPLE, SAFETY & SERVICE QUALITY SLIDE (Exact Slide 15 Implementation) */}
-      <PeopleSafetyServiceQualitySlide />
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {moaActivities.map((act, idx) => (
+              <div
+                key={idx}
+                className="bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-md hover:shadow-xl transition-all duration-300 flex flex-col group hover:-translate-y-1.5"
+              >
+                {/* Real High-Resolution Photography with Tag */}
+                <div className="relative h-48 sm:h-52 overflow-hidden">
+                  <img
+                    src={act.image}
+                    alt={act.title}
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    loading="lazy"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#0B1B3D]/80 via-transparent to-transparent" />
+                  <span className="absolute top-4 left-4 px-3 py-1 rounded-full text-[10px] font-heading font-extrabold uppercase tracking-wider text-white bg-brand-navy/80 backdrop-blur-md border border-white/20">
+                    {act.tag}
+                  </span>
+                </div>
 
-      {/* CLOSING / THANK YOU SLIDE (Exact Slide 16 Implementation) */}
-      <ThankYouSlide />
+                {/* Card Body */}
+                <div className="p-6 sm:p-7 flex-1 flex flex-col justify-between space-y-4">
+                  <div>
+                    <h3 className="text-xl font-heading font-bold text-[#0B1B3D] group-hover:text-brand-orange transition-colors">
+                      {act.title}
+                    </h3>
+                    <p className="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">
+                      {act.desc}
+                    </p>
 
-      {/* Leadership Team Section */}
-      <section id="leadership" className="section-padding bg-transparent border-y border-slate-100">
+                    {/* Feature Bullets */}
+                    <ul className="mt-4 space-y-2 pt-4 border-t border-slate-100">
+                      {act.bullets.map((b, bIdx) => (
+                        <li key={bIdx} className="flex items-center text-xs text-slate-700">
+                          <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 mr-2 flex-shrink-0" />
+                          <span>{b}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+
+                  {/* Explore Link */}
+                  <Link
+                    to={act.link}
+                    className="inline-flex items-center text-xs font-bold text-brand-orange hover:text-orange-700 transition-colors pt-2 group-hover:translate-x-1"
+                  >
+                    <span>Explore Solutions</span>
+                    <ArrowRight className="w-3.5 h-3.5 ml-1.5" />
+                  </Link>
+                </div>
+              </div>
+            ))}
+          </div>
+
+        </div>
+      </section>
+
+      {/* SECTION 4: SERVICE DELIVERY FRAMEWORK (5-STAGE OPERATIONAL TIMELINE) */}
+      <section className="py-16 sm:py-24 bg-white border-b border-slate-200/80">
+        <div className="container-custom">
+          
+          <div className="max-w-3xl mx-auto text-center mb-14">
+            <span className="text-xs font-heading font-extrabold tracking-widest text-[#0066CC] uppercase block mb-2">
+              Operational Rigour
+            </span>
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-heading font-black text-[#0B1B3D] tracking-tight">
+              Service Delivery Framework
+            </h2>
+            <p className="text-sm sm:text-base text-slate-600 mt-3 leading-relaxed">
+              A structured operating cycle from initial site assessment through ongoing SLA performance review and continuous optimization.
+            </p>
+          </div>
+
+          {/* Horizontal 5-Step Process Timeline */}
+          <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-6">
+            {deliverySteps.map((st, idx) => (
+              <div
+                key={idx}
+                className="p-6 rounded-3xl bg-slate-50 border border-slate-200/80 hover:bg-white hover:border-brand-navy/30 transition-all shadow-sm flex flex-col justify-between group hover:-translate-y-1"
+              >
+                <div>
+                  {/* Step Number Badge */}
+                  <div className="flex items-center justify-between mb-4">
+                    <span className={`w-10 h-10 rounded-xl ${st.badgeColor} text-white font-black text-sm flex items-center justify-center shadow-md`}>
+                      {st.step}
+                    </span>
+                    <span className="text-xs font-heading font-black text-[#0B1B3D] tracking-widest uppercase">
+                      {st.name}
+                    </span>
+                  </div>
+
+                  <h3 className="text-base font-heading font-bold text-[#0B1B3D] mb-2 leading-snug">
+                    {st.title}
+                  </h3>
+                  <p className="text-xs text-slate-600 leading-relaxed mb-4">
+                    {st.desc}
+                  </p>
+                </div>
+
+                <div className="pt-4 border-t border-slate-200/60">
+                  <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider block mb-2">
+                    Key Deliverables:
+                  </span>
+                  <ul className="space-y-1.5">
+                    {st.deliverables.map((deliv, dIdx) => (
+                      <li key={dIdx} className="text-[11px] text-slate-700 flex items-center">
+                        <span className="w-1.5 h-1.5 rounded-full bg-slate-400 mr-2" />
+                        <span>{deliv}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <div className="mt-10 p-5 rounded-2xl bg-blue-50/60 border border-blue-200/60 text-center max-w-3xl mx-auto">
+            <p className="text-xs sm:text-sm text-slate-700 font-medium leading-relaxed">
+              <strong>Note:</strong> Service levels, staffing, deliverables, and reporting frequency will be finalized in the client-specific scope of work.
+            </p>
+          </div>
+
+        </div>
+      </section>
+
+      {/* SECTION 5: PEOPLE, SAFETY & SERVICE QUALITY */}
+      <section className="py-16 sm:py-24 bg-slate-50 border-b border-slate-200/80">
+        <div className="container-custom">
+          
+          <div className="max-w-3xl mx-auto text-center mb-14">
+            <span className="text-xs font-heading font-extrabold tracking-widest text-[#0066CC] uppercase block mb-2">
+              Operational Assurance
+            </span>
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-heading font-black text-[#0B1B3D] tracking-tight">
+              People, Safety & Service Quality
+            </h2>
+            <p className="text-sm sm:text-base text-slate-600 mt-3 leading-relaxed">
+              Consistent service depends on capable teams, safe work practices, and active daily supervision.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {/* Card 1: People & Training */}
+            <div className="bg-white rounded-3xl p-8 border-l-4 border-l-[#0066CC] border border-slate-200/80 shadow-md flex flex-col justify-between">
+              <div className="space-y-4">
+                <div className="w-12 h-12 rounded-2xl bg-blue-50 text-[#0066CC] flex items-center justify-center font-bold">
+                  <Users className="w-6 h-6" />
+                </div>
+                <h3 className="text-xl font-heading font-bold text-[#0B1B3D]">
+                  People & Training
+                </h3>
+                <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  Structured manpower deployment models combined with regular upskilling and frontline supervision.
+                </p>
+                <ul className="space-y-2.5 pt-4 border-t border-slate-100 text-xs sm:text-sm text-slate-700">
+                  <li className="flex items-center"><CheckCircle2 className="w-4 h-4 text-[#0066CC] mr-2 flex-shrink-0" /> Role-based deployment</li>
+                  <li className="flex items-center"><CheckCircle2 className="w-4 h-4 text-[#0066CC] mr-2 flex-shrink-0" /> Site induction and orientation</li>
+                  <li className="flex items-center"><CheckCircle2 className="w-4 h-4 text-[#0066CC] mr-2 flex-shrink-0" /> Task-specific technical training</li>
+                  <li className="flex items-center"><CheckCircle2 className="w-4 h-4 text-[#0066CC] mr-2 flex-shrink-0" /> Active supervisor oversight</li>
+                </ul>
+              </div>
+            </div>
+
+            {/* Card 2: Safety & Compliance */}
+            <div className="bg-white rounded-3xl p-8 border-l-4 border-l-[#F58220] border border-slate-200/80 shadow-md flex flex-col justify-between">
+              <div className="space-y-4">
+                <div className="w-12 h-12 rounded-2xl bg-orange-50 text-[#F58220] flex items-center justify-center font-bold">
+                  <ShieldCheck className="w-6 h-6" />
+                </div>
+                <h3 className="text-xl font-heading font-bold text-[#0B1B3D]">
+                  Safety & Compliance
+                </h3>
+                <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  Zero-harm safety culture backed by statutory adherence, mandatory PPE, and clear escalation protocols.
+                </p>
+                <ul className="space-y-2.5 pt-4 border-t border-slate-100 text-xs sm:text-sm text-slate-700">
+                  <li className="flex items-center"><CheckCircle2 className="w-4 h-4 text-[#F58220] mr-2 flex-shrink-0" /> Risk awareness & safe work methods</li>
+                  <li className="flex items-center"><CheckCircle2 className="w-4 h-4 text-[#F58220] mr-2 flex-shrink-0" /> Full PPE protocols as applicable</li>
+                  <li className="flex items-center"><CheckCircle2 className="w-4 h-4 text-[#F58220] mr-2 flex-shrink-0" /> Structured incident escalation</li>
+                  <li className="flex items-center"><CheckCircle2 className="w-4 h-4 text-[#F58220] mr-2 flex-shrink-0" /> Client-site rules and work permits</li>
+                </ul>
+              </div>
+            </div>
+
+            {/* Card 3: Quality & Reporting */}
+            <div className="bg-white rounded-3xl p-8 border-l-4 border-l-[#2E9B63] border border-slate-200/80 shadow-md flex flex-col justify-between">
+              <div className="space-y-4">
+                <div className="w-12 h-12 rounded-2xl bg-emerald-50 text-[#2E9B63] flex items-center justify-center font-bold">
+                  <BarChart3 className="w-6 h-6" />
+                </div>
+                <h3 className="text-xl font-heading font-bold text-[#0B1B3D]">
+                  Quality & Reporting
+                </h3>
+                <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  Transparent service auditing, daily checklists, digital records, and proactive corrective follow-up.
+                </p>
+                <ul className="space-y-2.5 pt-4 border-t border-slate-100 text-xs sm:text-sm text-slate-700">
+                  <li className="flex items-center"><CheckCircle2 className="w-4 h-4 text-[#2E9B63] mr-2 flex-shrink-0" /> Daily checklists and inspections</li>
+                  <li className="flex items-center"><CheckCircle2 className="w-4 h-4 text-[#2E9B63] mr-2 flex-shrink-0" /> Complaint tracking and swift closure</li>
+                  <li className="flex items-center"><CheckCircle2 className="w-4 h-4 text-[#2E9B63] mr-2 flex-shrink-0" /> Comprehensive maintenance records</li>
+                  <li className="flex items-center"><CheckCircle2 className="w-4 h-4 text-[#2E9B63] mr-2 flex-shrink-0" /> Corrective-action follow-up</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      {/* SECTION 6: EXECUTIVE LEADERSHIP */}
+      <section id="leadership" className="py-16 sm:py-24 bg-white border-b border-slate-200/80">
         <div className="container-custom">
           <SectionTitle
             badge="Executive Leadership"
             title="Guided by Decades of Industry Experience"
-            subtitle="Our executive board brings together deep technical engineering acumen, multinational operations mastery, and rigorous corporate governance."
+            subtitle="Our executive team brings together deep technical engineering acumen, multinational operations mastery, and rigorous corporate governance."
             align="left"
           />
 
@@ -140,20 +729,20 @@ export default function AboutUs() {
             {companyData.leadership.map((leader, idx) => (
               <div
                 key={idx}
-                className="bg-white rounded-3xl overflow-hidden shadow-card-subtle hover:shadow-card-hover border border-slate-100 transition-all duration-300 flex flex-col group"
+                className="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl border border-slate-200/80 transition-all duration-300 flex flex-col group hover:-translate-y-1"
               >
                 <div className="relative aspect-[4/5] overflow-hidden">
                   <img
                     src={leader.image}
                     alt={leader.name}
-                    className="w-full h-full object-cover card-img-zoom"
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     loading="lazy"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-brand-navy/70 via-transparent to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#0B1B3D]/80 via-transparent to-transparent" />
                 </div>
                 <div className="p-6 flex-1 flex flex-col justify-between">
                   <div>
-                    <h3 className="text-lg font-heading font-bold text-brand-navy group-hover:text-brand-orange transition-colors">
+                    <h3 className="text-lg font-heading font-bold text-[#0B1B3D] group-hover:text-brand-orange transition-colors">
                       {leader.name}
                     </h3>
                     <span className="text-xs font-semibold text-brand-orange block mb-2">
@@ -170,67 +759,74 @@ export default function AboutUs() {
         </div>
       </section>
 
-      {/* Core Values Section */}
-      <section id="values" className="section-padding bg-transparent">
+      {/* SECTION 7: CORPORATE ENGAGEMENT & CONTACT SUMMARY */}
+      <section className="py-16 sm:py-20 bg-gradient-to-br from-[#0B1B3D] via-[#160A2A] to-[#0B1B3D] text-white">
         <div className="container-custom">
-          <SectionTitle
-            badge="Guiding Principles"
-            title="The Values That Govern Our Operations"
-            subtitle="From the boardroom to the facility floor, these non-negotiable principles guide our dedicated team members every single day."
-            align="left"
-          />
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {companyData.values.map((v, idx) => (
-              <div
-                key={idx}
-                className="p-8 rounded-3xl bg-slate-50 border border-slate-100 hover:border-brand-orange/30 hover:bg-white transition-all shadow-sm group"
-              >
-                <div className="w-12 h-12 rounded-2xl bg-brand-navy text-white flex items-center justify-center mb-5 group-hover:bg-gradient-to-br group-hover:from-brand-orange group-hover:to-red-600 transition-all shadow-md">
-                  <Sparkles className="w-6 h-6" />
-                </div>
-                <h3 className="text-xl font-heading font-bold text-brand-navy group-hover:text-brand-orange transition-colors mb-3">
-                  {v.title}
-                </h3>
-                <p className="text-sm text-slate-600 leading-relaxed">
-                  {v.desc}
+          <div className="rounded-3xl p-8 sm:p-14 bg-white/5 border border-white/10 backdrop-blur-md">
+            
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+              
+              {/* Left Column: Title & Mission */}
+              <div className="lg:col-span-7 space-y-4">
+                <img
+                  src="/assets/logo/nexaagen-logo-banner.jpg"
+                  alt="Nexaagen Integrated Facility Management"
+                  className="h-12 sm:h-14 w-auto object-contain rounded-xl shadow-lg border border-purple-500/20 mb-2"
+                />
+                <h2 className="text-3xl sm:text-4xl font-heading font-black tracking-tight text-white leading-tight">
+                  Building Better Facility Experiences.
+                </h2>
+                <p className="text-sm sm:text-base text-[#00A3E0] font-heading font-bold uppercase tracking-wider">
+                  NEXAAGEN INTEGRATED FACILITY MANAGEMENT SERVICES PRIVATE LIMITED
+                </p>
+                <p className="text-xs sm:text-sm text-slate-300 leading-relaxed max-w-xl">
+                  Proposed business activities cover integrated facility management, sector-specific operations, housekeeping, technical maintenance, engineering, project management, hygiene services and consultancy.
                 </p>
               </div>
-            ))}
-          </div>
-        </div>
-      </section>
 
-      {/* Accreditations & Certifications */}
-      <section id="certifications" className="section-padding bg-transparent border-t border-slate-100">
-        <div className="container-custom">
-          <SectionTitle
-            badge="Verified Excellence"
-            title="International Accreditations & Industry Certifications"
-            subtitle="Our operations comply with the highest global statutory, quality, safety, and environmental standards."
-            align="left"
-          />
+              {/* Right Column: Direct Contact Details Box */}
+              <div className="lg:col-span-5 p-6 sm:p-8 rounded-2xl bg-white/10 border border-white/15 space-y-4">
+                <span className="text-xs font-heading font-extrabold tracking-widest text-[#F58220] uppercase block">
+                  CONTACT DETAILS
+                </span>
+                
+                <div className="space-y-3 text-xs sm:text-sm text-slate-200">
+                  <div className="flex items-center space-x-3">
+                    <Phone className="w-4 h-4 text-emerald-400 flex-shrink-0" />
+                    <span>+91 99 88 33 1575</span>
+                  </div>
+                  <div className="flex items-center space-x-3">
+                    <Mail className="w-4 h-4 text-[#00A3E0] flex-shrink-0" />
+                    <span>nexaagen@gmail.com</span>
+                  </div>
+                  <div className="flex items-center space-x-3">
+                    <MapPin className="w-4 h-4 text-rose-400 flex-shrink-0" />
+                    <span>Hyderabad / PAN-India Operations</span>
+                  </div>
+                </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 w-full">
-            {companyData.certifications.map((cert, idx) => (
-              <div
-                key={idx}
-                className="p-4 rounded-2xl bg-white border border-slate-200/80 shadow-sm flex items-center space-x-3"
-              >
-                <ShieldCheck className="w-5 h-5 text-emerald-600 flex-shrink-0" />
-                <span className="text-xs sm:text-sm font-semibold text-brand-navy">{cert}</span>
+                <div className="pt-2">
+                  <Link
+                    to="/contact"
+                    className="w-full inline-flex items-center justify-center font-bold text-white px-6 py-3 rounded-full text-xs sm:text-sm bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg transition-all"
+                  >
+                    <span>Request Operational Consultation</span>
+                    <ArrowRight className="w-4 h-4 ml-2" />
+                  </Link>
+                </div>
               </div>
-            ))}
+
+            </div>
+
           </div>
         </div>
       </section>
 
-      {/* Contact CTA */}
+      {/* Interactive Contact Form */}
       <ContactForm
         title="Partner With NEXAAGEN"
-        subtitle="Discover how our direct self-delivery model and certified technical teams can support your estate operations."
+        subtitle="Discover how our structured operating cycle and dedicated technical teams can elevate your facility performance."
       />
     </div>
   );
 }
-

@@ -13,7 +13,6 @@ import {
 } from 'lucide-react';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
 import ContactForm from '../components/sections/ContactForm';
-import PeopleSafetyServiceQualitySlide from '../components/sections/PeopleSafetyServiceQualitySlide';
 
 export default function QHSE() {
   return (
@@ -216,8 +215,7 @@ export default function QHSE() {
         </div>
       </section>
 
-      {/* PEOPLE, SAFETY & SERVICE QUALITY SLIDE (Exact Slide 15 Implementation) */}
-      <PeopleSafetyServiceQualitySlide />
+
 
       {/* SECTION 7: CONNECT WITH YOUR TEAM BANNER (Screenshot 7) */}
       <section className="py-3 sm:py-5 container-custom">

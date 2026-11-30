@@ -17,7 +17,6 @@ import {
   Leaf
 } from 'lucide-react';
 import ContactForm from '../sections/ContactForm';
-import IntegratedFacilityManagementSlide from '../sections/IntegratedFacilityManagementSlide';
 
 export default function FacilitiesManagementContent({ service }) {
   // State for Accordions in FAQ section
@@ -212,10 +211,7 @@ export default function FacilitiesManagementContent({ service }) {
         </div>
       </section>
 
-      {/* ============================================================== */}
-      {/* SECTION 1B: INTEGRATED FACILITY MANAGEMENT SLIDE 05             */}
-      {/* ============================================================== */}
-      <IntegratedFacilityManagementSlide />
+
 
       {/* ============================================================== */}
       {/* SECTION 2: FOR PRIVATE AND PUBLIC SECTORS (Screenshots 2 & 3)   */}

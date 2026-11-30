@@ -47,13 +47,13 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6 lg:gap-8 pb-6 border-b border-slate-800">
           {/* Column 1: Company Info */}
           <div className="lg:col-span-2 space-y-3.5">
-            <Link to="/" className="flex items-center space-x-2.5">
-              <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-brand-orange to-red-600 flex items-center justify-center text-white font-heading font-black text-lg shadow-md">
-                N
-              </div>
-              <span className="font-heading font-bold text-xl tracking-tight text-white">
-                NEXA<span className="text-brand-orange">AGEN</span>
-              </span>
+            {/* Official Brand Logo */}
+            <Link to="/" className="inline-block group mb-1">
+              <img
+                src="/assets/logo/nexaagen-logo-banner.jpg"
+                alt="Nexaagen Integrated Facility Management"
+                className="h-12 sm:h-14 w-auto max-w-[260px] sm:max-w-[300px] object-contain rounded-xl shadow-lg border border-purple-900/30 group-hover:scale-[1.02] transition-transform duration-200"
+              />
             </Link>
             <p className="text-xs text-slate-400 leading-relaxed max-w-sm">
               Nexaagen Integrated Facility Management Services Private Limited is proposed as a multi-sector facility management and engineering services company delivering safe, efficient and dependable facility operations.

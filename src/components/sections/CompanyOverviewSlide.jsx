@@ -23,13 +23,20 @@ export default function CompanyOverviewSlide({ showSlideBorders = true }) {
           <div className="w-full h-1.5 sm:h-2 bg-gradient-to-r from-[#0066CC] via-[#0052A3] to-[#0B1B3D] mb-6 sm:mb-8 rounded-full" />
 
           {/* Slide Heading & Subtitle */}
-          <div className="mb-8 sm:mb-10 text-left">
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-heading font-extrabold text-[#0B1B3D] tracking-tight leading-tight">
-              Company overview
-            </h2>
-            <p className="text-sm sm:text-base lg:text-lg text-slate-500 font-normal mt-2 leading-relaxed">
-              An integrated facility management partner for specialised and everyday operating environments.
-            </p>
+          <div className="mb-8 sm:mb-10 text-left flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <div>
+              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-heading font-extrabold text-[#0B1B3D] tracking-tight leading-tight">
+                Company overview
+              </h2>
+              <p className="text-sm sm:text-base lg:text-lg text-slate-500 font-normal mt-2 leading-relaxed">
+                An integrated facility management partner for specialised and everyday operating environments.
+              </p>
+            </div>
+            <img
+              src="/assets/logo/nexaagen-logo-banner.jpg"
+              alt="Nexaagen Integrated Facility Management"
+              className="h-10 sm:h-12 w-auto object-contain rounded-xl shadow-md border border-purple-950/20 flex-shrink-0"
+            />
           </div>
 
           {/* Grid Layout: 2 Columns */}

@@ -125,19 +125,13 @@ export default function Navbar({ showTopBar = true }) {
         >
           <div className="w-full">
             <div className="container-custom flex items-center justify-between">
-              {/* Logo */}
-              <Link to="/" className="flex items-center space-x-3 group flex-shrink-0">
-                <div className="w-10 h-10 rounded-xl bg-brand-navy flex items-center justify-center shadow-md shadow-brand-navy/10 group-hover:bg-gradient-to-br group-hover:from-brand-navy group-hover:to-brand-orange transition-all duration-300">
-                  <span className="font-heading font-black text-xl text-white tracking-wider">N</span>
-                </div>
-                <div className="flex flex-col">
-                  <span className="font-heading font-black text-2xl tracking-tight text-brand-navy group-hover:text-brand-navy-light transition-colors">
-                    NEXA<span className="text-brand-orange">AGEN</span>
-                  </span>
-                  <span className="text-[9px] uppercase tracking-widest text-slate-600 font-semibold -mt-1 hidden sm:block">
-                    Enterprise Solutions
-                  </span>
-                </div>
+              {/* Official Brand Logo */}
+              <Link to="/" className="flex items-center group flex-shrink-0" title="Nexaagen Integrated Facility Management">
+                <img
+                  src="/assets/logo/nexaagen-logo-banner.jpg"
+                  alt="Nexaagen Integrated Facility Management"
+                  className="h-11 sm:h-12 md:h-13 w-auto max-w-[200px] sm:max-w-[240px] md:max-w-[280px] object-contain rounded-xl shadow-sm border border-purple-950/20 group-hover:shadow-md group-hover:scale-[1.02] transition-all duration-200"
+                />
               </Link>
 
               {/* Desktop Navigation (Responsive spacing for 1024px - 1920px) */}

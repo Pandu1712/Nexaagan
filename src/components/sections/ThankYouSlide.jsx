@@ -33,6 +33,15 @@ export default function ThankYouSlide({ showSlideBorders = true }) {
 
           {/* Main Title & Subtitle */}
           <div className="max-w-4xl text-left">
+            {/* Official Brand Logo */}
+            <div className="mb-6 sm:mb-8">
+              <img
+                src="/assets/logo/nexaagen-logo-banner.jpg"
+                alt="Nexaagen Integrated Facility Management"
+                className="h-14 sm:h-16 md:h-18 w-auto max-w-[280px] sm:max-w-[340px] object-contain rounded-2xl shadow-xl border border-purple-900/20"
+              />
+            </div>
+
             <h2 className="text-3xl sm:text-5xl lg:text-6xl font-heading font-black text-[#0B1B3D] tracking-tight leading-[1.1] mb-6">
               BUILDING BETTER<br />FACILITY EXPERIENCES.
             </h2>

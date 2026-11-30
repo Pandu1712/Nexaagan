@@ -25,6 +25,15 @@ export default function PresentationCoverSlide({ showSlideBorders = true }) {
           {/* Main Content Area */}
           <div className="max-w-2xl sm:max-w-3xl text-left z-10 my-auto">
             
+            {/* Official Brand Logo */}
+            <div className="mb-6 sm:mb-8">
+              <img
+                src="/assets/logo/nexaagen-logo-banner.jpg"
+                alt="Nexaagen Integrated Facility Management"
+                className="h-14 sm:h-16 md:h-20 w-auto max-w-[280px] sm:max-w-[340px] md:max-w-[400px] object-contain rounded-2xl shadow-xl border border-purple-900/20"
+              />
+            </div>
+
             {/* Main Brand Title */}
             <h1 className="text-4xl sm:text-6xl lg:text-7xl font-heading font-black text-[#0B1B3D] tracking-tight leading-none mb-3 sm:mb-4">
               NEXAAGEN

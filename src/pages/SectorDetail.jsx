@@ -306,34 +306,36 @@ export default function SectorDetail() {
         </section>
       )}
 
-      {/* SECTION 3: WHY LEADING DATA CENTRES CHOOSE NEXAAGEN (OCS Reference Screenshot 2: Image Left + 3 Pillars Right) */}
+      {/* SECTION 3: WHY LEADING DATA CENTRES CHOOSE NEXAAGEN (Compact Sleek Height) */}
       {sector.whyChooseHeading && (
-        <section className="w-full py-4 sm:py-6 bg-transparent overflow-hidden">
+        <section className="w-full py-2 sm:py-3.5 bg-transparent overflow-hidden">
           <div className="container-custom">
             
-            {/* Header */}
-            <div className="w-full text-left space-y-3 mb-4 sm:mb-6">
-              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight whitespace-normal break-words xl:whitespace-nowrap">
-                {sector.whyChooseHeading}
-              </h2>
-              <p className="text-slate-500 text-xs sm:text-sm lg:text-base font-normal">
-                {sector.whyChooseSubtitle}
-              </p>
-              <div className="pt-2 flex justify-start">
+            {/* Header: Compact Row with Title + CTA */}
+            <div className="w-full flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-4 sm:mb-5 text-left">
+              <div className="space-y-1 max-w-2xl">
+                <h2 className="text-xl sm:text-2xl lg:text-3xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
+                  {sector.whyChooseHeading}
+                </h2>
+                <p className="text-slate-500 text-xs sm:text-sm font-normal">
+                  {sector.whyChooseSubtitle}
+                </p>
+              </div>
+              <div className="flex-shrink-0">
                 <a
                   href="#contact-form"
-                  className="inline-flex items-center justify-center font-bold text-white px-7 py-3 rounded-full text-xs sm:text-sm bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:from-[#F4511E] hover:to-[#B71C1C] shadow-md hover:shadow-orange-500/25 transition-all duration-300"
+                  className="inline-flex items-center justify-center font-bold text-white px-5 py-2 rounded-full text-xs bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:from-[#F4511E] hover:to-[#B71C1C] shadow-sm hover:shadow-orange-500/25 transition-all duration-300"
                 >
                   {sector.whyChooseCtaText || "Connect with our Team"}
                 </a>
               </div>
             </div>
 
-            {/* Two-Column Card: Image on Left + 3 Pillars on Right with Equal 50/50 Width & Interactive Effects */}
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-stretch">
-              {/* Left Column: Clean Data Centre Server Room Image with High-Tech Glow & Status Badge */}
+            {/* Two-Column Card: Image on Left + 3 Compact Pillars on Right with Equal 50/50 Width */}
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 items-stretch">
+              {/* Left Column: Clean Data Centre Server Room Image */}
               <div className="w-full flex flex-col justify-center">
-                <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-xl border border-slate-200/80 group w-full h-full min-h-[380px] sm:min-h-[460px]">
+                <div className="relative rounded-2xl overflow-hidden shadow-md border border-slate-200/80 group w-full h-full min-h-[260px] sm:min-h-[300px] max-h-[360px]">
                   <img
                     src={sector.whyChooseImage || sector.introImage}
                     alt={sector.whyChooseHeading}
@@ -343,26 +345,26 @@ export default function SectorDetail() {
                   {/* Subtle Gradient Vignette */}
                   <div className="absolute inset-0 bg-gradient-to-t from-brand-navy/85 via-transparent to-transparent pointer-events-none" />
 
-                  {/* High-Tech Live Status Badge Overlay */}
-                  <div className="absolute bottom-5 left-5 right-5 p-4 rounded-2xl bg-brand-navy/90 backdrop-blur-md border border-white/20 text-white shadow-xl flex items-center justify-between">
+                  {/* Compact High-Tech Live Status Badge Overlay */}
+                  <div className="absolute bottom-3 left-3 right-3 p-3 rounded-xl bg-brand-navy/90 backdrop-blur-md border border-white/20 text-white shadow-lg flex items-center justify-between">
                     <div>
-                      <span className="text-xs uppercase tracking-wider text-emerald-400 font-bold flex items-center gap-2 mb-0.5">
-                        <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse" />
+                      <span className="text-[11px] sm:text-xs uppercase tracking-wider text-emerald-400 font-bold flex items-center gap-1.5 mb-0.5">
+                        <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
                         99.999% Critical Uptime
                       </span>
-                      <p className="text-xs text-slate-300">
+                      <p className="text-[11px] text-slate-300">
                         Tier III & Tier IV Standardized Protocols
                       </p>
                     </div>
-                    <div className="w-9 h-9 rounded-xl bg-white/10 flex items-center justify-center text-white flex-shrink-0">
-                      <Activity className="w-5 h-5 text-emerald-400 animate-pulse" />
+                    <div className="w-7 h-7 rounded-lg bg-white/10 flex items-center justify-center text-white flex-shrink-0">
+                      <Activity className="w-4 h-4 text-emerald-400 animate-pulse" />
                     </div>
                   </div>
                 </div>
               </div>
 
-              {/* Right Column: 3 Pillars with Interactive Card Effects, Glow & Micro-animations */}
-              <div className="w-full flex flex-col justify-between space-y-4 sm:space-y-5">
+              {/* Right Column: 3 Compact Pillars with Horizontal Icon Layout */}
+              <div className="w-full flex flex-col justify-between space-y-2.5 sm:space-y-3">
                 {sector.whyChoosePillars.map((pillar, pIdx) => {
                   const pillarStyles = [
                     {
@@ -400,37 +402,31 @@ export default function SectorDetail() {
                   return (
                     <div
                       key={pillar.id || pIdx}
-                      className={`group relative p-5 sm:p-6 rounded-2xl bg-slate-50/80 hover:bg-white border border-slate-200/80 border-l-4 ${style.borderColor} shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 overflow-hidden flex flex-col justify-between`}
+                      className={`group relative p-3.5 sm:p-4 rounded-xl sm:rounded-2xl bg-slate-50/80 hover:bg-white border border-slate-200/80 border-l-4 ${style.borderColor} shadow-sm hover:shadow-md transition-all duration-300 hover:-translate-y-0.5 overflow-hidden`}
                     >
                       {/* Ambient Glow on Hover */}
-                      <div className={`absolute -right-12 -top-12 w-28 h-28 ${style.glowColor} rounded-full blur-2xl group-hover:scale-150 transition-transform duration-500 pointer-events-none`} />
+                      <div className={`absolute -right-8 -top-8 w-20 h-20 ${style.glowColor} rounded-full blur-xl group-hover:scale-150 transition-transform duration-500 pointer-events-none`} />
 
-                      <div>
-                        {/* Header Row: Icon + Badge */}
-                        <div className="flex items-center justify-between mb-3.5">
-                          <div className={`w-10 h-10 rounded-xl ${style.iconBg} flex items-center justify-center font-bold shadow-sm transition-all duration-300 group-hover:scale-110`}>
-                            <IconComp className="w-5 h-5 transition-transform duration-300" />
-                          </div>
-                          <span className={`text-[11px] font-heading font-extrabold px-2.5 py-0.5 rounded-full border ${style.badgeBg} uppercase tracking-wider`}>
-                            Pillar {style.badgeNum}
-                          </span>
+                      {/* Compact Side-by-side Layout: Icon Left + Content Right */}
+                      <div className="flex items-start gap-3 relative z-10">
+                        <div className={`w-8 h-8 sm:w-9 sm:h-9 rounded-lg ${style.iconBg} flex items-center justify-center font-bold shadow-sm transition-all duration-300 group-hover:scale-105 shrink-0 mt-0.5`}>
+                          <IconComp className="w-4 h-4 transition-transform duration-300" />
                         </div>
 
-                        {/* Title with Smooth Hover Color Transition */}
-                        <h3 className={`font-heading font-bold text-slate-900 ${style.hoverText} text-lg sm:text-xl leading-snug transition-colors mb-2`}>
-                          {pillar.title}
-                        </h3>
+                        <div className="flex-1 min-w-0">
+                          <div className="flex items-center justify-between gap-2 mb-1">
+                            <h3 className={`font-heading font-bold text-slate-900 ${style.hoverText} text-sm sm:text-base leading-snug transition-colors`}>
+                              {pillar.title}
+                            </h3>
+                            <span className={`text-[10px] font-heading font-extrabold px-2 py-0.5 rounded-full border ${style.badgeBg} uppercase tracking-wider shrink-0`}>
+                              0{pIdx + 1}
+                            </span>
+                          </div>
 
-                        {/* Description */}
-                        <p className="text-slate-600 text-xs sm:text-sm lg:text-[14.5px] leading-relaxed">
-                          {pillar.description}
-                        </p>
-                      </div>
-
-                      {/* Micro-interaction bottom highlight indicator */}
-                      <div className="mt-3 pt-2.5 border-t border-slate-100 flex items-center text-xs font-semibold text-slate-400 group-hover:text-slate-700 transition-colors">
-                        <CheckCircle2 className="w-3.5 h-3.5 mr-1.5 text-emerald-500" />
-                        <span>Certified NEXAAGEN Operating Protocol</span>
+                          <p className="text-slate-600 text-xs sm:text-[13px] leading-relaxed line-clamp-3 sm:line-clamp-none">
+                            {pillar.description}
+                          </p>
+                        </div>
                       </div>
                     </div>
                   );

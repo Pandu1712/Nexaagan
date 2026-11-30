@@ -63,12 +63,43 @@ export default function App() {
             <Route path="/sectors/:sectorId" element={<SectorDetail />} />
             <Route path="/services" element={<Services />} />
             <Route path="/services/:serviceId" element={<ServiceDetail />} />
+            <Route path="/integrated-facility-management" element={<ServiceDetail />} />
+            <Route path="/ifm" element={<ServiceDetail />} />
+            <Route path="/pharmaceutical-facility-management" element={<ServiceDetail />} />
+            <Route path="/pharma-fm" element={<ServiceDetail />} />
+            <Route path="/hospital-facility-management" element={<ServiceDetail />} />
+            <Route path="/hospital-fm" element={<ServiceDetail />} />
+            <Route path="/hotel-facility-management" element={<ServiceDetail />} />
+            <Route path="/hotel-fm" element={<ServiceDetail />} />
+            <Route path="/industrial-and-commercial-facility-management" element={<ServiceDetail />} />
+            <Route path="/industrial-commercial-facility-management" element={<ServiceDetail />} />
+            <Route path="/industrial-commercial-fm" element={<ServiceDetail />} />
+            <Route path="/hvac-electrical-mechanical-maintenance" element={<ServiceDetail />} />
+            <Route path="/hvac-mechanical-engineering" element={<ServiceDetail />} />
+            <Route path="/hvac-services" element={<ServiceDetail />} />
+            <Route path="/engineering-services" element={<ServiceDetail />} />
+            <Route path="/engineering-services-project-management" element={<ServiceDetail />} />
+            <Route path="/cleaning-sanitisation-hygiene" element={<ServiceDetail />} />
+            <Route path="/cleaning-sanitisation-and-hygiene-services" element={<ServiceDetail />} />
+            <Route path="/cleaning-sanitisation-hygiene-services" element={<ServiceDetail />} />
+            <Route path="/cleaning-services" element={<ServiceDetail />} />
+            <Route path="/hygiene-services" element={<ServiceDetail />} />
+            <Route path="/consultancy-facility-operations" element={<ServiceDetail />} />
+            <Route path="/consultancy-and-facility-operations-management" element={<ServiceDetail />} />
+            <Route path="/consultancy-facility-operations-management" element={<ServiceDetail />} />
+            <Route path="/facility-consultancy" element={<ServiceDetail />} />
+            <Route path="/facility-operations-management" element={<ServiceDetail />} />
+            <Route path="/service-delivery-framework" element={<Services />} />
+            <Route path="/delivery-framework" element={<Services />} />
             <Route path="/technology" element={<Technology />} />
             <Route path="/esg" element={<ESG />} />
             <Route path="/about/esg" element={<ESG />} />
             <Route path="/about-ocs/esg" element={<ESG />} />
             <Route path="/qhse" element={<QHSE />} />
             <Route path="/esg/qhse" element={<QHSE />} />
+            <Route path="/people-safety-service-quality" element={<QHSE />} />
+            <Route path="/service-quality" element={<QHSE />} />
+            <Route path="/people-and-safety" element={<QHSE />} />
             <Route path="/environmental" element={<Environmental />} />
             <Route path="/esg/environmental" element={<Environmental />} />
             <Route path="/governance" element={<Governance />} />
@@ -114,6 +145,8 @@ export default function App() {
             <Route path="/about-ocs/people-into-work" element={<PeopleIntoWork />} />
             <Route path="/about/people-into-work" element={<PeopleIntoWork />} />
             <Route path="/vision-mission" element={<VisionMission />} />
+            <Route path="/vision-mission-values" element={<VisionMission />} />
+            <Route path="/about/vision-mission-values" element={<VisionMission />} />
             <Route path="/esg/vision-mission" element={<VisionMission />} />
             <Route path="/about-ocs/vision-mission" element={<VisionMission />} />
             <Route path="/about/vision-mission" element={<VisionMission />} />
@@ -163,6 +196,11 @@ export default function App() {
             <Route path="/about-ocs/history-and-heritage" element={<HistoryHeritage />} />
             <Route path="/about/history" element={<HistoryHeritage />} />
             <Route path="/about" element={<AboutUs />} />
+            <Route path="/company-overview" element={<AboutUs />} />
+            <Route path="/about/company-overview" element={<AboutUs />} />
+            <Route path="/proposed-moa-business-activities" element={<Services />} />
+            <Route path="/moa-activities" element={<Services />} />
+            <Route path="/about/moa" element={<AboutUs />} />
             <Route path="/our-brands" element={<OurBrands />} />
             <Route path="/brands" element={<OurBrands />} />
             <Route path="/about/our-brands" element={<OurBrands />} />
@@ -188,6 +226,12 @@ export default function App() {
             <Route path="/news-media/case-studies" element={<CaseStudies />} />
             <Route path="/news-media/customer-stories" element={<CaseStudies />} />
             <Route path="/contact" element={<ContactUs />} />
+            <Route path="/contact-us" element={<ContactUs />} />
+            <Route path="/thank-you" element={<ContactUs />} />
+            <Route path="/closing-presentation" element={<ContactUs />} />
+            <Route path="/presentation" element={<AboutUs />} />
+            <Route path="/corporate-deck" element={<AboutUs />} />
+            <Route path="/deck" element={<AboutUs />} />
             <Route path="/the-ocs-a-z-of-spaces-and-places" element={<SpacesAndPlaces />} />
             <Route path="/a-z-of-spaces-and-places" element={<SpacesAndPlaces />} />
             <Route path="/spaces-and-places" element={<SpacesAndPlaces />} />

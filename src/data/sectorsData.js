@@ -241,8 +241,8 @@ export const sectorsData = [
     hiringLinkText: "Contact →",
     hiringLinkUrl: "#contact-form",
     tagline: "Behind every safe, efficient healthcare facility is a trusted partner, delivering expert facilities management to ease the pressure, protect patients, and keep clinical teams focused on care.",
-    heroImage: "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1920&q=80",
-    introImage: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=1200&q=80",
+    heroImage: "/assets/nurses/nurse-patient-care.jpg",
+    introImage: "/assets/nurses/nurse-scrubs-stethoscope.jpg",
     stats: [
       { value: "120+", label: "Hospitals & Medical Centres" },
       { value: "24,000+", label: "Beds Supported Daily" },
@@ -457,8 +457,8 @@ export const sectorsData = [
     hiringLinkText: "Contact →",
     hiringLinkUrl: "#contact-form",
     tagline: "In manufacturing, every line has to keep running. We know your equipment has to perform, safety processes have to hold, and facilities have to be audit–ready at all times. NEXAAGEN manages these demands on site every day, so production stays steady, and targets stay on track.",
-    heroImage: "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1920&q=80",
-    introImage: "https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=1200&q=80",
+    heroImage: "/assets/pharma/pharma-manufacturing-capsules.jpg",
+    introImage: "/assets/pharma/pharma-cleanroom-technician.jpg",
     stats: [
       { value: "85+", label: "Heavy Industrial & Automotive Plants" },
       { value: "0", label: "Lost Time Incidents in 24 Months" },
@@ -704,8 +704,8 @@ export const sectorsData = [
     hiringLinkText: "NEXAAGEN Careers →",
     hiringLinkUrl: "/careers",
     tagline: "Our colleagues are an extension of your brand, entrusted to ensure that the facilities services provided make a positive and lasting impression on your guests and visitors.",
-    heroImage: "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1920&q=80",
-    introImage: "https://images.unsplash.com/photo-1590381105924-c72589b9ef3f?auto=format&fit=crop&w=1200&q=80",
+    heroImage: "/assets/hotel/hotel-grand-luxury-lobby.jpg",
+    introImage: "/assets/hotel/hotel-reception-lounge.jpg",
     stats: [
       { value: "350+", label: "Luxury Hotels & Boutique Resorts" },
       { value: "45,000+", label: "Guest Rooms Serviced Daily" },

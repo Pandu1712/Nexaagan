@@ -16,6 +16,21 @@ import Breadcrumbs from '../components/layout/Breadcrumbs';
 import PageHero from '../components/layout/PageHero';
 import SectionTitle from '../components/common/SectionTitle';
 import ContactForm from '../components/sections/ContactForm';
+import PresentationCoverSlide from '../components/sections/PresentationCoverSlide';
+import CompanyOverviewSlide from '../components/sections/CompanyOverviewSlide';
+import VisionMissionValuesSlide from '../components/sections/VisionMissionValuesSlide';
+import ProposedMOABusinessActivitiesSlide from '../components/sections/ProposedMOABusinessActivitiesSlide';
+import IntegratedFacilityManagementSlide from '../components/sections/IntegratedFacilityManagementSlide';
+import PharmaceuticalFacilityManagementSlide from '../components/sections/PharmaceuticalFacilityManagementSlide';
+import HospitalFacilityManagementSlide from '../components/sections/HospitalFacilityManagementSlide';
+import HotelFacilityManagementSlide from '../components/sections/HotelFacilityManagementSlide';
+import IndustrialCommercialFacilityManagementSlide from '../components/sections/IndustrialCommercialFacilityManagementSlide';
+import HVACMechanicalEngineeringSlide from '../components/sections/HVACMechanicalEngineeringSlide';
+import CleaningSanitisationHygieneSlide from '../components/sections/CleaningSanitisationHygieneSlide';
+import ConsultancyFacilityOperationsSlide from '../components/sections/ConsultancyFacilityOperationsSlide';
+import ServiceDeliveryFrameworkSlide from '../components/sections/ServiceDeliveryFrameworkSlide';
+import PeopleSafetyServiceQualitySlide from '../components/sections/PeopleSafetyServiceQualitySlide';
+import ThankYouSlide from '../components/sections/ThankYouSlide';
 
 export default function AboutUs() {
   return (
@@ -66,91 +81,50 @@ export default function AboutUs() {
         </div>
       </section>
 
-      {/* Mission & Vision Section */}
-      <section className="section-padding bg-transparent">
-        <div className="container-custom">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-            {/* Left Content */}
-            <div className="lg:col-span-7 space-y-6">
-              <span className="inline-flex items-center px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-brand-orange/10 text-brand-orange border border-brand-orange/20">
-                Our Heritage & Purpose
-              </span>
+      {/* PRESENTATION COVER SLIDE (Exact Slide 01 Implementation) */}
+      <PresentationCoverSlide />
 
-              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-                About Nexaagen Integrated Facility <br className="hidden sm:inline" />
-                Management Services Private Limited
-              </h2>
+      {/* COMPANY OVERVIEW SLIDE (Exact Slide 02 Implementation) */}
+      <CompanyOverviewSlide />
 
-              <p className="text-slate-700 text-base sm:text-lg leading-relaxed font-medium">
-                Nexaagen Integrated Facility Management Services Private Limited is proposed as a multi-sector facility management and engineering services company.
-              </p>
+      {/* VISION, MISSION & VALUES SLIDE (Exact Slide 03 Implementation) */}
+      <VisionMissionValuesSlide />
 
-              {/* Core Offerings Bullets */}
-              <div className="space-y-3 pt-1">
-                {[
-                  "Integrated management of facility operations, upkeep and support services",
-                  "Specialised solutions for pharmaceutical, healthcare, hospitality, industrial and commercial facilities",
-                  "Housekeeping, hygiene, technical maintenance and engineering coordination",
-                  "Consultancy, project management and operational improvement support"
-                ].map((item, idx) => (
-                  <div key={idx} className="flex items-start space-x-3 text-sm sm:text-base text-slate-700">
-                    <CheckCircle2 className="w-5 h-5 text-brand-orange flex-shrink-0 mt-0.5" />
-                    <span>{item}</span>
-                  </div>
-                ))}
-              </div>
+      {/* PROPOSED MOA BUSINESS ACTIVITIES SLIDE (Exact Slide 04 Implementation) */}
+      <ProposedMOABusinessActivitiesSlide />
 
-              {/* Mission & Vision Cards */}
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
-                <div className="p-5 rounded-2xl bg-slate-50 border border-slate-100 space-y-2">
-                  <div className="flex items-center space-x-2 text-brand-orange">
-                    <Sparkles className="w-4 h-4" />
-                    <h4 className="text-sm font-bold uppercase tracking-wider text-brand-navy">
-                      Our Vision
-                    </h4>
-                  </div>
-                  <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-medium">
-                    To become a trusted integrated facility management and engineering services partner across key industry sectors.
-                  </p>
-                </div>
+      {/* INTEGRATED FACILITY MANAGEMENT SLIDE (Exact Slide 05 Implementation) */}
+      <IntegratedFacilityManagementSlide />
 
-                <div className="p-5 rounded-2xl bg-slate-50 border border-slate-100 space-y-2">
-                  <div className="flex items-center space-x-2 text-brand-orange">
-                    <ShieldCheck className="w-4 h-4" />
-                    <h4 className="text-sm font-bold uppercase tracking-wider text-brand-navy">
-                      Our Mission
-                    </h4>
-                  </div>
-                  <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-medium">
-                    To deliver safe, efficient and dependable facility operations through skilled teams, structured processes and responsive management.
-                  </p>
-                </div>
-              </div>
-            </div>
+      {/* PHARMACEUTICAL FACILITY MANAGEMENT SLIDE (Exact Slide 06 Implementation) */}
+      <PharmaceuticalFacilityManagementSlide />
 
-            {/* Right Image */}
-            <div className="lg:col-span-5">
-              <div className="relative rounded-3xl overflow-hidden shadow-2xl group aspect-[4/3] lg:aspect-auto lg:h-[420px] w-full">
-                <img
-                  src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80"
-                  alt="NEXAAGEN Colleagues Collaborating"
-                  className="w-full h-full object-cover object-top card-img-zoom"
-                  loading="lazy"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-brand-navy-dark/80 via-transparent to-transparent" />
-                <div className="absolute bottom-6 left-6 right-6 text-white">
-                  <span className="text-xs uppercase tracking-widest font-bold text-brand-orange block mb-1">
-                    Direct Employment Model
-                  </span>
-                  <p className="text-sm text-slate-200">
-                    Over 32,000 colleagues directly employed and trained across 35+ countries.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      {/* HOSPITAL FACILITY MANAGEMENT SLIDE (Exact Slide 07 Implementation) */}
+      <HospitalFacilityManagementSlide />
+
+      {/* HOTEL FACILITY MANAGEMENT SLIDE (Exact Slide 08 Implementation) */}
+      <HotelFacilityManagementSlide />
+
+      {/* INDUSTRIAL & COMMERCIAL FACILITY MANAGEMENT SLIDE (Exact Slide 09 Implementation) */}
+      <IndustrialCommercialFacilityManagementSlide />
+
+      {/* HVAC, ELECTRICAL, MECHANICAL & ENGINEERING SERVICES SLIDE (Exact Slide 11 Implementation) */}
+      <HVACMechanicalEngineeringSlide />
+
+      {/* CLEANING, SANITISATION & HYGIENE SERVICES SLIDE (Exact Slide 12 Implementation) */}
+      <CleaningSanitisationHygieneSlide />
+
+      {/* CONSULTANCY & FACILITY OPERATIONS MANAGEMENT SLIDE (Exact Slide 13 Implementation) */}
+      <ConsultancyFacilityOperationsSlide />
+
+      {/* SERVICE DELIVERY FRAMEWORK SLIDE (Exact Slide 14 Implementation) */}
+      <ServiceDeliveryFrameworkSlide />
+
+      {/* PEOPLE, SAFETY & SERVICE QUALITY SLIDE (Exact Slide 15 Implementation) */}
+      <PeopleSafetyServiceQualitySlide />
+
+      {/* CLOSING / THANK YOU SLIDE (Exact Slide 16 Implementation) */}
+      <ThankYouSlide />
 
       {/* Leadership Team Section */}
       <section id="leadership" className="section-padding bg-transparent border-y border-slate-100">
@@ -202,7 +176,7 @@ export default function AboutUs() {
           <SectionTitle
             badge="Guiding Principles"
             title="The Values That Govern Our Operations"
-            subtitle="From the boardroom to the plant floor, these non-negotiable principles guide our 32,000+ team members every single day."
+            subtitle="From the boardroom to the facility floor, these non-negotiable principles guide our dedicated team members every single day."
             align="left"
           />
 

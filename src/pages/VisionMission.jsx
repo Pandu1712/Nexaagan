@@ -21,6 +21,7 @@ import {
 } from 'lucide-react';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
 import aviationServicesImg from '../assets/news/aviation-global-services.jpg';
+import VisionMissionValuesSlide from '../components/sections/VisionMissionValuesSlide';
 
 export default function VisionMission() {
   const [selectedStory, setSelectedStory] = useState(null);
@@ -126,28 +127,9 @@ export default function VisionMission() {
       />
 
       {/* ========================================================================= */}
-      {/* SECTION 1: HERO - VISION & MISSION (Screenshot 1)                         */}
+      {/* SECTION 1: VISION, MISSION & VALUES SLIDE (Slide 03 Exact Implementation) */}
       {/* ========================================================================= */}
-      <section className="relative pt-4 pb-3 sm:pt-6 sm:pb-4 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-[#FDFBF9] via-[#FAF7F2] to-white overflow-hidden">
-        {/* Curved Warm Coral/Orange Dot Watermark */}
-        <div
-          className="absolute inset-0 opacity-[0.25] pointer-events-none"
-          style={{
-            backgroundImage: 'radial-gradient(#EA580C 1.1px, transparent 1.1px)',
-            backgroundSize: '24px 24px'
-          }}
-        />
-
-        <div className="relative max-w-4xl mx-auto text-center space-y-5">
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-heading font-extrabold text-brand-navy tracking-tight leading-tight">
-            Vision & Mission
-          </h1>
-
-          <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-3xl mx-auto font-normal text-justify-center">
-            Nexaagen Integrated Facility Management Services Private Limited is proposed as a multi-sector facility management and engineering services company dedicated to delivering safe, efficient, and dependable operations.
-          </p>
-        </div>
-      </section>
+      <VisionMissionValuesSlide />
 
       {/* ========================================================================= */}
       {/* SECTION 2: VISION - BECOMING THE BEST (Screenshot 2)                      */}
@@ -168,9 +150,10 @@ export default function VisionMission() {
 
           {/* Right Column: Vision Copy & Sign-off */}
           <div className="lg:col-span-7 space-y-6">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-              Vision: To become a trusted integrated partner <br className="hidden sm:inline" />
-              across key industry sectors
+            <h2 className="text-xl sm:text-2xl lg:text-3xl xl:text-[34px] font-heading font-bold text-brand-navy tracking-tight leading-snug">
+              <span className="block sm:inline sm:whitespace-nowrap">Vision: To become a trusted integrated partner</span>{' '}
+              <br className="hidden sm:inline" />
+              <span className="block sm:inline sm:whitespace-nowrap">across key industry sectors</span>
             </h2>
 
             <div className="space-y-4 text-slate-600 text-sm sm:text-base leading-relaxed font-normal">
@@ -192,14 +175,13 @@ export default function VisionMission() {
               </div>
             </div>
 
-            <div className="pt-4 space-y-2 border-t border-slate-100">
+            <div className="pt-4 space-y-1 border-t border-slate-100">
               <h4 className="text-base font-heading font-bold text-slate-900">
-                Rob Legge, Group CEO
+                NEXAAGEN Leadership
               </h4>
-              {/* Stylized Script Signature */}
-              <div className="text-2xl font-serif italic text-slate-500 tracking-wider font-light">
-                Rob Legge
-              </div>
+              <p className="text-xs text-slate-500 font-medium">
+                Executive Leadership &amp; Operations Directorate
+              </p>
             </div>
           </div>
         </div>
@@ -213,9 +195,10 @@ export default function VisionMission() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
             {/* Left Column: Narrative Copy */}
             <div className="lg:col-span-7 space-y-6">
-              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-                Mission: Delivering safe, efficient and dependable <br className="hidden sm:inline" />
-                facility operations across sectors
+              <h2 className="text-xl sm:text-2xl lg:text-3xl xl:text-[34px] font-heading font-bold text-brand-navy tracking-tight leading-snug">
+                <span className="block sm:inline sm:whitespace-nowrap">Mission: Delivering safe, efficient and dependable</span>{' '}
+                <br className="hidden sm:inline" />
+                <span className="block sm:inline sm:whitespace-nowrap">facility operations across sectors</span>
               </h2>
 
               <div className="space-y-4 text-slate-600 text-sm sm:text-base leading-relaxed font-normal">

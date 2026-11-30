@@ -72,8 +72,8 @@ export default function ManufacturingSectorContent() {
       id: 'cleaning',
       label: 'Cleaning',
       title: 'Industrial Cleaning & Decontamination',
-      image: 'https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?auto=format&fit=crop&w=1200&q=80',
-      imageAlt: 'NEXAAGEN Specialist Industrial Cleaning Team',
+      image: '/assets/pharma/pharma-cleanroom-technician.jpg',
+      imageAlt: 'NEXAAGEN Specialist Cleanroom Decontamination Technician',
       intro:
         'From heavy manufacturing grease extraction to ISO-certified cleanroom decontamination, our industrial cleaning teams maintain immaculate, audit-ready facilities without slowing down production shifts.',
       whyList: [
@@ -134,7 +134,7 @@ export default function ManufacturingSectorContent() {
       id: 'cs-pharma',
       category: 'Manufacturing',
       title: 'Global Pharmaceutical HQ – Integrated FM for a Corporate Workplace',
-      image: 'https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=1200&q=80',
+      image: '/assets/pharma/pharma-manufacturing-capsules.jpg',
       imageAlt: 'Pharmaceutical Manufacturing Tablets and Blister Packs',
     },
     {
@@ -388,8 +388,8 @@ export default function ManufacturingSectorContent() {
             <div className="lg:col-span-6">
               <div className="relative rounded-3xl sm:rounded-[36px] overflow-hidden shadow-xl border border-slate-100 aspect-[4/3] sm:aspect-[4/3.4] group">
                 <img
-                  src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&q=80"
-                  alt="Responsible Manufacturing Forklift Operator"
+                  src="/assets/pharma/pharma-biotech-facility.jpg"
+                  alt="Responsible Manufacturing and High-Tech Pharmaceutical Facility"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                   loading="lazy"
                 />

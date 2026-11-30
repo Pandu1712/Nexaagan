@@ -116,9 +116,10 @@ export default function Social() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           {/* Left Column: Description */}
           <div className="lg:col-span-7 space-y-6">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-              Recruit from the widest possible talent pool <br className="hidden sm:inline" />
-              and create opportunities
+            <h2 className="text-xl sm:text-2xl lg:text-[28px] xl:text-[34px] font-heading font-bold text-brand-navy tracking-tight leading-snug">
+              <span className="block sm:inline sm:whitespace-nowrap">Recruit from the widest possible talent pool</span>{' '}
+              <br className="hidden sm:inline" />
+              <span className="block sm:inline sm:whitespace-nowrap">and create opportunities</span>
             </h2>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
@@ -166,9 +167,10 @@ export default function Social() {
 
           {/* Right Column: Careers & NEXAAGEN Academy */}
           <div className="lg:col-span-7 space-y-6">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-              Providing access to valuable <br className="hidden sm:inline" />
-              and sustainable careers
+            <h2 className="text-xl sm:text-2xl lg:text-[28px] xl:text-[34px] font-heading font-bold text-brand-navy tracking-tight leading-snug">
+              <span className="block sm:inline sm:whitespace-nowrap">Providing access to valuable</span>{' '}
+              <br className="hidden sm:inline" />
+              <span className="block sm:inline sm:whitespace-nowrap">and sustainable careers</span>
             </h2>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">

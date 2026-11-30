@@ -143,9 +143,10 @@ Sean joined our business over two decades ago as an evening janitorial cleaner. 
 
             {/* Right Column: Narrative Copy & CTA */}
             <div className="lg:col-span-7 space-y-4">
-              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-                We’re looking for the best people <br className="hidden sm:inline" />
-                to join our team
+              <h2 className="text-xl sm:text-2xl lg:text-3xl xl:text-[34px] font-heading font-bold text-brand-navy tracking-tight leading-snug">
+                <span className="block sm:inline sm:whitespace-nowrap">We’re looking for the best people</span>{' '}
+                <br className="hidden sm:inline" />
+                <span className="block sm:inline sm:whitespace-nowrap">to join our team</span>
               </h2>
 
               <div className="space-y-3.5 text-slate-600 text-xs sm:text-sm lg:text-[15px] leading-relaxed font-normal">
@@ -179,9 +180,10 @@ Sean joined our business over two decades ago as an evening janitorial cleaner. 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             {/* Left Column: Narrative Copy & CTA */}
             <div className="lg:col-span-7 space-y-4">
-              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-                People Into Work programme <br className="hidden sm:inline" />
-                launched by our foundation
+              <h2 className="text-xl sm:text-2xl lg:text-3xl xl:text-[34px] font-heading font-bold text-brand-navy tracking-tight leading-snug">
+                <span className="block sm:inline sm:whitespace-nowrap">People Into Work programme</span>{' '}
+                <br className="hidden sm:inline" />
+                <span className="block sm:inline sm:whitespace-nowrap">launched by our foundation</span>
               </h2>
 
               <div className="space-y-3.5 text-slate-600 text-xs sm:text-sm lg:text-[15px] leading-relaxed font-normal">

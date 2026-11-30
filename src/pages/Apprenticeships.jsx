@@ -134,9 +134,10 @@ export default function Apprenticeships() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           {/* Left Column: Funded Learning Description */}
           <div className="lg:col-span-7 space-y-5">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-              Funded learning for opportunity <br className="hidden sm:inline" />
-              at NEXAAGEN
+            <h2 className="text-xl sm:text-2xl lg:text-3xl xl:text-[34px] font-heading font-bold text-brand-navy tracking-tight leading-snug">
+              <span className="block sm:inline sm:whitespace-nowrap">Funded learning for opportunity</span>{' '}
+              <br className="hidden sm:inline" />
+              <span className="block sm:inline sm:whitespace-nowrap">at NEXAAGEN</span>
             </h2>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
@@ -195,9 +196,10 @@ export default function Apprenticeships() {
 
           {/* Center Content */}
           <div className="relative z-20 max-w-3xl mx-auto space-y-6">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-white tracking-tight leading-tight">
-              View our Global Locations <br className="hidden sm:inline" />
-              for Regional Opportunity
+            <h2 className="text-xl sm:text-2xl lg:text-3xl xl:text-[34px] font-heading font-bold text-white tracking-tight leading-snug">
+              <span className="block sm:inline sm:whitespace-nowrap">View our Global Locations</span>{' '}
+              <br className="hidden sm:inline" />
+              <span className="block sm:inline sm:whitespace-nowrap">for Regional Opportunity</span>
             </h2>
 
             <p className="text-slate-200 text-sm sm:text-base lg:text-lg font-normal max-w-2xl mx-auto leading-relaxed">

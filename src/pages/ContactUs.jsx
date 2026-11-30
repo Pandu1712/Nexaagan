@@ -5,6 +5,7 @@ import Breadcrumbs from '../components/layout/Breadcrumbs';
 import PageHero from '../components/layout/PageHero';
 import SectionTitle from '../components/common/SectionTitle';
 import ContactForm from '../components/sections/ContactForm';
+import ThankYouSlide from '../components/sections/ThankYouSlide';
 
 export default function ContactUs() {
   const hubs = [
@@ -121,6 +122,9 @@ export default function ContactUs() {
           </div>
         </div>
       </section>
+
+      {/* Presentation Closing / Thank You Slide */}
+      <ThankYouSlide />
 
       {/* Main Consultation Form */}
       <ContactForm

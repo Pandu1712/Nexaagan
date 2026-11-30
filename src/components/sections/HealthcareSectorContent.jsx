@@ -34,8 +34,8 @@ export default function HealthcareSectorContent() {
       id: 'security',
       label: 'Security Services',
       title: 'Security Services',
-      image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=1000&q=80',
-      imageAlt: 'NEXAAGEN Healthcare Security Professional',
+      image: '/assets/nurses/nurse-scrubs-stethoscope.jpg',
+      imageAlt: 'NEXAAGEN Healthcare Clinical and Security Team',
       intro:
         'A calm, secure hospital builds trust. Our hospital-focused security teams manage access to restricted areas, support emergency protocols, and maintain visible calm across wards and public zones.',
       whyList: [
@@ -72,8 +72,8 @@ export default function HealthcareSectorContent() {
       id: 'clinical-hygiene',
       label: 'Clinical Hygiene & Infection Control',
       title: 'Clinical Hygiene & Infection Control',
-      image: 'https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?auto=format&fit=crop&w=1000&q=80',
-      imageAlt: 'NEXAAGEN Healthcare Infection Control Sanitisation',
+      image: '/assets/nurses/nurse-patient-care.jpg',
+      imageAlt: 'NEXAAGEN Healthcare Infection Control and Nursing Sanitisation',
       intro:
         "Safe environments start with consistent routines. NEXAAGEN' hospital trained teams follow zoning protocols, high-touch routines, and SOPs aligned with audit standards; reducing the risk of infections without needing daily intervention.",
       whyList: [
@@ -110,8 +110,8 @@ export default function HealthcareSectorContent() {
       id: 'data-driven',
       label: 'Data-Driven Facilities Management',
       title: 'Data-Driven Facilities Management',
-      image: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1000&q=80',
-      imageAlt: 'NEXAAGEN Data-Driven Hospital Facility Manager',
+      image: '/assets/nurses/nurses-hospital-station.jpg',
+      imageAlt: 'NEXAAGEN Data-Driven Hospital Nursing Station and Operations',
       intro:
         'Timely visibility leads to better and faster decisions. Our digital systems provide visibility across cleaning, maintenance, energy use, and compliance; so hospital leaders can act fast, stay audit-ready, and report with confidence.',
       whyList: [
@@ -148,7 +148,7 @@ export default function HealthcareSectorContent() {
       id: 'story-biopharma',
       tag: 'Biopharmaceutical • Healthcare',
       title: 'Best practices and resilience – Adherence to ISO 10,000 Grade B for Biopharma customer',
-      image: 'https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?auto=format&fit=crop&w=1000&q=80',
+      image: '/assets/pharma/pharma-cleanroom-technician.jpg',
       link: '/contact',
     },
     {
@@ -248,8 +248,8 @@ export default function HealthcareSectorContent() {
             <div className="lg:col-span-5 flex justify-center">
               <div className="rounded-3xl overflow-hidden shadow-lg border border-[#E5E7EB] max-w-md w-full">
                 <img
-                  src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=1200&q=80"
-                  alt="NEXAAGEN Healthcare Engineer"
+                  src="/assets/nurses/nurse-clinical-protective.jpg"
+                  alt="NEXAAGEN Clinical Healthcare Nursing Staff"
                   className="w-full h-auto object-cover rounded-3xl"
                 />
               </div>
@@ -706,8 +706,8 @@ export default function HealthcareSectorContent() {
             <div className="lg:col-span-5 flex justify-center lg:justify-end">
               <div className="relative rounded-2xl overflow-hidden shadow-sm aspect-[4/3] sm:aspect-[16/10] lg:aspect-[4/3] max-h-[380px] w-full max-w-[420px]">
                 <img
-                  src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1200&q=80"
-                  alt="NEXAAGEN Healthcare Clinical Support"
+                  src="/assets/nurses/nurse-patient-care.jpg"
+                  alt="NEXAAGEN Healthcare Clinical Support and Nursing Staff"
                   className="w-full h-full object-cover object-center rounded-2xl border border-[#E5E7EB]"
                 />
               </div>

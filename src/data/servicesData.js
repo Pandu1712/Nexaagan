@@ -46,7 +46,7 @@ export const servicesData = [
     shortTitle: "Pharmaceutical FM",
     category: "Life Sciences & Critical Environments",
     tagline: "Stringent GMP, cleanroom classification, validated HVAC pressure cascades, and sterile environment compliance.",
-    heroImage: "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1920&q=80",
+    heroImage: "/assets/pharma/pharma-manufacturing-capsules.jpg",
     overview: "Specialized facility operations tailored for active pharmaceutical ingredient (API) manufacturing, biological laboratories, and packaging plants. NEXAAGEN ensures strict adherence to cGMP, FDA, and WHO standards with validated contamination control protocols and continuous environmental monitoring.",
     benefits: [
       "cGMP-compliant standard operating procedures (SOPs) with comprehensive audit trails",
@@ -86,7 +86,7 @@ export const servicesData = [
     shortTitle: "Hospital FM",
     category: "Healthcare & Clinical Infrastructure",
     tagline: "Uncompromising clinical infection control, medical gas management, and 99.99% emergency power reliability.",
-    heroImage: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1920&q=80",
+    heroImage: "/assets/nurses/nurse-patient-care.jpg",
     overview: "Delivering mission-critical support services across acute care hospitals, trauma centers, and clinical hubs. NEXAAGEN integrates clinical-grade bio-cleaning, NABH/JCI compliance, emergency power redundancy, and biomedical gas plant maintenance to support exceptional patient care.",
     benefits: [
       "Stringent healthcare-associated infection (HAI) prevention protocols with verified ATP assays",
@@ -126,7 +126,7 @@ export const servicesData = [
     shortTitle: "Hotel FM",
     category: "Hospitality & Guest Experience",
     tagline: "Flawless guest environments, acoustic luxury, premium culinary kitchen maintenance, and rapid 24/7 guestroom engineering.",
-    heroImage: "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1920&q=80",
+    heroImage: "/assets/hotel/hotel-grand-luxury-lobby.jpg",
     overview: "Elevating luxury hospitality portfolios with discreet, white-glove engineering, housekeeping, and energy optimization. NEXAAGEN ensures silent MEP operations, pristine guest public zones, preventative kitchen machinery uptime, and intelligent guestroom climate controls.",
     benefits: [
       "Quiet-hours predictive engineering preventing disruptive guestroom interventions",
@@ -206,7 +206,7 @@ export const servicesData = [
     shortTitle: "Housekeeping & Maintenance",
     category: "Workplace & Asset Upkeep",
     tagline: "Meticulous daily cleanliness coupled with proactive electrical, plumbing, and structural maintenance.",
-    heroImage: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1920&q=80",
+    heroImage: "/assets/housekeeping/housekeeping-commercial-cleaner.jpg",
     overview: "Bridging high-standard hygienic housekeeping with preventative technical maintenance. NEXAAGEN provides unified multi-skilled teams that keep your premises immaculate while proactively resolving plumbing, lighting, carpentry, and aesthetic building wear-and-tear before issues arise.",
     benefits: [
       "Hybrid frontline teams addressing both hygiene and minor technical repairs simultaneously",
@@ -241,7 +241,7 @@ export const servicesData = [
   },
   {
     id: "hvac-electrical-mechanical-maintenance",
-    slugAliases: ["hard-services", "mep-maintenance"],
+    slugAliases: ["hard-services", "mep-maintenance", "hvac-mechanical-engineering", "hvac-services"],
     title: "HVAC, Electrical and Mechanical Maintenance",
     shortTitle: "HVAC & Mechanical",
     category: "Critical Hard Engineering",
@@ -281,7 +281,7 @@ export const servicesData = [
   },
   {
     id: "engineering-services-project-management",
-    slugAliases: ["engineering-projects"],
+    slugAliases: ["engineering-projects", "engineering-services"],
     title: "Engineering Services and Project Management",
     shortTitle: "Engineering & Projects",
     category: "Capital Projects & Modernisation",
@@ -321,7 +321,13 @@ export const servicesData = [
   },
   {
     id: "cleaning-sanitisation-hygiene",
-    slugAliases: ["cleaning", "hygiene-services"],
+    slugAliases: [
+      "cleaning",
+      "hygiene-services",
+      "cleaning-services",
+      "cleaning-sanitisation-hygiene-services",
+      "cleaning-sanitisation-and-hygiene-services"
+    ],
     title: "Cleaning, Sanitisation and Hygiene Services",
     shortTitle: "Cleaning & Sanitisation",
     category: "Specialist Hygiene",
@@ -361,7 +367,13 @@ export const servicesData = [
   },
   {
     id: "consultancy-facility-operations",
-    slugAliases: ["facility-consultancy", "operations-management"],
+    slugAliases: [
+      "facility-consultancy",
+      "operations-management",
+      "consultancy-and-facility-operations-management",
+      "consultancy-facility-operations-management",
+      "facility-operations-management"
+    ],
     title: "Consultancy and Facility Operations Management",
     shortTitle: "Consultancy & Operations",
     category: "Strategic Advisory & Auditing",

@@ -14,6 +14,13 @@ import LandscapingContent from '../components/services/LandscapingContent';
 import CleaningContent from '../components/services/CleaningContent';
 import PestControlContent from '../components/services/PestControlContent';
 import FrontOfHouseContent from '../components/services/FrontOfHouseContent';
+import PharmaceuticalFacilityManagementSlide from '../components/sections/PharmaceuticalFacilityManagementSlide';
+import HospitalFacilityManagementSlide from '../components/sections/HospitalFacilityManagementSlide';
+import HotelFacilityManagementSlide from '../components/sections/HotelFacilityManagementSlide';
+import IndustrialCommercialFacilityManagementSlide from '../components/sections/IndustrialCommercialFacilityManagementSlide';
+import HVACMechanicalEngineeringSlide from '../components/sections/HVACMechanicalEngineeringSlide';
+import CleaningSanitisationHygieneSlide from '../components/sections/CleaningSanitisationHygieneSlide';
+import ConsultancyFacilityOperationsSlide from '../components/sections/ConsultancyFacilityOperationsSlide';
 
 export default function ServiceDetail() {
   const { serviceId } = useParams();
@@ -43,8 +50,14 @@ export default function ServiceDetail() {
     );
   }
 
-  // Specialized view for Hard Services matching the 8 reference sections
-  if (serviceId === 'hard-services' || serviceId === 'hvac-electrical-mechanical-maintenance') {
+  // Specialized view for Hard Services & HVAC / Mechanical / Engineering (Slide 11)
+  if (
+    serviceId === 'hard-services' ||
+    serviceId === 'hvac-electrical-mechanical-maintenance' ||
+    serviceId === 'hvac-mechanical-engineering' ||
+    serviceId === 'engineering-services-project-management' ||
+    serviceId === 'engineering-services'
+  ) {
     return (
       <div className="w-full flex flex-col flex-1">
         <Breadcrumbs
@@ -53,7 +66,89 @@ export default function ServiceDetail() {
             { label: service.title },
           ]}
         />
+        {/* Exact Slide 11 implementation */}
+        <HVACMechanicalEngineeringSlide />
         <HardServicesContent service={service} />
+      </div>
+    );
+  }
+
+  // Specialized view for Pharmaceutical Facility Management (Slide 06)
+  if (serviceId === 'pharmaceutical-facility-management' || serviceId === 'pharma-fm') {
+    return (
+      <div className="w-full flex flex-col flex-1">
+        <Breadcrumbs
+          items={[
+            { label: 'Our Services', link: '/services' },
+            { label: service.title },
+          ]}
+        />
+        <PharmaceuticalFacilityManagementSlide />
+        <ContactForm
+          title="Inquire About Pharmaceutical Facility Management"
+          subtitle="Speak with our GMP and cleanroom compliance specialists to configure a facility operating model."
+        />
+      </div>
+    );
+  }
+
+  // Specialized view for Hospital Facility Management (Slide 07)
+  if (serviceId === 'hospital-facility-management' || serviceId === 'hospital-fm') {
+    return (
+      <div className="w-full flex flex-col flex-1">
+        <Breadcrumbs
+          items={[
+            { label: 'Our Services', link: '/services' },
+            { label: service.title },
+          ]}
+        />
+        <HospitalFacilityManagementSlide />
+        <ContactForm
+          title="Inquire About Hospital Facility Management"
+          subtitle="Speak with our hospital infection-control, hygiene, and MEP operations specialists to configure a facility operating model."
+        />
+      </div>
+    );
+  }
+
+  // Specialized view for Hotel Facility Management (Slide 08)
+  if (serviceId === 'hotel-facility-management' || serviceId === 'hotel-fm') {
+    return (
+      <div className="w-full flex flex-col flex-1">
+        <Breadcrumbs
+          items={[
+            { label: 'Our Services', link: '/services' },
+            { label: service.title },
+          ]}
+        />
+        <HotelFacilityManagementSlide />
+        <ContactForm
+          title="Inquire About Hotel Facility Management"
+          subtitle="Speak with our hospitality property maintenance and guest-experience specialists to configure a facility operating model."
+        />
+      </div>
+    );
+  }
+
+  // Specialized view for Industrial & Commercial Facility Management (Slide 09)
+  if (
+    serviceId === 'industrial-and-commercial-facility-management' ||
+    serviceId === 'industrial-commercial-facility-management' ||
+    serviceId === 'industrial-commercial-fm'
+  ) {
+    return (
+      <div className="w-full flex flex-col flex-1">
+        <Breadcrumbs
+          items={[
+            { label: 'Our Services', link: '/services' },
+            { label: service.title },
+          ]}
+        />
+        <IndustrialCommercialFacilityManagementSlide />
+        <ContactForm
+          title="Inquire About Industrial & Commercial Facility Management"
+          subtitle="Speak with our plant operations, logistics warehouse, and commercial park specialists to configure a facility operating model."
+        />
       </div>
     );
   }
@@ -88,8 +183,14 @@ export default function ServiceDetail() {
     );
   }
 
-  // Specialized view for Commercial Cleaning matching the 14 reference sections
-  if (serviceId === 'cleaning' || serviceId === 'cleaning-sanitisation-hygiene') {
+  // Specialized view for Commercial Cleaning & Hygiene Services (Slide 12)
+  if (
+    serviceId === 'cleaning' ||
+    serviceId === 'cleaning-sanitisation-hygiene' ||
+    serviceId === 'cleaning-sanitisation-and-hygiene-services' ||
+    serviceId === 'cleaning-sanitisation-hygiene-services' ||
+    serviceId === 'hygiene-services'
+  ) {
     return (
       <div className="w-full flex flex-col flex-1">
         <Breadcrumbs
@@ -98,6 +199,8 @@ export default function ServiceDetail() {
             { label: service.title },
           ]}
         />
+        {/* Exact Slide 12 implementation */}
+        <CleaningSanitisationHygieneSlide />
         <CleaningContent service={service} />
       </div>
     );
@@ -129,6 +232,30 @@ export default function ServiceDetail() {
           ]}
         />
         <FrontOfHouseContent service={service} />
+      </div>
+    );
+  }
+
+  // Specialized view for Consultancy & Facility Operations Management (Slide 13)
+  if (
+    serviceId === 'consultancy-facility-operations' ||
+    serviceId === 'consultancy-and-facility-operations-management' ||
+    serviceId === 'facility-consultancy' ||
+    serviceId === 'operations-management'
+  ) {
+    return (
+      <div className="w-full flex flex-col flex-1">
+        <Breadcrumbs
+          items={[
+            { label: 'Our Services', link: '/services' },
+            { label: service.title },
+          ]}
+        />
+        <ConsultancyFacilityOperationsSlide />
+        <ContactForm
+          title="Inquire About Facility Consultancy & Operations Management"
+          subtitle="Speak with our facility advisory, SOP standardization, and transition specialists to configure your facility operating model."
+        />
       </div>
     );
   }

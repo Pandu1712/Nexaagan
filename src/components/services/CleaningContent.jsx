@@ -76,7 +76,7 @@ export default function CleaningContent({ service }) {
       id: 'biopharma-iso',
       tag: 'Biopharmaceutical • Healthcare',
       title: 'Best practices and resilience – Adherence to ISO 10,000 Grade B for Biopharma customer',
-      image: 'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=80',
+      image: '/assets/pharma/pharma-cleanroom-technician.jpg',
       summary: 'Delivering sterile cleanroom validation, microbiological environmental monitoring, and zero contamination incidents across 12 consecutive regulatory audits.'
     },
     {
@@ -135,7 +135,7 @@ export default function CleaningContent({ service }) {
     {
       id: 'front-of-house',
       title: 'Front-of-house & Concierge',
-      image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80',
+      image: '/assets/hotel/hotel-reception-lounge.jpg',
       description: 'Professionally trained individuals with friendly faces for lasting impressions.',
       link: '/services/front-of-house-concierge'
     }
@@ -202,8 +202,8 @@ export default function CleaningContent({ service }) {
           {/* Background Photography with modern atrium colonnade */}
           <div className="absolute inset-0 z-0">
             <img
-              src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1920&q=80"
-              alt="NEXAAGEN Commercial Cleaning Services"
+              src="/assets/housekeeping/housekeeping-commercial-cleaner.jpg"
+              alt="NEXAAGEN Commercial Cleaning and Housekeeping Services"
               className="w-full h-full object-cover object-center"
             />
             {/* Smooth gradient overlay to ensure card readability */}
@@ -346,7 +346,7 @@ export default function CleaningContent({ service }) {
           <div className="lg:col-span-6">
             <div className="relative rounded-3xl overflow-hidden shadow-xl border border-slate-200/80">
               <img
-                src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1000&q=80"
+                src="/assets/housekeeping/housekeeping-commercial-cleaner.jpg"
                 alt="NEXAAGEN Sector Specialist Cleaning Colleagues"
                 className="w-full h-full object-cover object-center max-h-[440px]"
               />
@@ -416,8 +416,8 @@ export default function CleaningContent({ service }) {
           <div className="lg:col-span-5">
             <div className="relative rounded-3xl overflow-hidden shadow-xl border border-slate-100 max-h-[460px]">
               <img
-                src="https://images.unsplash.com/photo-1581579438747-1dc8d17bbce4?auto=format&fit=crop&w=800&q=80"
-                alt="Frontline Training & Quality Outcomes"
+                src="/assets/housekeeping/housekeeping-hospitality-prep.jpg"
+                alt="Frontline Training & Quality Outcomes in Housekeeping"
                 className="w-full h-full object-cover object-center"
               />
             </div>

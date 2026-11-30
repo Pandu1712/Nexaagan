@@ -17,6 +17,7 @@ import {
   Leaf
 } from 'lucide-react';
 import ContactForm from '../sections/ContactForm';
+import IntegratedFacilityManagementSlide from '../sections/IntegratedFacilityManagementSlide';
 
 export default function FacilitiesManagementContent({ service }) {
   // State for Accordions in FAQ section
@@ -212,6 +213,11 @@ export default function FacilitiesManagementContent({ service }) {
       </section>
 
       {/* ============================================================== */}
+      {/* SECTION 1B: INTEGRATED FACILITY MANAGEMENT SLIDE 05             */}
+      {/* ============================================================== */}
+      <IntegratedFacilityManagementSlide />
+
+      {/* ============================================================== */}
       {/* SECTION 2: FOR PRIVATE AND PUBLIC SECTORS (Screenshots 2 & 3)   */}
       {/* ============================================================== */}
       <section className="section-padding bg-transparent">
@@ -238,9 +244,10 @@ export default function FacilitiesManagementContent({ service }) {
 
             {/* Right Column: Content + Checkpoints */}
             <div className="lg:col-span-7 space-y-6">
-              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-                Facilities Management for <br className="hidden sm:inline" />
-                private and public sectors
+              <h2 className="text-xl sm:text-2xl lg:text-3xl xl:text-[34px] font-heading font-bold text-brand-navy tracking-tight leading-snug">
+                <span className="block sm:inline sm:whitespace-nowrap">Facilities Management for</span>{' '}
+                <br className="hidden sm:inline" />
+                <span className="block sm:inline sm:whitespace-nowrap">private and public sectors</span>
               </h2>
 
               <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
@@ -303,9 +310,10 @@ export default function FacilitiesManagementContent({ service }) {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             {/* Left Content */}
             <div className="lg:col-span-7 space-y-5 order-2 lg:order-1">
-              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-                It's our NEXAAGEN colleagues <br className="hidden sm:inline" />
-                that make the difference
+              <h2 className="text-xl sm:text-2xl lg:text-3xl xl:text-[34px] font-heading font-bold text-brand-navy tracking-tight leading-snug">
+                <span className="block sm:inline sm:whitespace-nowrap">It's our NEXAAGEN colleagues</span>{' '}
+                <br className="hidden sm:inline" />
+                <span className="block sm:inline sm:whitespace-nowrap">that make the difference</span>
               </h2>
 
               <p className="text-slate-600 text-sm sm:text-base leading-relaxed">

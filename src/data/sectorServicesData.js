@@ -26,7 +26,7 @@ export const sectorServicesData = [
     id: 'manufacturing',
     title: 'Manufacturing',
     description: 'Maintaining efficient plants and production lines for the manufacturing industry.',
-    image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1000&q=80',
+    image: '/assets/pharma/pharma-manufacturing-capsules.jpg',
     link: '/sectors/manufacturing-industry',
   },
   {
@@ -47,14 +47,14 @@ export const sectorServicesData = [
     id: 'hospitality',
     title: 'Hospitality',
     description: 'Creating the right first impression for welcome and memorable experiences.',
-    image: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1000&q=80',
+    image: '/assets/hotel/hotel-grand-luxury-lobby.jpg',
     link: '/services/workplace-experience',
   },
   {
     id: 'healthcare',
     title: 'Healthcare',
     description: 'Supporting clinical teams so they can be focused on patient wellbeing.',
-    image: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1000&q=80',
+    image: '/assets/nurses/nurse-patient-care.jpg',
     link: '/sectors/healthcare',
   },
 ];

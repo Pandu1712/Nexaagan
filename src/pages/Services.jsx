@@ -25,6 +25,8 @@ import PageHero from '../components/layout/PageHero';
 import SectionTitle from '../components/common/SectionTitle';
 import ContactForm from '../components/sections/ContactForm';
 import PlacesWeServiceDirectory from '../components/services/PlacesWeServiceDirectory';
+import ProposedMOABusinessActivitiesSlide from '../components/sections/ProposedMOABusinessActivitiesSlide';
+import ServiceDeliveryFrameworkSlide from '../components/sections/ServiceDeliveryFrameworkSlide';
 
 const getServiceIcon = (id) => {
   switch (id) {
@@ -224,6 +226,12 @@ export default function Services() {
           )}
         </div>
       </section>
+
+      {/* Proposed MOA Business Activities (Slide 04 Implementation) */}
+      <ProposedMOABusinessActivitiesSlide />
+
+      {/* Service Delivery Framework (Slide 14 Implementation) */}
+      <ServiceDeliveryFrameworkSlide />
 
       {/* A-Z of Places We Service Interactive Directory */}
       <PlacesWeServiceDirectory />

@@ -181,7 +181,7 @@ export default function HospitalitySectorContent() {
           <div className="lg:col-span-6">
             <div className="relative rounded-3xl sm:rounded-[36px] overflow-hidden shadow-xl border border-slate-100 aspect-[4/3] sm:aspect-[4/3.4] group">
               <img
-                src="https://images.unsplash.com/photo-1590381105924-c72589b9ef3f?auto=format&fit=crop&w=1200&q=80"
+                src="/assets/hotel/hotel-reception-lounge.jpg"
                 alt="Hospitality Guest in Luxury Hotel Lobby"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                 loading="lazy"
@@ -328,12 +328,12 @@ export default function HospitalitySectorContent() {
       <section className="container-custom">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
           
-          {/* Left Column: Golden Autumn Trees / Sunlight Nature Photo */}
+          {/* Left Column: Golden Autumn Trees / Luxury Resort Facilities */}
           <div className="lg:col-span-6">
             <div className="relative rounded-3xl sm:rounded-[36px] overflow-hidden shadow-xl border border-slate-100 aspect-[4/3] sm:aspect-[4/3.4] group">
               <img
-                src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80"
-                alt="Hospitality Environmental Sustainability Autumn Forest"
+                src="/assets/hotel/hotel-resort-complex.jpg"
+                alt="Hospitality Environmental Sustainability and Resort Architecture"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                 loading="lazy"
               />
@@ -478,7 +478,7 @@ export default function HospitalitySectorContent() {
             <div className="bg-[#F8F9FA] rounded-3xl overflow-hidden border border-slate-200/60 shadow-sm flex flex-col group hover:shadow-xl transition-all duration-300">
               <div className="relative aspect-[16/10] overflow-hidden">
                 <img
-                  src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1200&q=80"
+                  src="/assets/hotel/hotel-exterior-architecture.jpg"
                   alt="Environmental Stewardship"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                   loading="lazy"
@@ -505,8 +505,8 @@ export default function HospitalitySectorContent() {
             <div className="bg-[#F8F9FA] rounded-3xl overflow-hidden border border-slate-200/60 shadow-sm flex flex-col group hover:shadow-xl transition-all duration-300">
               <div className="relative aspect-[16/10] overflow-hidden">
                 <img
-                  src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=1200&q=80"
-                  alt="Social Responsibility"
+                  src="/assets/housekeeping/housekeeping-hotel-room.jpg"
+                  alt="Social Responsibility and Hospitality Housekeeping"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                   loading="lazy"
                 />
@@ -532,8 +532,8 @@ export default function HospitalitySectorContent() {
             <div className="bg-[#F8F9FA] rounded-3xl overflow-hidden border border-slate-200/60 shadow-sm flex flex-col group hover:shadow-xl transition-all duration-300">
               <div className="relative aspect-[16/10] overflow-hidden">
                 <img
-                  src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80"
-                  alt="Governance & Transparency"
+                  src="/assets/hotel/hotel-grand-luxury-lobby.jpg"
+                  alt="Governance & Luxury Hospitality Standards"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                   loading="lazy"
                 />

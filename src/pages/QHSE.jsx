@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
 import ContactForm from '../components/sections/ContactForm';
+import PeopleSafetyServiceQualitySlide from '../components/sections/PeopleSafetyServiceQualitySlide';
 
 export default function QHSE() {
   return (
@@ -69,10 +70,11 @@ export default function QHSE() {
       <section className="py-4 sm:py-6 container-custom border-t border-slate-100">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           {/* Left Column: Description */}
-          <div className="lg:col-span-6 space-y-6">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-              Safety first approach – <br className="hidden sm:inline" />
-              the foundation for our operation
+          <div className="lg:col-span-7 space-y-6">
+            <h2 className="text-xl sm:text-2xl lg:text-[28px] xl:text-[34px] font-heading font-bold text-brand-navy tracking-tight leading-snug">
+              <span className="block sm:inline sm:whitespace-nowrap">Safety first approach –</span>{' '}
+              <br className="hidden sm:inline" />
+              <span className="block sm:inline sm:whitespace-nowrap">the foundation for our operation</span>
             </h2>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
@@ -85,7 +87,7 @@ export default function QHSE() {
           </div>
 
           {/* Right Column: Photo of Engineer with Hard Hat and Pylon */}
-          <div className="lg:col-span-6">
+          <div className="lg:col-span-5">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100">
               <img 
                 src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80" 
@@ -101,7 +103,7 @@ export default function QHSE() {
       <section className="py-4 sm:py-6 container-custom border-t border-slate-100">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           {/* Left Column: Photo of Smiling Security Officer */}
-          <div className="lg:col-span-6">
+          <div className="lg:col-span-5">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100">
               <img 
                 src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=1200&q=80" 
@@ -112,10 +114,11 @@ export default function QHSE() {
           </div>
 
           {/* Right Column: Description */}
-          <div className="lg:col-span-6 space-y-6">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-              Physical and mental health and wellbeing <br className="hidden sm:inline" />
-              for all of our colleagues and customers
+          <div className="lg:col-span-7 space-y-6">
+            <h2 className="text-xl sm:text-2xl lg:text-[28px] xl:text-[34px] font-heading font-bold text-brand-navy tracking-tight leading-snug">
+              <span className="block sm:inline sm:whitespace-nowrap">Physical and mental health and wellbeing</span>{' '}
+              <br className="hidden sm:inline" />
+              <span className="block sm:inline sm:whitespace-nowrap">for all of our colleagues and customers</span>
             </h2>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
@@ -137,10 +140,11 @@ export default function QHSE() {
       <section className="py-4 sm:py-6 container-custom border-t border-slate-100">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           {/* Left Column: Description */}
-          <div className="lg:col-span-6 space-y-6">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-              Our consistent approach to quality <br className="hidden sm:inline" />
-              through the training and development
+          <div className="lg:col-span-7 space-y-6">
+            <h2 className="text-xl sm:text-2xl lg:text-[28px] xl:text-[34px] font-heading font-bold text-brand-navy tracking-tight leading-snug">
+              <span className="block sm:inline sm:whitespace-nowrap">Our consistent approach to quality</span>{' '}
+              <br className="hidden sm:inline" />
+              <span className="block sm:inline sm:whitespace-nowrap">through the training and development</span>
             </h2>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
@@ -153,7 +157,7 @@ export default function QHSE() {
           </div>
 
           {/* Right Column: Photo of Hospitality / Service Professional */}
-          <div className="lg:col-span-6">
+          <div className="lg:col-span-5">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100">
               <img 
                 src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1200&q=80" 
@@ -169,7 +173,7 @@ export default function QHSE() {
       <section className="py-4 sm:py-6 container-custom border-t border-slate-100">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           {/* Left Column: Photo of Smiling Woman in Green Nature Setting */}
-          <div className="lg:col-span-6">
+          <div className="lg:col-span-5">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100">
               <img 
                 src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1200&q=80" 
@@ -180,9 +184,11 @@ export default function QHSE() {
           </div>
 
           {/* Right Column: Description */}
-          <div className="lg:col-span-6 space-y-6">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-              Our commitment to the Environment
+          <div className="lg:col-span-7 space-y-6">
+            <h2 className="text-xl sm:text-2xl lg:text-[28px] xl:text-[34px] font-heading font-bold text-brand-navy tracking-tight leading-snug">
+              <span className="block sm:inline sm:whitespace-nowrap">Our commitment to</span>{' '}
+              <br className="hidden sm:inline" />
+              <span className="block sm:inline sm:whitespace-nowrap">the Environment and Sustainability</span>
             </h2>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
@@ -209,6 +215,9 @@ export default function QHSE() {
           </div>
         </div>
       </section>
+
+      {/* PEOPLE, SAFETY & SERVICE QUALITY SLIDE (Exact Slide 15 Implementation) */}
+      <PeopleSafetyServiceQualitySlide />
 
       {/* SECTION 7: CONNECT WITH YOUR TEAM BANNER (Screenshot 7) */}
       <section className="py-3 sm:py-5 container-custom">

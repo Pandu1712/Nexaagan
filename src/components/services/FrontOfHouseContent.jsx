@@ -348,7 +348,7 @@ export default function FrontOfHouseContent({ service }) {
           <div className="lg:col-span-6">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100">
               <img
-                src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1200&q=80"
+                src="/assets/hotel/hotel-grand-luxury-lobby.jpg"
                 alt="Professional Concierge and Reception Hospitality Staff"
                 className="w-full h-full object-cover"
               />

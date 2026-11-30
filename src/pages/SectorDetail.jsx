@@ -259,14 +259,14 @@ export default function SectorDetail() {
         />
       )}
 
-      {/* SECTION 2: BUILT FOR PERFORMANCE (OCS Reference Screenshot 2: 4 Elevated Metric Cards) */}
+      {/* SECTION 2: BUILT FOR PERFORMANCE (Seamless Borderless Pure White Flow) */}
       {sector.performanceHeading && (
-        <section className="w-full py-4 sm:py-6 bg-transparent overflow-hidden">
+        <section className="w-full py-3 sm:py-5 bg-transparent overflow-hidden">
           <div className="container-custom">
-            <div className="w-full bg-[#FAF9F5] rounded-3xl p-5 sm:p-8 lg:p-10 border border-slate-200/60 shadow-sm">
+            <div className="w-full bg-white rounded-3xl p-5 sm:p-8 lg:p-10">
               
               {/* Header */}
-              <div className="w-full text-left space-y-2.5 mb-4 sm:mb-6">
+              <div className="w-full text-left space-y-2 mb-4 sm:mb-6">
                 <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight whitespace-normal break-words xl:whitespace-nowrap">
                   {sector.performanceHeading}
                 </h2>
@@ -280,7 +280,7 @@ export default function SectorDetail() {
                 {sector.stats.map((s, idx) => (
                   <div
                     key={idx}
-                    className="bg-white rounded-2xl sm:rounded-3xl p-6 sm:p-7 shadow-sm hover:shadow-card-hover border border-slate-100 flex flex-col justify-between transition-all duration-300 group"
+                    className="bg-slate-50/70 hover:bg-slate-50 rounded-2xl sm:rounded-3xl p-6 sm:p-7 shadow-sm hover:shadow-md flex flex-col justify-between transition-all duration-300 group"
                   >
                     {/* Top Right Orange Arrow Button */}
                     <div className="flex justify-end mb-4">

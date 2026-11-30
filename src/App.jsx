@@ -1,10 +1,9 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Navbar from './components/layout/Navbar';
 import Footer from './components/layout/Footer';
 import BackToTop from './components/layout/BackToTop';
 import StickyWhatsApp from './components/common/StickyWhatsApp';
-import ThemeSwitcher from './components/common/ThemeSwitcher';
 import ScrollToTop from './components/common/ScrollToTop';
 
 // Pages
@@ -48,10 +47,19 @@ import CaseStudies from './pages/CaseStudies';
 import NotFound from './pages/NotFound';
 
 export default function App() {
+  useEffect(() => {
+    // Enforce pure white background across all viewports
+    document.documentElement.removeAttribute('data-theme');
+    document.body.removeAttribute('data-theme');
+    try {
+      localStorage.removeItem('nexaagen-theme');
+    } catch (e) {}
+  }, []);
+
   return (
     <Router>
       <ScrollToTop />
-      <div className="w-full min-h-screen flex flex-col bg-[var(--app-bg)] text-slate-800 font-sans selection:bg-brand-orange selection:text-white transition-colors duration-250">
+      <div className="w-full min-h-screen flex flex-col bg-white text-slate-800 font-sans selection:bg-brand-orange selection:text-white">
         {/* Navigation Bar */}
         <Navbar showTopBar={true} />
 
@@ -249,9 +257,6 @@ export default function App() {
 
         {/* Floating Back To Top Button */}
         <BackToTop />
-
-        {/* Floating Theme Switcher (Sky Blue / Butter Yellow / Pure White) */}
-        <ThemeSwitcher />
       </div>
     </Router>
   );

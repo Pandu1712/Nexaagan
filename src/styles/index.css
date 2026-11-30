@@ -3,32 +3,20 @@
 @tailwind utilities;
 
 /* ========================================================
-   GLOBAL APP BACKGROUND COLOR THEMES
-   Supports Light Sky Blue (#F0F7FD), Butter Yellow (#FEF9E7) & Pure White (#FFFFFF)
+   GLOBAL APP BACKGROUND: PURE WHITE (#FFFFFF)
    ======================================================== */
 :root {
-  --app-bg: #F0F7FD; /* Default Light Sky Blue */
-  --app-bg-blue: #F0F7FD;
-  --app-bg-yellow: #FEF9E7;
+  --app-bg: #FFFFFF;
+  --app-bg-blue: #FFFFFF;
+  --app-bg-yellow: #FFFFFF;
   --app-bg-white: #FFFFFF;
 }
 
-html[data-theme="blue"],
-body[data-theme="blue"],
-[data-theme="blue"] {
-  --app-bg: #F0F7FD;
-}
-
-html[data-theme="yellow"],
-body[data-theme="yellow"],
-[data-theme="yellow"] {
-  --app-bg: #FEF9E7;
-}
-
-html[data-theme="white"],
-body[data-theme="white"],
-[data-theme="white"] {
-  --app-bg: #FFFFFF;
+html,
+body,
+[data-theme] {
+  --app-bg: #FFFFFF !important;
+  background-color: #FFFFFF !important;
 }
 
 @layer base {

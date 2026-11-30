@@ -182,7 +182,7 @@ export default function DataCentreSolutionsTabs() {
     <section className="w-full py-4 sm:py-6 bg-transparent overflow-hidden">
       <div className="container-custom">
         {/* Large Rounded Container Box */}
-        <div className="w-full bg-[#FAF9F5] rounded-3xl sm:rounded-[36px] lg:rounded-[44px] p-5 sm:p-8 lg:p-10 border border-slate-200/60 shadow-sm">
+        <div className="w-full bg-[#FAF9F5] rounded-3xl sm:rounded-[36px] lg:rounded-[44px] p-6 sm:p-8 lg:p-10 shadow-sm">
 
           {/* Header */}
           <div className="w-full text-left space-y-2 mb-5 sm:mb-6">
@@ -196,7 +196,7 @@ export default function DataCentreSolutionsTabs() {
 
           {/* Horizontal Service Tabs (Elongated Single Pill Capsule in Single Line) */}
           <div className="w-full flex justify-start mb-8 sm:mb-10">
-            <div className="w-full bg-white rounded-full p-1.5 sm:p-2 border border-[#FDDAD0] shadow-sm overflow-x-auto no-scrollbar">
+            <div className="w-full bg-white rounded-full p-1.5 sm:p-2 shadow-sm overflow-x-auto no-scrollbar">
               <div className="flex items-center justify-start lg:justify-between gap-1.5 sm:gap-2 min-w-max w-full">
                 {tabs.map((tab, idx) => {
                   const isActive = idx === activeTab;
@@ -218,7 +218,7 @@ export default function DataCentreSolutionsTabs() {
             </div>
           </div>
 
-          {/* Tab Content Display (Two-Column Layout with Smooth Crossfade) */}
+          {/* Tab Content Display (Two-Column Layout with Smooth Crossfade & Equal Heights) */}
           <AnimatePresence mode="wait">
             <motion.div
               key={current.id}
@@ -226,46 +226,48 @@ export default function DataCentreSolutionsTabs() {
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -12 }}
               transition={{ duration: 0.3, ease: 'easeOut' }}
-              className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center"
+              className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-stretch"
             >
-              {/* Left Column: Drone Campus Photo */}
-              <div className="lg:col-span-6">
-                <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden aspect-[4/3] sm:aspect-[4/3.2] shadow-md border border-slate-200/50 group">
+              {/* Left Column: Drone Campus Photo (Equal Height Stretched) */}
+              <div className="lg:col-span-6 flex flex-col h-full min-h-[340px] sm:min-h-[400px]">
+                <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden w-full h-full flex-1 shadow-sm group">
                   <img
                     src={current.image}
                     alt={current.title}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
+                    className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                     loading="lazy"
                   />
                 </div>
               </div>
 
-              {/* Right Column: Content, Bullets, and Summary */}
-              <div className="lg:col-span-6 space-y-5 sm:space-y-6">
-                <h3 className="text-2xl sm:text-3xl lg:text-[32px] font-heading font-extrabold text-brand-navy tracking-tight leading-snug">
-                  {current.title}
-                </h3>
+              {/* Right Column: Content, Bullets, and Summary (Equal Height Stretched) */}
+              <div className="lg:col-span-6 flex flex-col justify-between h-full space-y-5 sm:space-y-6">
+                <div className="space-y-4 sm:space-y-5">
+                  <h3 className="text-2xl sm:text-3xl lg:text-[32px] font-heading font-extrabold text-brand-navy tracking-tight leading-snug">
+                    {current.title}
+                  </h3>
 
-                <p className="text-slate-600 text-xs sm:text-sm lg:text-base leading-relaxed">
-                  {current.subtitle}
-                </p>
+                  <p className="text-slate-600 text-xs sm:text-sm lg:text-base leading-relaxed">
+                    {current.subtitle}
+                  </p>
 
-                {/* Bullet Points */}
-                <div className="space-y-3.5 pt-1">
-                  {current.bullets.map((b, bIdx) => (
-                    <div key={bIdx} className="flex items-start space-x-3">
-                      <span className="w-2 h-2 rounded-full bg-slate-300 mt-2 flex-shrink-0" />
-                      <div className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                        <strong className="text-slate-900 font-semibold">{b.label}</strong>
-                        {' – '}
-                        <span>{b.text}</span>
+                  {/* Bullet Points */}
+                  <div className="space-y-3.5 pt-1">
+                    {current.bullets.map((b, bIdx) => (
+                      <div key={bIdx} className="flex items-start space-x-3">
+                        <span className="w-2 h-2 rounded-full bg-slate-300 mt-2 flex-shrink-0" />
+                        <div className="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                          <strong className="text-slate-900 font-semibold">{b.label}</strong>
+                          {' – '}
+                          <span>{b.text}</span>
+                        </div>
                       </div>
-                    </div>
-                  ))}
+                    ))}
+                  </div>
                 </div>
 
                 {/* Summary / Footer Note */}
-                <div className="pt-2 border-t border-slate-200/60">
+                <div className="pt-3">
                   <p className="text-xs sm:text-sm text-slate-600 font-medium">
                     {current.footerNote}
                   </p>

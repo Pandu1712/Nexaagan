@@ -494,7 +494,7 @@ export default function AboutUs() {
       <section id="capabilities" className="py-16 sm:py-24 bg-slate-50 border-b border-slate-200/80">
         <div className="container-custom">
           
-          <div className="max-w-3xl mx-auto text-center mb-14">
+          <div className="max-w-3xl mb-12 sm:mb-14 text-left">
             <span className="text-xs font-heading font-extrabold tracking-widest text-[#0066CC] uppercase block mb-2">
               Comprehensive Service Matrix
             </span>

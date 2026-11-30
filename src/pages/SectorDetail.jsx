@@ -2,7 +2,6 @@ import React from 'react';
 import { useParams, Link, Navigate } from 'react-router-dom';
 import { 
   ArrowRight, 
-  ArrowUpRight,
   CheckCircle2, 
   ShieldCheck, 
   Download,
@@ -35,6 +34,110 @@ import ESGBrief from '../components/sections/ESGBrief';
 import CaseStudiesCarousel from '../components/sections/CaseStudiesCarousel';
 import NewsCarousel from '../components/sections/NewsCarousel';
 import ContactForm from '../components/sections/ContactForm';
+
+// Animated Counter component with auto-increment on scroll up & down
+function AnimatedCounter({ value }) {
+  const [displayValue, setDisplayValue] = React.useState(value);
+  const ref = React.useRef(null);
+
+  React.useEffect(() => {
+    const str = String(value || '');
+    const match = str.match(/^([^\d]*)([\d,]+(?:\.\d+)?)(.*)$/);
+
+    if (!match) {
+      setDisplayValue(str);
+      return;
+    }
+
+    const prefix = match[1] || '';
+    const rawNumStr = match[2] || '';
+    const suffix = match[3] || '';
+
+    const hasCommas = rawNumStr.includes(',');
+    const cleanNumStr = rawNumStr.replace(/,/g, '');
+    const targetNum = parseFloat(cleanNumStr);
+
+    if (isNaN(targetNum)) {
+      setDisplayValue(str);
+      return;
+    }
+
+    const decimalPlaces = cleanNumStr.includes('.')
+      ? cleanNumStr.split('.')[1].length
+      : 0;
+
+    const formatNumber = (num) => {
+      const fixed = num.toFixed(decimalPlaces);
+      if (hasCommas) {
+        const parts = fixed.split('.');
+        parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+        return parts.join('.');
+      }
+      return fixed;
+    };
+
+    let animationFrameId = null;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            // Animate from 0 to targetNum
+            const startTime = performance.now();
+            const duration = 1400; // ms
+
+            const step = (currentTime) => {
+              const elapsed = currentTime - startTime;
+              const progress = Math.min(elapsed / duration, 1);
+              // Ease-out cubic
+              const easeOut = 1 - Math.pow(1 - progress, 3);
+              const currentNum = targetNum * easeOut;
+
+              setDisplayValue(`${prefix}${formatNumber(currentNum)}${suffix}`);
+
+              if (progress < 1) {
+                animationFrameId = requestAnimationFrame(step);
+              } else {
+                setDisplayValue(`${prefix}${formatNumber(targetNum)}${suffix}`);
+              }
+            };
+
+            if (animationFrameId) {
+              cancelAnimationFrame(animationFrameId);
+            }
+            animationFrameId = requestAnimationFrame(step);
+          } else {
+            // When scrolled out of viewport, reset back to 0 so it increments again on next scroll into view
+            if (animationFrameId) {
+              cancelAnimationFrame(animationFrameId);
+            }
+            setDisplayValue(`${prefix}${formatNumber(0)}${suffix}`);
+          }
+        });
+      },
+      {
+        threshold: 0.15,
+      }
+    );
+
+    const currentRef = ref.current;
+    if (currentRef) {
+      observer.observe(currentRef);
+    }
+
+    return () => {
+      if (animationFrameId) {
+        cancelAnimationFrame(animationFrameId);
+      }
+      if (currentRef) {
+        observer.unobserve(currentRef);
+      }
+      observer.disconnect();
+    };
+  }, [value]);
+
+  return <span ref={ref} className="inline-block tabular-nums">{displayValue}</span>;
+}
 
 export default function SectorDetail() {
   const { sectorId } = useParams();
@@ -259,14 +362,14 @@ export default function SectorDetail() {
         />
       )}
 
-      {/* SECTION 2: BUILT FOR PERFORMANCE (Seamless Borderless Pure White Flow) */}
+      {/* SECTION 2: BUILT FOR PERFORMANCE (Clean Open Metric Counters with Auto-Increment) */}
       {sector.performanceHeading && (
-        <section className="w-full py-3 sm:py-5 bg-transparent overflow-hidden">
+        <section className="w-full py-4 sm:py-6 bg-transparent overflow-hidden">
           <div className="container-custom">
-            <div className="w-full bg-white rounded-3xl p-5 sm:p-8 lg:p-10">
+            <div className="w-full">
               
               {/* Header */}
-              <div className="w-full text-left space-y-2 mb-4 sm:mb-6">
+              <div className="w-full text-left space-y-2 mb-6 sm:mb-8">
                 <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight whitespace-normal break-words xl:whitespace-nowrap">
                   {sector.performanceHeading}
                 </h2>
@@ -275,27 +378,15 @@ export default function SectorDetail() {
                 </p>
               </div>
 
-              {/* 4 Elevated Metric Cards */}
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
+              {/* Clean Metric Counter Strip (Cards Removed, Auto-Incrementing on Scroll) */}
+              <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 lg:gap-10 pt-1 pb-3">
                 {sector.stats.map((s, idx) => (
-                  <div
-                    key={idx}
-                    className="bg-slate-50/70 hover:bg-slate-50 rounded-2xl sm:rounded-3xl p-6 sm:p-7 shadow-sm hover:shadow-md flex flex-col justify-between transition-all duration-300 group"
-                  >
-                    {/* Top Right Orange Arrow Button */}
-                    <div className="flex justify-end mb-4">
-                      <div className="w-7 h-7 rounded-full bg-brand-orange/10 text-brand-orange flex items-center justify-center group-hover:bg-brand-orange group-hover:text-white transition-colors">
-                        <ArrowUpRight className="w-4 h-4" />
-                      </div>
+                  <div key={idx} className="flex flex-col text-left space-y-2">
+                    <div className="text-3xl sm:text-4xl lg:text-[44px] font-heading font-black text-brand-navy tracking-tight leading-none tabular-nums">
+                      <AnimatedCounter value={s.value} />
                     </div>
-
-                    <div>
-                      <div className="text-2xl sm:text-3xl lg:text-[32px] font-heading font-black text-[#0B1B3D] mb-1.5 tracking-tight">
-                        {s.value}
-                      </div>
-                      <div className="text-xs sm:text-sm text-slate-600 font-medium leading-snug">
-                        {s.label}
-                      </div>
+                    <div className="text-xs sm:text-sm text-slate-600 font-medium leading-snug">
+                      {s.label}
                     </div>
                   </div>
                 ))}

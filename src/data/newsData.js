@@ -109,7 +109,7 @@ export const newsData = [
     date: "05 Feb, 2026",
     readTime: "4 min read",
     author: "NEXAAGEN Team",
-    image: "https://images.unsplash.com/photo-1678453147620-d4866d7562e8?auto=format&fit=crop&w=800&q=80",
+    image: "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=1200&q=80",
     content: "Evolve 2026 united nearly 300 branch leaders, operations managers, and frontline supervisors across India to map our strategic roadmap and client delivery standards."
   },
   {
@@ -184,7 +184,7 @@ export const newsData = [
     date: "12 Nov, 2025",
     readTime: "4 min read",
     author: "NEXAAGEN Team",
-    image: "https://images.unsplash.com/photo-1504917599217-d4dc5ebe6122?auto=format&fit=crop&w=800&q=80",
+    image: "https://images.unsplash.com/photo-1581093806997-124204d9fa9d?auto=format&fit=crop&w=1200&q=80",
     content: "ISO standards form the backbone of audited quality, environmental compliance, information security, and worker occupational health across critical infrastructure."
   },
 
@@ -248,7 +248,7 @@ export const newsData = [
     date: "19 Sep, 2025",
     readTime: "4 min read",
     author: "NEXAAGEN Team",
-    image: "https://images.unsplash.com/photo-1668383207188-f5474588d674?auto=format&fit=crop&w=800&q=80",
+    image: "https://images.unsplash.com/photo-1581092334651-ddf26d9a09d0?auto=format&fit=crop&w=1200&q=80",
     content: "Facilities management in Indian automotive manufacturing hubs keeps robotic assembly lines and paint shops pristine, minimizing micro-particulate defects."
   },
   {
@@ -338,7 +338,7 @@ export const newsData = [
     date: "19 Jun, 2025",
     readTime: "3 min read",
     author: "NEXAAGEN Team",
-    image: "https://images.unsplash.com/photo-1736892868682-1c7e9c3e743c?auto=format&fit=crop&w=800&q=80",
+    image: "https://images.unsplash.com/photo-1581092446327-9b52bd1570c2?auto=format&fit=crop&w=1200&q=80",
     content: "Through ISO 50001 Energy Management compliance, NEXAAGEN helps clients achieve audited energy conservation and greenhouse gas emission monitoring."
   },
   {
@@ -447,7 +447,7 @@ export const newsData = [
     date: "15 Apr, 2024",
     readTime: "4 min read",
     author: "NEXAAGEN Team",
-    image: "https://images.unsplash.com/photo-1726736668946-248a43bdf736?auto=format&fit=crop&w=800&q=80",
+    image: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1200&q=80",
     content: "Specialist mechanical and electrical engineering provider Arthur McKay completes full integration into NEXAAGEN Group, unifying technical capabilities."
   },
   {

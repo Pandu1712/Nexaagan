@@ -43,7 +43,7 @@ Starting with ground baggage-conveyor telemetry and terminal lighting diagnostic
       excerpt: 'Recently, two members of our frontline operations team achieved nationally recognized certifications through the NEXAAGEN Academy.',
       author: 'NEXAAGEN Academy',
       date: '01 Nov, 2023',
-      image: 'https://images.unsplash.com/photo-1747217300694-dae33888eb25?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1559599101-f09722fb4948?auto=format&fit=crop&w=1200&q=80',
       content: `Celebrations were in order this month as members of our regional apprenticeship cohorts graduated with Level 3 and Level 4 Facilities Management diplomas, validated by industry accrediting bodies.
 
 The NEXAAGEN Academy fully funds training, study leave, and exam fees for colleagues across cleaning, catering, mechanical maintenance, and pest prevention services.
@@ -231,7 +231,7 @@ Sean joined our business over two decades ago as an evening janitorial cleaner. 
             <div className="lg:col-span-5 flex justify-center lg:justify-start">
               <div className="relative rounded-[24px] sm:rounded-[32px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 bg-white group">
                 <img
-                  src="https://images.unsplash.com/photo-1794248976111-503e381a5c7c?auto=format&fit=crop&w=1200&q=80"
+                  src="https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?auto=format&fit=crop&w=1200&q=80"
                   alt="NEXAAGEN Frontline Colleague in Bright Atrium"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
                 />

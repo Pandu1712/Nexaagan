@@ -194,7 +194,7 @@ export default function HardServicesContent({ service }) {
             {/* Background Industrial MEP Infrastructure with Blue Cyan Overlay */}
             <div className="absolute inset-0 z-0">
               <img
-                src="https://images.unsplash.com/photo-1743847030154-988397bcd033?auto=format&fit=crop&w=2400&q=85"
+                src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=1200&q=80"
                 alt="Heavy Industrial MEP Chiller Infrastructure"
                 className="w-full h-full object-cover object-center scale-[1.03]"
               />

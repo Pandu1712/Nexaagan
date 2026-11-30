@@ -262,7 +262,7 @@ export default function Governance() {
           <div className="lg:col-span-5">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100 group">
               <img
-                src="https://images.unsplash.com/photo-1795230771058-f7d5d6255429?auto=format&fit=crop&w=1200&q=80"
+                src="https://images.unsplash.com/photo-1529074963764-98f45c47344b?auto=format&fit=crop&w=1200&q=80"
                 alt="NEXAAGEN Frontline Facilities Engineers upholding QHSE standards"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />

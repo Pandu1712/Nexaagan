@@ -49,7 +49,7 @@ export default function LandscapingContent({ service }) {
       id: 'nec-spring-fair',
       tag: 'Venues and events',
       title: 'Creating custom solutions for the NEC Spring Fair – delivering best experience and outcomes',
-      image: 'https://images.unsplash.com/photo-1745341290692-4bc5d1e28a34?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1515187029135-18ee286d815b?auto=format&fit=crop&w=1200&q=80',
       summary: 'High-impact indoor botanical staging, biophilic living walls, and seamless multi-acre visitor concourse grounds maintenance.'
     }
   ];
@@ -97,7 +97,7 @@ export default function LandscapingContent({ service }) {
             {/* Background Image: Lush Garden Path & Modern Pavilion (Screenshot 1) */}
             <div className="absolute inset-0 z-0">
               <img
-                src="https://images.unsplash.com/photo-1744851721603-12ac13749cab?auto=format&fit=crop&w=2400&q=85"
+                src="https://images.unsplash.com/photo-1581094288338-2314dddb7ece?auto=format&fit=crop&w=1200&q=80"
                 alt="Commercial Architectural Landscaping Pathway and Lush Foliage"
                 className="w-full h-full object-cover object-center scale-[1.02]"
               />

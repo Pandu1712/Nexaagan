@@ -36,7 +36,7 @@ export default function HistoryHeritage() {
       year: '1928',
       title: 'Commercial Scale & Expansion',
       subtitle: 'Pioneering structured multi-service contracts for landmark civic estates.',
-      image: 'https://images.unsplash.com/photo-1795588827073-419a2dd3f523?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1474302770737-173ee21bab63?auto=format&fit=crop&w=1200&q=80',
       description: 'As urban skylines grew, NEXAAGEN introduced structured shift engineering, standardized cleaning chemistry, and formal apprentice training programmes.'
     },
     {
@@ -82,7 +82,7 @@ export default function HistoryHeritage() {
       excerpt: 'Group-wide colleague survey launching across all operational hubs to empower frontline staff and enhance career progression.',
       author: 'Valerie Dale',
       date: '05 Jan, 2024',
-      image: 'https://images.unsplash.com/photo-1794751849861-db739dbd125a?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1544016768-982d1554f0b9?auto=format&fit=crop&w=1200&q=80',
       content: `Listening to our 130,000 frontline colleagues is central to NEXAAGEN's culture of mutual respect, equality, and operational excellence.
 
 Our annual group-wide colleague survey provides every team member with a direct, confidential channel to share feedback, propose improvements, and help shape working conditions.
@@ -293,7 +293,7 @@ With combined operational revenues exceeding £1.7 billion and a workforce surpa
             <div className="lg:col-span-5 flex justify-center lg:justify-start">
               <div className="relative rounded-[24px] sm:rounded-[32px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 bg-white group">
                 <img
-                  src="https://images.unsplash.com/photo-1795230771041-821c645fe832?auto=format&fit=crop&w=1200&q=80"
+                  src="https://images.unsplash.com/photo-1506015391300-4802dc74de2e?auto=format&fit=crop&w=1200&q=80"
                   alt="Founder of NEXAAGEN at Heritage Work Desk"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700 sepia-[0.3]"
                 />

@@ -77,7 +77,7 @@ export default function Foundation() {
       excerpt: 'NEXAAGEN was honoured to receive top commendations for its transformative People into Work initiative, recognizing frontline placement excellence.',
       author: 'DE&I Team',
       date: '28 Nov, 2026',
-      image: 'https://images.unsplash.com/photo-1795363517525-9f47b5f6f149?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1520437358207-323b43b50729?auto=format&fit=crop&w=1200&q=80',
       fullContent: 'The Employment Related Services Association (ERSA) recognized the NEXAAGEN Foundation for its pioneering partnership framework with local employment councils and charities, helping individuals facing acute barriers achieve long-term financial independence and career mobility.'
     },
     {
@@ -275,7 +275,7 @@ export default function Foundation() {
           <div className="lg:col-span-5 flex justify-center lg:justify-end">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
               <img
-                src="https://images.unsplash.com/photo-1793950224301-801437c80ae4?auto=format&fit=crop&w=1200&q=80"
+                src="https://images.unsplash.com/photo-1569154941061-e231b4725ef1?auto=format&fit=crop&w=1200&q=80"
                 alt="PCS Foundation Thailand team and community volunteers"
                 className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
               />

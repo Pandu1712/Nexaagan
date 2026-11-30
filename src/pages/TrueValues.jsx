@@ -47,7 +47,7 @@ export default function TrueValues() {
       subtitle: 'People, planet and purpose.',
       description: 'The starting point and ongoing position for all our interaction and impact.',
       longDescription: `Respect shapes how we treat every single colleague, customer, and local community. It guides our environmental stewardship, our human rights safeguards, and our non-negotiable health & safety protocols across healthcare, aviation, and corporate environments.`,
-      image: 'https://images.unsplash.com/photo-1794062529007-64ac4cf072bc?auto=format&fit=crop&w=1200&q=80',
+      image: 'https://images.unsplash.com/photo-1795532444425-0bdb57c19be5?auto=format&fit=crop&w=1200&q=80',
       pillars: ['Zero Tolerance for Discrimination', 'Dignity at Work for Frontline Staff', 'Environmental Stewardship & Decarbonization']
     },
     {

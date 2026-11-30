@@ -89,7 +89,7 @@ export default function CaseStudies() {
       excerpt: 'Sub-micron cleanroom air balancing, ESD-safe floor maintenance, and 11kV electrical switchgear servicing for smart device assembly lines.',
       sector: 'Manufacturing',
       service: 'Integrated FM',
-      image: 'https://images.unsplash.com/photo-1795499791098-88ff3de18e1f?auto=format&fit=crop&w=1000&q=80',
+      image: 'https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1200&q=80',
       challenge: 'Electrostatic discharge hazards and micro-particulate contamination impacting high-yield semiconductor and surface-mount PCB lines.',
       solution: 'Continuous particle counter telemetry, automated ESD floor conductivity mapping, and predictive vibration analysis on AHU fans.',
       metrics: [
@@ -157,7 +157,7 @@ export default function CaseStudies() {
       excerpt: 'Synchronized critical facilities management covering 120MW of high-density computing across tier-one colocation and cloud campuses.',
       sector: 'Data Centres',
       service: 'Hard Services',
-      image: 'https://images.unsplash.com/photo-1795453984282-94971ad2fbad?auto=format&fit=crop&w=1000&q=80',
+      image: 'https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=1200&q=80',
       challenge: 'Zero tolerance for power or thermal interruption across 20 hyperscale sites supporting mission-critical banking and cloud workloads.',
       solution: 'Certified Data Centre Engineers (CDCE) managing 2N electrical distribution, automated fuel polishing, thermal containment, and strict access security.',
       metrics: [
@@ -225,7 +225,7 @@ export default function CaseStudies() {
       excerpt: 'Integrated facilities management supporting 3,500 research scientists and corporate executives across state-of-the-art laboratory and campus facilities.',
       sector: 'Manufacturing',
       service: 'Integrated FM',
-      image: 'https://images.unsplash.com/photo-1795454023120-003876572b26?auto=format&fit=crop&w=1000&q=80',
+      image: 'https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=1200&q=80',
       challenge: 'Supporting GLP research laboratories with fume hood ventilation, biological waste handling, and premium workplace amenities for corporate staff.',
       solution: 'Dedicated dual-competency teams delivering lab compliance alongside corporate concierge hospitality, wellness centers, and café operations.',
       metrics: [

@@ -24,7 +24,7 @@ export const caseStudiesData = [
     client: "Starlight Asset Management",
     sector: "Commercial Real Estate & Premium Offices",
     sectorId: "commercial-real-estate",
-    image: "https://images.unsplash.com/photo-1682608388687-f26e5de54316?auto=format&fit=crop&w=1000&q=80",
+    image: "https://images.unsplash.com/photo-1581093588401-fbb62a02f120?auto=format&fit=crop&w=1200&q=80",
     summary: "Complete hard and soft FM transformation, achieving BREEAM In-Use Outstanding and a 31% reduction in electrical demand.",
     challenge: "A premier financial district skyscraper faced elevated tenant attrition due to post-pandemic hybrid working, combined with escalating utility bills from outdated chiller controls.",
     solution: "We deployed five-star hotel-calibre concierge receptionists, replaced chemical cleaning products with stabilized aqueous ozone, and fine-tuned the BMS algorithms using occupancy-based machine learning.",

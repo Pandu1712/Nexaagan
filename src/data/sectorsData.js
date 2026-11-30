@@ -187,7 +187,7 @@ export const sectorsData = [
         tabName: "Decarbonisation & Waste",
         title: "Zero-to-Landfill Aviation Waste & Energy Efficiency",
         description: "Empowering airport authorities and airlines to achieve Net Zero targets through organic waste composting, gate electrification optimization, and single-use plastic eradication.",
-        image: "https://images.unsplash.com/photo-1664970900025-1e3099ca757a?auto=format&fit=crop&w=1000&q=80",
+        image: "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=1200&q=80",
         deliverables: [
           "On-site organic waste dehydrators reducing volume by 80%",
           "LED conversion and intelligent terminal lighting zone control",
@@ -227,7 +227,7 @@ export const sectorsData = [
         title: "Airside Decarbonisation & Robotic Sanitization",
         client: "Global Hub Transit Authority",
         category: "Sustainability & Robotics",
-        image: "https://images.unsplash.com/photo-1736167749916-b88de25ca315?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1200&q=80",
         description: "Fleet deployment of autonomous cleaning robots and smart energy management cutting nighttime energy consumption by 35%.",
         results: ["85% waste diversion from landfill", "Zero flight delays attributable to ground hygiene", "RoSPA Gold Safety Commendation"]
       }
@@ -398,7 +398,7 @@ export const sectorsData = [
         tabName: "Smart Building Engineering",
         title: "Chiller Optimization, Air Filtration & BMS Tuning",
         description: "Continuous remote commissioning and predictive maintenance of HVAC, elevators, electrical risers, and life safety infrastructure.",
-        image: "https://images.unsplash.com/photo-1725404428224-664f5f0217b3?auto=format&fit=crop&w=1000&q=80",
+        image: "https://images.unsplash.com/photo-1500651230702-0e2d8a49d4ad?auto=format&fit=crop&w=1200&q=80",
         deliverables: [
           "MERV 14 / HEPA indoor air filtration ensuring optimal CO2 levels",
           "Automated temperature adjustments tracking solar gain patterns",
@@ -443,7 +443,7 @@ export const sectorsData = [
         title: "Global Financial District Tower",
         client: "Starlight Asset Management",
         category: "Commercial Real Estate",
-        image: "https://images.unsplash.com/photo-1661963899181-3adc0a644f7b?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1200&q=80",
         description: "Comprehensive Hard & Soft FM and front-of-house hospitality for a 52-storey landmark tower in the financial core.",
         results: ["Achieved BREEAM In-Use Outstanding", "Reduced tenant turnover to historical low of 1.2%", "28% peak electrical demand reduction"]
       }
@@ -530,7 +530,7 @@ export const sectorsData = [
         title: "Automotive EV Gigafactory Maintenance",
         client: "NextGen Mobility Group",
         category: "Industrial Engineering",
-        image: "https://images.unsplash.com/photo-1682437799600-601cb6367f0c?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&q=80",
         description: "Turnkey plant facility management and dry-room climate control for a 1.2M sq ft lithium-ion battery plant.",
         results: ["Sub-1% relative humidity maintained flawlessly", "99.99% substation reliability", "Zero lost-time injuries over 1,500,000 man-hours"]
       }
@@ -617,7 +617,7 @@ export const sectorsData = [
         title: "Major Collegiate Campus Net Zero Initiative",
         client: "Royal Russell University Network",
         category: "Higher Education",
-        image: "https://images.unsplash.com/photo-1732730224515-43bd75ebb2b4?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1584516150909-c43483ee7932?auto=format&fit=crop&w=1200&q=80",
         description: "Total campus facility management, student accommodation cleaning, and solar energy optimization across 180 acres.",
         results: ["45% reduction in campus scope 1 and 2 emissions", "12,000 student rooms turned around with zero handover delays", "Voted #1 Cleanest Campus in National Student Survey"]
       }
@@ -690,7 +690,7 @@ export const sectorsData = [
         title: "Canary Wharf Retail Concourse Modernisation",
         client: "Canary Wharf Retail Estates",
         category: "Retail & Leisure",
-        image: "https://images.unsplash.com/photo-1726743639997-caacc934110f?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1580281657527-47f249e8f4df?auto=format&fit=crop&w=1200&q=80",
         description: "Turnkey facilities management, customer concierge, and sustainable waste segregation across 300+ stores.",
         results: ["96% waste diversion from landfill", "100% escalator uptime during Christmas peak", "RoSPA Gold Safety Commendation"]
       }

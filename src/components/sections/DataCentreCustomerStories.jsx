@@ -15,7 +15,7 @@ export default function DataCentreCustomerStories() {
       id: 'story-1',
       title: 'Integrated FM for 20 Tier III Data Centres with 100 Percent Uptime',
       category: 'Data Centres',
-      image: 'https://images.unsplash.com/photo-1597852074816-d933c4d2b988?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1200&q=80',
       linkText: 'Read their story',
       summary: 'Delivering end-to-end critical facility management, predictive mechanical resilience, and automated telemetry across 20 hyperscale facilities globally.',
     },

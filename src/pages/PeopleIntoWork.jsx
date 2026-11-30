@@ -105,7 +105,7 @@ export default function PeopleIntoWork() {
       title: 'The 60 Days That Decide a Data Centre’s Life: Why Pre-Commissioning FM Matters',
       author: 'NEXAAGEN Team',
       date: '16 Jul, 2026',
-      image: 'https://images.unsplash.com/photo-1794502899571-180e189f381c?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1795041236075-c8be72ee37ab?auto=format&fit=crop&w=1200&q=80',
       tag: 'Critical Environments',
       excerpt: 'Why ISO 14644 cleanroom protocols and trained critical facilities teams are essential before servers go live.',
       fullContent: 'Critical infrastructure demands zero margin of error. Our specialized pre-commissioning teams, trained through dedicated technical academies, ensure spotless airborne particulate control, thermal calibration, and mechanical integrity.'
@@ -213,7 +213,7 @@ export default function PeopleIntoWork() {
             <div className="lg:col-span-5 order-2 lg:order-1 flex justify-center lg:justify-start">
               <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
                 <img
-                  src="https://images.unsplash.com/photo-1793901827889-41b6a8cbf354?auto=format&fit=crop&w=1200&q=80"
+                  src="https://images.unsplash.com/photo-1794905522307-a6a3f6222730?auto=format&fit=crop&w=1200&q=80"
                   alt="NEXAAGEN Mentorship and group coaching session"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
                 />

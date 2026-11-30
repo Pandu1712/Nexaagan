@@ -54,7 +54,7 @@ export default function DiversityInclusion() {
       id: 'governance',
       title: 'Governance',
       description: 'Upholds robust governance, ensuring transparency, accountability, and ethical business conduct worldwide.',
-      image: 'https://images.unsplash.com/photo-1795256000615-b363e04207ec?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=1200&q=80',
       link: '/governance'
     }
   ];
@@ -88,7 +88,7 @@ export default function DiversityInclusion() {
       id: 'post-construction-cleaning-critical',
       title: 'Why Post-Construction Cleaning Is Critical for Data...',
       excerpt: 'Post-construction cleaning is a critical milestone before sensitive hardware arrives...',
-      image: 'https://images.unsplash.com/photo-1795475891944-c2578c34da21?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=1200&q=80',
       author: 'NEXAAGEN Team',
       date: '06 Jul, 2026',
       link: '/news'

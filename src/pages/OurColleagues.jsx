@@ -54,7 +54,7 @@ export default function OurColleagues() {
       title: 'Why Post-Construction Cleaning Is Critical for Data Centre Commissioning',
       author: 'NEXAAGEN Team',
       date: '06 Jul, 2026',
-      image: 'https://images.unsplash.com/photo-1755706181349-f05a0133a281?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=1200&q=80',
       tag: 'Technical Hygiene',
       excerpt: 'Microscopic construction debris can trigger catastrophic hardware failure. How HEPA cleanroom protocols protect hyperscale operations.'
     }
@@ -227,7 +227,7 @@ export default function OurColleagues() {
             <div className="lg:col-span-5 order-2 lg:order-1 flex justify-center lg:justify-start">
               <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
                 <img
-                  src="https://images.unsplash.com/photo-1734549547939-41f90fdf91cf?auto=format&fit=crop&w=1200&q=80"
+                  src="https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?auto=format&fit=crop&w=1200&q=80"
                   alt="NEXAAGEN TRUE Stars colleagues in technical plant room"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
                 />

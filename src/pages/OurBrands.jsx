@@ -33,7 +33,7 @@ export default function OurBrands() {
       logoText: 'pcs',
       logoSubtext: 'to be your best',
       description: 'PCS is our operating brand in Thailand and Bangladesh. PCS is the largest UK employer in Thailand with close to 40,000 colleagues.',
-      image: 'https://images.unsplash.com/photo-1671627499089-be4089da7912?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1572021335469-31706a17aaef?auto=format&fit=crop&w=1200&q=80',
       longBio: 'PCS delivers end-to-end integrated facilities services across Thailand and Bangladesh. With nearly four decades of local leadership, PCS provides commercial cleaning, property security, technical engineering, and catering solutions to international aviation hubs, manufacturing plants, retail destinations, and major medical institutions.',
       keyMetrics: ['40,000+ Colleagues', 'Thailand & Bangladesh', 'Founded 1968']
     },
@@ -157,7 +157,7 @@ export default function OurBrands() {
       id: 'angel-hill-chef-win',
       category: 'Catering',
       title: "Angel Hill Food Co chef wins 'strEATfood Chef of the Year' at national hospitality awards",
-      image: 'https://images.unsplash.com/photo-1794309633876-1db75fe64734?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1472851294608-062f824d29cc?auto=format&fit=crop&w=1200&q=80',
       author: 'Catering Team',
       date: '21 Nov, 2026',
       link: '/news'

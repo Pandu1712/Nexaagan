@@ -803,7 +803,7 @@ export default function Accreditations() {
     {
       id: 'data-centre-commissioning-60-days',
       title: "The 60 Days That Decide a Data Centre's Life: Why Pre-...",
-      image: 'https://images.unsplash.com/photo-1795375506811-34d81cc26ee1?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?auto=format&fit=crop&w=1200&q=80',
       author: 'NEXAAGEN Team',
       date: '16 Jul, 2026',
       link: '/news'

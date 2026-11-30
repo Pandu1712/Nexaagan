@@ -157,7 +157,7 @@ export default function Social() {
           <div className="lg:col-span-5">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100 group">
               <img
-                src="https://images.unsplash.com/photo-1721914258697-aa9e8f13591d?auto=format&fit=crop&w=1200&q=80"
+                src="https://images.unsplash.com/photo-1794227702506-4368f12209c1?auto=format&fit=crop&w=1200&q=80"
                 alt="NEXAAGEN Colleagues in team polo shirts"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />

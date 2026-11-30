@@ -33,7 +33,7 @@ export const sectorServicesData = [
     id: 'commercial',
     title: 'Commercial',
     description: 'Optimised workplace environments for increased productivity and retention.',
-    image: 'https://images.unsplash.com/photo-1733869775353-764078213e29?auto=format&fit=crop&w=1000&q=80',
+    image: 'https://images.unsplash.com/photo-1584982751601-97dcc096659c?auto=format&fit=crop&w=1200&q=80',
     link: '/sectors/commercial',
   },
   {

@@ -28,8 +28,8 @@ export default function ESGCommitmentCard() {
   return (
     <section className="w-full py-4 sm:py-6 bg-transparent overflow-hidden">
       <div className="container-custom">
-        {/* Large Rounded Container with Soft Sage/Off-White Background matching OCS reference */}
-        <div className="w-full bg-[#F4F7F4] rounded-3xl sm:rounded-[40px] lg:rounded-[48px] p-6 sm:p-10 md:p-12 lg:p-16 border border-slate-200/60 shadow-sm">
+        {/* Large Rounded Container with Pure White Background */}
+        <div className="w-full bg-white rounded-3xl sm:rounded-[40px] lg:rounded-[48px] p-6 sm:p-10 md:p-12 lg:p-16 border border-slate-200/80 shadow-sm">
 
           {/* Section Header */}
           <div className="w-full text-left space-y-2 mb-8 sm:mb-10">
@@ -41,11 +41,11 @@ export default function ESGCommitmentCard() {
             </p>
           </div>
 
-          {/* Two-Column Grid: Solar Installation Image (Left) + 3 ESG Pillars (Right) */}
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
+          {/* Two-Column Grid: Exact Equal 50% / 50% Width for Image (Left) and Content Cards (Right) */}
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-stretch">
             {/* Left Column: Rooftop Solar Panel Infrastructure Photo */}
-            <div className="lg:col-span-6">
-              <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden aspect-[4/3] sm:aspect-[4/3.2] shadow-md group">
+            <div className="w-full flex flex-col justify-center">
+              <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-md group w-full h-full min-h-[380px] sm:min-h-[440px]">
                 <img
                   src={esgSolarImg}
                   alt="NEXAAGEN Renewable Solar Energy and Sustainability Infrastructure"
@@ -55,26 +55,28 @@ export default function ESGCommitmentCard() {
               </div>
             </div>
 
-            {/* Right Column: 3 ESG Pillars Stacked Vertically with Emerald Indicator Line */}
-            <div className="lg:col-span-6 space-y-6 sm:space-y-8">
+            {/* Right Column: 3 ESG Pillars with Equal Width Cards matching Left Image */}
+            <div className="w-full flex flex-col justify-between space-y-4 sm:space-y-5">
               {pillars.map((pillar) => (
                 <div
                   key={pillar.id}
-                  className="border-l-2 border-emerald-600 pl-4 sm:pl-5 space-y-1.5"
+                  className="w-full bg-slate-50/80 hover:bg-slate-100/90 rounded-2xl p-5 sm:p-6 border border-slate-200/80 border-l-4 border-l-emerald-600 transition-all duration-300 shadow-sm flex flex-col justify-between"
                 >
-                  <h3 className="font-heading font-bold text-slate-900 text-lg sm:text-xl leading-snug">
-                    {pillar.title}
-                  </h3>
-                  <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
-                    {pillar.description}
-                  </p>
-                  <div>
+                  <div className="space-y-1.5 sm:space-y-2">
+                    <h3 className="font-heading font-bold text-slate-900 text-lg sm:text-xl leading-snug">
+                      {pillar.title}
+                    </h3>
+                    <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
+                      {pillar.description}
+                    </p>
+                  </div>
+                  <div className="pt-2 sm:pt-3">
                     <Link
                       to={pillar.link}
-                      className="inline-flex items-center text-xs sm:text-sm font-semibold text-[#D8232A] hover:underline pt-0.5 group"
+                      className="inline-flex items-center text-xs sm:text-sm font-semibold text-[#D8232A] hover:underline group/link"
                     >
                       <span>Find out more</span>
-                      <ArrowRight className="w-3.5 h-3.5 ml-1 transition-transform group-hover:translate-x-1" />
+                      <ArrowRight className="w-3.5 h-3.5 ml-1 transition-transform group-hover/link:translate-x-1" />
                     </Link>
                   </div>
                 </div>

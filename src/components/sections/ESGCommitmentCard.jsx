@@ -28,8 +28,8 @@ export default function ESGCommitmentCard() {
   return (
     <section className="w-full py-4 sm:py-6 bg-transparent overflow-hidden">
       <div className="container-custom">
-        {/* Large Rounded Container with Pure White Background */}
-        <div className="w-full bg-white rounded-3xl sm:rounded-[40px] lg:rounded-[48px] p-6 sm:p-10 md:p-12 lg:p-16 border border-slate-200/80 shadow-sm">
+        {/* Large Rounded Container with Pure White Background (Seamless borderless flow) */}
+        <div className="w-full bg-white rounded-3xl sm:rounded-[40px] lg:rounded-[48px] p-6 sm:p-10 md:p-12 lg:p-16">
 
           {/* Section Header */}
           <div className="w-full text-left space-y-2 mb-8 sm:mb-10">

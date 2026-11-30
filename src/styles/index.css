@@ -207,11 +207,20 @@ body,
 
 /* ========================================================
    SEAMLESS ZERO-GAP FLOW: SECTION TO SECTION, PAGE TO PAGE
-   Removes excessive vertical gaps, margins & white spaces.
+   Removes excessive vertical gaps, margins, white spaces & section divider borders.
    ======================================================== */
 section {
   margin-top: 0 !important;
   margin-bottom: 0 !important;
+  border: none !important;
+  border-top: none !important;
+  border-bottom: none !important;
+  border-left: none !important;
+  border-right: none !important;
+  border-top-width: 0 !important;
+  border-bottom-width: 0 !important;
+  border-left-width: 0 !important;
+  border-right-width: 0 !important;
 }
 
 /* Global compact padding across all sections */

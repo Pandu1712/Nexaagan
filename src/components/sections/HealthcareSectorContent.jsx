@@ -261,7 +261,7 @@ export default function HealthcareSectorContent() {
       {/* =========================================================================
           SECTION 2: "Healthcare Solutions by NEXAAGEN" (5-Tab Capsule)
           ========================================================================= */}
-      <section className="py-4 sm:py-6 bg-[#FAFAFA] border-t border-[#F0F0F0]">
+      <section className="py-4 sm:py-6 bg-[#FAFAFA]">
         <div className="container-custom">
           {/* Header */}
           <div className="text-left w-full mb-6 sm:mb-8">
@@ -365,7 +365,7 @@ export default function HealthcareSectorContent() {
       {/* =========================================================================
           SECTION 3: "Sustainability in Action: Responsible Healthcare"
           ========================================================================= */}
-      <section className="py-4 sm:py-6 bg-transparent border-t border-slate-200/60">
+      <section className="py-4 sm:py-6 bg-transparent">
         <div className="container-custom">
           {/* Header */}
           <div className="text-left w-full mb-6 sm:mb-8">
@@ -423,7 +423,7 @@ export default function HealthcareSectorContent() {
       {/* =========================================================================
           SECTION 4: "Case Studies" (Carousel)
           ========================================================================= */}
-      <section className="py-4 sm:py-6 bg-[#FAFAFA] border-t border-[#F0F0F0]">
+      <section className="py-4 sm:py-6 bg-[#FAFAFA]">
         <div className="container-custom">
           {/* Header with Title left and Prev/Next buttons right */}
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-6 sm:mb-8">
@@ -497,7 +497,7 @@ export default function HealthcareSectorContent() {
       {/* =========================================================================
           SECTION 5: "Connect with Our Healthcare Team" (Form + Nurse Image)
           ========================================================================= */}
-      <section id="contact-form" className="py-3 sm:py-5 bg-transparent border-t border-[#F0F0F0]">
+      <section id="contact-form" className="py-3 sm:py-5 bg-transparent">
         <div className="container-custom">
           <div className="bg-[#FAF9F7] rounded-3xl p-5 sm:p-7 lg:p-8 border border-[#EFECE6] grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             {/* Left Column: Form */}

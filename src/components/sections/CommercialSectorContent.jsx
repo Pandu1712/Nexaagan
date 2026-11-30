@@ -200,7 +200,7 @@ export default function CommercialSectorContent() {
       {/* =========================================================================
           SECTION 2A: "Commercial FM" with 5 "BEST" Accordions
           ========================================================================= */}
-      <section className="py-4 sm:py-6 bg-[#FAFAFA] border-t border-[#F0F0F0]">
+      <section className="py-4 sm:py-6 bg-[#FAFAFA]">
         <div className="container-custom">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
             {/* Left Card: Commercial FM */}
@@ -400,7 +400,7 @@ export default function CommercialSectorContent() {
       {/* =========================================================================
           SECTION 5: "Keeping your commercial premises looking the part"
           ========================================================================= */}
-      <section className="py-4 sm:py-6 bg-transparent border-t border-slate-200/60">
+      <section className="py-4 sm:py-6 bg-transparent">
         <div className="container-custom">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             {/* Left Content */}
@@ -497,7 +497,7 @@ export default function CommercialSectorContent() {
       {/* =========================================================================
           SECTION 7: "Responsibility and opportunity for change" (3 ESG Cards)
           ========================================================================= */}
-      <section className="py-4 sm:py-6 bg-[#FAFAFA] border-t border-[#F0F0F0]">
+      <section className="py-4 sm:py-6 bg-[#FAFAFA]">
         <div className="container-custom">
           <div className="mb-4 sm:mb-6">
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight mb-2">
@@ -548,7 +548,7 @@ export default function CommercialSectorContent() {
       {/* =========================================================================
           SECTION 8: "Frequently Asked Questions" (10 Commercial FAQs in 2 columns)
           ========================================================================= */}
-      <section className="py-4 sm:py-6 bg-transparent border-t border-slate-200/60">
+      <section className="py-4 sm:py-6 bg-transparent">
         <div className="container-custom">
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight mb-4">
             Frequently Asked Questions
@@ -647,7 +647,7 @@ export default function CommercialSectorContent() {
       {/* =========================================================================
           SECTION 9: "Customer stories"
           ========================================================================= */}
-      <section className="py-4 sm:py-6 bg-[#FAF9F7] border-t border-[#F0F0F0]">
+      <section className="py-4 sm:py-6 bg-[#FAF9F7]">
         <div className="container-custom">
           <div className="mb-4 sm:mb-6 text-left w-full">
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight whitespace-normal break-words xl:whitespace-nowrap mb-2">

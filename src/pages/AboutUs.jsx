@@ -380,7 +380,7 @@ export default function AboutUs() {
       </section>
 
       {/* SECTION 1: COMPANY OVERVIEW & 4 STRATEGIC PILLARS */}
-      <section id="strategic-pillars" className="py-16 sm:py-24 bg-slate-50 border-b border-slate-200/80">
+      <section id="strategic-pillars" className="py-16 sm:py-24 bg-slate-50">
         <div className="container-custom">
           
           <div className="max-w-3xl mb-12 sm:mb-14 text-left">
@@ -447,7 +447,7 @@ export default function AboutUs() {
       </section>
 
       {/* SECTION 2: VISION, MISSION & VALUES SHOWCASE */}
-      <section className="py-16 sm:py-24 bg-white border-b border-slate-200/80">
+      <section className="py-16 sm:py-24 bg-white">
         <div className="container-custom">
           
           <div className="w-full mb-10 sm:mb-12 text-left">
@@ -541,7 +541,7 @@ export default function AboutUs() {
       </section>
 
       {/* SECTION 3: PROPOSED MOA BUSINESS ACTIVITIES */}
-      <section id="capabilities" className="py-16 sm:py-24 bg-slate-50 border-b border-slate-200/80">
+      <section id="capabilities" className="py-16 sm:py-24 bg-slate-50">
         <div className="container-custom">
           
           <div className="max-w-3xl mb-12 sm:mb-14 text-left">
@@ -617,7 +617,7 @@ export default function AboutUs() {
       </section>
 
       {/* SECTION 4: SERVICE DELIVERY FRAMEWORK (5-STAGE OPERATIONAL TIMELINE) */}
-      <section className="py-16 sm:py-24 bg-white border-b border-slate-200/80">
+      <section className="py-16 sm:py-24 bg-white">
         <div className="container-custom">
           
           <div className="max-w-3xl mb-12 sm:mb-14 text-left">
@@ -685,7 +685,7 @@ export default function AboutUs() {
       </section>
 
       {/* SECTION 5: PEOPLE, SAFETY & SERVICE QUALITY */}
-      <section className="py-16 sm:py-24 bg-slate-50 border-b border-slate-200/80">
+      <section className="py-16 sm:py-24 bg-slate-50">
         <div className="container-custom">
           
           <div className="w-full mb-10 sm:mb-12 text-left">
@@ -769,7 +769,7 @@ export default function AboutUs() {
       </section>
 
       {/* SECTION 6: EXECUTIVE LEADERSHIP */}
-      <section id="leadership" className="py-16 sm:py-24 bg-white border-b border-slate-200/80">
+      <section id="leadership" className="py-16 sm:py-24 bg-white">
         <div className="container-custom">
           <SectionTitle
             badge="Executive Leadership"

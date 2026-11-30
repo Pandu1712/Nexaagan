@@ -143,7 +143,7 @@ export default function Technology() {
       </section>
 
       {/* SECTION 2: NEXAAGEN ADVANCE OVERVIEW */}
-      <section id="advance-overview" className="py-4 sm:py-6 container-custom border-t border-slate-100">
+      <section id="advance-overview" className="py-4 sm:py-6 container-custom">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           {/* Left Column: Operations Control Center Technologist */}
           <div className="lg:col-span-6">
@@ -188,7 +188,7 @@ export default function Technology() {
       </section>
 
       {/* SECTION 3: NEXAAGEN ADVANCE SOLUTIONS FOR CUSTOMERS */}
-      <section className="py-4 sm:py-6 container-custom border-t border-slate-100">
+      <section className="py-4 sm:py-6 container-custom">
         <div className="text-left mb-4 sm:mb-6">
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight mb-2">
             NEXAAGEN Advance solutions for customers
@@ -230,7 +230,7 @@ export default function Technology() {
       </section>
 
       {/* SECTION 4: NEXAAGEN ADVANCE TOOLS INTRO */}
-      <section className="py-4 sm:py-6 container-custom text-center border-t border-slate-100">
+      <section className="py-4 sm:py-6 container-custom text-center">
         <div className="max-w-3xl mx-auto">
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight mb-3">
             NEXAAGEN Advance Tools

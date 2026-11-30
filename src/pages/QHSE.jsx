@@ -66,7 +66,7 @@ export default function QHSE() {
       </section>
 
       {/* SECTION 3: SAFETY FIRST APPROACH (Screenshot 3) */}
-      <section className="py-4 sm:py-6 container-custom border-t border-slate-100">
+      <section className="py-4 sm:py-6 container-custom">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           {/* Left Column: Description */}
           <div className="lg:col-span-7 space-y-6">
@@ -99,7 +99,7 @@ export default function QHSE() {
       </section>
 
       {/* SECTION 4: PHYSICAL AND MENTAL HEALTH AND WELLBEING (Screenshot 4) */}
-      <section className="py-4 sm:py-6 container-custom border-t border-slate-100">
+      <section className="py-4 sm:py-6 container-custom">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           {/* Left Column: Photo of Smiling Security Officer */}
           <div className="lg:col-span-5">
@@ -136,7 +136,7 @@ export default function QHSE() {
       </section>
 
       {/* SECTION 5: CONSISTENT APPROACH TO QUALITY (Screenshot 5) */}
-      <section className="py-4 sm:py-6 container-custom border-t border-slate-100">
+      <section className="py-4 sm:py-6 container-custom">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           {/* Left Column: Description */}
           <div className="lg:col-span-7 space-y-6">
@@ -169,7 +169,7 @@ export default function QHSE() {
       </section>
 
       {/* SECTION 6: COMMITMENT TO THE ENVIRONMENT (Screenshot 6) */}
-      <section className="py-4 sm:py-6 container-custom border-t border-slate-100">
+      <section className="py-4 sm:py-6 container-custom">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           {/* Left Column: Photo of Smiling Woman in Green Nature Setting */}
           <div className="lg:col-span-5">

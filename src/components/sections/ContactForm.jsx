@@ -142,7 +142,7 @@ export default function ContactForm({
   };
 
   return (
-    <section id="contact-form" className="section-padding bg-transparent border-t border-slate-200/60">
+    <section id="contact-form" className="section-padding bg-transparent">
       <div className="container-custom">
         {/* Section Heading */}
         <div className="max-w-3xl mb-12">

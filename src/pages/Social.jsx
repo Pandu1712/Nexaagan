@@ -112,7 +112,7 @@ export default function Social() {
       </section>
 
       {/* SECTION 2: RECRUIT FROM THE WIDEST POSSIBLE TALENT POOL (Reference Image 2) */}
-      <section id="talent-pool" className="py-4 sm:py-6 container-custom border-t border-slate-100">
+      <section id="talent-pool" className="py-4 sm:py-6 container-custom">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           {/* Left Column: Description */}
           <div className="lg:col-span-7 space-y-6">
@@ -237,7 +237,7 @@ export default function Social() {
       </section>
 
       {/* SECTION 5: ACCREDITATION & CERTIFICATION (Reference Image 5) */}
-      <section className="py-4 sm:py-6 container-custom border-t border-slate-100">
+      <section className="py-4 sm:py-6 container-custom">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           {/* Left Column: 6 Partner Badges Grid */}
           <div className="lg:col-span-6 grid grid-cols-2 sm:grid-cols-3 gap-4">

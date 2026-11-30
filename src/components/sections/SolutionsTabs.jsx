@@ -17,7 +17,7 @@ export default function SolutionsTabs({
   const isImageRight = activeTab % 2 === 0; // Alternating layout per tab
 
   return (
-    <section className="section-padding bg-transparent border-y border-slate-200/60">
+    <section className="section-padding bg-transparent">
       <div className="container-custom">
         {/* Section Header */}
         <SectionTitle

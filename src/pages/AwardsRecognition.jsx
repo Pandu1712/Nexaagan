@@ -15,7 +15,7 @@ import {
   ExternalLink
 } from 'lucide-react';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
-import aviationServicesImg from '../assets/news/aviation-global-services.jpg';
+// Awards hero photo
 
 export default function AwardsRecognition() {
   const [selectedArticle, setSelectedArticle] = useState(null);
@@ -27,7 +27,7 @@ export default function AwardsRecognition() {
       title: 'Sixty Years of Global Aviation Services: One Standard, Uncompromising Excellence',
       author: 'NEXAAGEN Team',
       date: '24 Aug, 2026',
-      image: aviationServicesImg,
+      image: 'https://images.unsplash.com/photo-1507152832244-10d45c7eda57?auto=format&fit=crop&w=1200&q=80',
       tag: 'Aviation',
       excerpt: 'Celebrating decades of world-class terminal operations, PRM mobility assistance, and ground handling across premier international gateways.'
     },
@@ -36,7 +36,7 @@ export default function AwardsRecognition() {
       title: 'The 60 Days That Decide a Data Centre’s Life: Why Pre-Commissioning FM Matters',
       author: 'NEXAAGEN Team',
       date: '16 Jul, 2026',
-      image: 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=800&q=80',
       tag: 'Critical Facilities',
       excerpt: 'Why ISO 14644 cleanroom protocols and calibrated air handling teams are essential before servers go live.'
     },
@@ -45,7 +45,7 @@ export default function AwardsRecognition() {
       title: 'Inside India’s Airport Transformation: Why FM is Moving From Janitorial to Experience Design',
       author: 'NEXAAGEN Team',
       date: '09 Jul, 2026',
-      image: 'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=80',
       tag: 'Experience Design',
       excerpt: 'How modern Indian airports are utilizing intelligent sensors, customer care ambassadors, and inclusive hiring.'
     },
@@ -54,7 +54,7 @@ export default function AwardsRecognition() {
       title: 'Why Post-Construction Cleaning Is Critical for Data Centre Commissioning',
       author: 'NEXAAGEN Team',
       date: '06 Jul, 2026',
-      image: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=800&q=80',
       tag: 'Technical Hygiene',
       excerpt: 'Microscopic construction debris can trigger catastrophic hardware failure. How HEPA cleanroom protocols protect hyperscale operations.'
     }
@@ -103,7 +103,7 @@ export default function AwardsRecognition() {
           <div className="lg:col-span-5 flex justify-center lg:justify-start">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
               <img
-                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=1200&q=80"
+                src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=1200&q=80"
                 alt="Award-winning frontline colleague at NEXAAGEN"
                 className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
               />
@@ -181,7 +181,7 @@ export default function AwardsRecognition() {
             <div className="lg:col-span-5 flex justify-center lg:justify-end">
               <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
                 <img
-                  src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=1200&q=80"
+                  src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=1200&q=80"
                   alt="UK and Ireland Facilities Services Award Winner"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
                 />
@@ -201,7 +201,7 @@ export default function AwardsRecognition() {
           <div className="lg:col-span-5 order-2 lg:order-1">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl h-[260px] sm:h-[300px] lg:h-[340px] w-full border border-slate-100 group">
               <img
-                src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1200&q=80"
+                src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1200&q=80"
                 alt="New Zealand Airport Facilities Services at Sunset"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
               />
@@ -302,7 +302,7 @@ export default function AwardsRecognition() {
             <div className="lg:col-span-5">
               <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl h-[260px] sm:h-[300px] lg:h-[340px] w-full border border-slate-100 group">
                 <img
-                  src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80"
+                  src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=1200&q=80"
                   alt="NEXAAGEN Award-Winning Data Centre Operations in India"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 />

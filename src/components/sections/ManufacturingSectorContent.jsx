@@ -34,7 +34,7 @@ export default function ManufacturingSectorContent() {
       id: 'ifm',
       label: 'Integrated Facilities Management',
       title: 'Integrated Facilities Management',
-      image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=80',
+      image: 'https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=1200&q=80',
       imageAlt: 'NEXAAGEN Manufacturing Integrated Facilities Engineers',
       intro:
         'Complexity and cost rise when multiple vendors overlap. Our integrated FM delivery reduces overheads, embeds compliance, and supports sustainability targets across all services.',
@@ -72,7 +72,7 @@ export default function ManufacturingSectorContent() {
       id: 'cleaning',
       label: 'Cleaning',
       title: 'Industrial Cleaning & Decontamination',
-      image: '/assets/pharma/pharma-cleanroom-technician.jpg',
+      image: 'https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1200&q=80',
       imageAlt: 'NEXAAGEN Specialist Cleanroom Decontamination Technician',
       intro:
         'From heavy manufacturing grease extraction to ISO-certified cleanroom decontamination, our industrial cleaning teams maintain immaculate, audit-ready facilities without slowing down production shifts.',
@@ -141,14 +141,14 @@ export default function ManufacturingSectorContent() {
       id: 'cs-semiconductor',
       category: 'Manufacturing',
       title: 'Semiconductor Manufacturing Facility and NEXAAGEN: Integrated FM for a High-Precision Environment',
-      image: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80',
+      image: 'https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?auto=format&fit=crop&w=1200&q=80',
       imageAlt: 'High-Tech Semiconductor Cleanroom Manufacturing Robotics',
     },
     {
       id: 'cs-fmcg',
       category: 'Manufacturing',
       title: 'FMCG Food Processing Facility: Zero-Disruption Hygiene & Cold-Chain HVAC',
-      image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=80',
+      image: 'https://images.unsplash.com/photo-1587293852726-70cdb56c2866?auto=format&fit=crop&w=1200&q=80',
       imageAlt: 'Food & Beverage Processing Production Line',
     },
     {
@@ -251,7 +251,7 @@ export default function ManufacturingSectorContent() {
           <div className="lg:col-span-6">
             <div className="relative rounded-3xl sm:rounded-[36px] overflow-hidden shadow-xl border border-slate-100 aspect-[4/3] sm:aspect-[4/3.4] group">
               <img
-                src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=1200&q=80"
+                src="https://images.unsplash.com/photo-1586528116493-a029325540fa?auto=format&fit=crop&w=1200&q=80"
                 alt="A Partner on Your Floor Manufacturing Plant Engineer"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                 loading="lazy"
@@ -746,7 +746,7 @@ export default function ManufacturingSectorContent() {
           {/* Right Column: Industrial Mechanic Wrench Photo */}
           <div className="lg:col-span-5 relative min-h-[380px] lg:min-h-full overflow-hidden bg-slate-900">
             <img
-              src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=1200&q=80"
+              src="https://images.unsplash.com/photo-1616401784845-180882ba9ba8?auto=format&fit=crop&w=1200&q=80"
               alt="Industrial Plant Maintenance Mechanic"
               className="w-full h-full object-cover object-center"
             />

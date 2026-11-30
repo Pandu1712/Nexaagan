@@ -44,7 +44,7 @@ export default function AboutUs() {
         badgeLinkUrl="/services"
         title="Nexaagen Integrated Facility Management Services Private Limited"
         description={companyData.description}
-        image="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=2400&q=85"
+        image="https://images.unsplash.com/photo-1694558413478-3bf4cccd615a?auto=format&fit=crop&w=2400&q=85"
         imageAlt="NEXAAGEN Executive Operations Team"
         stats={[
           { value: "10+", label: "Core Practices" },

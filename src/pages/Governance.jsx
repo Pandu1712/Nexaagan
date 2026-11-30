@@ -141,7 +141,7 @@ export default function Governance() {
           <div className="lg:col-span-5">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100 group">
               <img
-                src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=1200&q=80"
+                src="https://images.unsplash.com/photo-1795000072125-18bf8a33e758?auto=format&fit=crop&w=1200&q=80"
                 alt="NEXAAGEN Governance and Compliance Executive"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />
@@ -262,7 +262,7 @@ export default function Governance() {
           <div className="lg:col-span-5">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100 group">
               <img
-                src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1200&q=80"
+                src="https://images.unsplash.com/photo-1795230771058-f7d5d6255429?auto=format&fit=crop&w=1200&q=80"
                 alt="NEXAAGEN Frontline Facilities Engineers upholding QHSE standards"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />
@@ -284,7 +284,7 @@ export default function Governance() {
           <div className="lg:col-span-5">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100 group">
               <img
-                src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=1200&q=80"
+                src="https://images.unsplash.com/photo-1450133064473-71024230f91b?auto=format&fit=crop&w=1200&q=80"
                 alt="NEXAAGEN Colleague embodying TRUE Values"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />
@@ -360,7 +360,7 @@ export default function Governance() {
           <div className="lg:col-span-5 flex justify-center lg:justify-end">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
               <img
-                src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=1200&q=80"
+                src="https://images.unsplash.com/photo-1795257816286-1424980d9aed?auto=format&fit=crop&w=1200&q=80"
                 alt="NEXAAGEN Procurement & Ethics Leader"
                 className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
               />
@@ -382,7 +382,7 @@ export default function Governance() {
           <div className="lg:col-span-5">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100 group">
               <img
-                src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=1200&q=80"
+                src="https://images.unsplash.com/photo-1795492340388-b3e13d852400?auto=format&fit=crop&w=1200&q=80"
                 alt="NEXAAGEN Community Garden Project - Social Value and Inclusion"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />

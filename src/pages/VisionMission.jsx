@@ -20,7 +20,7 @@ import {
   Users
 } from 'lucide-react';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
-import aviationServicesImg from '../assets/news/aviation-global-services.jpg';
+// Vision photo
 import VisionMissionValuesSlide from '../components/sections/VisionMissionValuesSlide';
 
 export default function VisionMission() {
@@ -31,7 +31,7 @@ export default function VisionMission() {
       id: 'story-1',
       tags: 'Biopharmaceutical • Healthcare',
       title: 'Best practices and resilience – Adherence to ISO 10,000 Grade 8 for Biopharma customer',
-      image: 'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1597151251750-070c4d764fd3?auto=format&fit=crop&w=800&q=80',
       excerpt: 'Delivering spotless sterile cleanroom environments, strict HVAC air handling, and microscopic particulate decontamination for critical vaccine manufacturing.',
       fullContent: 'Our specialized life sciences team implemented rigorous ISO 14644 and Grade 8 cleanroom sanitation protocols for a global biopharmaceutical manufacturer. With zero downtime and 100% audit pass rates across 18 consecutive regulatory cycles, we ensured life-saving therapies reached patients without delay.'
     },
@@ -39,7 +39,7 @@ export default function VisionMission() {
       id: 'story-2',
       tags: 'Corporate • Technology',
       title: 'Safeguarding our customers site and technology with guarding and cyber security.',
-      image: 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1597011652835-f97c992e8dba?auto=format&fit=crop&w=800&q=80',
       excerpt: 'Unified physical guarding, biometric perimeter control, and digital asset defense for a Tier-4 hyperscale technology campus.',
       fullContent: 'By harmonizing physical manned guarding with NEXA-Live AI video analytics and automated access credentials, NEXAAGEN protects critical server halls housing mission-critical cloud infrastructure, delivering 99.999% uptime assurance.'
     },
@@ -47,7 +47,7 @@ export default function VisionMission() {
       id: 'story-3',
       tags: 'Security',
       title: 'Women in security and tackling gender disparity in a rapidly-evolving world.',
-      image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=800&q=80',
       excerpt: 'Championing female leadership and technical accreditation across corporate surveillance, control rooms, and physical security.',
       fullContent: 'Through the NEXAAGEN Women in Security initiative, we have achieved a 38% female frontline security leadership ratio across corporate headquarters. Comprehensive de-escalation, control room telemetry, and conflict resolution training empower colleagues to thrive.'
     },
@@ -55,7 +55,7 @@ export default function VisionMission() {
       id: 'story-4',
       tags: 'Government • Public Sector FM',
       title: 'Facilities Management teams rapid response to protect our customers’ premises',
-      image: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1597011652641-459c5e45f415?auto=format&fit=crop&w=800&q=80',
       excerpt: 'Emergency HVAC repair, flood mitigation, and uninterrupted service continuity across critical public sector administrative hubs.',
       fullContent: 'When severe monsoonal flooding threatened key regional government archives, our mobile rapid-response engineering corps mobilized within 45 minutes, deploying high-capacity submersible pumps and temporary generators to safeguard vital civil records.'
     },
@@ -63,7 +63,7 @@ export default function VisionMission() {
       id: 'story-5',
       tags: 'Sustainability • ESG',
       title: 'Improving sustainability at corporate business parks by focusing on CO2 reduction',
-      image: 'https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1598729497842-c7bc7f329893?auto=format&fit=crop&w=800&q=80',
       excerpt: 'Achieving a 34% energy reduction through building management system optimization, rooftop solar installations, and EV fleet charging.',
       fullContent: 'NEXAAGEN partnered with commercial park landlords to audit baseline power draw, recalibrate chilled water loops, install intelligent LED daylight harvesting sensors, and eliminate 1,200 metric tonnes of annual CO2 emissions.'
     },
@@ -71,7 +71,7 @@ export default function VisionMission() {
       id: 'story-6',
       tags: 'Catering & Hospitality',
       title: 'Healthcare food transformation that’s having a positive environmental impact in the community',
-      image: 'https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1578940766983-457a66b4db88?auto=format&fit=crop&w=800&q=80',
       excerpt: 'Nutritious farm-to-fork patient meals, zero food-waste composting, and seasonal local sourcing across premier hospital trusts.',
       fullContent: 'Serving over 8,000 daily patient and staff meals, our nutritionists and culinary teams replaced single-use plastics with compostable sugarcane packaging and redirected 100% of organic food waste to local community agricultural composters.'
     }
@@ -83,7 +83,7 @@ export default function VisionMission() {
       title: 'Sixty Years of Global Aviation Services: One Standard, Uncompromising Excellence',
       author: 'NEXAAGEN Team',
       date: '24 Aug, 2026',
-      image: aviationServicesImg,
+      image: 'https://images.unsplash.com/photo-1530497610245-94d3c16cda28?auto=format&fit=crop&w=1200&q=80',
       tag: 'Aviation',
       excerpt: 'Celebrating decades of world-class terminal operations, PRM mobility assistance, and ground handling across premier international gateways.'
     },
@@ -92,7 +92,7 @@ export default function VisionMission() {
       title: 'The 60 Days That Decide a Data Centre’s Life: Why Pre-Commissioning FM Matters',
       author: 'NEXAAGEN Team',
       date: '16 Jul, 2026',
-      image: 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1578942834037-938a5db2617c?auto=format&fit=crop&w=800&q=80',
       tag: 'Critical Facilities',
       excerpt: 'Why ISO 14644 cleanroom protocols and calibrated air handling teams are essential before servers go live.'
     },
@@ -101,7 +101,7 @@ export default function VisionMission() {
       title: 'Inside India’s Airport Transformation: Why FM is Moving From Janitorial to Experience Design',
       author: 'NEXAAGEN Team',
       date: '09 Jul, 2026',
-      image: 'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1597693564362-0d441694c340?auto=format&fit=crop&w=800&q=80',
       tag: 'Experience Design',
       excerpt: 'How modern Indian airports are utilizing intelligent sensors, customer care ambassadors, and inclusive hiring.'
     },
@@ -110,7 +110,7 @@ export default function VisionMission() {
       title: 'Why Post-Construction Cleaning Is Critical for Data Centre Commissioning',
       author: 'NEXAAGEN Team',
       date: '06 Jul, 2026',
-      image: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1572471361328-f9210b7b9786?auto=format&fit=crop&w=800&q=80',
       tag: 'Technical Hygiene',
       excerpt: 'Microscopic construction debris can trigger catastrophic hardware failure. How HEPA cleanroom protocols protect hyperscale operations.'
     }
@@ -140,7 +140,7 @@ export default function VisionMission() {
           <div className="lg:col-span-5 flex justify-center lg:justify-start">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
               <img
-                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=1200&q=80"
+                src="https://images.unsplash.com/photo-1598301797794-c83c76aab687?auto=format&fit=crop&w=1200&q=80"
                 alt="NEXAAGEN Group CEO"
                 className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
               />
@@ -216,7 +216,7 @@ export default function VisionMission() {
             <div className="lg:col-span-5 flex justify-center lg:justify-end">
               <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
                 <img
-                  src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=1200&q=80"
+                  src="https://images.unsplash.com/photo-1593787637014-f2cfe8f6f2fa?auto=format&fit=crop&w=1200&q=80"
                   alt="NEXAAGEN Frontline Colleague delivering excellence"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
                 />
@@ -234,7 +234,7 @@ export default function VisionMission() {
         <div className="relative rounded-3xl overflow-hidden shadow-2xl min-h-[280px] sm:min-h-[320px] flex items-center p-6 sm:p-8 lg:p-10">
           {/* Background: Wind Turbines and Solar Farm at sunset */}
           <img
-            src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=1800&q=85"
+            src="https://images.unsplash.com/photo-1591466383750-8d03b43d1578?auto=format&fit=crop&w=1800&q=85"
             alt="Wind turbines and solar farm at sunset"
             className="absolute inset-0 w-full h-full object-cover"
           />
@@ -269,7 +269,7 @@ export default function VisionMission() {
           <div className="lg:col-span-5 flex justify-center lg:justify-start">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
               <img
-                src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1200&q=80"
+                src="https://images.unsplash.com/photo-1598541359019-5fae47ba48a4?auto=format&fit=crop&w=1200&q=80"
                 alt="Positive workplace dining and hospitality experience"
                 className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
               />
@@ -329,7 +329,7 @@ export default function VisionMission() {
             <div className="lg:col-span-5">
               <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl h-[260px] sm:h-[300px] lg:h-[340px] w-full border border-slate-100 group">
                 <img
-                  src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80"
+                  src="https://images.unsplash.com/photo-1598541359204-48e98d413a9f?auto=format&fit=crop&w=1200&q=80"
                   alt="Advanced productivity and engineering innovation"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 />
@@ -349,7 +349,7 @@ export default function VisionMission() {
           <div className="lg:col-span-5">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl h-[260px] sm:h-[300px] lg:h-[340px] w-full border border-slate-100 group">
               <img
-                src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80"
+                src="https://images.unsplash.com/photo-1598513587073-9ee2c38008f2?auto=format&fit=crop&w=1200&q=80"
                 alt="Rope access specialist demonstrating rigorous safety best practices"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
               />
@@ -412,7 +412,7 @@ export default function VisionMission() {
             <div className="lg:col-span-5 flex justify-center lg:justify-end">
               <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
                 <img
-                  src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1200&q=80"
+                  src="https://images.unsplash.com/photo-1598845994158-d13bc71a5e37?auto=format&fit=crop&w=1200&q=80"
                   alt="Operational resilience and foresight in action"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
                 />
@@ -481,7 +481,7 @@ export default function VisionMission() {
         <div className="relative rounded-3xl overflow-hidden shadow-2xl min-h-[320px] sm:min-h-[360px] flex items-center p-5 sm:p-8 lg:p-10">
           {/* Background: Healthcare Hand Hygiene Photo */}
           <img
-            src="https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?auto=format&fit=crop&w=1800&q=85"
+            src="https://images.unsplash.com/photo-1598845993851-0781f81ed1cb?auto=format&fit=crop&w=1800&q=85"
             alt="Healthcare clinical handwashing and clinical outcomes"
             className="absolute inset-0 w-full h-full object-cover"
           />
@@ -497,7 +497,7 @@ export default function VisionMission() {
 
             <div className="flex items-center space-x-3.5 pt-2 border-t border-slate-100">
               <img
-                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&h=200&q=80"
+                src="https://images.unsplash.com/photo-1598839263453-84b9904a7d64?auto=format&fit=crop&w=200&h=200&q=80"
                 alt="Rob Legge"
                 className="w-12 h-12 rounded-full object-cover border-2 border-[#FF5722]"
               />

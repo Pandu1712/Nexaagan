@@ -36,7 +36,7 @@ export default function Environmental() {
           {/* Background Image: Lush Green Beech Tree Foliage & Canopy */}
           <div className="absolute inset-0 z-0">
             <img
-              src="https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?auto=format&fit=crop&w=2000&q=85"
+              src="https://images.unsplash.com/photo-1598821095265-8c705f4e56e3?auto=format&fit=crop&w=2000&q=85"
               alt="Lush green tree canopy against blue sky - NEXAAGEN Environmental ESG"
               className="w-full h-full object-cover object-center transform scale-105"
             />
@@ -123,7 +123,7 @@ export default function Environmental() {
           <div className="lg:col-span-5">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[1/1] border border-slate-100 group">
               <img
-                src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1200&q=80"
+                src="https://images.unsplash.com/photo-1509391365360-2e959784a276?auto=format&fit=crop&w=1200&q=80"
                 alt="NEXAAGEN Electric Fleet Commercial Van Zero Emissions"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />
@@ -158,7 +158,7 @@ export default function Environmental() {
           <div className="lg:col-span-5 order-2 lg:order-1">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl h-[260px] sm:h-[300px] lg:h-[340px] w-full border border-slate-100 group">
               <img
-                src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1200&q=80"
+                src="https://images.unsplash.com/photo-1598837724439-5b861e2285ef?auto=format&fit=crop&w=1200&q=80"
                 alt="Looking up at sunny green tree canopy in forest - NEXAAGEN Net Zero"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />

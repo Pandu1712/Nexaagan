@@ -37,7 +37,7 @@ export default function ESG() {
       category: 'Leadership & Strategy',
       title: 'NEXAAGEN welcomes Jacky So as ESG Director for the UK & Ireland',
       excerpt: 'Jacky So has been appointed as ESG Director to lead regional sustainability initiatives and net-zero roadmaps across commercial operations...',
-      image: 'https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1598837218686-a456fdaa5cf3?auto=format&fit=crop&w=1200&q=80',
       author: 'ESG Team',
       date: '25 Oct, 2026',
       link: '/news'
@@ -47,7 +47,7 @@ export default function ESG() {
       category: 'Environmental',
       title: 'NEXAAGEN Wins Top Awards for Environmental Best Practice and Sustainability',
       excerpt: 'Recognised for ground-breaking carbon footprint reductions, chemical-free cleaning innovations, and renewable energy deployment...',
-      image: 'https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1598822383221-25885401177d?auto=format&fit=crop&w=800&q=80',
       author: 'ESG Team',
       date: '30 Nov, 2026',
       link: '/news'
@@ -57,7 +57,7 @@ export default function ESG() {
       category: 'Social Value',
       title: 'Ann-Marie Conlon-Taylor – helping NEXAAGEN deliver genuine social value',
       excerpt: "NEXAAGEN's Public Sector Social Value framework creates meaningful community impact, youth apprenticeships, and local supplier partnerships...",
-      image: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1598825039513-273b3e8c5be3?auto=format&fit=crop&w=800&q=80',
       author: 'DE&I Team',
       date: '03 Nov, 2026',
       link: '/news'
@@ -84,7 +84,7 @@ export default function ESG() {
         <div className="relative rounded-2xl sm:rounded-[24px] lg:rounded-[28px] overflow-hidden min-h-[220px] sm:min-h-[250px] lg:min-h-[280px] flex items-center p-3 sm:p-5 shadow-lg border border-slate-100">
           {/* Full-bleed Background Image of Lush Green Forest Canopy */}
           <img
-            src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1600&q=80"
+            src="https://images.unsplash.com/photo-1598815167048-f338802a4ad9?auto=format&fit=crop&w=1600&q=80"
             alt="NEXAAGEN ESG Environmental Stewardship"
             className="absolute inset-0 w-full h-full object-cover object-center"
           />
@@ -173,7 +173,7 @@ export default function ESG() {
             <div className="lg:col-span-5 flex justify-center lg:justify-end">
               <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-200/60 group">
                 <img
-                  src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=1200&q=80"
+                  src="https://images.unsplash.com/photo-1598815104769-0fb6f09fb2ac?auto=format&fit=crop&w=1200&q=80"
                   alt="NEXAAGEN Colleague - Responsibility and Opportunity for Change"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
                 />
@@ -338,7 +338,7 @@ export default function ESG() {
             <div className="lg:col-span-5 flex justify-center lg:justify-start">
               <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-200/60 group">
                 <img
-                  src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=1200&q=80"
+                  src="https://images.unsplash.com/photo-1598807337609-8bc1b03dffa8?auto=format&fit=crop&w=1200&q=80"
                   alt="NEXAAGEN Governance Commitments"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
                 />

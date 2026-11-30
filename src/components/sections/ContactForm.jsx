@@ -462,7 +462,7 @@ export default function ContactForm({
           <div className="lg:col-span-5 space-y-6">
             <div className="relative rounded-3xl overflow-hidden shadow-2xl aspect-[4/3] sm:aspect-[16/10] lg:aspect-[4/3] group">
               <img
-                src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80"
+                src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1200&q=80"
                 alt="NEXAAGEN Global Headquarters"
                 className="w-full h-full object-cover card-img-zoom"
                 loading="lazy"

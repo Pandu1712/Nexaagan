@@ -149,35 +149,35 @@ export default function PestControlContent({ service }) {
     {
       id: 'cleaning',
       title: 'Cleaning',
-      image: 'https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1742859699527-2dbda42bfde2?auto=format&fit=crop&w=800&q=80',
       description: 'Cleaning services that deliver optimum health and hygiene for the best experiences and outcomes.',
       link: '/services/cleaning'
     },
     {
       id: 'facilities-management',
       title: 'Facilities Management',
-      image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1742268350465-35d7baae61fa?auto=format&fit=crop&w=800&q=80',
       description: 'Facilities Management of self-delivered services for the private and public sector.',
       link: '/services/facilities-management'
     },
     {
       id: 'carbon-energy',
       title: 'Carbon & Energy',
-      image: 'https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1742654230711-f938802dea76?auto=format&fit=crop&w=800&q=80',
       description: 'Working with you towards Net Zero and your broader ESG goals and commitments.',
       link: '/services/carbon-energy-management'
     },
     {
       id: 'hard-services',
       title: 'Hard Services',
-      image: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1742836531271-98fd8151d257?auto=format&fit=crop&w=800&q=80',
       description: 'Planned and preventative maintenance (PPM), minor works and capital projects.',
       link: '/services/hard-services'
     },
     {
       id: 'landscaping',
       title: 'Landscaping',
-      image: 'https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1742199009963-c028d0c5a603?auto=format&fit=crop&w=800&q=80',
       description: 'Commercial grounds maintenance, interior plants and biodiversity enhancements.',
       link: '/services/landscaping'
     }
@@ -232,7 +232,7 @@ export default function PestControlContent({ service }) {
           {/* Background Photography: Technician in protective suit with sprayer */}
           <div className="absolute inset-0 z-0">
             <img 
-              src="https://images.unsplash.com/photo-1584744982491-665216d95f8b?auto=format&fit=crop&w=1920&q=80" 
+              src="https://images.unsplash.com/photo-1736580602638-c5f157d6d6fb?auto=format&fit=crop&w=1920&q=80" 
               alt="Pest Control Services - NEXAAGEN" 
               className="w-full h-full object-cover object-center"
             />
@@ -323,7 +323,7 @@ export default function PestControlContent({ service }) {
           <div className="lg:col-span-6">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100">
               <img
-                src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80"
+                src="https://images.unsplash.com/photo-1740914994162-0b2a49280aeb?auto=format&fit=crop&w=1200&q=80"
                 alt="Pest Control Services for Corporate Buildings"
                 className="w-full h-full object-cover"
               />
@@ -407,7 +407,7 @@ export default function PestControlContent({ service }) {
           <div className="lg:col-span-6 order-1 lg:order-2">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100">
               <img
-                src="https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?auto=format&fit=crop&w=1200&q=80"
+                src="https://images.unsplash.com/photo-1740914994657-f1cdffdc418e?auto=format&fit=crop&w=1200&q=80"
                 alt="Sustainable Pest Control with ESG Environmental Stewardship"
                 className="w-full h-full object-cover"
               />
@@ -423,7 +423,7 @@ export default function PestControlContent({ service }) {
           <div className="lg:col-span-6">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100">
               <img
-                src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80"
+                src="https://images.unsplash.com/photo-1738363764355-28f158fd37da?auto=format&fit=crop&w=1200&q=80"
                 alt="Digital Smart Pest Control Technology"
                 className="w-full h-full object-cover"
               />

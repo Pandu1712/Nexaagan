@@ -38,7 +38,7 @@ export default function CaseStudies() {
       sector: 'Healthcare',
       service: 'Soft Services',
       isFeatured: true,
-      image: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1200&q=85',
+      image: 'https://images.unsplash.com/photo-1775765478558-3ced43bd3fcc?auto=format&fit=crop&w=1200&q=85',
       challenge: 'Maintaining clinical-grade disinfection, JCI accreditation readiness, and continuous portering across an 800-bed acute trauma hospital without impacting surgical workflows.',
       solution: 'NEXAAGEN deployed certified healthcare soft services specialists, automated chemical dilution systems, and smart sensor washroom replenishment protocols.',
       metrics: [
@@ -72,7 +72,7 @@ export default function CaseStudies() {
       excerpt: 'Harmonising factory hygiene, ISO 22000 food safety sanitization, and packaging plant facility operations across multiple production facilities.',
       sector: 'Manufacturing',
       service: 'Cleaning',
-      image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1000&q=80',
+      image: 'https://images.unsplash.com/photo-1795265382147-53dccc682107?auto=format&fit=crop&w=1000&q=80',
       challenge: 'Standardizing microbiological cleaning protocols across six distinct bottling and confectionery plants with zero cross-contamination risks.',
       solution: 'Customized dry-vapour steam sanitization, automated CIP chemical dosing, and digital audit checklists with real-time QA dashboards.',
       metrics: [
@@ -89,7 +89,7 @@ export default function CaseStudies() {
       excerpt: 'Sub-micron cleanroom air balancing, ESD-safe floor maintenance, and 11kV electrical switchgear servicing for smart device assembly lines.',
       sector: 'Manufacturing',
       service: 'Integrated FM',
-      image: 'https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?auto=format&fit=crop&w=1000&q=80',
+      image: 'https://images.unsplash.com/photo-1795499791098-88ff3de18e1f?auto=format&fit=crop&w=1000&q=80',
       challenge: 'Electrostatic discharge hazards and micro-particulate contamination impacting high-yield semiconductor and surface-mount PCB lines.',
       solution: 'Continuous particle counter telemetry, automated ESD floor conductivity mapping, and predictive vibration analysis on AHU fans.',
       metrics: [
@@ -106,7 +106,7 @@ export default function CaseStudies() {
       excerpt: 'Elevating occupier experience, sustainable waste diversion, and five-star concierge hospitality across a 50-storey Grade-A landmark financial tower.',
       sector: 'Commercial',
       service: 'Soft Services',
-      image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1000&q=80',
+      image: 'https://images.unsplash.com/photo-1790095905328-9dafa6e2d11c?auto=format&fit=crop&w=1000&q=80',
       challenge: 'Balancing post-pandemic hybrid desk occupancy fluctuations with tenant expectations for hotel-grade amenities and BREEAM In-Use standards.',
       solution: 'Deployment of biophilic workspace plant maintenance, chemical-free aqueous ozone hygiene, and dynamic occupancy-based cleaning schedules.',
       metrics: [
@@ -123,7 +123,7 @@ export default function CaseStudies() {
       excerpt: 'Delivering end-to-end facilities management across 12 tertiary hospitals in Jakarta, Surabaya, and Bandung with standardized clinical hygiene.',
       sector: 'Healthcare',
       service: 'Integrated FM',
-      image: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1000&q=80',
+      image: 'https://images.unsplash.com/photo-1793286547376-e64485dfc1da?auto=format&fit=crop&w=1000&q=80',
       challenge: 'Managing fragmented vendor contracts, disparate maintenance logs, and hospital-acquired infection (HAI) prevention across a private hospital chain.',
       solution: 'Single unified IFM contract, centralised CAFM computerized maintenance system, and standardized biosecurity disinfection protocols.',
       metrics: [
@@ -140,7 +140,7 @@ export default function CaseStudies() {
       excerpt: 'Achieving gold-standard international accreditation through rigorous environmental infection control and continuous physical plant compliance.',
       sector: 'Healthcare',
       service: 'Integrated FM',
-      image: 'https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=1000&q=80',
+      image: 'https://images.unsplash.com/photo-1792344453063-19b9e524515f?auto=format&fit=crop&w=1000&q=80',
       challenge: 'Rigorous Joint Commission International (JCI) environment of care standards requiring traceable records for water filtration, backup power, and pathogen containment.',
       solution: 'Digital logbooks, automated water stagnation flushing, HEPA filter integrity pressure checks, and emergency generator live load testing.',
       metrics: [
@@ -157,7 +157,7 @@ export default function CaseStudies() {
       excerpt: 'Synchronized critical facilities management covering 120MW of high-density computing across tier-one colocation and cloud campuses.',
       sector: 'Data Centres',
       service: 'Hard Services',
-      image: 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1000&q=80',
+      image: 'https://images.unsplash.com/photo-1795453984282-94971ad2fbad?auto=format&fit=crop&w=1000&q=80',
       challenge: 'Zero tolerance for power or thermal interruption across 20 hyperscale sites supporting mission-critical banking and cloud workloads.',
       solution: 'Certified Data Centre Engineers (CDCE) managing 2N electrical distribution, automated fuel polishing, thermal containment, and strict access security.',
       metrics: [
@@ -174,7 +174,7 @@ export default function CaseStudies() {
       excerpt: 'Pre-commissioning particulate cleanroom wipe-down, black-start integrated systems testing, and day-one facility operations handover.',
       sector: 'Data Centres',
       service: 'Integrated FM',
-      image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=80',
+      image: 'https://images.unsplash.com/photo-1795257827161-1c86ccc7e87a?auto=format&fit=crop&w=1000&q=80',
       challenge: 'Transitioning a massive 22,500 sqm industrial construction site into a sub-micron particle-free ISO 14644 Tier III operational cloud facility within 60 days.',
       solution: 'Multi-stage HEPA containment cleaning, thermal imaging electrical switchgear audits, and mock disaster recovery drills prior to server loading.',
       metrics: [
@@ -191,7 +191,7 @@ export default function CaseStudies() {
       excerpt: 'Pioneering autonomous floor disinfection robots and stabilized aqueous ozone to reduce chemical footprint while exceeding hospital hygiene standards.',
       sector: 'Healthcare',
       service: 'Cleaning',
-      image: 'https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?auto=format&fit=crop&w=1000&q=80',
+      image: 'https://images.unsplash.com/photo-1763811939000-500631f0b0b0?auto=format&fit=crop&w=1000&q=80',
       challenge: 'Reducing chemical irritants and water consumption in high-traffic pediatric and respiratory wards without compromising pathogen kill rates.',
       solution: 'LiDAR-guided robotic scrubber scrubbers navigating hallways safely alongside human teams, paired with on-site aqueous ozone generation.',
       metrics: [
@@ -208,7 +208,7 @@ export default function CaseStudies() {
       excerpt: 'Maintaining ultra-pure water systems, nitrogen gas distribution, and Class 1 cleanroom environments for microelectronics fabrication.',
       sector: 'Manufacturing',
       service: 'Hard Services',
-      image: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1000&q=80',
+      image: 'https://images.unsplash.com/photo-1763811939985-83dfe674d624?auto=format&fit=crop&w=1000&q=80',
       challenge: 'Nanoscale microchip lithography requires vibration isolation, sub-degree temperature stability, and continuous monitoring of toxic specialty gases.',
       solution: 'Specialist precision facilities technicians managing active vibration dampers, ultrasonic leak detection, and continuous SCADA telemetry.',
       metrics: [
@@ -225,7 +225,7 @@ export default function CaseStudies() {
       excerpt: 'Integrated facilities management supporting 3,500 research scientists and corporate executives across state-of-the-art laboratory and campus facilities.',
       sector: 'Manufacturing',
       service: 'Integrated FM',
-      image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1000&q=80',
+      image: 'https://images.unsplash.com/photo-1795454023120-003876572b26?auto=format&fit=crop&w=1000&q=80',
       challenge: 'Supporting GLP research laboratories with fume hood ventilation, biological waste handling, and premium workplace amenities for corporate staff.',
       solution: 'Dedicated dual-competency teams delivering lab compliance alongside corporate concierge hospitality, wellness centers, and café operations.',
       metrics: [

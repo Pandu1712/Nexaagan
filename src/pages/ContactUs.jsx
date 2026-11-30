@@ -57,7 +57,7 @@ export default function ContactUs() {
         badgeLinkUrl="#contact-form"
         title="Connect With Our Enterprise Advisory Team"
         description="Whether you are preparing a multi-site facility management tender, requesting emergency engineering support, or seeking Net Zero consulting, our global team is ready to assist."
-        image="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=2400&q=85"
+        image="https://images.unsplash.com/photo-1795460193098-20701f6136f9?auto=format&fit=crop&w=2400&q=85"
         imageAlt="NEXAAGEN Enterprise Reception and Global Client Service Hub"
         stats={[
           { value: "< 2 Hrs", label: "Response SLA" },

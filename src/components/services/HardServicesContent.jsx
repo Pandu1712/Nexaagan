@@ -110,7 +110,7 @@ export default function HardServicesContent({ service }) {
     {
       id: 'ppm',
       title: 'Planned & Preventative Maintenance',
-      image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1743343852416-e5eec987a627?auto=format&fit=crop&w=800&q=80',
       description: 'Planned, preventative and corrective maintenance to keep assets safe, compliant, online.'
     },
     {
@@ -122,7 +122,7 @@ export default function HardServicesContent({ service }) {
     {
       id: 'critical-systems',
       title: 'Specialist & Critical Systems',
-      image: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1513828583688-c52646db42da?auto=format&fit=crop&w=800&q=80',
       description: 'Certified expertise in HVAC, BMS, refrigeration, fire & life safety, critical power.'
     },
     {
@@ -134,13 +134,13 @@ export default function HardServicesContent({ service }) {
     {
       id: 'mobile-teams',
       title: 'On-Site & Mobile Engineering',
-      image: 'https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=800&q=80',
       description: 'Dedicated on site engineers and mobile teams with 24/7 response and escalation.'
     },
     {
       id: 'tech-enabled',
       title: 'Technology-Enabled Performance',
-      image: 'https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1744686959591-eaaec00c999c?auto=format&fit=crop&w=800&q=80',
       description: 'Integrated CAFM/BMS, real time monitoring and reporting for performance and compliance.'
     }
   ];
@@ -168,7 +168,7 @@ export default function HardServicesContent({ service }) {
       title: 'Facility Management in AI-Empowered Data Centres',
       date: '22 May, 2025',
       author: 'NEXAAGEN Team',
-      image: 'https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1742198865450-cf9ce4335a33?auto=format&fit=crop&w=800&q=80',
       summary: 'Exploring precision liquid cooling, high-density AI rack thermal engineering, and 100% continuous uptime governance.'
     },
     {
@@ -194,7 +194,7 @@ export default function HardServicesContent({ service }) {
             {/* Background Industrial MEP Infrastructure with Blue Cyan Overlay */}
             <div className="absolute inset-0 z-0">
               <img
-                src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=2400&q=85"
+                src="https://images.unsplash.com/photo-1743847030154-988397bcd033?auto=format&fit=crop&w=2400&q=85"
                 alt="Heavy Industrial MEP Chiller Infrastructure"
                 className="w-full h-full object-cover object-center scale-[1.03]"
               />
@@ -327,7 +327,7 @@ export default function HardServicesContent({ service }) {
             <div className="lg:col-span-5">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100 aspect-[4/3] max-w-md mx-auto group">
                 <img
-                  src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=1200&q=85"
+                  src="https://images.unsplash.com/photo-1745910020846-3d4d0088d24d?auto=format&fit=crop&w=1200&q=85"
                   alt="NEXAAGEN Certified Hard Services Lead Engineer"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
                 />
@@ -417,7 +417,7 @@ export default function HardServicesContent({ service }) {
             <div className="lg:col-span-5">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100 aspect-[4/3] sm:aspect-[16/11] max-w-lg mx-auto group">
                 <img
-                  src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=1200&q=85"
+                  src="https://images.unsplash.com/photo-1743315712961-9826ef203c1e?auto=format&fit=crop&w=1200&q=85"
                   alt="Engineer inspecting mechanical equipment with digital twin tablet"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />

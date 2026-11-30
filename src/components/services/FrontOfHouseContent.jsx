@@ -167,21 +167,21 @@ export default function FrontOfHouseContent({ service }) {
     {
       id: 'hard-services',
       title: 'Hard Services',
-      image: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80',
+      image: '/assets/sectors/commercial-receptionist.jpg',
       description: 'Planned and preventative maintenance (PPM), minor works and capital projects.',
       link: '/services/hard-services'
     },
     {
       id: 'facilities-management',
       title: 'Facilities Management',
-      image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=800&q=80',
       description: 'Facilities Management of self-delivered services for the private and public sector.',
       link: '/services/facilities-management'
     },
     {
       id: 'cleaning',
       title: 'Cleaning',
-      image: 'https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=80',
       description: 'Cleaning services that deliver optimum health and hygiene for the best experiences and outcomes.',
       link: '/services/cleaning'
     },
@@ -195,14 +195,14 @@ export default function FrontOfHouseContent({ service }) {
     {
       id: 'landscaping',
       title: 'Landscaping',
-      image: 'https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1542744094-3a31f272c490?auto=format&fit=crop&w=800&q=80',
       description: 'Commercial grounds maintenance, interior plants and biodiversity enhancements.',
       link: '/services/landscaping'
     },
     {
       id: 'carbon-energy',
       title: 'Carbon & Energy',
-      image: 'https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1753272379230-d11f5662bcf6?auto=format&fit=crop&w=800&q=80',
       description: 'Working with you towards Net Zero and your broader ESG goals and commitments.',
       link: '/services/carbon-energy-management'
     }
@@ -348,7 +348,7 @@ export default function FrontOfHouseContent({ service }) {
           <div className="lg:col-span-6">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100">
               <img
-                src="/assets/hotel/hotel-grand-luxury-lobby.jpg"
+                src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1200&q=80"
                 alt="Professional Concierge and Reception Hospitality Staff"
                 className="w-full h-full object-cover"
               />
@@ -411,7 +411,7 @@ export default function FrontOfHouseContent({ service }) {
           <div className="lg:col-span-6">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100">
               <img
-                src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80"
+                src="https://images.unsplash.com/photo-1758762641372-e3b52bf061d4?auto=format&fit=crop&w=1200&q=80"
                 alt="Front of House Collaborative Workplace and Visitors"
                 className="w-full h-full object-cover"
               />
@@ -461,7 +461,7 @@ export default function FrontOfHouseContent({ service }) {
           <div className="lg:col-span-6 order-1 lg:order-2">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100">
               <img
-                src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1200&q=80"
+                src="https://images.unsplash.com/photo-1749880164389-e14710d2f397?auto=format&fit=crop&w=1200&q=80"
                 alt="Front of House Sustainable Environmental Governance"
                 className="w-full h-full object-cover"
               />
@@ -477,7 +477,7 @@ export default function FrontOfHouseContent({ service }) {
           <div className="lg:col-span-6">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100">
               <img
-                src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1200&q=80"
+                src="https://images.unsplash.com/photo-1650029609434-55bbbb38ab5c?auto=format&fit=crop&w=1200&q=80"
                 alt="Front of House Advanced Digital Experience & Biometric Check-in"
                 className="w-full h-full object-cover"
               />

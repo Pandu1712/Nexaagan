@@ -76,7 +76,7 @@ export default function CleaningContent({ service }) {
       id: 'biopharma-iso',
       tag: 'Biopharmaceutical • Healthcare',
       title: 'Best practices and resilience – Adherence to ISO 10,000 Grade B for Biopharma customer',
-      image: '/assets/pharma/pharma-cleanroom-technician.jpg',
+      image: 'https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=1200&q=80',
       summary: 'Delivering sterile cleanroom validation, microbiological environmental monitoring, and zero contamination incidents across 12 consecutive regulatory audits.'
     },
     {
@@ -90,7 +90,7 @@ export default function CleaningContent({ service }) {
       id: 'multi-site-logistics',
       tag: 'Business & Industry • Logistics',
       title: 'Raising cleaning standards across our customers multi-site contract',
-      image: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1563453392212-326f5e854473?auto=format&fit=crop&w=800&q=80',
       summary: 'Standardising janitorial workflows across 45 logistics hubs with autonomous scrubber robots and digital quality audits, reducing downtime by 28%.'
     }
   ];
@@ -100,7 +100,7 @@ export default function CleaningContent({ service }) {
     {
       id: 'carbon-energy',
       title: 'Carbon & Energy',
-      image: 'https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=800&q=80',
+      image: '/assets/housekeeping/housekeeping-commercial-cleaner.jpg',
       description: 'Working with you towards Net Zero and your broader ESG goals and commitments.',
       link: '/services/carbon-energy-management'
     },
@@ -114,28 +114,28 @@ export default function CleaningContent({ service }) {
     {
       id: 'facilities-management',
       title: 'Facilities Management',
-      image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80',
+      image: '/assets/housekeeping/housekeeping-janitorial-machine.jpg',
       description: 'Facilities Management of self-delivered services for the private and public sector.',
       link: '/services/facilities-management'
     },
     {
       id: 'hard-services',
       title: 'Hard Services',
-      image: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1584634731339-252c581abfc5?auto=format&fit=crop&w=800&q=80',
       description: 'Planned and preventative maintenance (PPM), minor works and capital projects.',
       link: '/services/hard-services'
     },
     {
       id: 'landscaping',
       title: 'Landscaping',
-      image: 'https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1200&q=80',
       description: 'Commercial grounds maintenance, interior plants and biodiversity enhancements.',
       link: '/services/landscaping'
     },
     {
       id: 'front-of-house',
       title: 'Front-of-house & Concierge',
-      image: '/assets/hotel/hotel-reception-lounge.jpg',
+      image: 'https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1200&q=80',
       description: 'Professionally trained individuals with friendly faces for lasting impressions.',
       link: '/services/front-of-house-concierge'
     }
@@ -202,7 +202,7 @@ export default function CleaningContent({ service }) {
           {/* Background Photography with modern atrium colonnade */}
           <div className="absolute inset-0 z-0">
             <img
-              src="/assets/housekeeping/housekeeping-commercial-cleaner.jpg"
+              src="https://images.unsplash.com/photo-1585421514738-01798e348b17?auto=format&fit=crop&w=1200&q=80"
               alt="NEXAAGEN Commercial Cleaning and Housekeeping Services"
               className="w-full h-full object-cover object-center"
             />
@@ -291,7 +291,7 @@ export default function CleaningContent({ service }) {
           <div className="lg:col-span-5">
             <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100 max-h-[580px]">
               <img
-                src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80"
+                src="https://images.unsplash.com/photo-1583947215259-38e31be8751f?auto=format&fit=crop&w=800&q=80"
                 alt="NEXAAGEN Cleaning Professional"
                 className="w-full h-full object-cover object-center"
               />
@@ -346,7 +346,7 @@ export default function CleaningContent({ service }) {
           <div className="lg:col-span-6">
             <div className="relative rounded-3xl overflow-hidden shadow-xl border border-slate-200/80">
               <img
-                src="/assets/housekeeping/housekeeping-commercial-cleaner.jpg"
+                src="https://images.unsplash.com/photo-1585421514284-efb74c2b69ba?auto=format&fit=crop&w=1200&q=80"
                 alt="NEXAAGEN Sector Specialist Cleaning Colleagues"
                 className="w-full h-full object-cover object-center max-h-[440px]"
               />
@@ -534,7 +534,7 @@ export default function CleaningContent({ service }) {
           <div className="lg:col-span-5 order-2 lg:order-1">
             <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100 max-h-[500px]">
               <img
-                src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=1000&q=80"
+                src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?auto=format&fit=crop&w=1200&q=80"
                 alt="NEXAAGEN Technology & Smart Audits"
                 className="w-full h-full object-cover object-center"
               />

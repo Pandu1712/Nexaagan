@@ -4,8 +4,8 @@ export const sectorsData = [
     title: "Data Centre Services",
     shortTitle: "Data Centres",
     tagline: "Keeping critical environments operational, compliant, and energy-efficient around the clock.",
-    heroImage: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1920&q=80",
-    introImage: "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=1000&q=80",
+    heroImage: "https://images.unsplash.com/photo-1736580602646-48642959ec8a?auto=format&fit=crop&w=1920&q=80",
+    introImage: "https://images.unsplash.com/photo-1736580602099-c9367f32feaa?auto=format&fit=crop&w=1000&q=80",
     heroCtaText: "Connect with Our Data Centre Experts",
     heroCtaUrl: "#contact-form",
     performanceHeading: "Built for Performance",
@@ -20,7 +20,7 @@ export const sectorsData = [
     whyChooseSubtitle: "Human-Inspired, Data-Informed, Technology-Powered.",
     whyChooseCtaText: "Connect with our Team",
     whyChooseCtaUrl: "#contact-form",
-    whyChooseImage: "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=1000&q=80",
+    whyChooseImage: "https://images.unsplash.com/photo-1600132806370-bf17e65e942f?auto=format&fit=crop&w=1000&q=80",
     whyChoosePillars: [
       {
         id: "trusted-execution",
@@ -58,7 +58,7 @@ export const sectorsData = [
         tabName: "Power Infrastructure",
         title: "Dual-Bus UPS, Switchgear & Generator Farms",
         description: "Complete lifecycle management of HV/LV switchgear, rotary and static UPS configurations, and multi-megawatt diesel/HVO backup generators.",
-        image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1000&q=80",
+        image: "https://images.unsplash.com/photo-1736580602029-78afd910cbf8?auto=format&fit=crop&w=1000&q=80",
         deliverables: [
           "Quarterly thermal infrared scanning of all electrical busways",
           "Automated fuel polishing and storage testing for emergency generators",
@@ -72,7 +72,7 @@ export const sectorsData = [
         tabName: "Thermal Management & Cooling",
         title: "CRAH, Liquid Cooling & Chilled Water Loops",
         description: "Optimizing containment aisles, direct-to-chip liquid cooling loops, and variable-speed fan walls to maintain strict ASHRAE thermal envelopes.",
-        image: "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=1000&q=80",
+        image: "https://images.unsplash.com/photo-1736580602062-885256588e01?auto=format&fit=crop&w=1000&q=80",
         deliverables: [
           "Hot and cold aisle containment airflow velocity balancing",
           "Ultrasonic leak detection sensors throughout raised flooring",
@@ -83,7 +83,7 @@ export const sectorsData = [
       }
     ],
     esg: {
-      image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1000&q=80",
+      image: "https://images.unsplash.com/photo-1736751209135-b098a5099d40?auto=format&fit=crop&w=1000&q=80",
       environmental: {
         title: "Green Data Centre Leadership",
         description: "Transitioning backup generators from fossil diesel to Hydrotreated Vegetable Oil (HVO), reducing net greenhouse gas emissions by up to 90%."
@@ -103,7 +103,7 @@ export const sectorsData = [
         title: "Tier IV Colocation Campus Resilience",
         client: "EquiCloud Global Infrastructure",
         category: "Critical Engineering",
-        image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1736580602204-b940bb0423ec?auto=format&fit=crop&w=800&q=80",
         description: "Turnkey hard FM, black-start testing, and thermal management for an 80MW hyperscale facility.",
         results: ["Zero seconds of client downtime in 5 years", "18% annual energy efficiency savings", "Uptime Institute Tier IV Gold Operations award"]
       }
@@ -117,8 +117,8 @@ export const sectorsData = [
     hiringLinkText: "NEXAAGEN Careers →",
     hiringLinkUrl: "/careers",
     tagline: "Trusted by over sixty airlines and airports, we're delivering aviation facilities services throughout the globe. Our responsibility is to prioritise passengers and ensure best resilience and experiences.",
-    heroImage: "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1920&q=80",
-    introImage: "https://images.unsplash.com/photo-1540339832862-474599807836?auto=format&fit=crop&w=1200&q=80",
+    heroImage: "https://images.unsplash.com/photo-1735201114376-571b44cad9dc?auto=format&fit=crop&w=1920&q=80",
+    introImage: "https://images.unsplash.com/photo-1735469157670-1212e570eadc?auto=format&fit=crop&w=1200&q=80",
     stats: [
       { value: "45+", label: "International Airport Terminals" },
       { value: "180M+", label: "Annual Passengers Supported" },
@@ -145,7 +145,7 @@ export const sectorsData = [
         tabName: "Terminal Critical Engineering",
         title: "24/7 Mechanical, Electrical & Baggage Handling Engineering",
         description: "Comprehensive planned preventative maintenance (PPM) and reactive rapid-response teams ensuring uninterrupted power, baggage conveyor reliability, escalators, and building management systems.",
-        image: "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1000&q=80",
+        image: "https://images.unsplash.com/photo-1736346885125-247b7178104f?auto=format&fit=crop&w=1000&q=80",
         deliverables: [
           "HVAC and central chiller plant management with redundant failovers",
           "Baggage handling system (BHS) mechanical support & motor servicing",
@@ -187,7 +187,7 @@ export const sectorsData = [
         tabName: "Decarbonisation & Waste",
         title: "Zero-to-Landfill Aviation Waste & Energy Efficiency",
         description: "Empowering airport authorities and airlines to achieve Net Zero targets through organic waste composting, gate electrification optimization, and single-use plastic eradication.",
-        image: "https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?auto=format&fit=crop&w=1000&q=80",
+        image: "https://images.unsplash.com/photo-1664970900025-1e3099ca757a?auto=format&fit=crop&w=1000&q=80",
         deliverables: [
           "On-site organic waste dehydrators reducing volume by 80%",
           "LED conversion and intelligent terminal lighting zone control",
@@ -198,7 +198,7 @@ export const sectorsData = [
       }
     ],
     esg: {
-      image: "https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?auto=format&fit=crop&w=1000&q=80",
+      image: "https://images.unsplash.com/photo-1736281512973-d17ef05f9709?auto=format&fit=crop&w=1000&q=80",
       environmental: {
         title: "Environmental Responsibility",
         description: "Implementing circular economy principles across terminal waste streams, phasing out diesel ground fleet in favor of electric maintenance vehicles, and achieving 100% LED intelligent lighting schedules."
@@ -218,7 +218,7 @@ export const sectorsData = [
         title: "Terminal 5 Operational Transformation",
         client: "Metropolitan International Airport",
         category: "Aviation & Engineering",
-        image: "https://images.unsplash.com/photo-1540339832862-474599807836?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1720414087171-d5058f5e1400?auto=format&fit=crop&w=800&q=80",
         description: "Complete integration of mechanical maintenance, baggage line support, and smart sensor hygiene across a 350,000 m² international terminal.",
         results: ["42% drop in passenger washroom complaints", "99.98% baggage system operational uptime", "£1.8M in annual utility efficiency savings"]
       },
@@ -227,7 +227,7 @@ export const sectorsData = [
         title: "Airside Decarbonisation & Robotic Sanitization",
         client: "Global Hub Transit Authority",
         category: "Sustainability & Robotics",
-        image: "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1736167749916-b88de25ca315?auto=format&fit=crop&w=800&q=80",
         description: "Fleet deployment of autonomous cleaning robots and smart energy management cutting nighttime energy consumption by 35%.",
         results: ["85% waste diversion from landfill", "Zero flight delays attributable to ground hygiene", "RoSPA Gold Safety Commendation"]
       }
@@ -241,8 +241,8 @@ export const sectorsData = [
     hiringLinkText: "Contact →",
     hiringLinkUrl: "#contact-form",
     tagline: "Behind every safe, efficient healthcare facility is a trusted partner, delivering expert facilities management to ease the pressure, protect patients, and keep clinical teams focused on care.",
-    heroImage: "/assets/nurses/nurse-patient-care.jpg",
-    introImage: "/assets/nurses/nurse-scrubs-stethoscope.jpg",
+    heroImage: "https://images.unsplash.com/photo-1584432810601-6c7f27d2362b?auto=format&fit=crop&w=1200&q=80",
+    introImage: "https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?auto=format&fit=crop&w=1200&q=80",
     stats: [
       { value: "120+", label: "Hospitals & Medical Centres" },
       { value: "24,000+", label: "Beds Supported Daily" },
@@ -342,7 +342,7 @@ export const sectorsData = [
         title: "Acute NHS Hospital Trust Modernisation",
         client: "Metropolitan Healthcare Alliance",
         category: "Clinical Engineering",
-        image: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1736236453022-bd5510827510?auto=format&fit=crop&w=800&q=80",
         description: "Turnkey hard and soft FM transformation across an 850-bed major trauma centre, achieving exemplary clinical hygiene scores.",
         results: ["58% reduction in hospital-acquired infection vectors", "100% CQC hygiene inspection pass", "24/7 dedicated rapid theatre turnarounds"]
       }
@@ -357,7 +357,7 @@ export const sectorsData = [
     hiringLinkUrl: "/careers",
     tagline: "Working with you and facing the modern-day challenges and creating efficient environments that are remarkable and help attract, retain and motivate your teams.",
     heroImage: "/assets/sectors/sector-commercial.jpg",
-    introImage: "/assets/sectors/commercial-receptionist.jpg",
+    introImage: "https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=1200&q=80",
     stats: [
       { value: "65M+", label: "Sq Ft Grade-A Office Space" },
       { value: "450+", label: "Corporate Headquarters" },
@@ -384,7 +384,7 @@ export const sectorsData = [
         tabName: "Hospitality & Front of House",
         title: "Executive Reception, Guest Experience & Event Management",
         description: "Transforming the lobby into an inspiring corporate welcome with multilingual concierges, seamless badge management, and barista-grade executive lounge services.",
-        image: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1000&q=80",
+        image: "https://images.unsplash.com/photo-1736147066581-95fa303553a0?auto=format&fit=crop&w=1000&q=80",
         deliverables: [
           "Bespoke uniform styling aligned with corporate brand aesthetics",
           "Automated visitor kiosk check-in with facial recognition or QR code",
@@ -398,7 +398,7 @@ export const sectorsData = [
         tabName: "Smart Building Engineering",
         title: "Chiller Optimization, Air Filtration & BMS Tuning",
         description: "Continuous remote commissioning and predictive maintenance of HVAC, elevators, electrical risers, and life safety infrastructure.",
-        image: "https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1000&q=80",
+        image: "https://images.unsplash.com/photo-1725404428224-664f5f0217b3?auto=format&fit=crop&w=1000&q=80",
         deliverables: [
           "MERV 14 / HEPA indoor air filtration ensuring optimal CO2 levels",
           "Automated temperature adjustments tracking solar gain patterns",
@@ -423,7 +423,7 @@ export const sectorsData = [
       }
     ],
     esg: {
-      image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=80",
+      image: "https://images.unsplash.com/photo-1735948055457-8d816fb80a87?auto=format&fit=crop&w=1000&q=80",
       environmental: {
         title: "Carbon-Neutral Workplace Pathways",
         description: "Detailed tenant energy dashboards, waste diversion tracking, and integration with LEED Platinum and WELL Platinum standards."
@@ -443,7 +443,7 @@ export const sectorsData = [
         title: "Global Financial District Tower",
         client: "Starlight Asset Management",
         category: "Commercial Real Estate",
-        image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1661963899181-3adc0a644f7b?auto=format&fit=crop&w=800&q=80",
         description: "Comprehensive Hard & Soft FM and front-of-house hospitality for a 52-storey landmark tower in the financial core.",
         results: ["Achieved BREEAM In-Use Outstanding", "Reduced tenant turnover to historical low of 1.2%", "28% peak electrical demand reduction"]
       }
@@ -457,8 +457,8 @@ export const sectorsData = [
     hiringLinkText: "Contact →",
     hiringLinkUrl: "#contact-form",
     tagline: "In manufacturing, every line has to keep running. We know your equipment has to perform, safety processes have to hold, and facilities have to be audit–ready at all times. NEXAAGEN manages these demands on site every day, so production stays steady, and targets stay on track.",
-    heroImage: "/assets/pharma/pharma-manufacturing-capsules.jpg",
-    introImage: "/assets/pharma/pharma-cleanroom-technician.jpg",
+    heroImage: "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=1200&q=80",
+    introImage: "https://images.unsplash.com/photo-1563213126-a4273aed2016?auto=format&fit=crop&w=1200&q=80",
     stats: [
       { value: "85+", label: "Heavy Industrial & Automotive Plants" },
       { value: "0", label: "Lost Time Incidents in 24 Months" },
@@ -485,7 +485,7 @@ export const sectorsData = [
         tabName: "Heavy Plant Maintenance",
         title: "Substation, Steam & Compressed Air Management",
         description: "Operating and maintaining steam boilers, high-pressure compressed air manifolds, cooling towers, and 11kV electrical substations.",
-        image: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1000&q=80",
+        image: "https://images.unsplash.com/photo-1735571504679-1c108d1f7adb?auto=format&fit=crop&w=1000&q=80",
         deliverables: [
           "Compressed air leak detection saving up to 20% in compressor load",
           "Water treatment and chemical dosing for steam boiler systems",
@@ -499,7 +499,7 @@ export const sectorsData = [
         tabName: "Specialist Industrial Cleaning",
         title: "Dry-Ice Blasting, Silo Cleaning & High-Pressure Jetting",
         description: "Heavy-duty cleaning for automotive stamping presses, paint booths, overhead crane gantries, and chemical reactor vessels.",
-        image: "https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=1000&q=80",
+        image: "https://images.unsplash.com/photo-1735852434414-4857abd3eaa0?auto=format&fit=crop&w=1000&q=80",
         deliverables: [
           "Dry-ice blast cleaning without dismantling delicate tooling",
           "High-pressure hydro-jetting up to 40,000 PSI for stubborn deposits",
@@ -510,7 +510,7 @@ export const sectorsData = [
       }
     ],
     esg: {
-      image: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1000&q=80",
+      image: "https://images.unsplash.com/photo-1735825764478-674bb8df9d4a?auto=format&fit=crop&w=1000&q=80",
       environmental: {
         title: "Circular Industrial Ecology",
         description: "Reclaiming industrial cutting fluids, recycling scrap metals and polymers, and heat recovery from compressor exhausts."
@@ -530,7 +530,7 @@ export const sectorsData = [
         title: "Automotive EV Gigafactory Maintenance",
         client: "NextGen Mobility Group",
         category: "Industrial Engineering",
-        image: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1682437799600-601cb6367f0c?auto=format&fit=crop&w=800&q=80",
         description: "Turnkey plant facility management and dry-room climate control for a 1.2M sq ft lithium-ion battery plant.",
         results: ["Sub-1% relative humidity maintained flawlessly", "99.99% substation reliability", "Zero lost-time injuries over 1,500,000 man-hours"]
       }
@@ -572,7 +572,7 @@ export const sectorsData = [
         tabName: "Lecture Halls & Residences",
         title: "Intelligent Campus Cleaning & Turnarounds",
         description: "Scheduled cleaning of massive lecture theatres, science laboratories, communal kitchens, and student dormitories.",
-        image: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1000&q=80",
+        image: "https://images.unsplash.com/photo-1735399563332-568a3a1e2e6b?auto=format&fit=crop&w=1000&q=80",
         deliverables: [
           "Rapid-cycle cleaning between scheduled university lectures",
           "Automated air quality monitoring in high-occupancy examination halls",
@@ -586,7 +586,7 @@ export const sectorsData = [
         tabName: "Historic Estates & Grounds",
         title: "Heritage Building Preservation & Grounds Maintenance",
         description: "Specialist maintenance for historic sandstone lecture halls, modern STEM labs, synthetic sports pitches, and botanic grounds.",
-        image: "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1000&q=80",
+        image: "https://images.unsplash.com/photo-1735467547583-d9fc4503f238?auto=format&fit=crop&w=1000&q=80",
         deliverables: [
           "Sympathetic masonry and slate roof maintenance on listed buildings",
           "Eco-friendly groundskeeping with electric mowers and wild meadow planting",
@@ -597,7 +597,7 @@ export const sectorsData = [
       }
     ],
     esg: {
-      image: "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1000&q=80",
+      image: "https://images.unsplash.com/photo-1735463358597-0772d087c2b4?auto=format&fit=crop&w=1000&q=80",
       environmental: {
         title: "Pioneering University Decarbonisation",
         description: "Assisting universities in achieving carbon-neutral campuses through solar PV installations, smart LED lighting, and comprehensive food waste biodigestion."
@@ -617,7 +617,7 @@ export const sectorsData = [
         title: "Major Collegiate Campus Net Zero Initiative",
         client: "Royal Russell University Network",
         category: "Higher Education",
-        image: "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1732730224515-43bd75ebb2b4?auto=format&fit=crop&w=800&q=80",
         description: "Total campus facility management, student accommodation cleaning, and solar energy optimization across 180 acres.",
         results: ["45% reduction in campus scope 1 and 2 emissions", "12,000 student rooms turned around with zero handover delays", "Voted #1 Cleanest Campus in National Student Survey"]
       }
@@ -631,8 +631,8 @@ export const sectorsData = [
     hiringLinkText: "NEXAAGEN Careers →",
     hiringLinkUrl: "/careers",
     tagline: "From the world's largest IKEA in the Philippines to London's Canary Wharf and outlet villages in the UK, we help create calm, safe and premium retail spaces that customers enjoy spending time in.",
-    heroImage: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1920&q=80",
-    introImage: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=1200&q=80",
+    heroImage: "https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=1200&q=80",
+    introImage: "https://images.unsplash.com/photo-1735200896762-740a563715e0?auto=format&fit=crop&w=1200&q=80",
     stats: [
       { value: "450+", label: "Shopping Centres & Outlet Villages" },
       { value: "120M+", label: "Annual Shoppers Welcomed" },
@@ -659,7 +659,7 @@ export const sectorsData = [
         tabName: "Concourse & Storefront Cleaning",
         title: "Daytime Janitorial Hosts & Nightly Concourse Scrubbing",
         description: "Autonomous scrubbers and dedicated cleaning hosts delivering sensory hygiene and slip-free floors.",
-        image: "https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?auto=format&fit=crop&w=1000&q=80",
+        image: "https://images.unsplash.com/photo-1726667798194-31a8aba1d186?auto=format&fit=crop&w=1000&q=80",
         deliverables: [
           "High-frequency washroom sensory checks & restocking",
           "Automated robotic floor scrubbing in open mall corridors",
@@ -670,7 +670,7 @@ export const sectorsData = [
       }
     ],
     esg: {
-      image: "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1000&q=80",
+      image: "https://images.unsplash.com/photo-1734441562090-5c6a20365d19?auto=format&fit=crop&w=1000&q=80",
       environmental: {
         title: "Retail Carbon & Waste Reduction",
         description: "Minimising packaging waste, implementing comprehensive recycling programmes, and cutting carbon through smart HVAC and LED retrofits."
@@ -690,7 +690,7 @@ export const sectorsData = [
         title: "Canary Wharf Retail Concourse Modernisation",
         client: "Canary Wharf Retail Estates",
         category: "Retail & Leisure",
-        image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80",
+        image: "https://images.unsplash.com/photo-1726743639997-caacc934110f?auto=format&fit=crop&w=800&q=80",
         description: "Turnkey facilities management, customer concierge, and sustainable waste segregation across 300+ stores.",
         results: ["96% waste diversion from landfill", "100% escalator uptime during Christmas peak", "RoSPA Gold Safety Commendation"]
       }
@@ -704,8 +704,8 @@ export const sectorsData = [
     hiringLinkText: "NEXAAGEN Careers →",
     hiringLinkUrl: "/careers",
     tagline: "Our colleagues are an extension of your brand, entrusted to ensure that the facilities services provided make a positive and lasting impression on your guests and visitors.",
-    heroImage: "/assets/hotel/hotel-grand-luxury-lobby.jpg",
-    introImage: "/assets/hotel/hotel-reception-lounge.jpg",
+    heroImage: "https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&w=1200&q=80",
+    introImage: "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=1200&q=80",
     stats: [
       { value: "350+", label: "Luxury Hotels & Boutique Resorts" },
       { value: "45,000+", label: "Guest Rooms Serviced Daily" },
@@ -732,7 +732,7 @@ export const sectorsData = [
         tabName: "Guest Housekeeping",
         title: "Immaculate Turn-Down & Public Area Hygiene",
         description: "Five-star hotel housekeeping, luxury turn-down routines, and continuous public area sanitisation.",
-        image: "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1000&q=80",
+        image: "https://images.unsplash.com/photo-1589821160040-f1a48fbc36d8?auto=format&fit=crop&w=1000&q=80",
         deliverables: [
           "Rapid room turnaround synchronized with front-desk PMS",
           "Eco-certified linen care and allergen-free cleaning chemicals",

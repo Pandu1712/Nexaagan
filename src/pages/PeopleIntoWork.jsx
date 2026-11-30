@@ -95,7 +95,7 @@ export default function PeopleIntoWork() {
       title: 'Sixty Years of Global Aviation Services: One Standard, Uncompromising Excellence',
       author: 'NEXAAGEN Team',
       date: '24 Aug, 2026',
-      image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1795180525616-2e8e9b8b61bb?auto=format&fit=crop&w=800&q=80',
       tag: 'Aviation & Social Value',
       excerpt: 'Celebrating decades of world-class terminal operations, PRM mobility assistance, and social mobility leadership across international airports.',
       fullContent: 'Our aviation division has set the benchmark for global airport terminal management. By integrating People into Work candidates across passenger assistance and terminal services, we deliver both operational precision and profound social value.'
@@ -105,7 +105,7 @@ export default function PeopleIntoWork() {
       title: 'The 60 Days That Decide a Data Centre’s Life: Why Pre-Commissioning FM Matters',
       author: 'NEXAAGEN Team',
       date: '16 Jul, 2026',
-      image: 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1794502899571-180e189f381c?auto=format&fit=crop&w=800&q=80',
       tag: 'Critical Environments',
       excerpt: 'Why ISO 14644 cleanroom protocols and trained critical facilities teams are essential before servers go live.',
       fullContent: 'Critical infrastructure demands zero margin of error. Our specialized pre-commissioning teams, trained through dedicated technical academies, ensure spotless airborne particulate control, thermal calibration, and mechanical integrity.'
@@ -115,7 +115,7 @@ export default function PeopleIntoWork() {
       title: 'Inside India’s Airport Transformation: Why FM is Moving From Janitorial to Experience Design',
       author: 'NEXAAGEN Team',
       date: '09 Jul, 2026',
-      image: 'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1793673498990-24dd01145c12?auto=format&fit=crop&w=800&q=80',
       tag: 'Experience Design',
       excerpt: 'How modern Indian airports are utilizing intelligent sensors, customer care ambassadors, and inclusive hiring.',
       fullContent: 'India’s aviation hubs are now architectural marvels. NEXAAGEN provides seamless terminal experience management, combining IoT washroom sensors, baggage hospitality ambassadors, and inclusive employment tracks.'
@@ -125,7 +125,7 @@ export default function PeopleIntoWork() {
       title: 'Why Post-Construction Cleaning Is Critical for Data Centre Commissioning',
       author: 'NEXAAGEN Team',
       date: '06 Jul, 2026',
-      image: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1794219776296-64f658bc3a07?auto=format&fit=crop&w=800&q=80',
       tag: 'Technical Hygiene',
       excerpt: 'Post-construction cleaning is a critical milestone before server rack loading and live facility handover.',
       fullContent: 'Microscopic construction debris can trigger catastrophic hardware failure. NEXAAGEN deploys HEPA-filtered cleanroom extraction, zinc-whisker remediation, and anti-static surface treatments certified to international data centre standards.'
@@ -193,7 +193,7 @@ export default function PeopleIntoWork() {
           <div className="lg:col-span-5 flex justify-center lg:justify-end">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
               <img
-                src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=1200&q=80"
+                src="https://images.unsplash.com/photo-1794217961171-cbfb1cff6008?auto=format&fit=crop&w=1200&q=80"
                 alt="NEXAAGEN Colleague thriving through People into Work programme"
                 className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
               />
@@ -213,7 +213,7 @@ export default function PeopleIntoWork() {
             <div className="lg:col-span-5 order-2 lg:order-1 flex justify-center lg:justify-start">
               <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
                 <img
-                  src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&q=80"
+                  src="https://images.unsplash.com/photo-1793901827889-41b6a8cbf354?auto=format&fit=crop&w=1200&q=80"
                   alt="NEXAAGEN Mentorship and group coaching session"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
                 />
@@ -271,7 +271,7 @@ export default function PeopleIntoWork() {
           <div className="lg:col-span-5 flex justify-center lg:justify-end">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
               <img
-                src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=1200&q=80"
+                src="https://images.unsplash.com/photo-1794763537897-a0028dd38e51?auto=format&fit=crop&w=1200&q=80"
                 alt="Empowered colleague thriving in career"
                 className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
               />

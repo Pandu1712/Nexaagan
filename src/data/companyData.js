@@ -74,25 +74,25 @@ export const companyData = {
       name: "Marcus Vance",
       title: "Group Chief Executive Officer",
       bio: "Over 25 years leading multinational facility operations, engineering transformation, and global enterprise services.",
-      image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80"
+      image: "https://images.unsplash.com/photo-1738566061847-c8fa0e3992ad?auto=format&fit=crop&w=600&q=80"
     },
     {
       name: "Elena Rostova",
       title: "Chief Operating Officer",
       bio: "Former VP of Critical Infrastructure at global logistics hubs, specialist in large-scale operational standardisation.",
-      image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=80"
+      image: "https://images.unsplash.com/photo-1737301214226-3f959016436f?auto=format&fit=crop&w=600&q=80"
     },
     {
       name: "Dr. Tariq Al-Mansoor",
       title: "Chief Technology & ESG Officer",
       bio: "Pioneer in smart building IoT systems, building telemetry, and net-zero decarbonisation pathways.",
-      image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80"
+      image: "https://images.unsplash.com/photo-1736836977797-8035ae65c0f8?auto=format&fit=crop&w=600&q=80"
     },
     {
       name: "Sarah Jenkins",
       title: "Group General Counsel & Head of Governance",
       bio: "Leading legal compliance, regulatory risk management, and rigorous transparent governance protocols.",
-      image: "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=600&q=80"
+      image: "https://images.unsplash.com/photo-1738178738577-9d5e653b7053?auto=format&fit=crop&w=600&q=80"
     }
   ]
 };

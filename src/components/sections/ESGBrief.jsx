@@ -10,7 +10,7 @@ export default function ESGBrief({
   imageOnLeft = true,
 }) {
   const defaultEsg = {
-    image: "https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=1200&q=80",
     environmental: {
       title: "Environmental Responsibility",
       description: "Driving commercial decarbonisation via intelligent BMS controls, circular waste streaming, and zero-chemical cleaning technologies."

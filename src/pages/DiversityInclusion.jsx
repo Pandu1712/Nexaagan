@@ -40,21 +40,21 @@ export default function DiversityInclusion() {
       id: 'environmental',
       title: 'Environmental',
       description: 'We are committed to environmental stewardship, focusing on sustainable practice, carbon reduction, and protecting biodiversity.',
-      image: 'https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1795649443480-d9e7447ff426?auto=format&fit=crop&w=800&q=80',
       link: '/environmental'
     },
     {
       id: 'social',
       title: 'Social',
       description: 'Fostering a socially responsible environment, prioritising community engagement, fair living wages, and colleague wellbeing.',
-      image: 'https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1795649549483-f07b7fe6a341?auto=format&fit=crop&w=800&q=80',
       link: '/social'
     },
     {
       id: 'governance',
       title: 'Governance',
       description: 'Upholds robust governance, ensuring transparency, accountability, and ethical business conduct worldwide.',
-      image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1795256000615-b363e04207ec?auto=format&fit=crop&w=800&q=80',
       link: '/governance'
     }
   ];
@@ -63,7 +63,7 @@ export default function DiversityInclusion() {
     {
       id: 'aviation-services-anniversary',
       title: 'Sixty Years of Global Aviation Services: One Standard,...',
-      image: 'https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1795263215316-fcfa9e57aade?auto=format&fit=crop&w=800&q=80',
       author: 'NEXAAGEN Team',
       date: '24 Aug, 2026',
       link: '/news'
@@ -71,7 +71,7 @@ export default function DiversityInclusion() {
     {
       id: 'data-centre-pre-commissioning',
       title: "The 60 Days That Decide a Data Centre's Life: Why Pre-...",
-      image: 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1795361660022-16eaf5c03767?auto=format&fit=crop&w=800&q=80',
       author: 'NEXAAGEN Team',
       date: '16 Jul, 2026',
       link: '/news'
@@ -79,7 +79,7 @@ export default function DiversityInclusion() {
     {
       id: 'india-airport-transformation',
       title: "Inside India's Airport Transformation: Why FM is...",
-      image: 'https://images.unsplash.com/photo-1530521954074-e64f6810b32d?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1793233508291-2b547fa85304?auto=format&fit=crop&w=800&q=80',
       author: 'NEXAAGEN Team',
       date: '09 Jul, 2026',
       link: '/news'
@@ -88,7 +88,7 @@ export default function DiversityInclusion() {
       id: 'post-construction-cleaning-critical',
       title: 'Why Post-Construction Cleaning Is Critical for Data...',
       excerpt: 'Post-construction cleaning is a critical milestone before sensitive hardware arrives...',
-      image: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1795475891944-c2578c34da21?auto=format&fit=crop&w=800&q=80',
       author: 'NEXAAGEN Team',
       date: '06 Jul, 2026',
       link: '/news'
@@ -159,7 +159,7 @@ export default function DiversityInclusion() {
             <div className="lg:col-span-5 flex justify-center lg:justify-end">
               <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-200/60 group">
                 <img
-                  src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=1200&q=80"
+                  src="https://images.unsplash.com/photo-1795508614064-1a7a1b8d383e?auto=format&fit=crop&w=1200&q=80"
                   alt="NEXAAGEN Frontline Colleague"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
                 />
@@ -188,7 +188,7 @@ export default function DiversityInclusion() {
             <div className="lg:col-span-5 flex justify-center lg:justify-start">
               <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-200/60 group">
                 <img
-                  src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=1200&q=80"
+                  src="https://images.unsplash.com/photo-1772505647624-296a8ff6f755?auto=format&fit=crop&w=1200&q=80"
                   alt="NEXAAGEN Colleague Championing DE&I"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
                 />
@@ -308,7 +308,7 @@ export default function DiversityInclusion() {
             <div className="lg:col-span-5 flex justify-center lg:justify-end">
               <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-200/60 group">
                 <img
-                  src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=1200&q=80"
+                  src="https://images.unsplash.com/photo-1795152919550-caf4fbe70308?auto=format&fit=crop&w=1200&q=80"
                   alt="NEXAAGEN Operations Supervisor in Control Room"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
                 />

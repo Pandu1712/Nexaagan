@@ -28,7 +28,7 @@ export default function LeadershipTeams() {
       id: 'rob-legge',
       name: 'Rob Legge',
       title: 'Group Chief Executive Officer',
-      image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80',
+      image: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80',
       bio: 'Rob Legge has been pivotal in the facilities management sector since establishing Servest in 1997. His strategic leadership was critical in scaling multinational operations, pioneering people-first facility services, and leading NEXAAGEN through transformational global growth.',
       fullBio: `Rob Legge has dedicated nearly three decades to elevating facilities management into a core strategic driver for global enterprises. 
 
@@ -42,7 +42,7 @@ Rob is passionate about our 'Making People and Places the Best They Can Be' miss
       id: 'gary-mcgaghey',
       name: 'Gary McGaghey',
       title: 'Group Chief Financial Officer',
-      image: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=600&q=80',
+      image: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=600&q=80',
       bio: 'Gary joined NEXAAGEN in 2023 bringing a wealth of experience in building world class finance teams and delivering organic and acquisitive growth across multi-territory industrial and commercial operations.',
       fullBio: `Gary McGaghey brings extensive international C-suite leadership across FTSE and private-equity-backed enterprises. 
 
@@ -56,7 +56,7 @@ His background spans leading complex balance-sheet transformations, enterprise E
       id: 'daniel-dickson',
       name: 'Daniel Dickson',
       title: 'Chief Executive Officer, UK & Ireland',
-      image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=600&q=80',
+      image: 'https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=600&q=80',
       bio: 'Daniel started his career in a leading M&A consultancy firm, before moving into facilities management in 2012. He quickly excelled through senior operational roles and now heads regional UK and Ireland operations.',
       fullBio: `Daniel Dickson oversees comprehensive service delivery across critical commercial hubs, government infrastructure, healthcare facilities, and major private estates throughout the UK and Ireland.
 
@@ -82,7 +82,7 @@ With over 25 years of cross-border management experience, Roland is recognized f
       id: 'scott-thorn-davis',
       name: 'Scott Thorn Davis',
       title: 'Group General Counsel',
-      image: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=80',
+      image: 'https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=600&q=80',
       bio: 'Scott has been in the facilities management industry since 2019. He started his career at Rentokil Initial before joining NEXAAGEN, overseeing international legal governance and compliance.',
       fullBio: `Scott Thorn Davis leads NEXAAGEN's legal, regulatory, and corporate governance division globally. 
 
@@ -108,7 +108,7 @@ With deep experience across retail, logistics, and technical infrastructure sect
       id: 'dan-barber',
       name: 'Dan Barber',
       title: 'Group Chief Communications Officer',
-      image: 'https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=600&q=80',
+      image: 'https://images.unsplash.com/photo-1501196354995-cbb51c65aaea?auto=format&fit=crop&w=600&q=80',
       bio: 'Dan’s three-decade-long communications and brand management career has been marked by significant launches, achievements and collaborations with top-tier international corporations.',
       fullBio: `Dan Barber directs NEXAAGEN's global brand strategy, internal colleague engagement, corporate media relations, and stakeholder communications. 
 
@@ -129,7 +129,7 @@ He also oversees our frontline recognition programmes, including NEXAAGEN TRUE S
       excerpt: 'Our APAC & Middle East region welcomes veteran operational leader to drive regional strategy, expansion, and service elevation across Southeast Asia.',
       author: 'NEXAAGEN Group',
       date: '25 Sep, 2023',
-      image: 'https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80',
       content: `NEXAAGEN is proud to announce the appointment of Jun Sochi as Chief Strategy Officer for the APAC & Middle East region and Chief Executive Officer for NEXAAGEN Thailand.
 
 Jun brings over 25 years of executive experience across international business management, corporate strategy, and integrated facility operations. In this dual capacity, he will focus on scaling regional partnerships, accelerating the deployment of smart cleaning robotics, and expanding our sustainable facilities management offerings across Southeast Asia.
@@ -143,7 +143,7 @@ Jun brings over 25 years of executive experience across international business m
       excerpt: 'Best experiences, productivity, ESG leadership, and delivering the highest standards of service across enterprise sectors.',
       author: 'Rob Legge, Group CEO',
       date: '13 Nov, 2023',
-      image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=800&q=80',
       content: `In a comprehensive keynote address to international enterprise stakeholders, Group CEO Rob Legge unveiled the 'NEXAAGEN Best Strategy' — our unified roadmap for the next decade of sustainable operational leadership.
 
 The strategy is built upon five foundational pillars:
@@ -162,7 +162,7 @@ The strategy is built upon five foundational pillars:
       excerpt: 'Group-wide colleague survey launching across all operational hubs to empower frontline staff and enhance career progression pathways.',
       author: 'Valerie Dale',
       date: '05 Jan, 2024',
-      image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=800&q=80',
       content: `Listening to our 130,000 frontline colleagues is central to NEXAAGEN's culture of mutual respect, equality, and operational excellence.
 
 Our annual group-wide colleague survey provides every team member — from hospital janitors and aviation PRM specialists to building engineers and catering staff — with a direct, confidential channel to share feedback, propose improvements, and help shape our working conditions.
@@ -179,7 +179,7 @@ Key initiatives born from colleague survey feedback include:
       excerpt: 'NEXAAGEN is delighted to appoint Gary McGaghey as Group Chief Financial Officer to spearhead global financial stewardship and growth.',
       author: 'NEXAAGEN Group',
       date: '11 Sep, 2023',
-      image: 'https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1548142813-c348350df52b?auto=format&fit=crop&w=800&q=80',
       content: `NEXAAGEN has officially confirmed the appointment of Gary McGaghey as Group Chief Financial Officer and member of the Group Executive Board.
 
 Gary brings decades of strategic financial stewardship across multinational industrial, commercial, and enterprise services organizations. He will oversee global financial planning, treasury, M&A due diligence, and capital allocation across all 18 operating territories.

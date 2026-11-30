@@ -33,7 +33,7 @@ export default function OurBrands() {
       logoText: 'pcs',
       logoSubtext: 'to be your best',
       description: 'PCS is our operating brand in Thailand and Bangladesh. PCS is the largest UK employer in Thailand with close to 40,000 colleagues.',
-      image: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1671627499089-be4089da7912?auto=format&fit=crop&w=800&q=80',
       longBio: 'PCS delivers end-to-end integrated facilities services across Thailand and Bangladesh. With nearly four decades of local leadership, PCS provides commercial cleaning, property security, technical engineering, and catering solutions to international aviation hubs, manufacturing plants, retail destinations, and major medical institutions.',
       keyMetrics: ['40,000+ Colleagues', 'Thailand & Bangladesh', 'Founded 1968']
     },
@@ -46,7 +46,7 @@ export default function OurBrands() {
       logoText: '1M',
       logoSubtext: '1M Maintenance LLC',
       description: '1M specializes in advanced HVAC design and services, ensuring efficient, comfortable workspaces with expert installation and ongoing maintenance.',
-      image: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1581092795360-fd1ca04f0952?auto=format&fit=crop&w=800&q=80',
       longBio: '1M provides critical mechanical, electrical, and HVAC maintenance engineering across commercial real estate, corporate headquarters, and high-performance industrial spaces. Our certified HVAC specialists ensure uninterrupted indoor air quality, thermal efficiency, and planned preventive maintenance.',
       keyMetrics: ['HVAC Specialism', '24/7 Rapid Response', 'Critical Environments']
     },
@@ -59,7 +59,7 @@ export default function OurBrands() {
       logoText: 'Midcity',
       logoSubtext: 'A NEXAAGEN Company',
       description: 'Midcity Group offers insurance services and reactive maintenance, ensuring swift, expert solutions for property repairs and emergencies.',
-      image: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1795023383394-7081aad3402f?auto=format&fit=crop&w=800&q=80',
       longBio: 'Midcity Group is Australasia’s leading specialist insurance repair and reactive building maintenance provider. Partnering with major institutional insurers and property owners, Midcity delivers rapid disaster recovery, structural restoration, and emergency repairs.',
       keyMetrics: ['Australasia Coverage', 'Insurance Partnerships', 'Disaster Restoration']
     },
@@ -85,7 +85,7 @@ export default function OurBrands() {
       logoText: 'amika',
       logoSubtext: 'Guest Services',
       description: 'Amika provides front-of-house and guest services, enhancing your facility with the best guest experiences.',
-      image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=800&q=80',
       longBio: 'Amika transforms corporate receptions and visitor experiences into 5-star hospitality encounters. Delivering curated concierge, executive meeting-room management, security greeting, and switchboard operations for global financial institutions and prestigious commercial addresses.',
       keyMetrics: ['5-Star Hospitality', 'Corporate Concierge', 'Executive Front-of-House']
     },
@@ -111,7 +111,7 @@ export default function OurBrands() {
       logoText: 'goodness',
       logoSubtext: 'healthy workplace dining',
       description: 'Goodness emphasises connection between nutrition, brain and gut health through wholesome, balanced diets.',
-      image: 'https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1771280776230-7cfdc28fa0aa?auto=format&fit=crop&w=800&q=80',
       longBio: 'Goodness is our health-focused workplace dining concept, developed by clinical nutritionists to fuel productivity, mental clarity, and microbiome wellness with wholesome, plant-forward, seasonal meal options.',
       keyMetrics: ['Nutritional Science', 'Plant-Forward', 'Gut & Brain Health']
     },
@@ -137,7 +137,7 @@ export default function OurBrands() {
       logoText: 'ANGEL HILL',
       logoSubtext: 'FOOD CO.',
       description: 'Angel Hill Food Co. delivers fresh, seasonal catering with global flavours. Food that fuels energy, connection and lasting impact.',
-      image: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1794654727842-59e3144b7751?auto=format&fit=crop&w=800&q=80',
       longBio: 'Angel Hill Food Co. crafts bespoke catering, corporate hospitality, and event dining across premier business campuses. Chef-led and driven by locally sourced ingredients, vibrant street-food flavours, and sustainable zero-waste culinary preparation.',
       keyMetrics: ['Chef-Led Menus', 'Award-Winning', 'Zero Waste Target']
     }
@@ -157,7 +157,7 @@ export default function OurBrands() {
       id: 'angel-hill-chef-win',
       category: 'Catering',
       title: "Angel Hill Food Co chef wins 'strEATfood Chef of the Year' at national hospitality awards",
-      image: 'https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1794309633876-1db75fe64734?auto=format&fit=crop&w=800&q=80',
       author: 'Catering Team',
       date: '21 Nov, 2026',
       link: '/news'
@@ -167,7 +167,7 @@ export default function OurBrands() {
       category: 'Learning & Development',
       title: 'NEXAAGEN Group launches NEXA Academy to offer colleagues funded apprenticeships & career pathways',
       excerpt: 'NEXAAGEN has invited employees from across regional operating brands to enroll in certified leadership and engineering programs...',
-      image: 'https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1200&q=80',
       author: 'NEXA Academy',
       date: '03 Nov, 2026',
       link: '/news'
@@ -177,7 +177,7 @@ export default function OurBrands() {
       category: 'Merger',
       title: 'NEXAAGEN announces its first bolt-on acquisition under the Healthcare Clinical Services portfolio',
       excerpt: 'NEXAAGEN announces that it has acquired specialist healthcare logistics and decontamination operators to scale medical capabilities...',
-      image: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1795010137132-3738a800c591?auto=format&fit=crop&w=800&q=80',
       author: 'M&A Team',
       date: '17 Oct, 2026',
       link: '/news'

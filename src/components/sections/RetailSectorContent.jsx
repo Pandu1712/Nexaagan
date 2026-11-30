@@ -130,7 +130,7 @@ export default function RetailSectorContent() {
       title: 'Reducing carbon at the Ripple Retreat – Positive customer impact and legacy',
       description:
         'Implementing high-efficiency heat pump systems, automated thermal controls, and 100% sustainable cleaning consumables to deliver zero-carbon operations.',
-      image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80',
+      image: '/assets/sectors/sector-retail.jpg',
     },
     {
       id: 'ret-story-2',
@@ -138,7 +138,7 @@ export default function RetailSectorContent() {
       title: 'Improving sustainability at Greenham Business Park by focusing on CO2 reduction',
       description:
         'Installing smart IoT LED lighting networks and centralized chiller staging across a 150-acre mixed-use commercial and retail business park.',
-      image: 'https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1200&q=80',
+      image: 'https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&fit=crop&w=1200&q=80',
     },
     {
       id: 'ret-story-3',
@@ -199,7 +199,7 @@ export default function RetailSectorContent() {
           <div className="lg:col-span-6">
             <div className="relative rounded-3xl sm:rounded-[36px] overflow-hidden shadow-xl border border-slate-100 aspect-[4/3] sm:aspect-[4/3.4] group">
               <img
-                src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=1200&q=80"
+                src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1200&q=80"
                 alt="Retail Facilities Experience Ambassador"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                 loading="lazy"
@@ -605,7 +605,7 @@ export default function RetailSectorContent() {
             <div className="bg-[#F8F9FA] rounded-3xl overflow-hidden border border-slate-200/60 shadow-sm flex flex-col group hover:shadow-xl transition-all duration-300">
               <div className="relative aspect-[16/10] overflow-hidden">
                 <img
-                  src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1200&q=80"
+                  src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80"
                   alt="Environmental Stewardship"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                   loading="lazy"
@@ -659,7 +659,7 @@ export default function RetailSectorContent() {
             <div className="bg-[#F8F9FA] rounded-3xl overflow-hidden border border-slate-200/60 shadow-sm flex flex-col group hover:shadow-xl transition-all duration-300">
               <div className="relative aspect-[16/10] overflow-hidden">
                 <img
-                  src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80"
+                  src="https://images.unsplash.com/photo-1567449303183-ae0d6ed1498e?auto=format&fit=crop&w=1200&q=80"
                   alt="Governance & Transparency"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                   loading="lazy"

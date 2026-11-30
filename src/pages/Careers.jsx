@@ -29,7 +29,7 @@ export default function Careers() {
       excerpt: 'A college student with a passion for electrical engineering gains hands-on aviation facility experience through our sponsored vocational programme.',
       author: 'NEXAAGEN Foundation',
       date: '17 Nov, 2023',
-      image: 'https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1795204788955-171326bb0f60?auto=format&fit=crop&w=800&q=80',
       content: `Through a pioneering partnership between the NEXAAGEN Foundation and local educational institutions in Auckland, college student Tane gained a fully funded 12-month vocational apprenticeship with our airport engineering teams.
 
 Starting with ground baggage-conveyor telemetry and terminal lighting diagnostics, Tane received direct one-on-one mentorship from senior facility managers.
@@ -43,7 +43,7 @@ Starting with ground baggage-conveyor telemetry and terminal lighting diagnostic
       excerpt: 'Recently, two members of our frontline operations team achieved nationally recognized certifications through the NEXAAGEN Academy.',
       author: 'NEXAAGEN Academy',
       date: '01 Nov, 2023',
-      image: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1747217300694-dae33888eb25?auto=format&fit=crop&w=800&q=80',
       content: `Celebrations were in order this month as members of our regional apprenticeship cohorts graduated with Level 3 and Level 4 Facilities Management diplomas, validated by industry accrediting bodies.
 
 The NEXAAGEN Academy fully funds training, study leave, and exam fees for colleagues across cleaning, catering, mechanical maintenance, and pest prevention services.
@@ -57,7 +57,7 @@ The NEXAAGEN Academy fully funds training, study leave, and exam fees for collea
       excerpt: 'NEXAAGEN has invited employees from across all operating regions to participate in digital micro-credentials and language skills workshops.',
       author: 'NEXAAGEN Academy',
       date: '03 Nov, 2023',
-      image: 'https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1795039364048-5209690e8969?auto=format&fit=crop&w=800&q=80',
       content: `NEXAAGEN Group has officially rolled out the NEXA Academy platform across our 18 operating countries, offering on-demand training modules accessible on smartphone devices in 12 languages.
 
 The platform provides bite-sized certifications spanning chemical safety, data centre cleanroom standards, customer hospitality etiquette, and energy decarbonization fundamentals.
@@ -71,7 +71,7 @@ By democratizing access to accredited education, the academy ensures that every 
       excerpt: 'Career progression, pathway and authentic frontline leadership: how Sean started as an evening janitor and rose to executive leadership.',
       author: 'NEXAAGEN Team',
       date: '22 Dec, 2023',
-      image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1793717804085-27230cd282f4?auto=format&fit=crop&w=800&q=80',
       content: `Sean Fisher's journey is one of the most inspiring examples of frontline career progression in the facilities management industry.
 
 Sean joined our business over two decades ago as an evening janitorial cleaner. Driven by attention to detail, curiosity about automated floor robotics, and a natural ability to support his fellow colleagues, Sean quickly advanced to site supervisor, regional contract director, and ultimately Chief Executive Officer of Cleaning for UK & Ireland.
@@ -231,7 +231,7 @@ Sean joined our business over two decades ago as an evening janitorial cleaner. 
             <div className="lg:col-span-5 flex justify-center lg:justify-start">
               <div className="relative rounded-[24px] sm:rounded-[32px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 bg-white group">
                 <img
-                  src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=1200&q=80"
+                  src="https://images.unsplash.com/photo-1794248976111-503e381a5c7c?auto=format&fit=crop&w=1200&q=80"
                   alt="NEXAAGEN Frontline Colleague in Bright Atrium"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
                 />
@@ -275,7 +275,7 @@ Sean joined our business over two decades ago as an evening janitorial cleaner. 
         <div className="relative rounded-[32px] sm:rounded-[40px] overflow-hidden shadow-2xl min-h-[280px] sm:min-h-[320px] flex items-center justify-center text-center p-6 sm:p-10 lg:p-14">
           {/* Background: Frontline Team with High-Vis Vests and Hard Hats */}
           <img
-            src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1800&q=85"
+            src="https://images.unsplash.com/photo-1795422112217-0a1844f9d6be?auto=format&fit=crop&w=1800&q=85"
             alt="Join the NEXAAGEN Global Workforce"
             className="absolute inset-0 w-full h-full object-cover object-center"
           />

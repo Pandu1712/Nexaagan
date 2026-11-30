@@ -2,7 +2,7 @@ export const esgData = {
   hero: {
     title: "ESG & Sustainable Stewardship",
     subtitle: "Embedding environmental performance, social value, and transparent governance into every contract and daily operation worldwide.",
-    heroImage: "https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?auto=format&fit=crop&w=1920&q=80"
+    heroImage: "https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=1920&q=80"
   },
   commitments: [
     { target: "2030", description: "50% absolute reduction in Scope 1 & 2 carbon emissions across all client portfolios" },
@@ -16,7 +16,7 @@ export const esgData = {
       title: "Environmental Responsibility",
       tagline: "Decarbonising the built environment through engineering rigor and circular practices.",
       icon: "Leaf",
-      image: "https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?auto=format&fit=crop&w=1000&q=80",
+      image: "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=1000&q=80",
       points: [
         {
           title: "Net Zero Decarbonisation",
@@ -41,7 +41,7 @@ export const esgData = {
       title: "Social Value & People",
       tagline: "Empowering our 32,000 colleagues and enriching the local communities we serve.",
       icon: "Users",
-      image: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1000&q=80",
+      image: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1000&q=80",
       points: [
         {
           title: "Zero Harm & Psychological Safety",
@@ -66,7 +66,7 @@ export const esgData = {
       title: "Transparent & Ethical Governance",
       tagline: "Unyielding integrity, rigorous board oversight, and verified statutory compliance.",
       icon: "ShieldCheck",
-      image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=80",
+      image: "https://images.unsplash.com/photo-1598827903408-47bdc085921d?auto=format&fit=crop&w=1000&q=80",
       points: [
         {
           title: "Independent ESG Committee",

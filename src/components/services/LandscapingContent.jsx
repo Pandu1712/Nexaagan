@@ -35,21 +35,21 @@ export default function LandscapingContent({ service }) {
       id: 'royal-parks',
       tag: 'Public Sector & Heritage',
       title: 'Driving sustainability goals to enhance London\'s natural heritage with The Royal Parks',
-      image: 'https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1641236709008-1b30ad669194?auto=format&fit=crop&w=800&q=80',
       summary: 'Preserving over 5,000 acres of historic parkland, integrating biodiversity meadows, and establishing closed-loop composting cycles.'
     },
     {
       id: 'nhs-food',
       tag: 'Catering',
       title: 'NHS food transformation that\'s having a positive environmental impact in the community',
-      image: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1557429287-b2e26467fc2b?auto=format&fit=crop&w=800&q=80',
       summary: 'Sustainable on-site herb gardens, community sensory allotments, and nutrient-rich organic waste recovery.'
     },
     {
       id: 'nec-spring-fair',
       tag: 'Venues and events',
       title: 'Creating custom solutions for the NEC Spring Fair – delivering best experience and outcomes',
-      image: 'https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1745341290692-4bc5d1e28a34?auto=format&fit=crop&w=800&q=80',
       summary: 'High-impact indoor botanical staging, biophilic living walls, and seamless multi-acre visitor concourse grounds maintenance.'
     }
   ];
@@ -97,7 +97,7 @@ export default function LandscapingContent({ service }) {
             {/* Background Image: Lush Garden Path & Modern Pavilion (Screenshot 1) */}
             <div className="absolute inset-0 z-0">
               <img
-                src="https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?auto=format&fit=crop&w=2400&q=85"
+                src="https://images.unsplash.com/photo-1744851721603-12ac13749cab?auto=format&fit=crop&w=2400&q=85"
                 alt="Commercial Architectural Landscaping Pathway and Lush Foliage"
                 className="w-full h-full object-cover object-center scale-[1.02]"
               />
@@ -387,7 +387,7 @@ export default function LandscapingContent({ service }) {
             <div className="lg:col-span-5">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100 aspect-[4/3] max-w-md mx-auto group">
                 <img
-                  src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=1200&q=85"
+                  src="https://images.unsplash.com/photo-1742827871494-3a34fc06b69f?auto=format&fit=crop&w=1200&q=85"
                   alt="NEXAAGEN Landscaping Operations Leader"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
                 />

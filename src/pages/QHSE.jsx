@@ -32,8 +32,8 @@ export default function QHSE() {
           <div className="lg:col-span-6">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100">
               <img 
-                src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80" 
-                alt="NEXAAGEN QHSE Specialist with Safety Harness" 
+                src="https://images.unsplash.com/photo-1541888946425-d0fbb18f15f7?auto=format&fit=crop&w=1200&q=80" 
+                alt="NEXAAGEN QHSE Specialist Conducting Facility Safety Audit" 
                 className="w-full h-full object-cover object-top"
               />
             </div>
@@ -90,7 +90,7 @@ export default function QHSE() {
           <div className="lg:col-span-5">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100">
               <img 
-                src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80" 
+                src="https://images.unsplash.com/photo-1794818069028-8363f826d910?auto=format&fit=crop&w=1200&q=80" 
                 alt="NEXAAGEN Safety First Infrastructure Engineer" 
                 className="w-full h-full object-cover object-center"
               />
@@ -106,7 +106,7 @@ export default function QHSE() {
           <div className="lg:col-span-5">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100">
               <img 
-                src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=1200&q=80" 
+                src="https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?auto=format&fit=crop&w=1200&q=80" 
                 alt="Physical and Mental Health and Wellbeing Specialist" 
                 className="w-full h-full object-cover object-top"
               />
@@ -160,8 +160,8 @@ export default function QHSE() {
           <div className="lg:col-span-5">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100">
               <img 
-                src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1200&q=80" 
-                alt="Hospitality Service Training and Development Excellence" 
+                src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=1200&q=80" 
+                alt="Professional Training and Quality Development Workshop" 
                 className="w-full h-full object-cover object-center"
               />
             </div>
@@ -176,8 +176,8 @@ export default function QHSE() {
           <div className="lg:col-span-5">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100">
               <img 
-                src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1200&q=80" 
-                alt="NEXAAGEN Commitment to Environmental Sustainability" 
+                src="https://images.unsplash.com/photo-1775494117665-5e728dd2c818?auto=format&fit=crop&w=1200&q=80" 
+                alt="NEXAAGEN Commitment to Environmental Sustainability & Solar Energy" 
                 className="w-full h-full object-cover object-center"
               />
             </div>

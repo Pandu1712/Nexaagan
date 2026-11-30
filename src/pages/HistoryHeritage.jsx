@@ -28,7 +28,7 @@ export default function HistoryHeritage() {
       year: '1900',
       title: 'Humble Beginnings & Vision',
       subtitle: 'NEXAAGEN was founded on principles of meticulous care, consistency and customer trust.',
-      image: 'https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1788823524724-81190adb3e65?auto=format&fit=crop&w=800&q=80',
       description: 'Starting with dedicated individual commitment, our founders set out with a simple premise: provide unmatched operational reliability and treat every building with meticulous dignity.'
     },
     {
@@ -36,7 +36,7 @@ export default function HistoryHeritage() {
       year: '1928',
       title: 'Commercial Scale & Expansion',
       subtitle: 'Pioneering structured multi-service contracts for landmark civic estates.',
-      image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1795588827073-419a2dd3f523?auto=format&fit=crop&w=800&q=80',
       description: 'As urban skylines grew, NEXAAGEN introduced structured shift engineering, standardized cleaning chemistry, and formal apprentice training programmes.'
     },
     {
@@ -52,7 +52,7 @@ export default function HistoryHeritage() {
       year: '1950',
       title: 'Post-War Reconstruction & Tech',
       subtitle: 'Deploying motorized sweepers, air filtration and specialized hospital protocols.',
-      image: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1795508614077-063c642fd4d4?auto=format&fit=crop&w=800&q=80',
       description: 'Rapid modernization saw NEXAAGEN introduce scientific dust-removal technologies and calibrated sanitization for critical healthcare infrastructure.'
     },
     {
@@ -60,7 +60,7 @@ export default function HistoryHeritage() {
       year: '1958',
       title: 'Aviation & Critical Hubs',
       subtitle: 'Pioneering international passenger terminal operations and PRM mobility.',
-      image: 'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1795162761440-d2182692dc49?auto=format&fit=crop&w=800&q=80',
       description: 'NEXAAGEN entered the aviation sector, engineering round-the-clock ground mobility, passenger escort services, and cleanroom maintenance for high-tempo terminals.'
     },
     {
@@ -68,7 +68,7 @@ export default function HistoryHeritage() {
       year: 'Present',
       title: 'Next-Gen Global Leadership',
       subtitle: 'A 130,000-strong global workforce empowered by smart IoT and ESG leadership.',
-      image: 'https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1794705916389-6ac6b6da185a?auto=format&fit=crop&w=800&q=80',
       description: 'Today, NEXAAGEN operates across 18 countries, delivering integrated facilities management powered by predictive robotics, IoT telemetry, and verified Net Zero targets.'
     }
   ];
@@ -82,7 +82,7 @@ export default function HistoryHeritage() {
       excerpt: 'Group-wide colleague survey launching across all operational hubs to empower frontline staff and enhance career progression.',
       author: 'Valerie Dale',
       date: '05 Jan, 2024',
-      image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1794751849861-db739dbd125a?auto=format&fit=crop&w=800&q=80',
       content: `Listening to our 130,000 frontline colleagues is central to NEXAAGEN's culture of mutual respect, equality, and operational excellence.
 
 Our annual group-wide colleague survey provides every team member with a direct, confidential channel to share feedback, propose improvements, and help shape working conditions.
@@ -113,7 +113,7 @@ Frontline customer care ambassadors and security officers now undergo specialize
       excerpt: 'A reflection on our landmark milestones, colleague empowerment achievements, and future digital FM roadmap.',
       author: 'Rob Legge, Group CEO',
       date: '20 Dec, 2023',
-      image: 'https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1795337259685-2865d38f0e44?auto=format&fit=crop&w=800&q=80',
       content: `One year on from the strategic unification of our international divisions, Group CEO Rob Legge shares his perspective on the unprecedented momentum of NEXAAGEN worldwide.
 
 "Over the past 12 months, we have demonstrated that putting people first is the strongest commercial strategy in existence," Rob remarked. "By unifying our brand, accelerating robotics deployment, and investing heavily in apprentice career development, we are redefining what modern facilities management delivers."
@@ -127,7 +127,7 @@ The CEO also outlined upcoming milestones for 2024–2026, focusing on automated
       excerpt: 'Strategic consolidation combines technical engineering mastery, international aviation presence, and ESG leadership.',
       author: 'M&A Team',
       date: '31 Dec, 2023',
-      image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80',
+      image: 'https://images.unsplash.com/photo-1795180138375-5f25eef9dd37?auto=format&fit=crop&w=800&q=80',
       content: `The landmark consolidation between premier regional facility management operators has officially concluded, solidifying NEXAAGEN as one of the world's most formidable integrated enterprise service partners.
 
 With combined operational revenues exceeding £1.7 billion and a workforce surpassing 130,000 colleagues, the unified company brings together deep sector specialisms across healthcare hygiene, hyperscale data centres, passenger transit terminals, and corporate headquarter campuses.`
@@ -186,7 +186,7 @@ With combined operational revenues exceeding £1.7 billion and a workforce surpa
           {/* Right Heritage Graphic / Visual */}
           <div className="lg:w-2/5 w-full relative aspect-[4/3] lg:aspect-auto self-stretch overflow-hidden">
             <img
-              src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=1200&q=80"
+              src="https://images.unsplash.com/photo-1795099102899-2c34acb09248?auto=format&fit=crop&w=1200&q=80"
               alt="NEXAAGEN Historic Craftsmanship and Heritage"
               className="w-full h-full object-cover object-center brightness-95"
             />
@@ -293,7 +293,7 @@ With combined operational revenues exceeding £1.7 billion and a workforce surpa
             <div className="lg:col-span-5 flex justify-center lg:justify-start">
               <div className="relative rounded-[24px] sm:rounded-[32px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 bg-white group">
                 <img
-                  src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=1200&q=80"
+                  src="https://images.unsplash.com/photo-1795230771041-821c645fe832?auto=format&fit=crop&w=1200&q=80"
                   alt="Founder of NEXAAGEN at Heritage Work Desk"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700 sepia-[0.3]"
                 />
@@ -353,7 +353,7 @@ With combined operational revenues exceeding £1.7 billion and a workforce surpa
             <div className="lg:col-span-5 flex justify-center lg:justify-start">
               <div className="relative rounded-[24px] sm:rounded-[32px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 bg-white group">
                 <img
-                  src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1200&q=80"
+                  src="https://images.unsplash.com/photo-1795180536929-e24553f1ceda?auto=format&fit=crop&w=1200&q=80"
                   alt="NEXAAGEN Heritage Service Driver Colleague"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700 grayscale"
                 />
@@ -413,7 +413,7 @@ With combined operational revenues exceeding £1.7 billion and a workforce surpa
             <div className="lg:col-span-5">
               <div className="relative rounded-[24px] sm:rounded-[32px] overflow-hidden shadow-xl h-[260px] sm:h-[300px] lg:h-[340px] w-full border border-slate-100 bg-white group">
                 <img
-                  src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1200&q=80"
+                  src="https://images.unsplash.com/photo-1795412288110-4669a977d984?auto=format&fit=crop&w=1200&q=80"
                   alt="NEXAAGEN Mid-Century Archival Street Scene"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 grayscale"
                 />
@@ -473,7 +473,7 @@ With combined operational revenues exceeding £1.7 billion and a workforce surpa
             <div className="lg:col-span-5 flex justify-center lg:justify-start">
               <div className="relative rounded-[24px] sm:rounded-[32px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 bg-white group">
                 <img
-                  src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=1200&q=80"
+                  src="https://images.unsplash.com/photo-1795257834381-cd7ec320fe39?auto=format&fit=crop&w=1200&q=80"
                   alt="Archival Newsletter and Senior Female Supervisors at NEXAAGEN"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700 grayscale"
                 />

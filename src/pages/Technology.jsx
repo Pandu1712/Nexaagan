@@ -149,7 +149,7 @@ export default function Technology() {
           <div className="lg:col-span-6">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100">
               <img 
-                src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=1200&q=80" 
+                src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1200&q=80" 
                 alt="NEXAAGEN Advance Operations Technology Specialist" 
                 className="w-full h-full object-cover"
               />
@@ -267,7 +267,7 @@ export default function Technology() {
           <div className="lg:col-span-6">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100">
               <img 
-                src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80" 
+                src="https://images.unsplash.com/photo-1713282458834-e384c2b70901?auto=format&fit=crop&w=1200&q=80" 
                 alt="NEXA-Q Auditor and Job Planning Mobile App" 
                 className="w-full h-full object-cover"
               />
@@ -293,7 +293,7 @@ export default function Technology() {
           <div className="lg:col-span-6 order-2 lg:order-1">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100">
               <img 
-                src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80" 
+                src="https://images.unsplash.com/photo-1665579911138-72421c1ca8ae?auto=format&fit=crop&w=1200&q=80" 
                 alt="NEXA-ABi Advanced Building Intelligence Data Hall" 
                 className="w-full h-full object-cover"
               />
@@ -358,7 +358,7 @@ export default function Technology() {
           <div className="lg:col-span-6">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100">
               <img 
-                src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=1200&q=80" 
+                src="https://images.unsplash.com/photo-1657539810416-ee7a3063ff45?auto=format&fit=crop&w=1200&q=80" 
                 alt="NEXA-Live Real-Time Customer Communication Platform" 
                 className="w-full h-full object-cover"
               />
@@ -381,7 +381,7 @@ export default function Technology() {
           {/* Glass architectural facade & tree canopy photography */}
           <div className="absolute inset-0 z-0">
             <img 
-              src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=2000&q=80" 
+              src="https://images.unsplash.com/photo-1663063664432-f7252beacac6?auto=format&fit=crop&w=2000&q=80" 
               alt="NEXAAGEN Enterprise Technology Innovation Quote" 
               className="w-full h-full object-cover object-center"
             />
@@ -398,7 +398,7 @@ export default function Technology() {
 
               <div className="flex items-center space-x-4 border-t border-slate-100 pt-4">
                 <img 
-                  src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80" 
+                  src="https://images.unsplash.com/photo-1660100970784-a1cc183a91b7?auto=format&fit=crop&w=200&q=80" 
                   alt="Ketan Patel - Group Chief Information Officer" 
                   className="w-12 h-12 rounded-full object-cover border-2 border-brand-orange"
                 />

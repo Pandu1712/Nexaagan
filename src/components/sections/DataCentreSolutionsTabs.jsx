@@ -13,7 +13,7 @@ export default function DataCentreSolutionsTabs() {
       line2: 'Management',
       title: 'Integrated Operations, Proven Control',
       subtitle: 'Every service, from maintenance and cleaning to energy, security, and soft services, is managed under one accountable structure.',
-      image: 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80',
+      image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80',
       bullets: [
         {
           label: 'Comprehensive IFM Model',
@@ -37,7 +37,7 @@ export default function DataCentreSolutionsTabs() {
       line2: 'Services',
       title: 'Mission-Critical Electrical & Mechanical Engineering',
       subtitle: 'Dedicated 24/7/365 certified engineering teams maintaining continuous electrical resilience, backup generation, and thermal stability.',
-      image: 'https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=1200&q=80',
+      image: 'https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=1200&q=80',
       bullets: [
         {
           label: 'Dual-Path Power Systems',
@@ -61,7 +61,7 @@ export default function DataCentreSolutionsTabs() {
       line2: 'Management',
       title: 'Predictive Planned Maintenance & Audit Governance',
       subtitle: 'Rigorous Standard Operating Procedures (SOPs) and Method of Procedure (MOP) execution guaranteeing zero unplanned maintenance interruptions.',
-      image: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80',
+      image: 'https://images.unsplash.com/photo-1563770660941-20978e870e26?auto=format&fit=crop&w=1200&q=80',
       bullets: [
         {
           label: 'Rigorous MOP Protocols',
@@ -85,7 +85,7 @@ export default function DataCentreSolutionsTabs() {
       line2: 'Cleaning',
       title: 'ISO 14644-1 Cleanroom & Sub-Floor Decontamination',
       subtitle: 'Specialized particulate decontamination protecting microprocessors, server fans, and optical transceivers from airborne contamination.',
-      image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=80',
+      image: 'https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?auto=format&fit=crop&w=1200&q=80',
       bullets: [
         {
           label: 'Class 8 Cleanroom Standards',
@@ -133,7 +133,7 @@ export default function DataCentreSolutionsTabs() {
       line2: 'Solutions',
       title: 'Real-Time Telemetry & Digital Twin Optimization',
       subtitle: 'Connecting millions of data points to visualize thermal heatmaps, dynamically modulate airflow, and prevent machine failures.',
-      image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80',
+      image: 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80',
       bullets: [
         {
           label: 'Automated PUE Telemetry',
@@ -157,7 +157,7 @@ export default function DataCentreSolutionsTabs() {
       line2: 'Management',
       title: 'Decarbonisation, Heat Recovery & Energy Efficiency',
       subtitle: 'Empowering data center operators to hit aggressive Net Zero 2035 targets through renewable microgrids and circular waste-heat recovery.',
-      image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=80',
+      image: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80',
       bullets: [
         {
           label: 'PUE Optimization Roadmaps',

@@ -6,7 +6,7 @@ export const servicesData = [
     shortTitle: "Integrated FM",
     category: "Turnkey Enterprise Operations",
     tagline: "Single-source operational governance, streamlined multi-site delivery, and optimized lifecycle asset performance.",
-    heroImage: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1920&q=80",
+    heroImage: "https://images.unsplash.com/photo-1657524433787-a30cefc92661?auto=format&fit=crop&w=1920&q=80",
     overview: "Consolidate hard engineering, specialist hygiene, statutory compliance, and workplace experience under one unified operational governance framework. NEXAAGEN Integrated Facility Management Services delivers transparent SLAs, real-time CAFM telemetry, and substantial economies of scale across enterprise estates.",
     benefits: [
       "Single point of contact and unified contract governance across nationwide portfolios",
@@ -46,7 +46,7 @@ export const servicesData = [
     shortTitle: "Pharmaceutical FM",
     category: "Life Sciences & Critical Environments",
     tagline: "Stringent GMP, cleanroom classification, validated HVAC pressure cascades, and sterile environment compliance.",
-    heroImage: "/assets/pharma/pharma-manufacturing-capsules.jpg",
+    heroImage: "https://images.unsplash.com/photo-1585435557343-3b092031a831?auto=format&fit=crop&w=1200&q=80",
     overview: "Specialized facility operations tailored for active pharmaceutical ingredient (API) manufacturing, biological laboratories, and packaging plants. NEXAAGEN ensures strict adherence to cGMP, FDA, and WHO standards with validated contamination control protocols and continuous environmental monitoring.",
     benefits: [
       "cGMP-compliant standard operating procedures (SOPs) with comprehensive audit trails",
@@ -86,7 +86,7 @@ export const servicesData = [
     shortTitle: "Hospital FM",
     category: "Healthcare & Clinical Infrastructure",
     tagline: "Uncompromising clinical infection control, medical gas management, and 99.99% emergency power reliability.",
-    heroImage: "/assets/nurses/nurse-patient-care.jpg",
+    heroImage: "https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?auto=format&fit=crop&w=1200&q=80",
     overview: "Delivering mission-critical support services across acute care hospitals, trauma centers, and clinical hubs. NEXAAGEN integrates clinical-grade bio-cleaning, NABH/JCI compliance, emergency power redundancy, and biomedical gas plant maintenance to support exceptional patient care.",
     benefits: [
       "Stringent healthcare-associated infection (HAI) prevention protocols with verified ATP assays",
@@ -126,7 +126,7 @@ export const servicesData = [
     shortTitle: "Hotel FM",
     category: "Hospitality & Guest Experience",
     tagline: "Flawless guest environments, acoustic luxury, premium culinary kitchen maintenance, and rapid 24/7 guestroom engineering.",
-    heroImage: "/assets/hotel/hotel-grand-luxury-lobby.jpg",
+    heroImage: "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=1200&q=80",
     overview: "Elevating luxury hospitality portfolios with discreet, white-glove engineering, housekeeping, and energy optimization. NEXAAGEN ensures silent MEP operations, pristine guest public zones, preventative kitchen machinery uptime, and intelligent guestroom climate controls.",
     benefits: [
       "Quiet-hours predictive engineering preventing disruptive guestroom interventions",
@@ -166,7 +166,7 @@ export const servicesData = [
     shortTitle: "Industrial & Commercial FM",
     category: "Enterprise & Production Facilities",
     tagline: "Resilient plant operations, commercial Grade-A office upkeep, heavy MEP reliability, and occupational safety excellence.",
-    heroImage: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1920&q=80",
+    heroImage: "https://images.unsplash.com/photo-1697530152990-2c47d3cf7d7a?auto=format&fit=crop&w=1920&q=80",
     overview: "Integrated facility solutions designed for heavy manufacturing plants, logistics hubs, and landmark Grade-A commercial complexes. NEXAAGEN combines industrial-grade safety standards (ISO 45001) with smart building efficiency to keep production lines moving and corporate towers running at peak performance.",
     benefits: [
       "Maximized industrial asset uptime through vibration analysis and thermal imaging",
@@ -206,7 +206,7 @@ export const servicesData = [
     shortTitle: "Housekeeping & Maintenance",
     category: "Workplace & Asset Upkeep",
     tagline: "Meticulous daily cleanliness coupled with proactive electrical, plumbing, and structural maintenance.",
-    heroImage: "/assets/housekeeping/housekeeping-commercial-cleaner.jpg",
+    heroImage: "https://images.unsplash.com/photo-1584467735871-8e85353a8413?auto=format&fit=crop&w=1200&q=80",
     overview: "Bridging high-standard hygienic housekeeping with preventative technical maintenance. NEXAAGEN provides unified multi-skilled teams that keep your premises immaculate while proactively resolving plumbing, lighting, carpentry, and aesthetic building wear-and-tear before issues arise.",
     benefits: [
       "Hybrid frontline teams addressing both hygiene and minor technical repairs simultaneously",
@@ -246,7 +246,7 @@ export const servicesData = [
     shortTitle: "HVAC & Mechanical",
     category: "Critical Hard Engineering",
     tagline: "Mission-critical chiller plant, substation, ventilation, and mechanical engineering ensuring 99.98% uptime.",
-    heroImage: "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1920&q=80",
+    heroImage: "https://images.unsplash.com/photo-1734067508667-f005bffaf01c?auto=format&fit=crop&w=1920&q=80",
     overview: "Comprehensive MEP (Mechanical, Electrical, and Plumbing) engineering that safeguards enterprise assets. From central chiller overhauls and air handling units (AHUs) to HT/LT electrical panels, transformers, and pumping systems, NEXAAGEN engineers ensure unyielding reliability and energy efficiency.",
     benefits: [
       "Condition-based predictive maintenance reducing emergency equipment breakdowns by 40%",
@@ -286,7 +286,7 @@ export const servicesData = [
     shortTitle: "Engineering & Projects",
     category: "Capital Projects & Modernisation",
     tagline: "Turnkey fit-outs, plant retrofits, energy decarbonisation engineering, and precision capital project governance.",
-    heroImage: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1920&q=80",
+    heroImage: "https://images.unsplash.com/photo-1721605854996-91e15604f33c?auto=format&fit=crop&w=1920&q=80",
     overview: "Delivering engineering advisory, asset retrofits, and facility modernization projects on time, on budget, and to international quality benchmarks. NEXAAGEN manages complex plant replacements, workspace reconfigurations, BMS migrations, and renewable solar installations with complete lifecycle transparency.",
     benefits: [
       "End-to-end PMO governance ensuring zero downtime during live facility renovations",
@@ -332,7 +332,7 @@ export const servicesData = [
     shortTitle: "Cleaning & Sanitisation",
     category: "Specialist Hygiene",
     tagline: "Clinical-grade sanitisation, robotic surface treatment, deep periodic disinfection, and infection prevention.",
-    heroImage: "https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?auto=format&fit=crop&w=1920&q=80",
+    heroImage: "https://images.unsplash.com/photo-1733758036781-91f32a366982?auto=format&fit=crop&w=1920&q=80",
     overview: "We create ultra-clean, safe, and hygienic work environments that instill total confidence in occupants and visitors. Utilizing autonomous scrubbing robotics, stabilized aqueous ozone (SAO), and certified antimicrobial barrier treatments, NEXAAGEN sets the benchmark for modern hygiene.",
     benefits: [
       "Hospital-grade surface sanitisation verified through scientific ATP luminescence tests",

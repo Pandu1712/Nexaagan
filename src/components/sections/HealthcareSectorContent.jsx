@@ -53,7 +53,7 @@ export default function HealthcareSectorContent() {
       id: 'critical-systems',
       label: 'Critical Systems Maintenance',
       title: 'Critical Systems Maintenance',
-      image: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1000&q=80',
+      image: '/assets/nurses/nurse-clinical-protective.jpg',
       imageAlt: 'NEXAAGEN Hospital MEP Critical Systems Engineer',
       intro:
         "Reliable systems keep care moving. NEXAAGEN manages HVAC, medical gas, electrical, and automation systems to keep infrastructure running without pause; through on-site teams, real-time monitoring, and scheduled maintenance that works around clinical operations.",
@@ -91,7 +91,7 @@ export default function HealthcareSectorContent() {
       id: 'integrated-delivery',
       label: 'Integrated Facilities Delivery',
       title: 'Integrated Facilities Delivery',
-      image: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1000&q=80',
+      image: 'https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=1200&q=80',
       imageAlt: 'NEXAAGEN Healthcare Integrated Engineering Technicians',
       intro:
         'Integrated services improve performance. NEXAAGEN bundles cleaning, engineering, portering, waste, pest control, and support services under one accountable FM team; reducing delays, overlaps, and misalignment across your site.',
@@ -134,7 +134,7 @@ export default function HealthcareSectorContent() {
       id: 'story-robotics',
       tag: 'Healthcare',
       title: 'Redefining Healthcare FM Through Robotics and Ozone-Based Cleaning',
-      image: 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1000&q=80',
+      image: 'https://images.unsplash.com/photo-1538108149393-fbbd81895907?auto=format&fit=crop&w=1200&q=80',
       link: '/contact',
     },
     {
@@ -155,7 +155,7 @@ export default function HealthcareSectorContent() {
       id: 'story-ripple',
       tag: 'Healthcare',
       title: 'Reducing carbon at the Ripple Retreat – Positive customer impact and legacy',
-      image: 'https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?auto=format&fit=crop&w=1000&q=80',
+      image: 'https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=80',
       link: '/contact',
     },
   ];
@@ -248,7 +248,7 @@ export default function HealthcareSectorContent() {
             <div className="lg:col-span-5 flex justify-center">
               <div className="rounded-3xl overflow-hidden shadow-lg border border-[#E5E7EB] max-w-md w-full">
                 <img
-                  src="/assets/nurses/nurse-clinical-protective.jpg"
+                  src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=1200&q=80"
                   alt="NEXAAGEN Clinical Healthcare Nursing Staff"
                   className="w-full h-auto object-cover rounded-3xl"
                 />
@@ -381,7 +381,7 @@ export default function HealthcareSectorContent() {
             {/* Left Photo: Sunlit green tree canopy with modern hospital building */}
             <div className="lg:col-span-6 rounded-3xl overflow-hidden shadow-md flex justify-center">
               <img
-                src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80"
+                src="/assets/sectors/sector-healthcare.jpg"
                 alt="NEXAAGEN Sustainable Healthcare Building"
                 className="w-full h-auto object-cover rounded-3xl"
               />
@@ -706,7 +706,7 @@ export default function HealthcareSectorContent() {
             <div className="lg:col-span-5 flex justify-center lg:justify-end">
               <div className="relative rounded-2xl overflow-hidden shadow-sm aspect-[4/3] sm:aspect-[16/10] lg:aspect-[4/3] max-h-[380px] w-full max-w-[420px]">
                 <img
-                  src="/assets/nurses/nurse-patient-care.jpg"
+                  src="https://images.unsplash.com/photo-1512678080530-7760d81faba6?auto=format&fit=crop&w=1200&q=80"
                   alt="NEXAAGEN Healthcare Clinical Support and Nursing Staff"
                   className="w-full h-full object-cover object-center rounded-2xl border border-[#E5E7EB]"
                 />

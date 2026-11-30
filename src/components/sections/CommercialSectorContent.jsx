@@ -183,7 +183,7 @@ export default function CommercialSectorContent() {
       id: 'story-2',
       tag: 'Sustainability',
       title: "Driving sustainability goals to enhance London's natural heritage with The Royal Parks",
-      image: 'https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1200&q=80',
+      image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80',
       link: '/contact',
     },
     {
@@ -484,7 +484,7 @@ export default function CommercialSectorContent() {
             <div className="lg:col-span-5 flex justify-center lg:justify-end">
               <div className="relative rounded-2xl overflow-hidden shadow-sm aspect-[4/3] sm:aspect-[16/10] lg:aspect-[4/3] max-h-[340px] w-full max-w-[420px]">
                 <img
-                  src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80"
+                  src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1200&q=80"
                   alt="NEXAAGEN Facilities Engineering & Maintenance Services"
                   className="w-full h-full object-cover object-center rounded-2xl border border-[#E5E7EB]"
                 />

@@ -34,7 +34,7 @@ export const newsData = [
     readTime: "6 min read",
     author: "NEXAAGEN Team",
     featured: true,
-    image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80",
+    image: "https://images.unsplash.com/photo-1737900028955-94fb6a85a1c5?auto=format&fit=crop&w=800&q=80",
     content: "During the critical pre-commissioning window, hyperscale data centre facilities must transition from industrial construction zones to sub-micron particle-free operational zones."
   },
   {
@@ -49,7 +49,7 @@ export const newsData = [
     date: "09 Jul, 2026",
     readTime: "4 min read",
     author: "NEXAAGEN Team",
-    image: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80",
+    image: "https://images.unsplash.com/photo-1737703638422-2cfa152cdcb7?auto=format&fit=crop&w=800&q=80",
     content: "As India's aviation network expands exponentially, NEXAAGEN's integrated facility management powers world-class terminal operations, passenger comfort, and zero-downtime maintenance."
   },
   {
@@ -64,7 +64,7 @@ export const newsData = [
     date: "06 Jul, 2026",
     readTime: "4 min read",
     author: "NEXAAGEN Team",
-    image: "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80",
+    image: "https://images.unsplash.com/photo-1737227671689-63f46fdf474d?auto=format&fit=crop&w=800&q=80",
     content: "Data centre commissioning requires an uncompromising standard of environmental cleanliness. Before delicate optical transceivers and hyperscale GPU clusters are energized, the physical room must be completely cleared of conductive sub-micron construction debris."
   },
   {
@@ -109,7 +109,7 @@ export const newsData = [
     date: "05 Feb, 2026",
     readTime: "4 min read",
     author: "NEXAAGEN Team",
-    image: "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=80",
+    image: "https://images.unsplash.com/photo-1678453147620-d4866d7562e8?auto=format&fit=crop&w=800&q=80",
     content: "Evolve 2026 united nearly 300 branch leaders, operations managers, and frontline supervisors across India to map our strategic roadmap and client delivery standards."
   },
   {
@@ -154,7 +154,7 @@ export const newsData = [
     date: "02 Dec, 2025",
     readTime: "5 min read",
     author: "NEXAAGEN Team",
-    image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80",
+    image: "https://images.unsplash.com/photo-1414690165279-49ab0a9a7e66?auto=format&fit=crop&w=800&q=80",
     content: "Integrated Facilities Management ensures mechanical cooling, emergency generators, fire suppression, and physical security operate synchronously with zero downtime."
   },
   {
@@ -169,7 +169,7 @@ export const newsData = [
     date: "15 Nov, 2025",
     readTime: "5 min read",
     author: "NEXAAGEN Team",
-    image: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80",
+    image: "https://images.unsplash.com/photo-1634245482259-edd9f5786050?auto=format&fit=crop&w=800&q=80",
     content: "India's fast-growing data centre sector demands innovative chiller containment, free-cooling optimization, and power factor engineering to lower PUE below 1.25."
   },
   {
@@ -184,7 +184,7 @@ export const newsData = [
     date: "12 Nov, 2025",
     readTime: "4 min read",
     author: "NEXAAGEN Team",
-    image: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80",
+    image: "https://images.unsplash.com/photo-1504917599217-d4dc5ebe6122?auto=format&fit=crop&w=800&q=80",
     content: "ISO standards form the backbone of audited quality, environmental compliance, information security, and worker occupational health across critical infrastructure."
   },
 
@@ -233,7 +233,7 @@ export const newsData = [
     date: "13 Oct, 2025",
     readTime: "5 min read",
     author: "Girish A Sharmaa",
-    image: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=80",
+    image: "https://images.unsplash.com/photo-1621609764095-b32bbe35cf3a?auto=format&fit=crop&w=800&q=80",
     content: "Discover key takeaways from Tech Week Singapore on high-density liquid cooling, direct-to-chip heat extraction, and autonomous robotics for mission-critical estates."
   },
   {
@@ -248,7 +248,7 @@ export const newsData = [
     date: "19 Sep, 2025",
     readTime: "4 min read",
     author: "NEXAAGEN Team",
-    image: "https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?auto=format&fit=crop&w=800&q=80",
+    image: "https://images.unsplash.com/photo-1668383207188-f5474588d674?auto=format&fit=crop&w=800&q=80",
     content: "Facilities management in Indian automotive manufacturing hubs keeps robotic assembly lines and paint shops pristine, minimizing micro-particulate defects."
   },
   {
@@ -278,7 +278,7 @@ export const newsData = [
     date: "09 Sep, 2025",
     readTime: "4 min read",
     author: "NEXAAGEN Team",
-    image: "https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80",
+    image: "https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=800&q=80",
     content: "NEXAAGEN India signs MoU with Don Bosco ITI to provide specialized technical training, apprenticeships, and employment tracks for mission-critical data centre technicians."
   },
   {
@@ -293,7 +293,7 @@ export const newsData = [
     date: "07 Aug, 2025",
     readTime: "5 min read",
     author: "NEXAAGEN Team",
-    image: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80",
+    image: "https://images.unsplash.com/photo-1553272725-086100aecf5e?auto=format&fit=crop&w=800&q=80",
     content: "Data-led facilities management in Indian manufacturing facilities converts telemetry into preventative actions, lowering unplanned motor outages by up to 34%."
   },
   {
@@ -308,7 +308,7 @@ export const newsData = [
     date: "07 Jul, 2025",
     readTime: "4 min read",
     author: "NEXAAGEN Team",
-    image: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80",
+    image: "https://images.unsplash.com/photo-1550439062-609e1531270e?auto=format&fit=crop&w=800&q=80",
     content: "Integrated Facility Management for modern corporate headquarters merges acoustic zoning, biophilic design, and concierge services to create magnetic workplaces."
   },
   {
@@ -323,7 +323,7 @@ export const newsData = [
     date: "30 Jun, 2025",
     readTime: "5 min read",
     author: "NEXAAGEN Team",
-    image: "https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=800&q=80",
+    image: "https://images.unsplash.com/photo-1634245481935-1a496162ae15?auto=format&fit=crop&w=800&q=80",
     content: "Compliance in Indian manufacturing environments requires daily toolbox talks, certified PPE standards, and zero-tolerance electrical isolation protocols."
   },
   {
@@ -338,7 +338,7 @@ export const newsData = [
     date: "19 Jun, 2025",
     readTime: "3 min read",
     author: "NEXAAGEN Team",
-    image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80",
+    image: "https://images.unsplash.com/photo-1736892868682-1c7e9c3e743c?auto=format&fit=crop&w=800&q=80",
     content: "Through ISO 50001 Energy Management compliance, NEXAAGEN helps clients achieve audited energy conservation and greenhouse gas emission monitoring."
   },
   {
@@ -353,7 +353,7 @@ export const newsData = [
     date: "12 Jun, 2025",
     readTime: "4 min read",
     author: "NEXAAGEN Team",
-    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80",
+    image: "https://images.unsplash.com/photo-1730584474429-677ae85c87ef?auto=format&fit=crop&w=800&q=80",
     content: "NEXAAGEN Carbon Emission Dashboard for commercial malls aggregates HVAC, refrigeration, and lighting consumption to reveal immediate decarbonisation opportunities."
   },
   {
@@ -387,7 +387,7 @@ export const newsData = [
     date: "27 May, 2025",
     readTime: "5 min read",
     author: "NEXAAGEN Team",
-    image: "https://images.unsplash.com/photo-1540339832862-474599807836?auto=format&fit=crop&w=800&q=80",
+    image: "https://images.unsplash.com/photo-1730584476053-35289e6b1575?auto=format&fit=crop&w=800&q=80",
     content: "Explore insights from Airport Show Dubai on automated boarding gates, passenger baggage robotics, and sustainable airfield maintenance."
   },
   {
@@ -402,7 +402,7 @@ export const newsData = [
     date: "22 May, 2025",
     readTime: "5 min read",
     author: "NEXAAGEN Team",
-    image: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80",
+    image: "https://images.unsplash.com/photo-1736813133855-6f9e865f2976?auto=format&fit=crop&w=800&q=80",
     content: "With the growth of AI in Data Centres, continuous power demand and liquid cooling management require real-time AI telemetry and precision mechanical oversight."
   },
   {
@@ -432,7 +432,7 @@ export const newsData = [
     date: "01 Jun, 2024",
     readTime: "5 min read",
     author: "NEXAAGEN Team",
-    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80",
+    image: "https://images.unsplash.com/photo-1736901217584-288ee5b71cf8?auto=format&fit=crop&w=800&q=80",
     content: "Celebrating two decades of delivering world-class facility management across India's largest infrastructure hubs, smart cities, and corporate campuses."
   },
   {
@@ -447,7 +447,7 @@ export const newsData = [
     date: "15 Apr, 2024",
     readTime: "4 min read",
     author: "NEXAAGEN Team",
-    image: "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80",
+    image: "https://images.unsplash.com/photo-1726736668946-248a43bdf736?auto=format&fit=crop&w=800&q=80",
     content: "Specialist mechanical and electrical engineering provider Arthur McKay completes full integration into NEXAAGEN Group, unifying technical capabilities."
   },
   {
@@ -462,7 +462,7 @@ export const newsData = [
     date: "10 Mar, 2024",
     readTime: "4 min read",
     author: "NEXAAGEN Team",
-    image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80",
+    image: "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=800&q=80",
     content: "Group-wide colleague survey launches to gather insights from over 130,000 colleagues across 35 countries, driving continuous workplace improvements."
   }
 ];

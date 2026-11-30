@@ -8,7 +8,11 @@ import {
   Download,
   Building2, 
   ChevronRight,
-  TrendingUp
+  TrendingUp,
+  Activity,
+  Globe,
+  Zap,
+  Lock
 } from 'lucide-react';
 import { sectorsData } from '../data/sectorsData';
 import { newsData } from '../data/newsData';
@@ -325,32 +329,112 @@ export default function SectorDetail() {
               </div>
             </div>
 
-            {/* Two-Column Card: Image on Left + 3 Pillars on Right */}
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
-              {/* Left Column: Clean Data Centre Server Room Image */}
-              <div className="lg:col-span-5">
-                <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden aspect-[4/3] sm:aspect-[4/3.5] shadow-lg border border-slate-100 group">
+            {/* Two-Column Card: Image on Left + 3 Pillars on Right with Equal 50/50 Width & Interactive Effects */}
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-stretch">
+              {/* Left Column: Clean Data Centre Server Room Image with High-Tech Glow & Status Badge */}
+              <div className="w-full flex flex-col justify-center">
+                <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-xl border border-slate-200/80 group w-full h-full min-h-[380px] sm:min-h-[460px]">
                   <img
                     src={sector.whyChooseImage || sector.introImage}
                     alt={sector.whyChooseHeading}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                     loading="lazy"
                   />
+                  {/* Subtle Gradient Vignette */}
+                  <div className="absolute inset-0 bg-gradient-to-t from-brand-navy/85 via-transparent to-transparent pointer-events-none" />
+
+                  {/* High-Tech Live Status Badge Overlay */}
+                  <div className="absolute bottom-5 left-5 right-5 p-4 rounded-2xl bg-brand-navy/90 backdrop-blur-md border border-white/20 text-white shadow-xl flex items-center justify-between">
+                    <div>
+                      <span className="text-xs uppercase tracking-wider text-emerald-400 font-bold flex items-center gap-2 mb-0.5">
+                        <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse" />
+                        99.999% Critical Uptime
+                      </span>
+                      <p className="text-xs text-slate-300">
+                        Tier III & Tier IV Standardized Protocols
+                      </p>
+                    </div>
+                    <div className="w-9 h-9 rounded-xl bg-white/10 flex items-center justify-center text-white flex-shrink-0">
+                      <Activity className="w-5 h-5 text-emerald-400 animate-pulse" />
+                    </div>
+                  </div>
                 </div>
               </div>
 
-              {/* Right Column: 3 Pillars with Clean Typography */}
-              <div className="lg:col-span-7 space-y-6 sm:space-y-8">
-                {sector.whyChoosePillars.map((pillar) => (
-                  <div key={pillar.id} className="space-y-2">
-                    <h3 className="font-heading font-bold text-brand-navy text-lg sm:text-xl leading-snug">
-                      {pillar.title}
-                    </h3>
-                    <p className="text-slate-600 text-xs sm:text-sm lg:text-[15px] leading-relaxed">
-                      {pillar.description}
-                    </p>
-                  </div>
-                ))}
+              {/* Right Column: 3 Pillars with Interactive Card Effects, Glow & Micro-animations */}
+              <div className="w-full flex flex-col justify-between space-y-4 sm:space-y-5">
+                {sector.whyChoosePillars.map((pillar, pIdx) => {
+                  const pillarStyles = [
+                    {
+                      borderColor: 'border-l-emerald-600',
+                      iconBg: 'bg-emerald-50 text-emerald-600 group-hover:bg-emerald-600 group-hover:text-white',
+                      glowColor: 'bg-emerald-500/10',
+                      hoverText: 'group-hover:text-emerald-700',
+                      badgeNum: '01',
+                      badgeBg: 'text-emerald-700 bg-emerald-50 border-emerald-200',
+                      icon: ShieldCheck,
+                    },
+                    {
+                      borderColor: 'border-l-[#FF5722]',
+                      iconBg: 'bg-orange-50 text-[#FF5722] group-hover:bg-gradient-to-r group-hover:from-[#FF5722] group-hover:to-[#D8232A] group-hover:text-white',
+                      glowColor: 'bg-orange-500/10',
+                      hoverText: 'group-hover:text-[#FF5722]',
+                      badgeNum: '02',
+                      badgeBg: 'text-[#FF5722] bg-orange-50 border-orange-200',
+                      icon: Zap,
+                    },
+                    {
+                      borderColor: 'border-l-[#0066CC]',
+                      iconBg: 'bg-blue-50 text-[#0066CC] group-hover:bg-[#0066CC] group-hover:text-white',
+                      glowColor: 'bg-blue-500/10',
+                      hoverText: 'group-hover:text-[#0066CC]',
+                      badgeNum: '03',
+                      badgeBg: 'text-[#0066CC] bg-blue-50 border-blue-200',
+                      icon: Globe,
+                    },
+                  ];
+
+                  const style = pillarStyles[pIdx % pillarStyles.length];
+                  const IconComp = style.icon;
+
+                  return (
+                    <div
+                      key={pillar.id || pIdx}
+                      className={`group relative p-5 sm:p-6 rounded-2xl bg-slate-50/80 hover:bg-white border border-slate-200/80 border-l-4 ${style.borderColor} shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 overflow-hidden flex flex-col justify-between`}
+                    >
+                      {/* Ambient Glow on Hover */}
+                      <div className={`absolute -right-12 -top-12 w-28 h-28 ${style.glowColor} rounded-full blur-2xl group-hover:scale-150 transition-transform duration-500 pointer-events-none`} />
+
+                      <div>
+                        {/* Header Row: Icon + Badge */}
+                        <div className="flex items-center justify-between mb-3.5">
+                          <div className={`w-10 h-10 rounded-xl ${style.iconBg} flex items-center justify-center font-bold shadow-sm transition-all duration-300 group-hover:scale-110`}>
+                            <IconComp className="w-5 h-5 transition-transform duration-300" />
+                          </div>
+                          <span className={`text-[11px] font-heading font-extrabold px-2.5 py-0.5 rounded-full border ${style.badgeBg} uppercase tracking-wider`}>
+                            Pillar {style.badgeNum}
+                          </span>
+                        </div>
+
+                        {/* Title with Smooth Hover Color Transition */}
+                        <h3 className={`font-heading font-bold text-slate-900 ${style.hoverText} text-lg sm:text-xl leading-snug transition-colors mb-2`}>
+                          {pillar.title}
+                        </h3>
+
+                        {/* Description */}
+                        <p className="text-slate-600 text-xs sm:text-sm lg:text-[14.5px] leading-relaxed">
+                          {pillar.description}
+                        </p>
+                      </div>
+
+                      {/* Micro-interaction bottom highlight indicator */}
+                      <div className="mt-3 pt-2.5 border-t border-slate-100 flex items-center text-xs font-semibold text-slate-400 group-hover:text-slate-700 transition-colors">
+                        <CheckCircle2 className="w-3.5 h-3.5 mr-1.5 text-emerald-500" />
+                        <span>Certified NEXAAGEN Operating Protocol</span>
+                      </div>
+                    </div>
+                  );
+                })}
               </div>
             </div>
 

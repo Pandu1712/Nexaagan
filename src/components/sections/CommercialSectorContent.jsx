@@ -202,21 +202,23 @@ export default function CommercialSectorContent() {
           ========================================================================= */}
       <section className="py-4 sm:py-6 bg-[#FAFAFA]">
         <div className="container-custom">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             {/* Left Card: Commercial FM */}
-            <div className="lg:col-span-5 bg-white p-8 sm:p-10 rounded-3xl shadow-sm border border-[#EAEAEA]">
-              <h3 className="text-3xl sm:text-4xl font-bold text-brand-navy mb-5">
+            <div className="lg:col-span-5 bg-white p-6 sm:p-8 rounded-3xl shadow-sm space-y-4">
+              <h3 className="text-xl sm:text-2xl font-heading font-bold text-brand-navy tracking-tight">
                 Commercial FM
               </h3>
-              <p className="text-base sm:text-lg text-slate-600 leading-relaxed mb-8">
+              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                 Our mission's BEST strategy and ethos addresses five areas of concern highlighted by industry leaders in reference to facilities management: Experiences, Productivity, Practices, Resilience and Outcomes.
               </p>
-              <Link
-                to="/about"
-                className="inline-flex items-center justify-center px-7 py-3.5 rounded-full bg-gradient-to-r from-[#E03A00] to-[#FF5E00] text-white font-semibold text-sm shadow-md hover:shadow-lg hover:brightness-105 transition-all duration-300"
-              >
-                Our Mission &amp; Best Strategy
-              </Link>
+              <div className="pt-1">
+                <Link
+                  to="/about"
+                  className="inline-flex items-center justify-center px-6 py-2.5 rounded-full bg-gradient-to-r from-[#E03A00] to-[#FF5E00] text-white font-semibold text-xs sm:text-sm shadow-md hover:shadow-lg hover:brightness-105 transition-all duration-300"
+                >
+                  Our Mission &amp; Best Strategy
+                </Link>
+              </div>
             </div>
 
             {/* Right: 5 BEST Accordions */}
@@ -224,22 +226,22 @@ export default function CommercialSectorContent() {
               {bestAccordions.map((acc, idx) => {
                 const isOpen = openBestIndex === idx;
                 return (
-                  <div key={idx} className="py-5">
+                  <div key={idx} className="py-3.5 sm:py-4 first:pt-0 last:pb-0">
                     <button
                       onClick={() => toggleBest(idx)}
                       className="w-full flex items-center justify-between text-left group focus:outline-none"
                     >
-                      <span className="text-lg sm:text-xl font-medium text-[#1E293B] group-hover:text-[#E03A00] transition-colors pr-4">
+                      <span className="text-sm sm:text-base font-bold text-[#1E293B] group-hover:text-[#E03A00] transition-colors pr-4">
                         {acc.title}
                       </span>
                       <div
-                        className={`w-9 h-9 rounded-full flex items-center justify-center border transition-all duration-300 shrink-0 ${
+                        className={`w-8 h-8 rounded-full flex items-center justify-center border transition-all duration-300 shrink-0 ${
                           isOpen
                             ? 'bg-[#E03A00] text-white border-[#E03A00] rotate-45'
                             : 'border-[#FFD2C2] text-[#E03A00] bg-white group-hover:border-[#E03A00]'
                         }`}
                       >
-                        <Plus className="w-5 h-5" />
+                        <Plus className="w-4 h-4" />
                       </div>
                     </button>
                     <AnimatePresence>
@@ -251,7 +253,7 @@ export default function CommercialSectorContent() {
                           transition={{ duration: 0.25 }}
                           className="overflow-hidden"
                         >
-                          <p className="pt-4 text-base text-slate-600 leading-relaxed">
+                          <p className="pt-3 text-xs sm:text-sm text-slate-600 leading-relaxed pr-8">
                             {acc.content}
                           </p>
                         </motion.div>
@@ -270,28 +272,28 @@ export default function CommercialSectorContent() {
           ========================================================================= */}
       <section className="py-4 sm:py-6 bg-transparent">
         <div className="container-custom">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             {/* Left: 4 Service Accordions */}
             <div className="lg:col-span-7 divide-y divide-[#E2E8F0] order-2 lg:order-1">
               {serviceAccordions.map((srv, idx) => {
                 const isOpen = openServiceIndex === idx;
                 return (
-                  <div key={idx} className="py-5">
+                  <div key={idx} className="py-3.5 sm:py-4 first:pt-0 last:pb-0">
                     <button
                       onClick={() => toggleService(idx)}
                       className="w-full flex items-center justify-between text-left group focus:outline-none"
                     >
-                      <span className="text-lg sm:text-xl font-medium text-[#1E293B] group-hover:text-[#E03A00] transition-colors pr-4">
+                      <span className="text-sm sm:text-base font-bold text-[#1E293B] group-hover:text-[#E03A00] transition-colors pr-4">
                         {srv.title}
                       </span>
                       <div
-                        className={`w-9 h-9 rounded-full flex items-center justify-center border transition-all duration-300 shrink-0 ${
+                        className={`w-8 h-8 rounded-full flex items-center justify-center border transition-all duration-300 shrink-0 ${
                           isOpen
                             ? 'bg-[#E03A00] text-white border-[#E03A00] rotate-45'
                             : 'border-[#FFD2C2] text-[#E03A00] bg-white group-hover:border-[#E03A00]'
                         }`}
                       >
-                        <Plus className="w-5 h-5" />
+                        <Plus className="w-4 h-4" />
                       </div>
                     </button>
                     <AnimatePresence>
@@ -303,7 +305,7 @@ export default function CommercialSectorContent() {
                           transition={{ duration: 0.25 }}
                           className="overflow-hidden"
                         >
-                          <p className="pt-4 text-base text-slate-600 leading-relaxed">
+                          <p className="pt-3 text-xs sm:text-sm text-slate-600 leading-relaxed pr-8">
                             {srv.content}
                           </p>
                         </motion.div>
@@ -315,19 +317,21 @@ export default function CommercialSectorContent() {
             </div>
 
             {/* Right Card */}
-            <div className="lg:col-span-5 bg-[#FAFAFA] p-8 sm:p-10 rounded-3xl border border-[#EAEAEA] order-1 lg:order-2">
-              <h3 className="text-2xl sm:text-3xl font-bold text-brand-navy leading-tight mb-5">
+            <div className="lg:col-span-5 bg-[#FAFAFA] p-6 sm:p-8 rounded-3xl space-y-4 order-1 lg:order-2">
+              <h3 className="text-xl sm:text-2xl font-heading font-bold text-brand-navy leading-snug tracking-tight">
                 Services for commercial facilities spaces to operate at their best
               </h3>
-              <p className="text-base text-slate-600 leading-relaxed mb-8">
+              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                 NEXAAGEN exists to help make people and places the best they can be through market-leading facilities services that deliver best outcomes.
               </p>
-              <Link
-                to="/contact"
-                className="inline-flex items-center justify-center px-7 py-3 rounded-full bg-gradient-to-r from-[#E03A00] to-[#FF5E00] text-white font-semibold text-sm shadow-md hover:shadow-lg hover:brightness-105 transition-all duration-300"
-              >
-                Contact Us
-              </Link>
+              <div className="pt-1">
+                <Link
+                  to="/contact"
+                  className="inline-flex items-center justify-center px-6 py-2.5 rounded-full bg-gradient-to-r from-[#E03A00] to-[#FF5E00] text-white font-semibold text-xs sm:text-sm shadow-md hover:shadow-lg hover:brightness-105 transition-all duration-300"
+                >
+                  Contact Us
+                </Link>
+              </div>
             </div>
           </div>
         </div>

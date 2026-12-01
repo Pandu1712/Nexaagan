@@ -43,12 +43,30 @@ body,
     background-color: var(--app-bg);
   }
 
-  #root {
+  #root,
+  main {
     width: 100%;
     min-width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
     margin: 0;
     padding: 0;
     background-color: var(--app-bg);
+  }
+
+  img,
+  video,
+  canvas {
+    max-width: 100%;
+  }
+
+  /* Prevent long heading spans from overflowing on mobile & tablet viewports */
+  @media (max-width: 1279px) {
+    h1 .sm\:whitespace-nowrap,
+    h2 .sm\:whitespace-nowrap,
+    h3 .sm\:whitespace-nowrap {
+      white-space: normal !important;
+    }
   }
 
   html {
@@ -405,15 +423,29 @@ section.pb-10 {
 }
 
 .sr-left {
-  transform: translate3d(-26px, 0, 0);
+  transform: translate3d(-14px, 0, 0);
 }
 
 .sr-vertical {
-  transform: translate3d(0, 24px, 0);
+  transform: translate3d(0, 16px, 0);
 }
 
 .sr-reveal[data-reveal-dir='from-top'] {
-  transform: translate3d(0, -24px, 0);
+  transform: translate3d(0, -16px, 0);
+}
+
+@media (min-width: 640px) {
+  .sr-left {
+    transform: translate3d(-26px, 0, 0);
+  }
+
+  .sr-vertical {
+    transform: translate3d(0, 24px, 0);
+  }
+
+  .sr-reveal[data-reveal-dir='from-top'] {
+    transform: translate3d(0, -24px, 0);
+  }
 }
 
 .sr-reveal.is-revealed {

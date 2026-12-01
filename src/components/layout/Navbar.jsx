@@ -130,7 +130,7 @@ export default function Navbar({ showTopBar = true }) {
                 <img
                   src="/assets/logo/nexaagen-logo-banner.jpg"
                   alt="Nexaagen Integrated Facility Management"
-                  className="h-11 sm:h-12 md:h-13 w-auto max-w-[200px] sm:max-w-[240px] md:max-w-[280px] object-contain rounded-xl shadow-sm border border-purple-950/20 group-hover:shadow-md group-hover:scale-[1.02] transition-all duration-200"
+                  className="h-10 sm:h-12 md:h-13 w-auto max-w-[165px] sm:max-w-[230px] md:max-w-[270px] object-contain rounded-xl shadow-sm border border-purple-950/20 group-hover:shadow-md group-hover:scale-[1.02] transition-all duration-200"
                 />
               </Link>
 

@@ -214,20 +214,21 @@ export default function FacilitiesManagementContent({ service }) {
 
 
       {/* ============================================================== */}
-      {/* SECTION 2: FOR PRIVATE AND PUBLIC SECTORS (Screenshots 2 & 3)   */}
+      {/* SECTION 2: FOR PRIVATE AND PUBLIC SECTORS (Equal Heights)       */}
       {/* ============================================================== */}
       <section className="section-padding bg-transparent">
         <div className="container-custom">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-            {/* Left Column: Director Portrait Photo */}
-            <div className="lg:col-span-5">
-              <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100 aspect-[4/3] max-w-md mx-auto group">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
+            {/* Left Column: Equal Height Director Portrait Photo */}
+            <div className="lg:col-span-5 flex flex-col">
+              <div className="relative rounded-3xl overflow-hidden shadow-xl w-full h-full flex-1 min-h-[320px] sm:min-h-[360px] group">
                 <img
                   src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=85"
                   alt="NEXAAGEN Senior Facilities Operations Director"
-                  className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                  className="absolute inset-0 w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
                 />
-                <div className="absolute bottom-4 left-4 right-4 bg-brand-navy/90 backdrop-blur-md text-white p-4 rounded-2xl border border-white/10">
+                <div className="absolute inset-0 bg-gradient-to-t from-brand-navy/60 via-transparent to-transparent pointer-events-none" />
+                <div className="absolute bottom-4 left-4 right-4 bg-brand-navy/90 backdrop-blur-md text-white p-4 rounded-2xl">
                   <p className="text-xs font-bold uppercase tracking-wider text-brand-orange">
                     Operational Leadership
                   </p>
@@ -238,8 +239,8 @@ export default function FacilitiesManagementContent({ service }) {
               </div>
             </div>
 
-            {/* Right Column: Content + Checkpoints */}
-            <div className="lg:col-span-7 space-y-6">
+            {/* Right Column: Content + Checkpoints (Equal Height Matched) */}
+            <div className="lg:col-span-7 flex flex-col justify-between space-y-5 py-1">
               <h2 className="text-xl sm:text-2xl lg:text-3xl xl:text-[34px] font-heading font-bold text-brand-navy tracking-tight leading-snug">
                 <span className="block sm:inline sm:whitespace-nowrap">Facilities Management for</span>{' '}
                 <br className="hidden sm:inline" />

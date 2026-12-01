@@ -44,12 +44,10 @@ export default function AboutUs() {
       icon: Users,
       color: 'from-blue-600 to-indigo-700',
       textColor: 'text-blue-500',
-      description: 'Skilled, vetted, and safety-trained personnel deployed with clear role definitions, site induction, and active supervisory oversight.',
+      description: 'Vetted, safety-trained on-site teams led by dedicated supervisors.',
       points: [
-        'Role-based deployment tailored to facility criticality',
-        'Mandatory site induction and safety orientation',
-        'Continuous technical and task-specific training programmes',
-        'Dedicated on-site supervisors ensuring quality execution'
+        'Site-critical role deployment & induction',
+        'Continuous technical training & oversight'
       ]
     },
     {
@@ -59,12 +57,10 @@ export default function AboutUs() {
       icon: Layers,
       color: 'from-teal-600 to-cyan-700',
       textColor: 'text-teal-500',
-      description: 'Standardised operating procedures, daily inspection checklists, and structured maintenance calendars ensuring consistency across sites.',
+      description: 'Standardised SOPs and digital checklists ensuring multi-site consistency.',
       points: [
-        'Site-specific SOPs, task checklists, and maintenance schedules',
-        'Standardised escalation matrices and incident protocols',
-        'Digital inspection logs and compliance records',
-        'Consumable tracking and cost-control mechanisms'
+        'Site-specific SOPs & task schedules',
+        'Digital audit logs & escalation protocols'
       ]
     },
     {
@@ -74,12 +70,10 @@ export default function AboutUs() {
       icon: Wrench,
       color: 'from-amber-500 to-orange-600',
       textColor: 'text-amber-500',
-      description: 'Safeguarding MEP infrastructure, central plant equipment, and physical facilities through rigorous planned preventative maintenance (PPM).',
+      description: 'Safeguarding MEP and plant infrastructure via scheduled PPM.',
       points: [
-        'Complete asset register, tagging, and condition assessments',
-        'Planned preventative maintenance to avoid unplanned downtime',
-        'Strict statutory compliance for electrical, HVAC, and fire systems',
-        'Vendor coordination and OEM service performance management'
+        'Asset tagging & preventative maintenance',
+        'Electrical, HVAC & fire compliance'
       ]
     },
     {
@@ -89,12 +83,10 @@ export default function AboutUs() {
       icon: TrendingUp,
       color: 'from-purple-600 to-pink-700',
       textColor: 'text-purple-500',
-      description: 'Objective KPI tracking, regular client review meetings, and continuous process optimisation to maximise operational value.',
+      description: 'KPI-driven SLA tracking and regular reviews for optimal value.',
       points: [
-        'Transparent KPI dashboards and monthly operational reporting',
-        'Formal client governance meetings and review cadence',
-        'Complaint tracking, root-cause analysis, and prompt closure',
-        'Continuous improvement initiatives and cost-optimisation'
+        'Live KPI dashboards & monthly reporting',
+        'Root-cause closure & cost optimisation'
       ]
     }
   ];
@@ -380,59 +372,59 @@ export default function AboutUs() {
       </section>
 
       {/* SECTION 1: COMPANY OVERVIEW & 4 STRATEGIC PILLARS */}
-      <section id="strategic-pillars" className="py-16 sm:py-24 bg-slate-50">
+      <section id="strategic-pillars" className="py-8 sm:py-12 bg-slate-50">
         <div className="container-custom">
           
-          <div className="max-w-3xl mb-12 sm:mb-14 text-left">
-            <span className="text-xs font-heading font-extrabold tracking-widest text-[#0066CC] uppercase block mb-2">
+          <div className="max-w-3xl mb-8 sm:mb-10 text-left">
+            <span className="text-xs font-heading font-extrabold tracking-widest text-[#0066CC] uppercase block mb-1.5">
               Our Operating Philosophy
             </span>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-heading font-black text-[#0B1B3D] tracking-tight">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-black text-[#0B1B3D] tracking-tight">
               Company Overview & Strategic Pillars
             </h2>
-            <p className="text-sm sm:text-base text-slate-600 mt-3 leading-relaxed">
-              Consistent, high-performance facility operations depend on the harmonic coordination of capable people, standardized processes, well-maintained physical assets, and transparent performance management.
+            <p className="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">
+              Coordinating capable people, standardised processes, resilient assets, and transparent SLA performance.
             </p>
           </div>
 
-          {/* 4 Pillars Interactive Cards */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
-            {strategicPillars.map((pillar) => {
+          {/* 4 Pillars Compact Cards */}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 lg:gap-6">
+            {strategicPillars.map((pillar, idx) => {
               const IconComponent = pillar.icon;
               return (
                 <div
                   key={pillar.id}
-                  className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/80 shadow-md hover:shadow-xl transition-all duration-300 flex flex-col justify-between group hover:-translate-y-1"
+                  className="bg-white rounded-2xl sm:rounded-3xl p-5 sm:p-6 shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between group hover:-translate-y-1"
                 >
                   <div>
-                    {/* Pillar Icon & Badge */}
-                    <div className="flex items-center justify-between mb-6">
-                      <div className={`w-14 h-14 rounded-2xl bg-gradient-to-br ${pillar.color} text-white flex items-center justify-center shadow-lg`}>
-                        <IconComponent className="w-7 h-7" />
+                    {/* Pillar Icon & Index */}
+                    <div className="flex items-center justify-between mb-4">
+                      <div className={`w-11 h-11 rounded-xl bg-gradient-to-br ${pillar.color} text-white flex items-center justify-center shadow-md`}>
+                        <IconComponent className="w-5 h-5" />
                       </div>
-                      <span className="text-xs font-heading font-extrabold text-slate-400 uppercase tracking-widest">
-                        PILLAR
+                      <span className="text-[11px] font-heading font-extrabold text-slate-400 tracking-widest">
+                        0{idx + 1}
                       </span>
                     </div>
 
                     {/* Title & Subtitle */}
-                    <h3 className="text-2xl font-heading font-black text-[#0B1B3D] group-hover:text-brand-orange transition-colors mb-1">
+                    <h3 className="text-lg sm:text-xl font-heading font-black text-[#0B1B3D] group-hover:text-brand-orange transition-colors mb-0.5">
                       {pillar.title}
                     </h3>
-                    <p className={`text-xs font-semibold ${pillar.textColor} mb-4`}>
+                    <p className={`text-[11px] font-semibold ${pillar.textColor} mb-2.5`}>
                       {pillar.subtitle}
                     </p>
 
-                    {/* Description */}
-                    <p className="text-xs sm:text-sm text-slate-600 leading-relaxed mb-6">
+                    {/* Concise Description */}
+                    <p className="text-xs text-slate-600 leading-relaxed mb-4">
                       {pillar.description}
                     </p>
 
-                    {/* Bullet Points */}
-                    <ul className="space-y-2.5 pt-4 border-t border-slate-100">
+                    {/* Compact Bullet Points */}
+                    <ul className="space-y-1.5 pt-3 border-t border-slate-100">
                       {pillar.points.map((pt, pIdx) => (
-                        <li key={pIdx} className="flex items-start text-xs text-slate-700 leading-snug">
-                          <CheckCircle className={`w-4 h-4 ${pillar.textColor} mr-2 flex-shrink-0 mt-0.5`} />
+                        <li key={pIdx} className="flex items-start text-[11.5px] text-slate-700 leading-snug">
+                          <CheckCircle className={`w-3.5 h-3.5 ${pillar.textColor} mr-2 flex-shrink-0 mt-0.5`} />
                           <span>{pt}</span>
                         </li>
                       ))}

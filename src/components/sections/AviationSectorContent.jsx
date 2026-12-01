@@ -132,6 +132,7 @@ export default function AviationSectorContent() {
       description:
         'Delivering 24/7 integrated hard facilities management, biometric Digi Yatra gate maintenance, and rapid turn-around sanitisation across a premier international hub serving 40M+ passengers annually.',
       image: 'https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80',
+      link: '/case-studies?sector=Aviation&story=aviation-airport-terminals',
     },
     {
       id: 'story-2',
@@ -140,6 +141,7 @@ export default function AviationSectorContent() {
       description:
         'Transforming premium airline lounge experiences with five-star hospitality services, sensory cleanliness, and allergen-compliant catering management for over 1.2M annual business travelers.',
       image: 'https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1200&q=80',
+      link: '/case-studies?sector=Aviation&story=aviation-passenger-lounges',
     },
     {
       id: 'story-3',
@@ -148,6 +150,7 @@ export default function AviationSectorContent() {
       description:
         'Deploying smart IoT lighting controls, variable frequency drives (VFD) on ventilation systems, and predictive MEP maintenance to achieve substantial carbon reduction and cost savings.',
       image: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80',
+      link: '/case-studies?sector=Aviation&story=aviation-hangar-decarbonisation',
     },
   ];
 
@@ -604,13 +607,13 @@ export default function AviationSectorContent() {
                   </div>
 
                   <div className="pt-2">
-                    <a
-                      href="#contact-form"
+                    <Link
+                      to={story.link}
                       className="inline-flex items-center text-xs font-bold text-brand-orange group-hover:translate-x-1 transition-transform"
                     >
                       <span>Read Story</span>
                       <ArrowRight className="w-3.5 h-3.5 ml-1.5" />
-                    </a>
+                    </Link>
                   </div>
                 </div>
               </div>

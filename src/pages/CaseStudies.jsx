@@ -18,7 +18,7 @@ import Breadcrumbs from '../components/layout/Breadcrumbs';
 
 export default function CaseStudies() {
   const [searchParams, setSearchParams] = useSearchParams();
-  const sectorOptions = ['Showing All', 'Healthcare', 'Manufacturing', 'Commercial', 'Data Centres'];
+  const sectorOptions = ['Showing All', 'Healthcare', 'Manufacturing', 'Commercial', 'Data Centres', 'Aviation'];
   const serviceOptions = ['Showing All', 'Integrated FM', 'Soft Services', 'Cleaning', 'Hard Services'];
   const sortOptions = ['Latest', 'Oldest', 'A-Z'];
 
@@ -306,6 +306,57 @@ export default function CaseStudies() {
       ],
       quote: 'NEXAAGEN helped us align daily care operations with a cleaner, greener legacy for every family we host.',
       quoteAuthor: 'Facilities & Sustainability Lead'
+    },
+    {
+      id: 'aviation-airport-terminals',
+      title: 'Safeguarding international airport terminals & technology assets',
+      excerpt: 'Delivering 24/7 integrated hard facilities management, biometric Digi Yatra gate maintenance, and rapid turn-around sanitisation across a premier international hub serving 40M+ passengers annually.',
+      sector: 'Aviation',
+      service: 'Hard Services',
+      image: 'https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80',
+      challenge: 'Maintaining 99.99% baggage conveyor, airbridge, and biometric e-gate availability across bustling 24/7 international concourses under strict BCAS/ICAO security.',
+      solution: 'Deployed airside-cleared MEP engineers, predictive vibration diagnostics on baggage belts, and mobile rapid-turnaround terminal sanitisation squads.',
+      metrics: [
+        { value: '99.99%', label: 'Airside Equipment Availability' },
+        { value: '40M+', label: 'Annual Passengers Supported' },
+        { value: '100%', label: 'Civil Aviation Security Audit Pass' }
+      ],
+      quote: 'NEXAAGEN keeps our terminal infrastructure resilient, secure, and spotless around the clock.',
+      quoteAuthor: 'VP of Airport Terminal Operations'
+    },
+    {
+      id: 'aviation-passenger-lounges',
+      title: 'Elevating passenger lounge hospitality & continuous hygiene',
+      excerpt: 'Transforming premium airline lounge experiences with five-star hospitality services, sensory cleanliness, and allergen-compliant catering management for over 1.2M annual business travelers.',
+      sector: 'Aviation',
+      service: 'Soft Services',
+      image: 'https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1200&q=80',
+      challenge: 'Delivering boutique hotel-grade ambience and HACCP-certified food safety during rapid peak-wave flight departures with zero passenger disruption.',
+      solution: 'Trained hospitality ambassadors, continuous washroom IoT replenishment, and discrete fragrance-free clinical sanitisation cycles.',
+      metrics: [
+        { value: '1.2M+', label: 'Annual Lounge Guests Served' },
+        { value: '98%', label: 'Passenger Hospitality Satisfaction' },
+        { value: '100%', label: 'HACCP Hygiene Audit Score' }
+      ],
+      quote: 'Our flagship lounges consistently rank top in passenger comfort thanks to NEXAAGEN’s hospitality precision.',
+      quoteAuthor: 'Head of Airline Ground Experience'
+    },
+    {
+      id: 'aviation-hangar-decarbonisation',
+      title: 'Achieving 28% energy reduction across regional airport hangars',
+      excerpt: 'Deploying smart IoT lighting controls, variable frequency drives (VFD) on ventilation systems, and predictive MEP maintenance to achieve substantial carbon reduction and cost savings.',
+      sector: 'Aviation',
+      service: 'Integrated FM',
+      image: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80',
+      challenge: 'High-bay maintenance hangars experienced massive thermal loss and peak electrical draw during 24/7 aircraft servicing operations.',
+      solution: 'Installed occupancy-linked LED high-bay luminaires, VFD AHU retrofits, and BMS demand-controlled ventilation schedules.',
+      metrics: [
+        { value: '28%', label: 'Total Hangar Energy Reduction' },
+        { value: 'ISO 50001', label: 'Energy Management Certified' },
+        { value: '100%', label: 'MRO Environmental Compliance' }
+      ],
+      quote: 'Measurable energy and carbon savings delivered without interrupting a single aircraft maintenance bay.',
+      quoteAuthor: 'Director of Aviation Engineering'
     }
   ];
 

@@ -449,7 +449,7 @@ export default function ContactForm({
                       </span>
                     )}
                   </button>
-                  <p className="text-[11px] text-slate-400 text-center mt-2">
+                  <p className="text-[10px] xl:text-[11px] text-slate-400 text-center mt-2 lg:whitespace-nowrap tracking-[-0.01em]">
                     By submitting this form, you acknowledge that your inquiry details will be processed in accordance with NEXAAGEN's Privacy Policy.
                   </p>
                 </div>

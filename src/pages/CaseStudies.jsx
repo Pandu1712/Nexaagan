@@ -211,7 +211,7 @@ export default function CaseStudies() {
       excerpt: 'Maintaining ultra-pure water systems, nitrogen gas distribution, and Class 1 cleanroom environments for microelectronics fabrication.',
       sector: 'Manufacturing',
       service: 'Hard Services',
-      image: 'https://images.unsplash.com/photo-1763811939985-83dfe674d624?auto=format&fit=crop&w=1000&q=80',
+      image: 'https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?auto=format&fit=crop&w=1200&q=80',
       challenge: 'Nanoscale microchip lithography requires vibration isolation, sub-degree temperature stability, and continuous monitoring of toxic specialty gases.',
       solution: 'Specialist precision facilities technicians managing active vibration dampers, ultrasonic leak detection, and continuous SCADA telemetry.',
       metrics: [
@@ -228,7 +228,7 @@ export default function CaseStudies() {
       excerpt: 'Integrated facilities management supporting 3,500 research scientists and corporate executives across state-of-the-art laboratory and campus facilities.',
       sector: 'Manufacturing',
       service: 'Integrated FM',
-      image: 'https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=1200&q=80',
+      image: '/assets/pharma/pharma-manufacturing-capsules.jpg',
       challenge: 'Supporting GLP research laboratories with fume hood ventilation, biological waste handling, and premium workplace amenities for corporate staff.',
       solution: 'Dedicated dual-competency teams delivering lab compliance alongside corporate concierge hospitality, wellness centers, and café operations.',
       metrics: [
@@ -238,6 +238,40 @@ export default function CaseStudies() {
       ],
       quote: 'Seamless operational excellence from the research bench to the executive boardroom.',
       quoteAuthor: 'Head of Global Real Estate'
+    },
+    {
+      id: 'manufacturing-fmcg-hygiene',
+      title: 'FMCG Food Processing Facility: Zero-Disruption Hygiene & Cold-Chain HVAC',
+      excerpt: 'Delivering HACCP-aligned factory sanitation, automated CIP washdowns, and sub-zero cold-chain HVAC resilience for high-volume food manufacturing.',
+      sector: 'Manufacturing',
+      service: 'Cleaning',
+      image: 'https://images.unsplash.com/photo-1587293852726-70cdb56c2866?auto=format&fit=crop&w=1200&q=80',
+      challenge: 'Maintaining uninterrupted production throughput while meeting unannounced BRCGS and FSSC 22000 food hygiene and cold-storage temperature tolerances.',
+      solution: 'Deployed night-shift specialist food-grade sanitation squads, real-time thermal monitoring on refrigeration racks, and ATP hygiene verification.',
+      metrics: [
+        { value: '0', label: 'Audit Non-Conformities Across 3 Years' },
+        { value: '100%', label: 'Cold-Chain Thermal Compliance' },
+        { value: '30%', label: 'Faster Line Changeover Sanitization' }
+      ],
+      quote: 'NEXAAGEN keeps our packaging lines immaculate and audit-ready around the clock without stalling production.',
+      quoteAuthor: 'Plant Operations Director'
+    },
+    {
+      id: 'manufacturing-automotive-shutdown',
+      title: 'Automotive Assembly Campus: 48-Hour Shutdown Turnaround & Plant Engineering',
+      excerpt: 'Coordinated planned shutdown engineering, paint-shop robotic booth decontamination, and HV switchgear maintenance for a premier EV & auto plant.',
+      sector: 'Manufacturing',
+      service: 'Hard Services',
+      image: 'https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=1200&q=80',
+      challenge: 'Executing deep mechanical servicing and paint-booth decontamination across 450,000 sq ft within strict 48-hour weekend shutdown windows.',
+      solution: 'Mobilised multi-skilled MEP engineers and industrial hygiene crews working on synchronized critical-path checklists with CMMS live sign-off.',
+      metrics: [
+        { value: '48 Hrs', label: 'On-Time Plant Restart Guarantee' },
+        { value: '99.96%', label: 'Robotics & Conveyor Utility Uptime' },
+        { value: '0', label: 'Lost-Time Safety Incidents' }
+      ],
+      quote: 'Their engineering discipline during planned turnarounds ensures every shift restarts seamlessly on Monday morning.',
+      quoteAuthor: 'Head of Manufacturing Engineering'
     },
     {
       id: 'iso-10000-grade-b-biopharma',

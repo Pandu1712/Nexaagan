@@ -136,6 +136,7 @@ export default function ManufacturingSectorContent() {
       title: 'Global Pharmaceutical HQ – Integrated FM for a Corporate Workplace',
       image: '/assets/pharma/pharma-manufacturing-capsules.jpg',
       imageAlt: 'Pharmaceutical Manufacturing Tablets and Blister Packs',
+      link: '/case-studies?sector=Manufacturing&story=global-pharmaceutical-hq',
     },
     {
       id: 'cs-semiconductor',
@@ -143,6 +144,7 @@ export default function ManufacturingSectorContent() {
       title: 'Semiconductor Manufacturing Facility and NEXAAGEN: Integrated FM for a High-Precision Environment',
       image: 'https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?auto=format&fit=crop&w=1200&q=80',
       imageAlt: 'High-Tech Semiconductor Cleanroom Manufacturing Robotics',
+      link: '/case-studies?sector=Manufacturing&story=semiconductor-manufacturing-precision',
     },
     {
       id: 'cs-fmcg',
@@ -150,6 +152,7 @@ export default function ManufacturingSectorContent() {
       title: 'FMCG Food Processing Facility: Zero-Disruption Hygiene & Cold-Chain HVAC',
       image: 'https://images.unsplash.com/photo-1587293852726-70cdb56c2866?auto=format&fit=crop&w=1200&q=80',
       imageAlt: 'Food & Beverage Processing Production Line',
+      link: '/case-studies?sector=Manufacturing&story=manufacturing-fmcg-hygiene',
     },
     {
       id: 'cs-automotive',
@@ -157,6 +160,7 @@ export default function ManufacturingSectorContent() {
       title: 'Automotive Assembly Campus: 48-Hour Shutdown Turnaround & Plant Engineering',
       image: 'https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=1200&q=80',
       imageAlt: 'Automotive Manufacturing Plant Robotics',
+      link: '/case-studies?sector=Manufacturing&story=manufacturing-automotive-shutdown',
     },
   ];
 
@@ -569,13 +573,13 @@ export default function ManufacturingSectorContent() {
                           </h3>
                         </div>
                         <div className="pt-2">
-                          <a
-                            href="#contact-form"
+                          <Link
+                            to={study.link}
                             className="inline-flex items-center text-xs font-bold text-brand-orange group-hover:translate-x-1 transition-transform"
                           >
                             <span>Read their story</span>
                             <ArrowRight className="w-3.5 h-3.5 ml-1.5" />
-                          </a>
+                          </Link>
                         </div>
                       </div>
                     </div>

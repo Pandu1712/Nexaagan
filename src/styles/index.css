@@ -93,7 +93,10 @@ body,
   /* Section headings responsive text wrapping - prevent horizontal blowout across all screens */
   .section-heading-single,
   .section-header h2,
-  h1, h2, h3, h4 {
+  h1,
+  h2,
+  h3,
+  h4 {
     text-align: left;
     white-space: normal;
     overflow-wrap: break-word;
@@ -251,40 +254,41 @@ section[class*="bg-gradient"] {
 }
 
 /* Eliminate empty margin gaps between consecutive sections & component wrappers */
-section + section,
-main > div > section ~ section,
-main > div > div > section ~ section {
+section+section,
+main>div>section~section,
+main>div>div>section~section {
   margin-top: 0 !important;
 }
 
-main > div[class*="py-"],
-main > div > div[class*="py-"] {
+main>div[class*="py-"],
+main>div>div[class*="py-"] {
   padding-top: 0 !important;
   padding-bottom: 0 !important;
 }
 
-main > div[class*="space-y-"] > :not([hidden]) ~ :not([hidden]),
-main > div > div[class*="space-y-"] > :not([hidden]) ~ :not([hidden]) {
+main>div[class*="space-y-"]> :not([hidden])~ :not([hidden]),
+main>div>div[class*="space-y-"]> :not([hidden])~ :not([hidden]) {
   margin-top: 0.25rem !important;
 }
 
 /* Eliminate excessive space-y gaps between stacked blocks inside sections */
-.space-y-6 > :not([hidden]) ~ :not([hidden]),
-.space-y-8 > :not([hidden]) ~ :not([hidden]),
-.space-y-10 > :not([hidden]) ~ :not([hidden]),
-.space-y-12 > :not([hidden]) ~ :not([hidden]),
-.space-y-14 > :not([hidden]) ~ :not([hidden]),
-.space-y-16 > :not([hidden]) ~ :not([hidden]) {
+.space-y-6> :not([hidden])~ :not([hidden]),
+.space-y-8> :not([hidden])~ :not([hidden]),
+.space-y-10> :not([hidden])~ :not([hidden]),
+.space-y-12> :not([hidden])~ :not([hidden]),
+.space-y-14> :not([hidden])~ :not([hidden]),
+.space-y-16> :not([hidden])~ :not([hidden]) {
   margin-top: 0.625rem !important;
 }
 
 @media (min-width: 640px) {
-  .space-y-6 > :not([hidden]) ~ :not([hidden]),
-  .space-y-8 > :not([hidden]) ~ :not([hidden]),
-  .space-y-10 > :not([hidden]) ~ :not([hidden]),
-  .space-y-12 > :not([hidden]) ~ :not([hidden]),
-  .space-y-14 > :not([hidden]) ~ :not([hidden]),
-  .space-y-16 > :not([hidden]) ~ :not([hidden]) {
+
+  .space-y-6> :not([hidden])~ :not([hidden]),
+  .space-y-8> :not([hidden])~ :not([hidden]),
+  .space-y-10> :not([hidden])~ :not([hidden]),
+  .space-y-12> :not([hidden])~ :not([hidden]),
+  .space-y-14> :not([hidden])~ :not([hidden]),
+  .space-y-16> :not([hidden])~ :not([hidden]) {
     margin-top: 0.875rem !important;
   }
 }
@@ -309,6 +313,7 @@ section.pb-10 {
 }
 
 @media (min-width: 640px) {
+
   section .mb-14,
   section .mb-12,
   section .mb-10,

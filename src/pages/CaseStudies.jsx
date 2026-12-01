@@ -75,7 +75,7 @@ export default function CaseStudies() {
       excerpt: 'Harmonising factory hygiene, ISO 22000 food safety sanitization, and packaging plant facility operations across multiple production facilities.',
       sector: 'Manufacturing',
       service: 'Cleaning',
-      image: 'https://images.unsplash.com/photo-1795265382147-53dccc682107?auto=format&fit=crop&w=1000&q=80',
+      image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1000&q=80',
       challenge: 'Standardizing microbiological cleaning protocols across six distinct bottling and confectionery plants with zero cross-contamination risks.',
       solution: 'Customized dry-vapour steam sanitization, automated CIP chemical dosing, and digital audit checklists with real-time QA dashboards.',
       metrics: [
@@ -610,10 +610,10 @@ export default function CaseStudies() {
               <div
                 key={story.id}
                 onClick={() => setActiveStory(story)}
-                className="bg-white rounded-3xl border border-slate-200/80 hover:border-orange-200 shadow-[0_2px_12px_rgba(0,0,0,0.03)] hover:shadow-lg transition-all duration-300 overflow-hidden flex flex-col sm:flex-row cursor-pointer group justify-between"
+                className="bg-white rounded-3xl shadow-[0_4px_20px_rgba(15,23,42,0.05)] hover:shadow-lg transition-all duration-300 overflow-hidden flex flex-col sm:flex-row sm:h-[210px] lg:h-[220px] cursor-pointer group"
               >
                 {/* Left Side: Title, Badge, Link */}
-                <div className="p-5 sm:p-6 flex-1 flex flex-col justify-between space-y-3 sm:w-1/2">
+                <div className="p-5 sm:p-6 flex-1 flex flex-col justify-between sm:w-1/2">
                   <div className="space-y-2">
                     <h3 className="text-sm sm:text-base font-heading font-bold text-brand-navy group-hover:text-[#FF5722] transition-colors leading-snug line-clamp-3">
                       {story.title}
@@ -626,19 +626,19 @@ export default function CaseStudies() {
                     </div>
                   </div>
 
-                  <div className="pt-1">
+                  <div>
                     <span className="text-xs font-medium text-[#EA580C] underline decoration-[#EA580C]/40 group-hover:decoration-[#EA580C] transition-all">
                       Find out more
                     </span>
                   </div>
                 </div>
 
-                {/* Right Side: Photo */}
-                <div className="sm:w-1/2 aspect-[4/3] sm:aspect-auto overflow-hidden bg-slate-100 relative">
+                {/* Right Side: Bounded Compact Photo */}
+                <div className="sm:w-1/2 h-44 sm:h-full overflow-hidden bg-slate-100 relative shrink-0">
                   <img
                     src={story.image}
                     alt={story.title}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     loading="lazy"
                   />
                 </div>

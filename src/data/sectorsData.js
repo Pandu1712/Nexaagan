@@ -241,7 +241,7 @@ export const sectorsData = [
     hiringLinkText: "Contact →",
     hiringLinkUrl: "#contact-form",
     tagline: "Behind every safe, efficient healthcare facility is a trusted partner, delivering expert facilities management to ease the pressure, protect patients, and keep clinical teams focused on care.",
-    heroImage: "https://images.unsplash.com/photo-1584432810601-6c7f27d2362b?auto=format&fit=crop&w=1200&q=80",
+    heroImage: "/assets/sectors/sector-healthcare.jpg",
     introImage: "https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?auto=format&fit=crop&w=1200&q=80",
     stats: [
       { value: "120+", label: "Hospitals & Medical Centres" },

@@ -140,15 +140,15 @@ export default function SectorDetail() {
         /* OCS Signature Dark Card Hero: Dark Card with background image positioned right matching User Screenshot 1 */
         <section className="w-full py-1.5 sm:py-2.5 bg-transparent overflow-hidden">
           <div className="container-custom">
-            <div className="relative w-full rounded-2xl sm:rounded-[24px] lg:rounded-[28px] overflow-hidden min-h-[220px] sm:min-h-[250px] lg:min-h-[280px] flex items-center shadow-lg border border-slate-200/60 bg-[#0B1528]">
+            <div className="relative w-full rounded-2xl sm:rounded-[24px] lg:rounded-[28px] overflow-hidden min-h-[240px] sm:min-h-[270px] lg:min-h-[300px] flex items-center shadow-lg border border-slate-200/60 bg-[#0B1528]">
               {/* Background Image positioned right */}
               <div className="absolute inset-0 z-0 overflow-hidden flex justify-end">
                 <img
                   src={sector.heroImage}
                   alt={sector.title}
-                  className="w-full sm:w-[65%] lg:w-[58%] h-full object-cover object-center"
+                  className="w-full sm:w-[65%] lg:w-[58%] h-full object-cover object-[50%_22%]"
                 />
-                <div className="absolute inset-0 bg-gradient-to-r from-[#0B1528] via-[#0B1528]/95 sm:via-[#0B1528]/85 to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-r from-[#0B1528] via-[#0B1528]/95 sm:via-[#0B1528]/80 to-transparent" />
               </div>
 
               {/* Direct Left Content */}
@@ -202,7 +202,7 @@ export default function SectorDetail() {
                 <img
                   src={sector.heroImage}
                   alt={sector.title}
-                  className="w-full h-full object-cover object-center"
+                  className="w-full h-full object-cover object-[50%_22%]"
                 />
               </div>
 

@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Check, ChevronLeft, ChevronRight, CheckCircle2, MessageCircle } from 'lucide-react';
+import { Check, ChevronLeft, ChevronRight, CheckCircle2, MessageCircle, Leaf, Users, ShieldCheck, Activity } from 'lucide-react';
 
 /**
  * HealthcareSectorContent Component
@@ -370,53 +370,120 @@ export default function HealthcareSectorContent() {
       <section className="py-4 sm:py-6 bg-transparent">
         <div className="container-custom">
           {/* Header */}
-          <div className="text-left w-full mb-6 sm:mb-8">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight whitespace-normal break-words xl:whitespace-nowrap mb-3">
+          <div className="text-left w-full mb-5 sm:mb-6">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight whitespace-normal break-words xl:whitespace-nowrap mb-2">
               Sustainability in Action: Responsible Healthcare
             </h2>
-            <p className="text-base sm:text-lg text-slate-600 leading-relaxed">
+            <p className="text-xs sm:text-sm lg:text-base text-slate-600 leading-relaxed max-w-4xl">
               We embrace sustainability as key to better healthcare. Our facilities services optimise hospital operations while promoting environmental, social, and ethical goals, aligning with your care-focused mission.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-            {/* Left Photo: Sunlit green tree canopy with modern hospital building */}
-            <div className="lg:col-span-6 rounded-3xl overflow-hidden shadow-md flex justify-center">
-              <img
-                src="/assets/sectors/sector-healthcare.jpg"
-                alt="NEXAAGEN Sustainable Healthcare Building"
-                className="w-full h-auto object-cover rounded-3xl"
-              />
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 items-stretch">
+            {/* Left Photo: Equal Height with Live Status Badge & Zoom Effect */}
+            <div className="w-full flex flex-col">
+              <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-md group w-full h-full flex-1 min-h-[260px] sm:min-h-[300px]">
+                <img
+                  src="/assets/sectors/sector-healthcare.jpg"
+                  alt="NEXAAGEN Sustainable Healthcare Building"
+                  className="absolute inset-0 w-full h-full object-cover object-[50%_22%] group-hover:scale-105 transition-transform duration-700 ease-out"
+                  loading="lazy"
+                />
+                {/* Subtle Gradient Vignette */}
+                <div className="absolute inset-0 bg-gradient-to-t from-brand-navy/85 via-transparent to-transparent pointer-events-none" />
+
+                {/* Compact Live Status Overlay Badge */}
+                <div className="absolute bottom-3 left-3 right-3 p-3 rounded-xl bg-brand-navy/90 backdrop-blur-md text-white shadow-lg flex items-center justify-between">
+                  <div>
+                    <span className="text-[11px] sm:text-xs uppercase tracking-wider text-emerald-400 font-bold flex items-center gap-1.5 mb-0.5">
+                      <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+                      Zero-Harm Clinical Sustainability
+                    </span>
+                    <p className="text-[11px] text-slate-300">
+                      ISO 14001 & Infection Control Compliant Operations
+                    </p>
+                  </div>
+                  <div className="w-7 h-7 rounded-lg bg-white/10 flex items-center justify-center text-white flex-shrink-0">
+                    <Activity className="w-4 h-4 text-emerald-400 animate-pulse" />
+                  </div>
+                </div>
+              </div>
             </div>
 
-            {/* Right: 3 Pillars with Clean Typography */}
-            <div className="lg:col-span-6 space-y-6">
-              <div className="border-l-2 border-[#E03A00] pl-4 space-y-1">
-                <h3 className="text-xl font-bold text-brand-navy">
-                  Environmental Responsibility
-                </h3>
-                <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
-                  We lower your ecological footprint with energy-saving systems, waste reduction, and eco-friendly cleaning meeting global standards.
-                </p>
-              </div>
+            {/* Right: 3 Interactive Pillars with Hover Effects, Ambient Glow & Equal Height */}
+            <div className="w-full flex flex-col justify-between space-y-2.5 sm:space-y-3">
+              {[
+                {
+                  id: 'env',
+                  title: 'Environmental Responsibility',
+                  desc: 'We lower your ecological footprint with energy-saving systems, waste reduction, and eco-friendly cleaning meeting global standards.',
+                  borderColor: 'border-l-emerald-600',
+                  iconBg: 'bg-emerald-50 text-emerald-600 group-hover:bg-emerald-600 group-hover:text-white',
+                  glowColor: 'bg-emerald-500/10',
+                  hoverText: 'group-hover:text-emerald-700',
+                  badgeBg: 'text-emerald-700 bg-emerald-50',
+                  icon: Leaf,
+                },
+                {
+                  id: 'social',
+                  title: 'Social Impact',
+                  desc: 'We support staff and patient well-being, engage communities, and maintain ethical operations for thriving healthcare settings.',
+                  borderColor: 'border-l-[#FF5722]',
+                  iconBg: 'bg-orange-50 text-[#FF5722] group-hover:bg-gradient-to-r group-hover:from-[#FF5722] group-hover:to-[#D8232A] group-hover:text-white',
+                  glowColor: 'bg-orange-500/10',
+                  hoverText: 'group-hover:text-[#FF5722]',
+                  badgeBg: 'text-[#FF5722] bg-orange-50',
+                  icon: Users,
+                },
+                {
+                  id: 'gov',
+                  title: 'Transparent Governance',
+                  desc: 'We ensure accountability and compliance in all services, from audits to resource management, for reliable operations.',
+                  borderColor: 'border-l-[#0066CC]',
+                  iconBg: 'bg-blue-50 text-[#0066CC] group-hover:bg-[#0066CC] group-hover:text-white',
+                  glowColor: 'bg-blue-500/10',
+                  hoverText: 'group-hover:text-[#0066CC]',
+                  badgeBg: 'text-[#0066CC] bg-blue-50',
+                  icon: ShieldCheck,
+                },
+              ].map((item, idx) => {
+                const IconComp = item.icon;
+                return (
+                  <motion.div
+                    key={item.id}
+                    initial={{ opacity: 0, y: 14 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: false, amount: 0.2 }}
+                    transition={{ duration: 0.35, delay: idx * 0.08 }}
+                    className={`group relative p-3.5 sm:p-4 rounded-xl sm:rounded-2xl bg-slate-50/85 hover:bg-white border-l-4 ${item.borderColor} shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-0.5 overflow-hidden flex-1 flex flex-col justify-center`}
+                  >
+                    {/* Ambient Glow on Hover */}
+                    <div className={`absolute -right-8 -top-8 w-20 h-20 ${item.glowColor} rounded-full blur-xl group-hover:scale-150 transition-transform duration-500 pointer-events-none`} />
 
-              <div className="border-l-2 border-[#E03A00] pl-4 space-y-1">
-                <h3 className="text-xl font-bold text-brand-navy">
-                  Social Impact
-                </h3>
-                <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
-                  We support staff and patient well-being, engage communities, and maintain ethical operations for thriving healthcare settings.
-                </p>
-              </div>
+                    {/* Compact Side-by-side Layout */}
+                    <div className="flex items-start gap-3 relative z-10">
+                      <div className={`w-8 h-8 sm:w-9 sm:h-9 rounded-lg ${item.iconBg} flex items-center justify-center font-bold shadow-sm transition-all duration-300 group-hover:scale-105 shrink-0 mt-0.5`}>
+                        <IconComp className="w-4 h-4 transition-transform duration-300" />
+                      </div>
 
-              <div className="border-l-2 border-[#E03A00] pl-4 space-y-1">
-                <h3 className="text-xl font-bold text-brand-navy">
-                  Transparent Governance
-                </h3>
-                <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
-                  We ensure accountability and compliance in all services, from audits to resource management, for reliable operations.
-                </p>
-              </div>
+                      <div className="flex-1 min-w-0">
+                        <div className="flex items-center justify-between gap-2 mb-1">
+                          <h3 className={`font-heading font-bold text-slate-900 ${item.hoverText} text-sm sm:text-base leading-snug transition-colors`}>
+                            {item.title}
+                          </h3>
+                          <span className={`text-[10px] font-heading font-extrabold px-2 py-0.5 rounded-full ${item.badgeBg} uppercase tracking-wider shrink-0`}>
+                            0{idx + 1}
+                          </span>
+                        </div>
+
+                        <p className="text-slate-600 text-xs sm:text-[13px] leading-relaxed">
+                          {item.desc}
+                        </p>
+                      </div>
+                    </div>
+                  </motion.div>
+                );
+              })}
             </div>
           </div>
         </div>

@@ -495,12 +495,12 @@ export default function HealthcareSectorContent() {
       <section className="py-4 sm:py-6 bg-[#FAFAFA]">
         <div className="container-custom">
           {/* Header with Title left and Prev/Next buttons right */}
-          <div className="flex flex-col md:flex-row md:items-end justify-between mb-6 sm:mb-8">
-            <div className="max-w-2xl mb-4 md:mb-0">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6 sm:mb-8">
+            <div className="max-w-4xl mb-2 md:mb-0">
               <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight mb-2">
                 Case Studies
               </h2>
-              <p className="text-base sm:text-lg text-slate-600">
+              <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
                 Across the region, NEXAAGEN supports leading hospitals and clinics in meeting operational goals, improving patient environments, and maintaining reputational excellence.
               </p>
             </div>

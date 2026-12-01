@@ -370,8 +370,6 @@ export default function ManufacturingSectorContent() {
       </section>
 
       {/* ------------------------------------------------------------------ */}
-      {/* SECTION 4: SUSTAINABILITY IN ACTION (Matches User Screenshot 4)    */}
-      {/* ------------------------------------------------------------------ */}
       {/* SECTION 4: SUSTAINABILITY IN ACTION (Equal Height & Interactive Effects) */}
       {/* ------------------------------------------------------------------ */}
       <section className="py-4 sm:py-6 bg-transparent">
@@ -381,7 +379,7 @@ export default function ManufacturingSectorContent() {
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight whitespace-normal break-words xl:whitespace-nowrap mb-2">
               Sustainability in Action: Responsible Manufacturing
             </h2>
-            <p className="text-slate-600 text-xs sm:text-sm lg:text-base leading-relaxed max-w-4xl">
+            <p className="text-slate-600 text-xs sm:text-sm leading-relaxed w-full max-w-6xl">
               Manufacturers are under growing pressure to reduce emissions, prove ESG progress, and still meet production targets. NEXAAGEN builds these goals into daily FM delivery; helping sites move toward Net Zero while protecting throughput.
             </p>
           </div>

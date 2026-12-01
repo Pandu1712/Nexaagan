@@ -206,7 +206,8 @@ body,
 }
 
 /* ========================================================
-   SEAMLESS ZERO-GAP FLOW: SECTION TO SECTION, PAGE TO PAGE
+   SEAMLESS ZERO-GAP FLOW: SECTION TO SECTION, PAGE TO PAGE,
+   AND COMPONENT TO COMPONENT
    Removes excessive vertical gaps, margins, white spaces & section divider borders.
    ======================================================== */
 section {
@@ -223,71 +224,102 @@ section {
   border-right-width: 0 !important;
 }
 
-/* Global compact padding across all sections */
-section.w-full,
-section.section-padding,
-section.py-4,
-section.py-3,
-section.py-5,
-section.py-6,
-section.py-8,
-section.py-10,
-section.py-1\.5,
-section.py-2\.5 {
-  padding-top: 0.5rem !important;
-  padding-bottom: 0.5rem !important;
+/* Global compact padding across all standard sections (including py-12/16/20/24) */
+section:not([class*="bg-gradient"]) {
+  padding-top: 0.375rem !important;
+  padding-bottom: 0.375rem !important;
 }
 
 @media (min-width: 640px) {
-  section.w-full,
-  section.section-padding,
-  section.py-4,
-  section.py-3,
-  section.py-5,
-  section.py-6,
-  section.py-8,
-  section.py-10,
-  section.py-1\.5,
-  section.py-2\.5 {
-    padding-top: 0.75rem !important;
-    padding-bottom: 0.75rem !important;
+  section:not([class*="bg-gradient"]) {
+    padding-top: 0.5rem !important;
+    padding-bottom: 0.5rem !important;
   }
 }
 
-/* Eliminate empty margin gaps between consecutive sections */
-section + section {
+/* Keep comfortable inner breathing room on full-bleed dark/gradient sections */
+section[class*="bg-gradient"] {
+  padding-top: 1.5rem !important;
+  padding-bottom: 1.5rem !important;
+}
+
+@media (min-width: 640px) {
+  section[class*="bg-gradient"] {
+    padding-top: 2rem !important;
+    padding-bottom: 2rem !important;
+  }
+}
+
+/* Eliminate empty margin gaps between consecutive sections & component wrappers */
+section + section,
+main > div > section ~ section,
+main > div > div > section ~ section {
   margin-top: 0 !important;
 }
 
-/* Eliminate excessive space-y gaps between stacked components */
+main > div[class*="py-"],
+main > div > div[class*="py-"] {
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+main > div[class*="space-y-"] > :not([hidden]) ~ :not([hidden]),
+main > div > div[class*="space-y-"] > :not([hidden]) ~ :not([hidden]) {
+  margin-top: 0.25rem !important;
+}
+
+/* Eliminate excessive space-y gaps between stacked blocks inside sections */
 .space-y-6 > :not([hidden]) ~ :not([hidden]),
 .space-y-8 > :not([hidden]) ~ :not([hidden]),
 .space-y-10 > :not([hidden]) ~ :not([hidden]),
-.space-y-12 > :not([hidden]) ~ :not([hidden]) {
-  margin-top: 0.75rem !important;
+.space-y-12 > :not([hidden]) ~ :not([hidden]),
+.space-y-14 > :not([hidden]) ~ :not([hidden]),
+.space-y-16 > :not([hidden]) ~ :not([hidden]) {
+  margin-top: 0.625rem !important;
 }
 
 @media (min-width: 640px) {
   .space-y-6 > :not([hidden]) ~ :not([hidden]),
   .space-y-8 > :not([hidden]) ~ :not([hidden]),
   .space-y-10 > :not([hidden]) ~ :not([hidden]),
-  .space-y-12 > :not([hidden]) ~ :not([hidden]) {
-    margin-top: 1rem !important;
+  .space-y-12 > :not([hidden]) ~ :not([hidden]),
+  .space-y-14 > :not([hidden]) ~ :not([hidden]),
+  .space-y-16 > :not([hidden]) ~ :not([hidden]) {
+    margin-top: 0.875rem !important;
   }
 }
 
-/* Compact section header bottom margins to eliminate internal white voids */
+/* Compact section header margins & bottom paddings to eliminate white voids */
+section .mb-14,
 section .mb-12,
 section .mb-10,
 section .mb-8 {
-  margin-bottom: 1rem !important;
+  margin-bottom: 0.875rem !important;
+}
+
+section .mt-14,
+section .mt-12,
+section .mt-10 {
+  margin-top: 0.875rem !important;
+}
+
+section.pb-14,
+section.pb-10 {
+  padding-bottom: 0.75rem !important;
 }
 
 @media (min-width: 640px) {
+  section .mb-14,
   section .mb-12,
   section .mb-10,
   section .mb-8 {
-    margin-bottom: 1.25rem !important;
+    margin-bottom: 1.125rem !important;
+  }
+
+  section .mt-14,
+  section .mt-12,
+  section .mt-10 {
+    margin-top: 1.125rem !important;
   }
 }
 

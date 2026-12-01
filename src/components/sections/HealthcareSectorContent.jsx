@@ -190,8 +190,8 @@ export default function HealthcareSectorContent() {
       `*Post Code:* ${formData.postCode}`.trim(),
       `*Service Required:* ${formData.serviceRequired}`.trim(),
     ];
-    if (formData.furtherDetails) {
-      lines.push(`*Further Details:* ${formData.furtherDetails}`);
+    if (formData.details) {
+      lines.push(`*Further Details:* ${formData.details}`);
     }
     const message = lines.filter(Boolean).join('\n');
     const waUrl = `https://wa.me/919988331575?text=${encodeURIComponent(message)}`;
@@ -564,33 +564,33 @@ export default function HealthcareSectorContent() {
       </section>
 
       {/* =========================================================================
-          SECTION 5: "Connect with Our Healthcare Team" (Form + Nurse Image)
+          SECTION 5: "Connect with Our Healthcare Team" (Compact 50/50 Equal Height)
           ========================================================================= */}
       <section id="contact-form" className="py-3 sm:py-5 bg-transparent">
         <div className="container-custom">
-          <div className="bg-[#FAF9F7] rounded-3xl p-5 sm:p-7 lg:p-8 border border-[#EFECE6] grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
-            {/* Left Column: Form */}
-            <div className="lg:col-span-7">
-              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight mb-5">
+          <div className="bg-[#FAF9F7] rounded-3xl p-5 sm:p-6 lg:p-8 grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 items-stretch">
+            {/* Left Column: Compact Form (50% Width) */}
+            <div className="w-full flex flex-col justify-center">
+              <h2 className="text-xl sm:text-2xl lg:text-3xl font-heading font-bold text-brand-navy tracking-tight leading-tight mb-4">
                 Connect with Our Healthcare Team
               </h2>
 
               {formSubmitted ? (
-                <div className="bg-emerald-50 border border-emerald-200 text-emerald-800 p-8 rounded-2xl text-center space-y-4">
-                  <CheckCircle2 className="w-12 h-12 text-emerald-600 mx-auto" />
-                  <h4 className="text-xl font-bold text-emerald-900">
+                <div className="bg-emerald-50 border border-emerald-200 text-emerald-800 p-6 rounded-2xl text-center space-y-3 my-auto">
+                  <CheckCircle2 className="w-10 h-10 text-emerald-600 mx-auto" />
+                  <h4 className="text-lg font-bold text-emerald-900">
                     Thank you for reaching out!
                   </h4>
-                  <p className="text-sm text-emerald-700">
+                  <p className="text-xs sm:text-sm text-emerald-700">
                     Your details have been forwarded to our WhatsApp operations team (+91 99 88 33 1575).
                   </p>
                   {waLink && (
-                    <div className="pt-2">
+                    <div className="pt-1">
                       <a
                         href={waLink}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center space-x-2 px-6 py-2.5 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs transition-colors shadow-sm"
+                        className="inline-flex items-center space-x-2 px-5 py-2.5 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs transition-colors shadow-sm"
                       >
                         <MessageCircle className="w-4 h-4" />
                         <span>Open WhatsApp Chat</span>
@@ -599,11 +599,11 @@ export default function HealthcareSectorContent() {
                   )}
                 </div>
               ) : (
-                <form onSubmit={handleFormSubmit} className="space-y-4">
-                  {/* First Name & Last Name */}
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <form onSubmit={handleFormSubmit} className="space-y-3">
+                  {/* Row 1: First Name, Last Name, Company */}
+                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                     <div>
-                      <label className="block text-xs font-semibold text-[#475569] mb-1.5">
+                      <label className="block text-[11px] font-semibold text-[#475569] mb-1">
                         First Name *
                       </label>
                       <input
@@ -612,11 +612,11 @@ export default function HealthcareSectorContent() {
                         required
                         value={formData.firstName}
                         onChange={handleFormChange}
-                        className="w-full px-4 py-2.5 rounded-xl border border-[#CBD5E1] bg-white text-sm text-[#1E293B] focus:outline-none focus:border-[#E03A00]"
+                        className="w-full px-3.5 py-2 rounded-xl border border-[#CBD5E1] bg-white text-xs sm:text-sm text-[#1E293B] focus:outline-none focus:border-[#E03A00]"
                       />
                     </div>
                     <div>
-                      <label className="block text-xs font-semibold text-[#475569] mb-1.5">
+                      <label className="block text-[11px] font-semibold text-[#475569] mb-1">
                         Last Name *
                       </label>
                       <input
@@ -625,15 +625,11 @@ export default function HealthcareSectorContent() {
                         required
                         value={formData.lastName}
                         onChange={handleFormChange}
-                        className="w-full px-4 py-2.5 rounded-xl border border-[#CBD5E1] bg-white text-sm text-[#1E293B] focus:outline-none focus:border-[#E03A00]"
+                        className="w-full px-3.5 py-2 rounded-xl border border-[#CBD5E1] bg-white text-xs sm:text-sm text-[#1E293B] focus:outline-none focus:border-[#E03A00]"
                       />
                     </div>
-                  </div>
-
-                  {/* Company & Email */}
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
-                      <label className="block text-xs font-semibold text-[#475569] mb-1.5">
+                      <label className="block text-[11px] font-semibold text-[#475569] mb-1">
                         Company *
                       </label>
                       <input
@@ -642,11 +638,15 @@ export default function HealthcareSectorContent() {
                         required
                         value={formData.company}
                         onChange={handleFormChange}
-                        className="w-full px-4 py-2.5 rounded-xl border border-[#CBD5E1] bg-white text-sm text-[#1E293B] focus:outline-none focus:border-[#E03A00]"
+                        className="w-full px-3.5 py-2 rounded-xl border border-[#CBD5E1] bg-white text-xs sm:text-sm text-[#1E293B] focus:outline-none focus:border-[#E03A00]"
                       />
                     </div>
+                  </div>
+
+                  {/* Row 2: Email, Phone, Post Code */}
+                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                     <div>
-                      <label className="block text-xs font-semibold text-[#475569] mb-1.5">
+                      <label className="block text-[11px] font-semibold text-[#475569] mb-1">
                         Email *
                       </label>
                       <input
@@ -655,15 +655,11 @@ export default function HealthcareSectorContent() {
                         required
                         value={formData.email}
                         onChange={handleFormChange}
-                        className="w-full px-4 py-2.5 rounded-xl border border-[#CBD5E1] bg-white text-sm text-[#1E293B] focus:outline-none focus:border-[#E03A00]"
+                        className="w-full px-3.5 py-2 rounded-xl border border-[#CBD5E1] bg-white text-xs sm:text-sm text-[#1E293B] focus:outline-none focus:border-[#E03A00]"
                       />
                     </div>
-                  </div>
-
-                  {/* Phone & Post Code */}
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
-                      <label className="block text-xs font-semibold text-[#475569] mb-1.5">
+                      <label className="block text-[11px] font-semibold text-[#475569] mb-1">
                         Phone *
                       </label>
                       <input
@@ -672,11 +668,11 @@ export default function HealthcareSectorContent() {
                         required
                         value={formData.phone}
                         onChange={handleFormChange}
-                        className="w-full px-4 py-2.5 rounded-xl border border-[#CBD5E1] bg-white text-sm text-[#1E293B] focus:outline-none focus:border-[#E03A00]"
+                        className="w-full px-3.5 py-2 rounded-xl border border-[#CBD5E1] bg-white text-xs sm:text-sm text-[#1E293B] focus:outline-none focus:border-[#E03A00]"
                       />
                     </div>
                     <div>
-                      <label className="block text-xs font-semibold text-[#475569] mb-1.5">
+                      <label className="block text-[11px] font-semibold text-[#475569] mb-1">
                         Post Code *
                       </label>
                       <input
@@ -685,22 +681,22 @@ export default function HealthcareSectorContent() {
                         required
                         value={formData.postCode}
                         onChange={handleFormChange}
-                        className="w-full px-4 py-2.5 rounded-xl border border-[#CBD5E1] bg-white text-sm text-[#1E293B] focus:outline-none focus:border-[#E03A00]"
+                        className="w-full px-3.5 py-2 rounded-xl border border-[#CBD5E1] bg-white text-xs sm:text-sm text-[#1E293B] focus:outline-none focus:border-[#E03A00]"
                       />
                     </div>
                   </div>
 
-                  {/* Sector & Service Required */}
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  {/* Row 3: Sector & Service Required */}
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                     <div>
-                      <label className="block text-xs font-semibold text-[#475569] mb-1.5">
+                      <label className="block text-[11px] font-semibold text-[#475569] mb-1">
                         Sector *
                       </label>
                       <select
                         name="sector"
                         value={formData.sector}
                         onChange={handleFormChange}
-                        className="w-full px-4 py-2.5 rounded-xl border border-[#CBD5E1] bg-white text-sm text-[#1E293B] focus:outline-none focus:border-[#E03A00]"
+                        className="w-full px-3.5 py-2 rounded-xl border border-[#CBD5E1] bg-white text-xs sm:text-sm text-[#1E293B] focus:outline-none focus:border-[#E03A00]"
                       >
                         <option value="Healthcare">Healthcare</option>
                         <option value="Commercial">Commercial</option>
@@ -709,14 +705,14 @@ export default function HealthcareSectorContent() {
                       </select>
                     </div>
                     <div>
-                      <label className="block text-xs font-semibold text-[#475569] mb-1.5">
+                      <label className="block text-[11px] font-semibold text-[#475569] mb-1">
                         Service Required *
                       </label>
                       <select
                         name="serviceRequired"
                         value={formData.serviceRequired}
                         onChange={handleFormChange}
-                        className="w-full px-4 py-2.5 rounded-xl border border-[#CBD5E1] bg-white text-sm text-[#1E293B] focus:outline-none focus:border-[#E03A00]"
+                        className="w-full px-3.5 py-2 rounded-xl border border-[#CBD5E1] bg-white text-xs sm:text-sm text-[#1E293B] focus:outline-none focus:border-[#E03A00]"
                       >
                         <option value="Integrated Facilities Management">Integrated Facilities Management</option>
                         <option value="Clinical Hygiene & Infection Control">Clinical Hygiene &amp; Infection Control</option>
@@ -727,42 +723,41 @@ export default function HealthcareSectorContent() {
                     </div>
                   </div>
 
-                  {/* Please provide further details */}
+                  {/* Row 4: Compact Details Textarea */}
                   <div>
-                    <label className="block text-xs font-semibold text-[#475569] mb-1.5">
+                    <label className="block text-[11px] font-semibold text-[#475569] mb-1">
                       Please provide further details *
                     </label>
                     <textarea
                       name="details"
-                      rows={3}
+                      rows={2}
                       required
                       value={formData.details}
                       onChange={handleFormChange}
-                      className="w-full px-4 py-2.5 rounded-xl border border-[#CBD5E1] bg-white text-sm text-[#1E293B] focus:outline-none focus:border-[#E03A00]"
+                      className="w-full px-3.5 py-2 rounded-xl border border-[#CBD5E1] bg-white text-xs sm:text-sm text-[#1E293B] focus:outline-none focus:border-[#E03A00] resize-none"
                     />
                   </div>
 
-                  {/* Consent checkbox */}
-                  <div className="flex items-start space-x-2 pt-2">
-                    <input
-                      type="checkbox"
-                      id="agreed"
-                      name="agreed"
-                      required
-                      checked={formData.agreed}
-                      onChange={handleFormChange}
-                      className="mt-1 accent-[#E03A00]"
-                    />
-                    <label htmlFor="agreed" className="text-xs text-slate-600 leading-relaxed">
-                      I agree to the Terms and Conditions and Privacy Policy and I am happy for NEXAAGEN to collect my information. *
-                    </label>
-                  </div>
+                  {/* Consent checkbox & Submit Button */}
+                  <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-1">
+                    <div className="flex items-start space-x-2">
+                      <input
+                        type="checkbox"
+                        id="agreed"
+                        name="agreed"
+                        required
+                        checked={formData.agreed}
+                        onChange={handleFormChange}
+                        className="mt-0.5 accent-[#E03A00]"
+                      />
+                      <label htmlFor="agreed" className="text-[11px] text-slate-600 leading-snug">
+                        I agree to the Terms and Conditions and Privacy Policy. *
+                      </label>
+                    </div>
 
-                  {/* Submit Button */}
-                  <div className="pt-3">
                     <button
                       type="submit"
-                      className="w-full sm:w-auto px-9 py-3.5 rounded-full bg-gradient-to-r from-[#E03A00] to-[#FF5E00] text-white font-bold text-sm shadow-md hover:shadow-lg hover:brightness-105 transition-all duration-300"
+                      className="w-full sm:w-auto px-7 py-2.5 rounded-full bg-gradient-to-r from-[#E03A00] to-[#FF5E00] text-white font-bold text-xs sm:text-sm shadow-md hover:shadow-lg hover:brightness-105 transition-all duration-300 shrink-0"
                     >
                       Submit Form
                     </button>
@@ -771,13 +766,14 @@ export default function HealthcareSectorContent() {
               )}
             </div>
 
-            {/* Right Column: Nurse pushing patient gurney */}
-            <div className="lg:col-span-5 flex justify-center lg:justify-end">
-              <div className="relative rounded-2xl overflow-hidden shadow-sm aspect-[4/3] sm:aspect-[16/10] lg:aspect-[4/3] max-h-[380px] w-full max-w-[420px]">
+            {/* Right Column: Equal 50% Width & Equal Height Image */}
+            <div className="w-full flex flex-col">
+              <div className="relative rounded-2xl overflow-hidden shadow-md w-full h-full flex-1 min-h-[260px] sm:min-h-[320px] group">
                 <img
                   src="https://images.unsplash.com/photo-1512678080530-7760d81faba6?auto=format&fit=crop&w=1200&q=80"
                   alt="NEXAAGEN Healthcare Clinical Support and Nursing Staff"
-                  className="w-full h-full object-cover object-center rounded-2xl border border-[#E5E7EB]"
+                  className="absolute inset-0 w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
+                  loading="lazy"
                 />
               </div>
             </div>

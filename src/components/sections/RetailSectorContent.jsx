@@ -163,31 +163,31 @@ export default function RetailSectorContent() {
     <div className="w-full flex flex-col space-y-6 sm:space-y-8 py-4 sm:py-6 bg-transparent overflow-hidden">
       
       {/* ------------------------------------------------------------------ */}
-      {/* SECTION 2: DELIVERING BEST RETAIL EXPERIENCE (Matches Screenshot 2) */}
+      {/* SECTION 2: DELIVERING BEST RETAIL EXPERIENCE (Equal Heights)       */}
       {/* ------------------------------------------------------------------ */}
       <section className="container-custom">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-stretch">
           
           {/* Left Column: Heading, Paragraphs & CTA */}
-          <div className="lg:col-span-6 space-y-5 sm:space-y-6">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-              We're helping deliver the best retail experience for your customers
-            </h2>
+          <div className="w-full flex flex-col justify-between space-y-5 py-2">
+            <div className="space-y-4">
+              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
+                We're helping deliver the best retail experience for your customers
+              </h2>
 
-            <div className="space-y-4 text-slate-600 text-sm sm:text-base leading-relaxed">
-              <p>
+              <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
                 Creating the right retail environment is pivotal. We understand that the retail space's ambience and cleanliness heavily influence a shopper's experience. A well-maintained, inviting atmosphere can be the difference between a casual browser and a committed buyer. Our facilities services ensure that every aspect of the retail environment contributes positively to the shopper's experience.
               </p>
             </div>
 
-            <div className="pt-2 space-y-4">
+            <div className="pt-2 space-y-3">
               <p className="text-slate-900 font-bold text-xs sm:text-sm">
                 View Facilities Management (FM) or Single-Service solutions below.
               </p>
               <div>
                 <a
                   href="#contact-form"
-                  className="inline-flex items-center justify-center font-bold text-white px-8 py-3.5 rounded-full text-xs sm:text-sm bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:from-[#F4511E] hover:to-[#B71C1C] shadow-lg hover:shadow-orange-500/25 transition-all duration-300 ease-out active:scale-[0.98]"
+                  className="inline-flex items-center justify-center font-bold text-white px-7 py-3 rounded-full text-xs sm:text-sm bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:from-[#F4511E] hover:to-[#B71C1C] shadow-lg hover:shadow-orange-500/25 transition-all duration-300 ease-out active:scale-[0.98]"
                 >
                   Contact Our Retail Team
                 </a>
@@ -195,13 +195,13 @@ export default function RetailSectorContent() {
             </div>
           </div>
 
-          {/* Right Column: High-Res Retail Hospitality Colleague in Uniform */}
-          <div className="lg:col-span-6">
-            <div className="relative rounded-3xl sm:rounded-[36px] overflow-hidden shadow-xl border border-slate-100 aspect-[4/3] sm:aspect-[4/3.4] group">
+          {/* Right Column: Equal Height Retail Experience Image */}
+          <div className="w-full flex flex-col">
+            <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg w-full h-full flex-1 min-h-[260px] sm:min-h-[300px] group">
               <img
                 src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1200&q=80"
                 alt="Retail Facilities Experience Ambassador"
-                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
+                className="absolute inset-0 w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
                 loading="lazy"
               />
             </div>

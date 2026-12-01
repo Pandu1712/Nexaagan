@@ -141,35 +141,37 @@ export default function ContactForm({
     setSubmitted(false);
   };
 
+  const inputBaseClass = "w-full px-3.5 py-2 rounded-xl border text-xs sm:text-sm text-slate-800 placeholder:text-slate-400 focus:outline-none transition-colors";
+
   return (
-    <section id="contact-form" className="section-padding bg-transparent">
+    <section id="contact-form" className="w-full py-3 sm:py-5 bg-transparent overflow-hidden">
       <div className="container-custom">
-        {/* Section Heading */}
-        <div className="max-w-3xl mb-12">
-          <span className="inline-flex items-center px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-3 bg-brand-orange/10 text-brand-orange border border-brand-orange/20">
+        {/* Compact Section Heading */}
+        <div className="w-full max-w-3xl mb-4 sm:mb-6">
+          <span className="inline-flex items-center px-3 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider mb-1.5 bg-brand-orange/10 text-brand-orange">
             Consultation Request
           </span>
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
+          <h2 className="text-2xl sm:text-3xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
             {title}
           </h2>
-          <p className="mt-3 text-slate-600 text-base sm:text-lg leading-relaxed">
+          <p className="mt-1 text-slate-600 text-xs sm:text-sm leading-relaxed">
             {subtitle}
           </p>
         </div>
 
-        {/* Two-Column Layout (Screenshot 9) */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
-          {/* Left Column: Form */}
-          <div className="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-10 shadow-card-subtle border border-slate-100">
+        {/* Compact Equal-Height Two-Column Layout */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-7 items-stretch">
+          {/* Left Column: Compact Form */}
+          <div className="lg:col-span-7 bg-white rounded-2xl sm:rounded-3xl p-5 sm:p-6 shadow-card-subtle flex flex-col justify-center">
             {submitted ? (
-              <div className="py-6 text-center space-y-4 animate-in fade-in duration-300">
-                <div className="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto">
-                  <CheckCircle2 className="w-10 h-10" />
+              <div className="py-5 text-center space-y-3 animate-in fade-in duration-300">
+                <div className="w-12 h-12 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto">
+                  <CheckCircle2 className="w-7 h-7" />
                 </div>
-                <h3 className="text-2xl font-heading font-bold text-brand-navy">
+                <h3 className="text-xl font-heading font-bold text-brand-navy">
                   Inquiry Received Successfully
                 </h3>
-                <p className="text-slate-600 text-sm sm:text-base max-w-md mx-auto leading-relaxed">
+                <p className="text-slate-600 text-xs sm:text-sm max-w-md mx-auto leading-relaxed">
                   Thank you, <span className="font-semibold text-brand-navy">{formData.firstName}</span>. Your consultation request for{' '}
                   <span className="font-semibold text-brand-navy">{formData.company}</span> has been forwarded to our WhatsApp desk (+91 99 88 33 1575).
                 </p>
@@ -179,7 +181,7 @@ export default function ContactForm({
                       href={whatsappUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center space-x-2 px-6 py-3 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs transition-colors shadow-md"
+                      className="inline-flex items-center space-x-2 px-5 py-2.5 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs transition-colors shadow-md"
                     >
                       <MessageCircle className="w-4 h-4" />
                       <span>Open WhatsApp Chat</span>
@@ -187,18 +189,18 @@ export default function ContactForm({
                   )}
                   <button
                     onClick={handleReset}
-                    className="btn-navy text-xs py-3 px-6"
+                    className="btn-navy text-xs py-2.5 px-5"
                   >
                     Submit Another Inquiry
                   </button>
                 </div>
               </div>
             ) : (
-              <form onSubmit={handleSubmit} noValidate className="space-y-5">
-                {/* Name Row */}
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <form onSubmit={handleSubmit} noValidate className="space-y-3">
+                {/* Row 1: First Name, Last Name, Company */}
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                   <div>
-                    <label className="block text-xs font-bold uppercase tracking-wider text-brand-navy mb-1.5">
+                    <label className="block text-[11px] font-bold uppercase tracking-wider text-brand-navy mb-1">
                       First Name <span className="text-red-500">*</span>
                     </label>
                     <input
@@ -207,22 +209,22 @@ export default function ContactForm({
                       value={formData.firstName}
                       onChange={handleChange}
                       placeholder="e.g. Alexander"
-                      className={`w-full px-4 py-3 rounded-xl border text-base sm:text-sm text-slate-800 placeholder:text-slate-400 focus:outline-none transition-colors ${
+                      className={`${inputBaseClass} ${
                         errors.firstName
                           ? 'border-red-500 bg-red-50/30 focus:border-red-500'
                           : 'border-slate-200 focus:border-brand-navy'
                       }`}
                     />
                     {errors.firstName && (
-                      <p className="text-xs text-red-500 mt-1 flex items-center">
-                        <AlertCircle className="w-3 h-3 mr-1" />
+                      <p className="text-[11px] text-red-500 mt-0.5 flex items-center">
+                        <AlertCircle className="w-3 h-3 mr-1 flex-shrink-0" />
                         {errors.firstName}
                       </p>
                     )}
                   </div>
 
                   <div>
-                    <label className="block text-xs font-bold uppercase tracking-wider text-brand-navy mb-1.5">
+                    <label className="block text-[11px] font-bold uppercase tracking-wider text-brand-navy mb-1">
                       Last Name <span className="text-red-500">*</span>
                     </label>
                     <input
@@ -231,49 +233,49 @@ export default function ContactForm({
                       value={formData.lastName}
                       onChange={handleChange}
                       placeholder="e.g. Wright"
-                      className={`w-full px-4 py-3 rounded-xl border text-base sm:text-sm text-slate-800 placeholder:text-slate-400 focus:outline-none transition-colors ${
+                      className={`${inputBaseClass} ${
                         errors.lastName
                           ? 'border-red-500 bg-red-50/30 focus:border-red-500'
                           : 'border-slate-200 focus:border-brand-navy'
                       }`}
                     />
                     {errors.lastName && (
-                      <p className="text-xs text-red-500 mt-1 flex items-center">
-                        <AlertCircle className="w-3 h-3 mr-1" />
+                      <p className="text-[11px] text-red-500 mt-0.5 flex items-center">
+                        <AlertCircle className="w-3 h-3 mr-1 flex-shrink-0" />
                         {errors.lastName}
                       </p>
                     )}
                   </div>
-                </div>
 
-                {/* Company & Email Row */}
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-xs font-bold uppercase tracking-wider text-brand-navy mb-1.5">
-                      Company / Organization <span className="text-red-500">*</span>
+                    <label className="block text-[11px] font-bold uppercase tracking-wider text-brand-navy mb-1">
+                      Company <span className="text-red-500">*</span>
                     </label>
                     <input
                       type="text"
                       name="company"
                       value={formData.company}
                       onChange={handleChange}
-                      placeholder="e.g. Global Logistics PLC"
-                      className={`w-full px-4 py-3 rounded-xl border text-base sm:text-sm text-slate-800 placeholder:text-slate-400 focus:outline-none transition-colors ${
+                      placeholder="e.g. Global Logistics"
+                      className={`${inputBaseClass} ${
                         errors.company
                           ? 'border-red-500 bg-red-50/30 focus:border-red-500'
                           : 'border-slate-200 focus:border-brand-navy'
                       }`}
                     />
                     {errors.company && (
-                      <p className="text-xs text-red-500 mt-1 flex items-center">
-                        <AlertCircle className="w-3 h-3 mr-1" />
+                      <p className="text-[11px] text-red-500 mt-0.5 flex items-center">
+                        <AlertCircle className="w-3 h-3 mr-1 flex-shrink-0" />
                         {errors.company}
                       </p>
                     )}
                   </div>
+                </div>
 
+                {/* Row 2: Email, Phone, Post Code */}
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                   <div>
-                    <label className="block text-xs font-bold uppercase tracking-wider text-brand-navy mb-1.5">
+                    <label className="block text-[11px] font-bold uppercase tracking-wider text-brand-navy mb-1">
                       Corporate Email <span className="text-red-500">*</span>
                     </label>
                     <input
@@ -282,25 +284,22 @@ export default function ContactForm({
                       value={formData.email}
                       onChange={handleChange}
                       placeholder="alexander@company.com"
-                      className={`w-full px-4 py-3 rounded-xl border text-base sm:text-sm text-slate-800 placeholder:text-slate-400 focus:outline-none transition-colors ${
+                      className={`${inputBaseClass} ${
                         errors.email
                           ? 'border-red-500 bg-red-50/30 focus:border-red-500'
                           : 'border-slate-200 focus:border-brand-navy'
                       }`}
                     />
                     {errors.email && (
-                      <p className="text-xs text-red-500 mt-1 flex items-center">
-                        <AlertCircle className="w-3 h-3 mr-1" />
+                      <p className="text-[11px] text-red-500 mt-0.5 flex items-center">
+                        <AlertCircle className="w-3 h-3 mr-1 flex-shrink-0" />
                         {errors.email}
                       </p>
                     )}
                   </div>
-                </div>
 
-                {/* Phone & Post Code */}
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-xs font-bold uppercase tracking-wider text-brand-navy mb-1.5">
+                    <label className="block text-[11px] font-bold uppercase tracking-wider text-brand-navy mb-1">
                       Phone Number <span className="text-red-500">*</span>
                     </label>
                     <input
@@ -309,23 +308,23 @@ export default function ContactForm({
                       value={formData.phone}
                       onChange={handleChange}
                       placeholder="+44 20 7000 0000"
-                      className={`w-full px-4 py-3 rounded-xl border text-base sm:text-sm text-slate-800 placeholder:text-slate-400 focus:outline-none transition-colors ${
+                      className={`${inputBaseClass} ${
                         errors.phone
                           ? 'border-red-500 bg-red-50/30 focus:border-red-500'
                           : 'border-slate-200 focus:border-brand-navy'
                       }`}
                     />
                     {errors.phone && (
-                      <p className="text-xs text-red-500 mt-1 flex items-center">
-                        <AlertCircle className="w-3 h-3 mr-1" />
+                      <p className="text-[11px] text-red-500 mt-0.5 flex items-center">
+                        <AlertCircle className="w-3 h-3 mr-1 flex-shrink-0" />
                         {errors.phone}
                       </p>
                     )}
                   </div>
 
                   <div>
-                    <label className="block text-xs font-bold uppercase tracking-wider text-brand-navy mb-1.5">
-                      Post Code / Postal Code <span className="text-red-500">*</span>
+                    <label className="block text-[11px] font-bold uppercase tracking-wider text-brand-navy mb-1">
+                      Post Code <span className="text-red-500">*</span>
                     </label>
                     <input
                       type="text"
@@ -333,32 +332,32 @@ export default function ContactForm({
                       value={formData.postCode}
                       onChange={handleChange}
                       placeholder="EC2A 4NE"
-                      className={`w-full px-4 py-3 rounded-xl border text-base sm:text-sm text-slate-800 placeholder:text-slate-400 focus:outline-none transition-colors ${
+                      className={`${inputBaseClass} ${
                         errors.postCode
                           ? 'border-red-500 bg-red-50/30 focus:border-red-500'
                           : 'border-slate-200 focus:border-brand-navy'
                       }`}
                     />
                     {errors.postCode && (
-                      <p className="text-xs text-red-500 mt-1 flex items-center">
-                        <AlertCircle className="w-3 h-3 mr-1" />
+                      <p className="text-[11px] text-red-500 mt-0.5 flex items-center">
+                        <AlertCircle className="w-3 h-3 mr-1 flex-shrink-0" />
                         {errors.postCode}
                       </p>
                     )}
                   </div>
                 </div>
 
-                {/* Sector & Service Dropdowns */}
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                {/* Row 3: Sector & Service Dropdowns */}
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   <div>
-                    <label className="block text-xs font-bold uppercase tracking-wider text-brand-navy mb-1.5">
+                    <label className="block text-[11px] font-bold uppercase tracking-wider text-brand-navy mb-1">
                       Sector <span className="text-red-500">*</span>
                     </label>
                     <select
                       name="sector"
                       value={formData.sector}
                       onChange={handleChange}
-                      className={`w-full px-4 py-3 rounded-xl border text-base sm:text-sm text-slate-800 focus:outline-none transition-colors bg-white ${
+                      className={`${inputBaseClass} bg-white ${
                         errors.sector
                           ? 'border-red-500 bg-red-50/30 focus:border-red-500'
                           : 'border-slate-200 focus:border-brand-navy'
@@ -373,22 +372,22 @@ export default function ContactForm({
                       <option value="Other Industry">Other Industry / Multi-Sector</option>
                     </select>
                     {errors.sector && (
-                      <p className="text-xs text-red-500 mt-1 flex items-center">
-                        <AlertCircle className="w-3 h-3 mr-1" />
+                      <p className="text-[11px] text-red-500 mt-0.5 flex items-center">
+                        <AlertCircle className="w-3 h-3 mr-1 flex-shrink-0" />
                         {errors.sector}
                       </p>
                     )}
                   </div>
 
                   <div>
-                    <label className="block text-xs font-bold uppercase tracking-wider text-brand-navy mb-1.5">
+                    <label className="block text-[11px] font-bold uppercase tracking-wider text-brand-navy mb-1">
                       Service Required <span className="text-red-500">*</span>
                     </label>
                     <select
                       name="serviceRequired"
                       value={formData.serviceRequired}
                       onChange={handleChange}
-                      className={`w-full px-4 py-3 rounded-xl border text-base sm:text-sm text-slate-800 focus:outline-none transition-colors bg-white ${
+                      className={`${inputBaseClass} bg-white ${
                         errors.serviceRequired
                           ? 'border-red-500 bg-red-50/30 focus:border-red-500'
                           : 'border-slate-200 focus:border-brand-navy'
@@ -408,49 +407,49 @@ export default function ContactForm({
                       </option>
                     </select>
                     {errors.serviceRequired && (
-                      <p className="text-xs text-red-500 mt-1 flex items-center">
-                        <AlertCircle className="w-3 h-3 mr-1" />
+                      <p className="text-[11px] text-red-500 mt-0.5 flex items-center">
+                        <AlertCircle className="w-3 h-3 mr-1 flex-shrink-0" />
                         {errors.serviceRequired}
                       </p>
                     )}
                   </div>
                 </div>
 
-                {/* Further Details Textarea */}
+                {/* Row 4: Compact Further Details Textarea */}
                 <div>
-                  <label className="block text-xs font-bold uppercase tracking-wider text-brand-navy mb-1.5">
+                  <label className="block text-[11px] font-bold uppercase tracking-wider text-brand-navy mb-1">
                     Further Details (Optional)
                   </label>
                   <textarea
-                    rows={4}
+                    rows={2}
                     name="furtherDetails"
                     value={formData.furtherDetails}
                     onChange={handleChange}
                     placeholder="Tell us about your estate footprint, square footage, current operational challenges, or tender timeline..."
-                    className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-navy text-sm text-slate-800 placeholder:text-slate-400 focus:outline-none transition-colors resize-none"
+                    className={`${inputBaseClass} resize-none border-slate-200 focus:border-brand-navy`}
                   />
                 </div>
 
-                {/* Submit Button */}
-                <div className="pt-2">
+                {/* Row 5: Submit Button */}
+                <div className="pt-1">
                   <button
                     type="submit"
                     disabled={loading}
-                    className="btn-gradient w-full py-4 text-base font-bold shadow-md hover:shadow-brand-orange/30 disabled:opacity-60"
+                    className="btn-gradient w-full py-2.5 sm:py-3 text-sm font-bold shadow-md hover:shadow-brand-orange/30 disabled:opacity-60"
                   >
                     {loading ? (
-                      <span className="flex items-center">
+                      <span className="flex items-center justify-center">
                         <span className="w-4 h-4 border-2 border-white border-t-transparent rounded-full animate-spin mr-2" />
                         Processing Consultation Request...
                       </span>
                     ) : (
-                      <span className="flex items-center">
+                      <span className="flex items-center justify-center">
                         <span>Submit Consultation Request</span>
                         <Send className="w-4 h-4 ml-2" />
                       </span>
                     )}
                   </button>
-                  <p className="text-[11px] text-slate-400 text-center mt-3">
+                  <p className="text-[11px] text-slate-400 text-center mt-2">
                     By submitting this form, you acknowledge that your inquiry details will be processed in accordance with NEXAAGEN's Privacy Policy.
                   </p>
                 </div>
@@ -458,62 +457,64 @@ export default function ContactForm({
             )}
           </div>
 
-          {/* Right Column: Large Professional Industry Image & Contact Card (Screenshot 9) */}
-          <div className="lg:col-span-5 space-y-6">
-            <div className="relative rounded-3xl overflow-hidden shadow-2xl aspect-[4/3] sm:aspect-[16/10] lg:aspect-[4/3] group">
+          {/* Right Column: Equal-Height Image & Compact Contact Info Card */}
+          <div className="lg:col-span-5 flex flex-col justify-between gap-4">
+            <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg flex-1 min-h-[170px] group">
               <img
                 src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1200&q=80"
                 alt="NEXAAGEN Global Headquarters"
-                className="w-full h-full object-cover card-img-zoom"
+                className="absolute inset-0 w-full h-full object-cover card-img-zoom"
                 loading="lazy"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-brand-navy-dark/90 via-brand-navy/40 to-transparent" />
-              <div className="absolute bottom-6 left-6 right-6 text-white">
-                <span className="text-xs uppercase tracking-widest font-bold text-brand-orange block mb-1">
+              <div className="absolute inset-0 bg-gradient-to-t from-brand-navy-dark/90 via-brand-navy/40 to-transparent pointer-events-none" />
+              <div className="absolute bottom-4 left-5 right-5 text-white">
+                <span className="text-[11px] uppercase tracking-widest font-bold text-brand-orange block mb-0.5">
                   Global Operations Desk
                 </span>
-                <h4 className="text-lg font-heading font-bold text-white">
+                <h4 className="text-base sm:text-lg font-heading font-bold text-white leading-snug">
                   Direct Enterprise Advisory & Tenders
                 </h4>
-                <p className="text-xs text-slate-200 mt-1">
+                <p className="text-xs text-slate-200 mt-0.5 line-clamp-2">
                   Our directors review tenders and invitations to tender (ITT) across all major regions.
                 </p>
               </div>
             </div>
 
-            {/* Direct Contact Info Card */}
-            <div className="p-6 sm:p-7 rounded-2xl bg-white border border-slate-100 shadow-card-subtle space-y-4">
-              <h4 className="text-sm font-bold uppercase tracking-wider text-brand-navy border-b border-slate-100 pb-3">
+            {/* Compact Direct Contact Info Card */}
+            <div className="p-4 sm:p-5 rounded-2xl sm:rounded-3xl bg-white shadow-card-subtle space-y-2.5">
+              <h4 className="text-xs font-bold uppercase tracking-wider text-brand-navy border-b border-slate-100 pb-2">
                 Headquarters & Rapid Response
               </h4>
 
-              <div className="space-y-3.5 text-xs sm:text-sm text-slate-700">
-                <div className="flex items-start space-x-3">
-                  <MapPin className="w-5 h-5 text-brand-orange flex-shrink-0 mt-0.5" />
-                  <span className="font-semibold text-brand-navy leading-relaxed">
+              <div className="space-y-2 text-xs text-slate-700">
+                <div className="flex items-start space-x-2.5">
+                  <MapPin className="w-4 h-4 text-brand-orange flex-shrink-0 mt-0.5" />
+                  <span className="font-semibold text-brand-navy leading-snug">
                     #411, Flat No:201, Shree Nivasam, Mathrusri Nagar, Near Miyapur Metro Station, Miyapur, Hyderabad, 500 049
                   </span>
                 </div>
 
-                <div className="flex items-center space-x-3">
-                  <Phone className="w-5 h-5 text-brand-orange flex-shrink-0" />
-                  <a href={`tel:${companyData.headquarters.phone.replace(/\s+/g, '')}`} className="font-semibold text-brand-navy hover:text-brand-orange transition-colors">
-                    {companyData.headquarters.phone}
-                  </a>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-0.5">
+                  <div className="flex items-center space-x-2">
+                    <Phone className="w-4 h-4 text-brand-orange flex-shrink-0" />
+                    <a href={`tel:${companyData.headquarters.phone.replace(/\s+/g, '')}`} className="font-semibold text-brand-navy hover:text-brand-orange transition-colors truncate">
+                      {companyData.headquarters.phone}
+                    </a>
+                  </div>
+
+                  <div className="flex items-center space-x-2">
+                    <Clock className="w-4 h-4 text-brand-orange flex-shrink-0" />
+                    <span className="font-semibold text-brand-navy truncate">
+                      24 Hours / 7 Days / 365
+                    </span>
+                  </div>
                 </div>
 
-                <div className="flex items-center space-x-3">
-                  <Mail className="w-5 h-5 text-brand-orange flex-shrink-0" />
+                <div className="flex items-center space-x-2">
+                  <Mail className="w-4 h-4 text-brand-orange flex-shrink-0" />
                   <a href={`mailto:${companyData.headquarters.email}`} className="font-semibold text-brand-navy hover:text-brand-orange transition-colors">
                     {companyData.headquarters.email}
                   </a>
-                </div>
-
-                <div className="flex items-center space-x-3">
-                  <Clock className="w-5 h-5 text-brand-orange flex-shrink-0" />
-                  <span className="font-semibold text-brand-navy">
-                    24 Hours / 7 Days / 365 Days
-                  </span>
                 </div>
               </div>
             </div>

@@ -469,9 +469,6 @@ export default function AboutUs() {
                 <h3 className="text-xl sm:text-2xl font-heading font-black leading-snug">
                   "To become a trusted integrated facility management and engineering services partner across key operating sectors."
                 </h3>
-                <p className="text-xs sm:text-sm text-slate-300 leading-relaxed pt-2">
-                  We aspire to set the benchmark for client satisfaction, asset longevity, and workplace experience through innovative service models and uncompromised statutory compliance.
-                </p>
               </div>
             </div>
 
@@ -488,9 +485,6 @@ export default function AboutUs() {
                 <h3 className="text-xl sm:text-2xl font-heading font-black leading-snug">
                   "To deliver safe, efficient and dependable facility operations through skilled teams, structured processes and responsive management."
                 </h3>
-                <p className="text-xs sm:text-sm text-slate-300 leading-relaxed pt-2">
-                  Every deployment is anchored in disciplined preventive maintenance, rigorous safety standards, and transparent reporting that gives clients absolute peace of mind.
-                </p>
               </div>
             </div>
           </div>

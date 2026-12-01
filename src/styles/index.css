@@ -311,6 +311,36 @@ main>div>div[class*="space-y-"]> :not([hidden])~ :not([hidden]) {
   }
 }
 
+/* Globally left-align centered section headings & intro blocks across all pages */
+section.text-center {
+  text-align: left !important;
+}
+
+section.text-center > .mx-auto,
+section > div > .text-center[class*="max-w-"],
+section > .container-custom > .text-center[class*="max-w-"],
+section > .container-custom > .text-center[class*="mb-"],
+section > .text-center[class*="max-w-"],
+section > .text-center[class*="mb-"],
+section > .rounded-\[32px\] > .text-center[class*="max-w-"],
+section > .rounded-\[40px\] > .text-center[class*="max-w-"],
+section > .rounded-3xl > .text-center[class*="max-w-"] {
+  text-align: left !important;
+  margin-left: 0 !important;
+  margin-right: auto !important;
+  max-width: 56rem !important;
+}
+
+section.text-center p,
+section > div > .text-center[class*="max-w-"] p,
+section > .container-custom > .text-center[class*="max-w-"] p,
+section > .container-custom > .text-center[class*="mb-"] p,
+section > .text-center[class*="max-w-"] p,
+section > .text-center[class*="mb-"] p {
+  margin-left: 0 !important;
+  margin-right: auto !important;
+}
+
 /* Compact section header margins & bottom paddings to eliminate white voids */
 section .mb-14,
 section .mb-12,

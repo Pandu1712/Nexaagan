@@ -495,9 +495,9 @@ export default function AboutUs() {
             </div>
           </div>
 
-          {/* Core Values 7-Card Grid */}
+          {/* Core Values 7-Card Continuous Scrolling Marquee */}
           <div>
-            <div className="w-full text-left mb-8">
+            <div className="w-full text-left mb-6">
               <span className="text-xs font-heading font-bold text-[#F58220] tracking-wider uppercase">
                 THE 7 FOUNDATIONAL PILLARS
               </span>
@@ -506,26 +506,39 @@ export default function AboutUs() {
               </h3>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-              {coreValues.map((val, idx) => {
-                const IconComp = val.icon;
-                return (
-                  <div
-                    key={idx}
-                    className="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-brand-orange/40 hover:bg-white transition-all shadow-sm group hover:-translate-y-1"
-                  >
-                    <div className={`w-10 h-10 rounded-xl ${val.bg} ${val.color} flex items-center justify-center mb-4`}>
-                      <IconComp className="w-5 h-5" />
+            <div className="relative w-full overflow-hidden py-3">
+              {/* Soft Left & Right Edge Fade Masks */}
+              <div className="pointer-events-none absolute inset-y-0 left-0 w-10 sm:w-16 bg-gradient-to-r from-white to-transparent z-10" />
+              <div className="pointer-events-none absolute inset-y-0 right-0 w-10 sm:w-16 bg-gradient-to-l from-white to-transparent z-10" />
+
+              <div className="animate-marquee flex items-stretch gap-5 sm:gap-6">
+                {[...coreValues, ...coreValues].map((val, idx) => {
+                  const IconComp = val.icon;
+                  return (
+                    <div
+                      key={`${val.title}-${idx}`}
+                      className="w-[260px] sm:w-[290px] flex-shrink-0 p-5 sm:p-6 rounded-2xl bg-slate-50/90 hover:bg-white transition-all duration-300 shadow-sm hover:shadow-lg group hover:-translate-y-1 flex flex-col justify-between"
+                    >
+                      <div>
+                        <div className="flex items-center justify-between mb-3.5">
+                          <div className={`w-10 h-10 rounded-xl ${val.bg} ${val.color} flex items-center justify-center group-hover:scale-110 transition-transform duration-300`}>
+                            <IconComp className="w-5 h-5" />
+                          </div>
+                          <span className="text-[11px] font-heading font-extrabold text-slate-300 tracking-wider">
+                            0{(idx % coreValues.length) + 1}
+                          </span>
+                        </div>
+                        <h4 className="text-base sm:text-lg font-heading font-bold text-[#0B1B3D] group-hover:text-brand-orange transition-colors mb-1.5">
+                          {val.title}
+                        </h4>
+                        <p className="text-xs text-slate-600 leading-relaxed">
+                          {val.desc}
+                        </p>
+                      </div>
                     </div>
-                    <h4 className="text-lg font-heading font-bold text-[#0B1B3D] group-hover:text-brand-orange transition-colors mb-2">
-                      {val.title}
-                    </h4>
-                    <p className="text-xs text-slate-600 leading-relaxed">
-                      {val.desc}
-                    </p>
-                  </div>
-                );
-              })}
+                  );
+                })}
+              </div>
             </div>
           </div>
 

@@ -274,8 +274,8 @@ export default function HealthcareSectorContent() {
           </div>
 
           {/* Elongated Pill Tab Container (matches user reference screenshots in single line) */}
-          <div className="flex justify-start mb-8 sm:mb-12">
-            <div className="w-full bg-white rounded-full p-1.5 sm:p-2 border border-[#FDDAD0] shadow-sm overflow-x-auto no-scrollbar">
+          <div className="flex justify-start mb-8 sm:mb-10">
+            <div className="w-full bg-white rounded-full p-1.5 sm:p-2 shadow-sm overflow-x-auto no-scrollbar">
               <div className="flex items-center justify-start lg:justify-between gap-1.5 sm:gap-2 min-w-max w-full">
                 {solutionsTabs.map((tab) => {
                   const isActive = activeTab === tab.id;
@@ -297,7 +297,7 @@ export default function HealthcareSectorContent() {
             </div>
           </div>
 
-          {/* Tab Content Display */}
+          {/* Tab Content Display (Equal Height Columns & Wider Image) */}
           <AnimatePresence mode="wait">
             <motion.div
               key={currentTab.id}
@@ -305,30 +305,32 @@ export default function HealthcareSectorContent() {
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -12 }}
               transition={{ duration: 0.3 }}
-              className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center bg-white p-6 sm:p-8 lg:p-10 rounded-3xl border border-[#EAEAEA] shadow-sm"
+              className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch bg-white p-6 sm:p-8 lg:p-10 rounded-3xl shadow-sm"
             >
-              {/* Left Tab Image */}
-              <div className="lg:col-span-5 flex justify-center lg:justify-start">
-                <div className="relative rounded-2xl overflow-hidden shadow-sm aspect-[4/3] sm:aspect-[16/10] lg:aspect-[4/3] max-h-[360px] w-full max-w-[420px]">
+              {/* Left Tab Image (50% Wider & Equal Height Stretched) */}
+              <div className="lg:col-span-6 flex flex-col h-full min-h-[340px] sm:min-h-[400px]">
+                <div className="relative rounded-2xl overflow-hidden shadow-sm w-full h-full flex-1 group">
                   <img
                     src={currentTab.image}
                     alt={currentTab.imageAlt}
-                    className="w-full h-full object-cover object-center rounded-2xl border border-[#EFEFEF]"
+                    className="absolute inset-0 w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
                   />
                 </div>
               </div>
 
-              {/* Right Tab Content */}
-              <div className="lg:col-span-7 space-y-6">
-                <h3 className="text-2xl sm:text-3xl font-bold text-brand-navy">
-                  {currentTab.title}
-                </h3>
-                <p className="text-base text-slate-600 leading-relaxed">
-                  {currentTab.intro}
-                </p>
+              {/* Right Tab Content (Equal Height Matched) */}
+              <div className="lg:col-span-6 flex flex-col justify-between h-full space-y-5">
+                <div className="space-y-4">
+                  <h3 className="text-2xl sm:text-3xl font-bold text-brand-navy">
+                    {currentTab.title}
+                  </h3>
+                  <p className="text-base text-slate-600 leading-relaxed">
+                    {currentTab.intro}
+                  </p>
+                </div>
 
                 {/* Why NEXAAGEN? */}
-                <div className="space-y-2.5 pt-2">
+                <div className="space-y-2.5">
                   <h4 className="text-sm font-bold text-[#1E293B] tracking-wide">
                     Why NEXAAGEN?
                   </h4>
@@ -343,7 +345,7 @@ export default function HealthcareSectorContent() {
                 </div>
 
                 {/* What NEXAAGEN Delivers: */}
-                <div className="space-y-2.5 pt-2">
+                <div className="space-y-2.5">
                   <h4 className="text-sm font-bold text-[#1E293B] tracking-wide">
                     What NEXAAGEN Delivers:
                   </h4>

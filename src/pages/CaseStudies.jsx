@@ -1,5 +1,5 @@
-import React, { useState, useMemo } from 'react';
-import { Link } from 'react-router-dom';
+import React, { useState, useMemo, useEffect } from 'react';
+import { Link, useSearchParams } from 'react-router-dom';
 import {
   Building2,
   ArrowRight,
@@ -17,17 +17,20 @@ import {
 import Breadcrumbs from '../components/layout/Breadcrumbs';
 
 export default function CaseStudies() {
-  const [selectedSector, setSelectedSector] = useState('Showing All');
+  const [searchParams, setSearchParams] = useSearchParams();
+  const sectorOptions = ['Showing All', 'Healthcare', 'Manufacturing', 'Commercial', 'Data Centres'];
+  const serviceOptions = ['Showing All', 'Integrated FM', 'Soft Services', 'Cleaning', 'Hard Services'];
+  const sortOptions = ['Latest', 'Oldest', 'A-Z'];
+
+  const initialSectorParam = searchParams.get('sector');
+  const [selectedSector, setSelectedSector] = useState(
+    initialSectorParam && sectorOptions.includes(initialSectorParam) ? initialSectorParam : 'Showing All'
+  );
   const [selectedService, setSelectedService] = useState('Showing All');
   const [sortBy, setSortBy] = useState('Latest');
   const [searchQuery, setSearchQuery] = useState('');
   const [activeStory, setActiveStory] = useState(null);
   const [copiedLink, setCopiedLink] = useState(false);
-
-  // Dropdown filter options matching screenshots
-  const sectorOptions = ['Showing All', 'Healthcare', 'Manufacturing', 'Commercial', 'Data Centres'];
-  const serviceOptions = ['Showing All', 'Integrated FM', 'Soft Services', 'Cleaning', 'Hard Services'];
-  const sortOptions = ['Latest', 'Oldest', 'A-Z'];
 
   // All 12 Customer Stories matching reference screenshots 2, 3, 4, 5
   const customerStories = [
@@ -235,8 +238,67 @@ export default function CaseStudies() {
       ],
       quote: 'Seamless operational excellence from the research bench to the executive boardroom.',
       quoteAuthor: 'Head of Global Real Estate'
+    },
+    {
+      id: 'iso-10000-grade-b-biopharma',
+      title: 'Best practices and resilience – Adherence to ISO 10,000 Grade B for Biopharma customer',
+      excerpt: 'Sterile cleanroom validation, particulate monitoring, and regulatory audit readiness for a high-containment biopharmaceutical manufacturing campus.',
+      sector: 'Healthcare',
+      service: 'Cleaning',
+      image: '/assets/pharma/pharma-cleanroom-technician.jpg',
+      challenge: 'Maintaining ISO Grade B cleanroom particulate limits and microbial sterility across sterile fill-finish suites under continuous regulatory inspection.',
+      solution: 'NEXAAGEN deployed sporicidal cleanroom specialists utilizing validated triple-bagged consumables, laminar flow sanitization, and electronic batch logging.',
+      metrics: [
+        { value: '100%', label: 'ISO Grade B Cleanroom Compliance' },
+        { value: '0', label: 'Sterility Deviation Findings' },
+        { value: '24/7', label: 'Cleanroom Support Coverage' }
+      ],
+      quote: 'Zero compromises on sterile precision—NEXAAGEN protects every stage of our therapeutic production.',
+      quoteAuthor: 'Director of Biopharma Quality'
+    },
+    {
+      id: 'reducing-carbon-ripple-retreat',
+      title: 'Reducing carbon at the Ripple Retreat – Positive customer impact and legacy',
+      excerpt: 'Transforming healthcare facility sustainability through solar integration, energy optimization, and eco-conscious clinical support operations.',
+      sector: 'Healthcare',
+      service: 'Integrated FM',
+      image: 'https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=80',
+      challenge: 'Reducing Scope 1 and Scope 2 emissions at a specialised care retreat while improving indoor air quality and therapeutic comfort for families.',
+      solution: 'Retrofitted smart BMS HVAC zoning, LED daylight harvesting, chemical-free cleaning chemistry, and closed-loop recycling streams.',
+      metrics: [
+        { value: '42%', label: 'Site Carbon Intensity Reduction' },
+        { value: '100%', label: 'Zero-to-Landfill Waste Diversion' },
+        { value: 'ISO 14001', label: 'Verified Environmental Standard' }
+      ],
+      quote: 'NEXAAGEN helped us align daily care operations with a cleaner, greener legacy for every family we host.',
+      quoteAuthor: 'Facilities & Sustainability Lead'
     }
   ];
+
+  useEffect(() => {
+    const sectorParam = searchParams.get('sector');
+    const storyParam = searchParams.get('story');
+
+    if (sectorParam && sectorOptions.includes(sectorParam)) {
+      setSelectedSector(sectorParam);
+    }
+
+    if (storyParam) {
+      const matched = customerStories.find((s) => s.id === storyParam);
+      if (matched) {
+        setActiveStory(matched);
+      }
+    }
+  }, [searchParams]);
+
+  const handleCloseStory = () => {
+    setActiveStory(null);
+    if (searchParams.get('story')) {
+      const nextParams = new URLSearchParams(searchParams);
+      nextParams.delete('story');
+      setSearchParams(nextParams, { replace: true });
+    }
+  };
 
   // Featured Story (first item from screenshots)
   const featuredStory = customerStories[0];
@@ -584,7 +646,7 @@ export default function CaseStudies() {
               />
               <button
                 type="button"
-                onClick={() => setActiveStory(null)}
+                onClick={handleCloseStory}
                 className="absolute top-4 right-4 w-9 h-9 rounded-full bg-white/90 backdrop-blur text-slate-700 hover:text-black flex items-center justify-center transition-colors shadow-md cursor-pointer"
               >
                 <X className="w-5 h-5" />
@@ -696,7 +758,7 @@ export default function CaseStudies() {
 
                   <button
                     type="button"
-                    onClick={() => setActiveStory(null)}
+                    onClick={handleCloseStory}
                     className="px-4 py-2 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold uppercase tracking-wider transition-colors cursor-pointer"
                   >
                     Close

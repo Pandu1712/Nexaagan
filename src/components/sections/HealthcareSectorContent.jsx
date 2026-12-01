@@ -135,28 +135,28 @@ export default function HealthcareSectorContent() {
       tag: 'Healthcare',
       title: 'Redefining Healthcare FM Through Robotics and Ozone-Based Cleaning',
       image: 'https://images.unsplash.com/photo-1538108149393-fbbd81895907?auto=format&fit=crop&w=1200&q=80',
-      link: '/contact',
+      link: '/case-studies?sector=Healthcare&story=healthcare-robotics-ozone',
     },
     {
       id: 'story-jci',
       tag: 'Healthcare',
       title: 'Building JCI-Ready Facilities Through Integrated FM',
       image: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1000&q=80',
-      link: '/contact',
+      link: '/case-studies?sector=Healthcare&story=jci-ready-facilities',
     },
     {
       id: 'story-biopharma',
       tag: 'Biopharmaceutical • Healthcare',
       title: 'Best practices and resilience – Adherence to ISO 10,000 Grade B for Biopharma customer',
       image: '/assets/pharma/pharma-cleanroom-technician.jpg',
-      link: '/contact',
+      link: '/case-studies?sector=Healthcare&story=iso-10000-grade-b-biopharma',
     },
     {
       id: 'story-ripple',
       tag: 'Healthcare',
       title: 'Reducing carbon at the Ripple Retreat – Positive customer impact and legacy',
       image: 'https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=80',
-      link: '/contact',
+      link: '/case-studies?sector=Healthcare&story=reducing-carbon-ripple-retreat',
     },
   ];
 

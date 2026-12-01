@@ -279,7 +279,7 @@ export default function HardServicesContent({ service }) {
       {/* ============================================================== */}
       <section className="section-padding bg-transparent">
         <div className="container-custom">
-          <div className="max-w-3xl mx-auto text-center mb-12">
+          <div className="w-full max-w-4xl text-left mb-8">
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
               Powered by people, Enabled by tech.
             </h2>

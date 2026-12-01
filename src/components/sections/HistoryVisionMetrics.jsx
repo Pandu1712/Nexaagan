@@ -1,104 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { visionMetricsData } from '../../data/visionMetricsData';
-
-function AnimatedMetricValue({ value }) {
-  const [displayValue, setDisplayValue] = React.useState(value);
-  const ref = React.useRef(null);
-
-  React.useEffect(() => {
-    const str = String(value || '');
-    const match = str.match(/^([^\d]*)([\d,]+(?:\.\d+)?)(.*)$/);
-
-    if (!match) {
-      setDisplayValue(str);
-      return;
-    }
-
-    const prefix = match[1] || '';
-    const rawNumStr = match[2] || '';
-    const suffix = match[3] || '';
-
-    const hasCommas = rawNumStr.includes(',');
-    const cleanNumStr = rawNumStr.replace(/,/g, '');
-    const targetNum = parseFloat(cleanNumStr);
-
-    if (isNaN(targetNum)) {
-      setDisplayValue(str);
-      return;
-    }
-
-    const decimalPlaces = cleanNumStr.includes('.')
-      ? cleanNumStr.split('.')[1].length
-      : 0;
-
-    const formatNumber = (num) => {
-      const fixed = num.toFixed(decimalPlaces);
-      if (hasCommas) {
-        const parts = fixed.split('.');
-        parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ',');
-        return parts.join('.');
-      }
-      return fixed;
-    };
-
-    let animationFrameId = null;
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            const startTime = performance.now();
-            const duration = targetNum <= 10 ? 700 : 1400;
-
-            const step = (currentTime) => {
-              const elapsed = currentTime - startTime;
-              const progress = Math.min(elapsed / duration, 1);
-              const easeOut = 1 - Math.pow(1 - progress, 3);
-              const currentNum = targetNum * easeOut;
-
-              setDisplayValue(`${prefix}${formatNumber(currentNum)}${suffix}`);
-
-              if (progress < 1) {
-                animationFrameId = requestAnimationFrame(step);
-              } else {
-                setDisplayValue(`${prefix}${formatNumber(targetNum)}${suffix}`);
-              }
-            };
-
-            if (animationFrameId) {
-              cancelAnimationFrame(animationFrameId);
-            }
-            animationFrameId = requestAnimationFrame(step);
-          } else {
-            if (animationFrameId) {
-              cancelAnimationFrame(animationFrameId);
-            }
-            setDisplayValue(`${prefix}${formatNumber(0)}${suffix}`);
-          }
-        });
-      },
-      { threshold: 0.2 }
-    );
-
-    const currentRef = ref.current;
-    if (currentRef) {
-      observer.observe(currentRef);
-    }
-
-    return () => {
-      if (animationFrameId) {
-        cancelAnimationFrame(animationFrameId);
-      }
-      if (currentRef) {
-        observer.unobserve(currentRef);
-      }
-      observer.disconnect();
-    };
-  }, [value]);
-
-  return <span ref={ref} className="inline-block tabular-nums">{displayValue}</span>;
-}
+import AnimatedCounter from '../common/AnimatedCounter';
 
 const cardAccents = [
   {
@@ -139,7 +42,7 @@ export default function HistoryVisionMetrics() {
   return (
     <section className="w-full py-4 sm:py-6 bg-transparent overflow-hidden relative">
       {/* Subtle Dotted Matrix Watermark Background */}
-      <div 
+      <div
         className="absolute inset-0 pointer-events-none opacity-40"
         style={{
           backgroundImage: 'radial-gradient(#cbd5e1 1.2px, transparent 1.2px)',
@@ -205,7 +108,7 @@ export default function HistoryVisionMetrics() {
 
                   {/* Bold Highlight Number with Scroll Auto-Increment */}
                   <div className={`text-3xl sm:text-4xl font-heading font-extrabold ${accent.numberColor} tracking-tight pt-1 group-hover:scale-[1.03] origin-left transition-transform duration-300`}>
-                    <AnimatedMetricValue value={item.value} />
+                    <AnimatedCounter value={item.value} />
                   </div>
 
                   {/* Description */}

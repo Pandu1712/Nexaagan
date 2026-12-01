@@ -6,6 +6,7 @@ import Breadcrumbs from '../components/layout/Breadcrumbs';
 import PageHero from '../components/layout/PageHero';
 import SectionTitle from '../components/common/SectionTitle';
 import ContactForm from '../components/sections/ContactForm';
+import AnimatedCounter from '../components/common/AnimatedCounter';
 import SectorLocationsDirectory from '../components/sectors/SectorLocationsDirectory';
 
 export default function Sectors() {
@@ -160,7 +161,9 @@ export default function Sectors() {
                       <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 py-2 border-y border-slate-200/60">
                         {sector.stats.map((st, sIdx) => (
                           <div key={sIdx}>
-                            <div className="text-xl font-heading font-bold text-brand-orange">{st.value}</div>
+                            <div className="text-xl font-heading font-bold text-brand-orange">
+                              <AnimatedCounter value={st.value} />
+                            </div>
                             <div className="text-[11px] text-slate-500 line-clamp-1">{st.label}</div>
                           </div>
                         ))}

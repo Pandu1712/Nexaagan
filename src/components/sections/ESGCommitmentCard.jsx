@@ -26,64 +26,59 @@ export default function ESGCommitmentCard() {
   ];
 
   return (
-    <section className="w-full py-4 sm:py-6 bg-transparent overflow-hidden">
+    <section className="w-full py-3 sm:py-5 bg-transparent overflow-hidden">
       <div className="container-custom">
-        {/* Large Rounded Container with Pure White Background (Seamless borderless flow) */}
-        <div className="w-full bg-white rounded-3xl sm:rounded-[40px] lg:rounded-[48px] p-6 sm:p-10 md:p-12 lg:p-16">
+        {/* Section Header (Aligned strictly to Navbar container-custom width) */}
+        <div className="w-full text-left space-y-1 mb-4 sm:mb-6">
+          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight whitespace-normal break-words xl:whitespace-nowrap">
+            NEXAAGEN ESG commitment
+          </h2>
+          <p className="text-slate-600 text-xs sm:text-sm font-normal">
+            Doing the right things in the right way – the NEXAAGEN way.
+          </p>
+        </div>
 
-          {/* Section Header */}
-          <div className="w-full text-left space-y-2 mb-8 sm:mb-10">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight whitespace-normal break-words xl:whitespace-nowrap">
-              NEXAAGEN ESG commitment
-            </h2>
-            <p className="text-slate-600 text-xs sm:text-sm lg:text-base font-normal">
-              Doing the right things in the right way – the NEXAAGEN way.
-            </p>
+        {/* Two-Column Grid: Equal 50% / 50% Width & Compact Equal Heights */}
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 items-stretch">
+          {/* Left Column: Rooftop Solar Panel Infrastructure Photo */}
+          <div className="w-full flex flex-col">
+            <div className="relative rounded-2xl overflow-hidden shadow-md group w-full h-full flex-1 min-h-[250px] sm:min-h-[300px]">
+              <img
+                src={esgSolarImg}
+                alt="NEXAAGEN Renewable Solar Energy and Sustainability Infrastructure"
+                className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
+                loading="lazy"
+              />
+            </div>
           </div>
 
-          {/* Two-Column Grid: Exact Equal 50% / 50% Width for Image (Left) and Content Cards (Right) */}
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-stretch">
-            {/* Left Column: Rooftop Solar Panel Infrastructure Photo */}
-            <div className="w-full flex flex-col justify-center">
-              <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-md group w-full h-full min-h-[380px] sm:min-h-[440px]">
-                <img
-                  src={esgSolarImg}
-                  alt="NEXAAGEN Renewable Solar Energy and Sustainability Infrastructure"
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
-                  loading="lazy"
-                />
-              </div>
-            </div>
-
-            {/* Right Column: 3 ESG Pillars with Equal Width Cards matching Left Image */}
-            <div className="w-full flex flex-col justify-between space-y-4 sm:space-y-5">
-              {pillars.map((pillar) => (
-                <div
-                  key={pillar.id}
-                  className="w-full bg-slate-50/80 hover:bg-slate-100/90 rounded-2xl p-5 sm:p-6 border border-slate-200/80 border-l-4 border-l-emerald-600 transition-all duration-300 shadow-sm flex flex-col justify-between"
-                >
-                  <div className="space-y-1.5 sm:space-y-2">
-                    <h3 className="font-heading font-bold text-slate-900 text-lg sm:text-xl leading-snug">
-                      {pillar.title}
-                    </h3>
-                    <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
-                      {pillar.description}
-                    </p>
-                  </div>
-                  <div className="pt-2 sm:pt-3">
-                    <Link
-                      to={pillar.link}
-                      className="inline-flex items-center text-xs sm:text-sm font-semibold text-[#D8232A] hover:underline group/link"
-                    >
-                      <span>Find out more</span>
-                      <ArrowRight className="w-3.5 h-3.5 ml-1 transition-transform group-hover/link:translate-x-1" />
-                    </Link>
-                  </div>
+          {/* Right Column: 3 Compact ESG Pillars matching Left Image Height */}
+          <div className="w-full flex flex-col justify-between space-y-2.5 sm:space-y-3">
+            {pillars.map((pillar) => (
+              <div
+                key={pillar.id}
+                className="w-full bg-slate-50/85 hover:bg-white rounded-xl sm:rounded-2xl p-3.5 sm:p-4 border-l-4 border-l-emerald-600 transition-all duration-300 shadow-sm hover:shadow-md flex-1 flex flex-col justify-between"
+              >
+                <div className="space-y-1">
+                  <h3 className="font-heading font-bold text-slate-900 text-sm sm:text-base leading-snug">
+                    {pillar.title}
+                  </h3>
+                  <p className="text-slate-600 text-xs sm:text-[13px] leading-relaxed">
+                    {pillar.description}
+                  </p>
                 </div>
-              ))}
-            </div>
+                <div className="pt-2">
+                  <Link
+                    to={pillar.link}
+                    className="inline-flex items-center text-xs font-semibold text-[#D8232A] hover:underline group/link"
+                  >
+                    <span>Find out more</span>
+                    <ArrowRight className="w-3.5 h-3.5 ml-1 transition-transform group-hover/link:translate-x-1" />
+                  </Link>
+                </div>
+              </div>
+            ))}
           </div>
-
         </div>
       </div>
     </section>

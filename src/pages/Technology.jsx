@@ -230,8 +230,8 @@ export default function Technology() {
       </section>
 
       {/* SECTION 4: NEXAAGEN ADVANCE TOOLS INTRO */}
-      <section className="py-4 sm:py-6 container-custom text-center">
-        <div className="max-w-3xl mx-auto">
+      <section className="py-4 sm:py-6 container-custom text-left">
+        <div className="w-full max-w-4xl">
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight mb-3">
             NEXAAGEN Advance Tools
           </h2>

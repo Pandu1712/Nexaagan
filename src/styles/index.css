@@ -392,3 +392,39 @@ section.pb-10 {
 .card-img-zoom {
   transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
 }
+
+/* ========================================================
+   GLOBAL SCROLL REVEAL TRANSITIONS (LEFT-TO-RIGHT & UP-TO-BOTTOM)
+   Works smoothly when scrolling both down and up.
+   ======================================================== */
+.sr-reveal {
+  opacity: 0;
+  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.sr-left {
+  transform: translate3d(-26px, 0, 0);
+}
+
+.sr-vertical {
+  transform: translate3d(0, 24px, 0);
+}
+
+.sr-reveal[data-reveal-dir='from-top'] {
+  transform: translate3d(0, -24px, 0);
+}
+
+.sr-reveal.is-revealed {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sr-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}

@@ -5,6 +5,7 @@ import Footer from './components/layout/Footer';
 import BackToTop from './components/layout/BackToTop';
 import StickyWhatsApp from './components/common/StickyWhatsApp';
 import ScrollToTop from './components/common/ScrollToTop';
+import ScrollRevealObserver from './components/common/ScrollRevealObserver';
 
 // Pages
 import Home from './pages/Home';
@@ -59,6 +60,7 @@ export default function App() {
   return (
     <Router>
       <ScrollToTop />
+      <ScrollRevealObserver />
       <div className="w-full min-h-screen flex flex-col bg-white text-slate-800 font-sans selection:bg-brand-orange selection:text-white">
         {/* Navigation Bar */}
         <Navbar showTopBar={true} />

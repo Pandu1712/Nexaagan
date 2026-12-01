@@ -177,9 +177,9 @@ export default function ServiceDetail() {
       {/* Overview & Key Benefits Section */}
       <section id="overview" className="section-padding bg-transparent">
         <div className="container-custom">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
             {/* Left Content */}
-            <div className="lg:col-span-7 space-y-6">
+            <div className="lg:col-span-7 flex flex-col justify-between space-y-5 py-1">
               <span className="inline-flex items-center px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-brand-orange/10 text-brand-orange border border-brand-orange/20">
                 Operational Overview
               </span>
@@ -223,16 +223,16 @@ export default function ServiceDetail() {
               </div>
             </div>
 
-            {/* Right Image */}
-            <div className="lg:col-span-5">
-              <div className="relative rounded-3xl overflow-hidden shadow-2xl group aspect-[4/3] lg:aspect-auto lg:h-[420px] w-full">
+            {/* Right Image (Equal Height Stretched) */}
+            <div className="lg:col-span-5 flex flex-col">
+              <div className="relative rounded-3xl overflow-hidden shadow-2xl group w-full h-full flex-1 min-h-[320px] sm:min-h-[380px]">
                 <img
                   src={service.heroImage}
                   alt={service.title}
-                  className="w-full h-full object-cover card-img-zoom"
+                  className="absolute inset-0 w-full h-full object-cover card-img-zoom"
                   loading="lazy"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-brand-navy-dark/80 via-transparent to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-brand-navy-dark/80 via-transparent to-transparent pointer-events-none" />
                 <div className="absolute bottom-6 left-6 right-6 text-white">
                   <span className="text-xs uppercase tracking-widest font-bold text-brand-orange block mb-1">
                     Direct Delivery

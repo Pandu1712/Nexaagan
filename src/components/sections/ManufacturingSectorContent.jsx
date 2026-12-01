@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Check, ChevronLeft, ChevronRight, CheckCircle2, ArrowRight, MessageCircle } from 'lucide-react';
+import { Check, ChevronLeft, ChevronRight, CheckCircle2, ArrowRight, MessageCircle, Leaf, Users, ShieldCheck, Activity } from 'lucide-react';
 
 /**
  * ManufacturingSectorContent Component
@@ -368,86 +368,140 @@ export default function ManufacturingSectorContent() {
       {/* ------------------------------------------------------------------ */}
       {/* SECTION 4: SUSTAINABILITY IN ACTION (Matches User Screenshot 4)    */}
       {/* ------------------------------------------------------------------ */}
-      <section className="container-custom">
-        <div className="space-y-6 sm:space-y-8">
-
+      {/* SECTION 4: SUSTAINABILITY IN ACTION (Equal Height & Interactive Effects) */}
+      {/* ------------------------------------------------------------------ */}
+      <section className="py-4 sm:py-6 bg-transparent">
+        <div className="container-custom">
           {/* Header */}
-          <div className="text-left w-full space-y-3 mb-4">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight whitespace-normal break-words xl:whitespace-nowrap">
+          <div className="text-left w-full mb-5 sm:mb-6">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight whitespace-normal break-words xl:whitespace-nowrap mb-2">
               Sustainability in Action: Responsible Manufacturing
             </h2>
-            <p className="text-slate-500 text-sm sm:text-base leading-relaxed">
+            <p className="text-slate-600 text-xs sm:text-sm lg:text-base leading-relaxed max-w-4xl">
               Manufacturers are under growing pressure to reduce emissions, prove ESG progress, and still meet production targets. NEXAAGEN builds these goals into daily FM delivery; helping sites move toward Net Zero while protecting throughput.
             </p>
           </div>
 
-          {/* 2-Column Grid: Image Left + 3 Pillars Right with green line */}
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
+          {/* 2-Column Equal-Height Grid: Image Left + 3 Interactive Pillars Right */}
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 items-stretch">
 
-            {/* Left Column: Forklift Operator */}
-            <div className="lg:col-span-6">
-              <div className="relative rounded-3xl sm:rounded-[36px] overflow-hidden shadow-xl border border-slate-100 aspect-[4/3] sm:aspect-[4/3.4] group">
+            {/* Left Column: Facility Photo with Live Status Badge & Zoom Effect */}
+            <div className="w-full flex flex-col">
+              <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-md group w-full h-full flex-1 min-h-[260px] sm:min-h-[300px]">
                 <img
                   src="/assets/pharma/pharma-biotech-facility.jpg"
                   alt="Responsible Manufacturing and High-Tech Pharmaceutical Facility"
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
+                  className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                   loading="lazy"
                 />
+                {/* Subtle Gradient Vignette */}
+                <div className="absolute inset-0 bg-gradient-to-t from-brand-navy/85 via-transparent to-transparent pointer-events-none" />
+
+                {/* Compact Live Status Overlay Badge */}
+                <div className="absolute bottom-3 left-3 right-3 p-3 rounded-xl bg-brand-navy/90 backdrop-blur-md text-white shadow-lg flex items-center justify-between">
+                  <div>
+                    <span className="text-[11px] sm:text-xs uppercase tracking-wider text-emerald-400 font-bold flex items-center gap-1.5 mb-0.5">
+                      <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+                      Net-Zero Industrial Operations
+                    </span>
+                    <p className="text-[11px] text-slate-300">
+                      RBA, SMETA & ISO 14001 Aligned Compliance
+                    </p>
+                  </div>
+                  <div className="w-7 h-7 rounded-lg bg-white/10 flex items-center justify-center text-white flex-shrink-0">
+                    <Activity className="w-4 h-4 text-emerald-400 animate-pulse" />
+                  </div>
+                </div>
               </div>
             </div>
 
-            {/* Right Column: 3 Pillars with vertical green accent border */}
-            <div className="lg:col-span-6 relative pl-6 border-l-2 border-emerald-500/70 space-y-8">
+            {/* Right Column: 3 Interactive Pillars with Hover Effects & Ambient Glow */}
+            <div className="w-full flex flex-col justify-between space-y-2.5 sm:space-y-3">
+              {[
+                {
+                  id: 'env',
+                  title: 'Environmental Responsibility',
+                  desc: 'Energy is managed through calibrated HVAC performance, LED upgrades, and load-sensitive scheduling of assets. Waste handling and segregation programmes reduce landfill and support both regulatory requirements and client sustainability targets.',
+                  borderColor: 'border-l-emerald-600',
+                  iconBg: 'bg-emerald-50 text-emerald-600 group-hover:bg-emerald-600 group-hover:text-white',
+                  glowColor: 'bg-emerald-500/10',
+                  hoverText: 'group-hover:text-emerald-700',
+                  badgeBg: 'text-emerald-700 bg-emerald-50',
+                  icon: Leaf,
+                },
+                {
+                  id: 'social',
+                  title: 'Social Impact',
+                  desc: 'Safe and ethical workplaces are non-negotiable. Our services are overseen by Safety Officer-certified supervisors and aligned to global codes of conduct such as RBA and SMETA, ensuring labour, health, and safety standards are consistently upheld.',
+                  borderColor: 'border-l-[#FF5722]',
+                  iconBg: 'bg-orange-50 text-[#FF5722] group-hover:bg-gradient-to-r group-hover:from-[#FF5722] group-hover:to-[#D8232A] group-hover:text-white',
+                  glowColor: 'bg-orange-500/10',
+                  hoverText: 'group-hover:text-[#FF5722]',
+                  badgeBg: 'text-[#FF5722] bg-orange-50',
+                  icon: Users,
+                },
+                {
+                  id: 'gov',
+                  title: 'Transparent Governance',
+                  desc: 'Transparent documentation supports both compliance audits and ESG disclosures. Our structured reporting provides clients with clear evidence for regulators, internal stakeholders, and sustainability frameworks.',
+                  borderColor: 'border-l-[#0066CC]',
+                  iconBg: 'bg-blue-50 text-[#0066CC] group-hover:bg-[#0066CC] group-hover:text-white',
+                  glowColor: 'bg-blue-500/10',
+                  hoverText: 'group-hover:text-[#0066CC]',
+                  badgeBg: 'text-[#0066CC] bg-blue-50',
+                  icon: ShieldCheck,
+                },
+              ].map((item, idx) => {
+                const IconComp = item.icon;
+                return (
+                  <motion.div
+                    key={item.id}
+                    initial={{ opacity: 0, y: 14 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: false, amount: 0.2 }}
+                    transition={{ duration: 0.35, delay: idx * 0.08 }}
+                    className={`group relative p-3.5 sm:p-4 rounded-xl sm:rounded-2xl bg-slate-50/85 hover:bg-white border-l-4 ${item.borderColor} shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-0.5 overflow-hidden flex-1 flex flex-col justify-center`}
+                  >
+                    {/* Ambient Glow on Hover */}
+                    <div className={`absolute -right-8 -top-8 w-20 h-20 ${item.glowColor} rounded-full blur-xl group-hover:scale-150 transition-transform duration-500 pointer-events-none`} />
 
-              {/* Pillar 1 */}
-              <div className="space-y-2">
-                <h3 className="text-xl sm:text-2xl font-heading font-bold text-brand-navy">
-                  Environmental Responsibility
-                </h3>
-                <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
-                  Energy is managed through calibrated HVAC performance, LED upgrades, and load-sensitive scheduling of assets. Waste handling and segregation programmes reduce landfill and support both regulatory requirements and client sustainability targets.
-                </p>
-                <div className="pt-1">
-                  <a href="#contact-form" className="text-xs font-bold text-orange-600 hover:text-orange-700 underline underline-offset-4">
-                    Find out more
-                  </a>
-                </div>
-              </div>
+                    {/* Compact Side-by-side Layout */}
+                    <div className="flex items-start gap-3 relative z-10">
+                      <div className={`w-8 h-8 sm:w-9 sm:h-9 rounded-lg ${item.iconBg} flex items-center justify-center font-bold shadow-sm transition-all duration-300 group-hover:scale-105 shrink-0 mt-0.5`}>
+                        <IconComp className="w-4 h-4 transition-transform duration-300" />
+                      </div>
 
-              {/* Pillar 2 */}
-              <div className="space-y-2">
-                <h3 className="text-xl sm:text-2xl font-heading font-bold text-brand-navy">
-                  Social Impact
-                </h3>
-                <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
-                  Safe and ethical workplaces are non-negotiable. Our services are overseen by Safety Officer-certified supervisors and aligned to global codes of conduct such as RBA and SMETA, ensuring labour, health, and safety standards are consistently upheld.
-                </p>
-                <div className="pt-1">
-                  <a href="#contact-form" className="text-xs font-bold text-orange-600 hover:text-orange-700 underline underline-offset-4">
-                    Find out more
-                  </a>
-                </div>
-              </div>
+                      <div className="flex-1 min-w-0 space-y-1">
+                        <div className="flex items-center justify-between gap-2">
+                          <h3 className={`font-heading font-bold text-slate-900 ${item.hoverText} text-sm sm:text-base leading-snug transition-colors`}>
+                            {item.title}
+                          </h3>
+                          <span className={`text-[10px] font-heading font-extrabold px-2 py-0.5 rounded-full ${item.badgeBg} uppercase tracking-wider shrink-0`}>
+                            0{idx + 1}
+                          </span>
+                        </div>
 
-              {/* Pillar 3 */}
-              <div className="space-y-2">
-                <h3 className="text-xl sm:text-2xl font-heading font-bold text-brand-navy">
-                  Transparent Governance
-                </h3>
-                <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
-                  Transparent documentation supports both compliance audits and ESG disclosures. Our structured reporting provides clients with clear evidence for regulators, internal stakeholders, and sustainability frameworks.
-                </p>
-                <div className="pt-1">
-                  <a href="#contact-form" className="text-xs font-bold text-orange-600 hover:text-orange-700 underline underline-offset-4">
-                    Find out more
-                  </a>
-                </div>
-              </div>
+                        <p className="text-slate-600 text-xs sm:text-[13px] leading-relaxed">
+                          {item.desc}
+                        </p>
 
+                        <div className="pt-0.5">
+                          <a
+                            href="#contact-form"
+                            className="inline-flex items-center gap-1 text-[11px] font-bold text-[#E03A00] hover:text-[#D8232A] underline underline-offset-4 group/link"
+                          >
+                            <span>Find out more</span>
+                            <ArrowRight className="w-3 h-3 transition-transform group-hover/link:translate-x-0.5" />
+                          </a>
+                        </div>
+                      </div>
+                    </div>
+                  </motion.div>
+                );
+              })}
             </div>
 
           </div>
-
         </div>
       </section>
 

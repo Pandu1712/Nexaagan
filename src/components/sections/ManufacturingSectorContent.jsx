@@ -594,15 +594,15 @@ export default function ManufacturingSectorContent() {
       </section>
 
       {/* ------------------------------------------------------------------ */}
-      {/* SECTION 7: CONNECT WITH OUR MANUFACTURING TEAM (Matches Screenshot 7)*/}
+      {/* SECTION 7: CONNECT WITH OUR MANUFACTURING TEAM (Compact 50/50 Height)*/}
       {/* ------------------------------------------------------------------ */}
-      <section id="contact-form" className="container-custom scroll-mt-20">
-        <div className="bg-white rounded-3xl sm:rounded-[36px] overflow-hidden shadow-2xl border border-slate-200/80 grid grid-cols-1 lg:grid-cols-12">
+      <section id="contact-form" className="container-custom scroll-mt-20 py-3 sm:py-5">
+        <div className="bg-white rounded-3xl overflow-hidden shadow-xl grid grid-cols-1 lg:grid-cols-2 items-stretch">
 
-          {/* Left Column: Form */}
-          <div className="lg:col-span-7 p-7 sm:p-10 lg:p-12 space-y-6">
-            <div className="space-y-2">
-              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
+          {/* Left Column: Compact Form */}
+          <div className="p-5 sm:p-6 lg:p-8 flex flex-col justify-center space-y-4">
+            <div className="space-y-1">
+              <h2 className="text-xl sm:text-2xl lg:text-3xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
                 Connect with Our Manufacturing Team
               </h2>
               <p className="text-slate-500 text-xs sm:text-sm">
@@ -611,21 +611,21 @@ export default function ManufacturingSectorContent() {
             </div>
 
             {formSubmitted ? (
-              <div className="p-8 rounded-2xl bg-emerald-50 border border-emerald-200 text-center space-y-4">
-                <div className="w-12 h-12 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto">
-                  <CheckCircle2 className="w-6 h-6" />
+              <div className="p-6 rounded-2xl bg-emerald-50 border border-emerald-200 text-center space-y-3">
+                <div className="w-10 h-10 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto">
+                  <CheckCircle2 className="w-5 h-5" />
                 </div>
                 <h3 className="text-lg font-bold text-emerald-900">Thank You!</h3>
                 <p className="text-emerald-700 text-xs sm:text-sm">
                   Your request has been forwarded to our WhatsApp operations team (+91 99 88 33 1575).
                 </p>
                 {waLink && (
-                  <div className="pt-2">
+                  <div className="pt-1">
                     <a
                       href={waLink}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center space-x-2 px-6 py-2.5 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs transition-colors shadow-sm"
+                      className="inline-flex items-center space-x-2 px-5 py-2.5 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs transition-colors shadow-sm"
                     >
                       <MessageCircle className="w-4 h-4" />
                       <span>Open WhatsApp Chat</span>
@@ -634,8 +634,9 @@ export default function ManufacturingSectorContent() {
                 )}
               </div>
             ) : (
-              <form onSubmit={handleSubmit} className="space-y-4">
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <form onSubmit={handleSubmit} className="space-y-3">
+                {/* Row 1: First Name, Last Name, Company */}
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                   <div>
                     <label className="block text-[11px] font-bold text-slate-700 uppercase tracking-wider mb-1">
                       First Name *
@@ -646,7 +647,7 @@ export default function ManufacturingSectorContent() {
                       value={formData.firstName}
                       onChange={(e) => setFormData({ ...formData, firstName: e.target.value })}
                       placeholder="e.g. John"
-                      className="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:border-brand-orange focus:ring-1 focus:ring-brand-orange"
+                      className="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-xs sm:text-sm focus:outline-none focus:border-brand-orange focus:ring-1 focus:ring-brand-orange"
                     />
                   </div>
                   <div>
@@ -659,12 +660,9 @@ export default function ManufacturingSectorContent() {
                       value={formData.lastName}
                       onChange={(e) => setFormData({ ...formData, lastName: e.target.value })}
                       placeholder="e.g. Doe"
-                      className="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:border-brand-orange focus:ring-1 focus:ring-brand-orange"
+                      className="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-xs sm:text-sm focus:outline-none focus:border-brand-orange focus:ring-1 focus:ring-brand-orange"
                     />
                   </div>
-                </div>
-
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
                     <label className="block text-[11px] font-bold text-slate-700 uppercase tracking-wider mb-1">
                       Company *
@@ -674,10 +672,14 @@ export default function ManufacturingSectorContent() {
                       required
                       value={formData.company}
                       onChange={(e) => setFormData({ ...formData, company: e.target.value })}
-                      placeholder="Your Plant or Company Name"
-                      className="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:border-brand-orange focus:ring-1 focus:ring-brand-orange"
+                      placeholder="Plant / Company"
+                      className="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-xs sm:text-sm focus:outline-none focus:border-brand-orange focus:ring-1 focus:ring-brand-orange"
                     />
                   </div>
+                </div>
+
+                {/* Row 2: Email, Phone, Post Code */}
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                   <div>
                     <label className="block text-[11px] font-bold text-slate-700 uppercase tracking-wider mb-1">
                       Email *
@@ -688,12 +690,9 @@ export default function ManufacturingSectorContent() {
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                       placeholder="name@company.com"
-                      className="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:border-brand-orange focus:ring-1 focus:ring-brand-orange"
+                      className="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-xs sm:text-sm focus:outline-none focus:border-brand-orange focus:ring-1 focus:ring-brand-orange"
                     />
                   </div>
-                </div>
-
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
                     <label className="block text-[11px] font-bold text-slate-700 uppercase tracking-wider mb-1">
                       Phone *
@@ -704,7 +703,7 @@ export default function ManufacturingSectorContent() {
                       value={formData.phone}
                       onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                       placeholder="+91 98765 43210"
-                      className="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:border-brand-orange focus:ring-1 focus:ring-brand-orange"
+                      className="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-xs sm:text-sm focus:outline-none focus:border-brand-orange focus:ring-1 focus:ring-brand-orange"
                     />
                   </div>
                   <div>
@@ -717,12 +716,13 @@ export default function ManufacturingSectorContent() {
                       value={formData.postCode}
                       onChange={(e) => setFormData({ ...formData, postCode: e.target.value })}
                       placeholder="e.g. 560001"
-                      className="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:border-brand-orange focus:ring-1 focus:ring-brand-orange"
+                      className="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-xs sm:text-sm focus:outline-none focus:border-brand-orange focus:ring-1 focus:ring-brand-orange"
                     />
                   </div>
                 </div>
 
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                {/* Row 3: Sector & Service Required */}
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   <div>
                     <label className="block text-[11px] font-bold text-slate-700 uppercase tracking-wider mb-1">
                       Sector *
@@ -730,7 +730,7 @@ export default function ManufacturingSectorContent() {
                     <select
                       value={formData.sector}
                       onChange={(e) => setFormData({ ...formData, sector: e.target.value })}
-                      className="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm bg-white focus:outline-none focus:border-brand-orange focus:ring-1 focus:ring-brand-orange"
+                      className="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-xs sm:text-sm bg-white focus:outline-none focus:border-brand-orange focus:ring-1 focus:ring-brand-orange"
                     >
                       <option value="Manufacturing">Manufacturing</option>
                       <option value="Healthcare">Healthcare</option>
@@ -747,7 +747,7 @@ export default function ManufacturingSectorContent() {
                     <select
                       value={formData.serviceRequired}
                       onChange={(e) => setFormData({ ...formData, serviceRequired: e.target.value })}
-                      className="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm bg-white focus:outline-none focus:border-brand-orange focus:ring-1 focus:ring-brand-orange"
+                      className="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-xs sm:text-sm bg-white focus:outline-none focus:border-brand-orange focus:ring-1 focus:ring-brand-orange"
                     >
                       <option value="Integrated Facilities Management">Integrated Facilities Management</option>
                       <option value="Hard Services">Hard Services & MEP Engineering</option>
@@ -758,57 +758,56 @@ export default function ManufacturingSectorContent() {
                   </div>
                 </div>
 
+                {/* Row 4: Compact Details Textarea */}
                 <div>
                   <label className="block text-[11px] font-bold text-slate-700 uppercase tracking-wider mb-1">
                     Please provide further details *
                   </label>
                   <textarea
-                    rows={3}
+                    rows={2}
                     required
                     value={formData.details}
                     onChange={(e) => setFormData({ ...formData, details: e.target.value })}
                     placeholder="Tell us about your production lines, facility square footage, or current operational requirements..."
-                    className="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:border-brand-orange focus:ring-1 focus:ring-brand-orange"
+                    className="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-xs sm:text-sm focus:outline-none focus:border-brand-orange focus:ring-1 focus:ring-brand-orange resize-none"
                   />
                 </div>
 
-                <div className="flex items-start space-x-2.5 pt-1">
-                  <input
-                    type="checkbox"
-                    id="mfg-agree"
-                    required
-                    checked={formData.agreed}
-                    onChange={(e) => setFormData({ ...formData, agreed: e.target.checked })}
-                    className="mt-1 w-4 h-4 rounded text-brand-orange border-slate-300 focus:ring-brand-orange"
-                  />
-                  <label htmlFor="mfg-agree" className="text-slate-500 text-xs leading-snug">
-                    I agree to the <Link to="/terms" className="underline hover:text-brand-orange">Terms and Conditions</Link> and <Link to="/privacy" className="underline hover:text-brand-orange">Privacy Policy</Link> and I am happy for NEXAAGEN to collect my information. *
-                  </label>
-                </div>
+                {/* Consent & Submit Row */}
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-1">
+                  <div className="flex items-start space-x-2">
+                    <input
+                      type="checkbox"
+                      id="mfg-agree"
+                      required
+                      checked={formData.agreed}
+                      onChange={(e) => setFormData({ ...formData, agreed: e.target.checked })}
+                      className="mt-0.5 w-3.5 h-3.5 rounded text-brand-orange border-slate-300 focus:ring-brand-orange"
+                    />
+                    <label htmlFor="mfg-agree" className="text-slate-500 text-[11px] leading-snug">
+                      I agree to the <Link to="/terms" className="underline hover:text-brand-orange">Terms</Link> and <Link to="/privacy" className="underline hover:text-brand-orange">Privacy Policy</Link>. *
+                    </label>
+                  </div>
 
-                <div className="pt-2">
                   <button
                     type="submit"
-                    className="w-full py-3.5 rounded-full text-white font-bold text-sm bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:from-[#F4511E] hover:to-[#B71C1C] shadow-lg hover:shadow-orange-500/25 transition-all duration-300 active:scale-[0.99]"
+                    className="w-full sm:w-auto px-7 py-2.5 rounded-full text-white font-bold text-xs sm:text-sm bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:from-[#F4511E] hover:to-[#B71C1C] shadow-md hover:shadow-orange-500/25 transition-all duration-300 active:scale-[0.99] shrink-0"
                   >
                     Submit Form
                   </button>
-                  <p className="text-[11px] text-slate-400 text-center mt-2">
-                    This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
-                  </p>
                 </div>
               </form>
             )}
           </div>
 
-          {/* Right Column: Industrial Mechanic Wrench Photo */}
-          <div className="lg:col-span-5 relative min-h-[380px] lg:min-h-full overflow-hidden bg-slate-900">
+          {/* Right Column: Equal Height Industrial Mechanic Wrench Photo */}
+          <div className="relative min-h-[260px] sm:min-h-[320px] h-full overflow-hidden bg-slate-900 group">
             <img
               src="https://images.unsplash.com/photo-1616401784845-180882ba9ba8?auto=format&fit=crop&w=1200&q=80"
               alt="Industrial Plant Maintenance Mechanic"
-              className="w-full h-full object-cover object-center"
+              className="absolute inset-0 w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent lg:bg-gradient-to-r lg:from-black/40 lg:via-transparent lg:to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent lg:bg-gradient-to-r lg:from-black/30 lg:via-transparent lg:to-transparent pointer-events-none" />
           </div>
 
         </div>

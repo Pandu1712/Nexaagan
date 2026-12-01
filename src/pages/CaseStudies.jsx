@@ -434,7 +434,7 @@ export default function CaseStudies() {
       {/* SECTION 1: HERO CONTAINER (Screenshot 1)                                   */}
       {/* ========================================================================= */}
       <section className="relative pt-4 pb-2 sm:pt-6 sm:pb-3 container-custom">
-        <div className="relative rounded-[28px] sm:rounded-[36px] bg-[#FFF7F2] p-6 sm:p-8 lg:p-10 text-center overflow-hidden border border-orange-100/70 shadow-sm">
+        <div className="relative rounded-[28px] sm:rounded-[36px] bg-[#FFF7F2] p-6 sm:p-8 lg:p-10 text-left overflow-hidden shadow-sm">
           {/* Subtle Orange Dot Pattern Watermark */}
           <div
             className="absolute inset-0 opacity-[0.25] pointer-events-none"
@@ -444,12 +444,12 @@ export default function CaseStudies() {
             }}
           />
 
-          <div className="relative z-10 max-w-3xl mx-auto space-y-3 sm:space-y-4">
+          <div className="relative z-10 max-w-4xl space-y-3">
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-heading font-extrabold text-brand-navy tracking-tight leading-tight">
               Customer Success Stories
             </h1>
 
-            <p className="text-slate-600 text-xs sm:text-sm lg:text-base leading-relaxed max-w-2xl mx-auto font-normal">
+            <p className="text-slate-600 text-xs sm:text-sm lg:text-base leading-relaxed font-normal">
               We’re in the business of outcomes, and the services we provide help deliver the very best outcomes for people. That’s our entire reason for being. Explore some of the ways we’ve helped our customers’ people and places be their best.
             </p>
           </div>

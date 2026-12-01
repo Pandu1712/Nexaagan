@@ -41,7 +41,7 @@ export default function CaseStudies() {
       sector: 'Healthcare',
       service: 'Soft Services',
       isFeatured: true,
-      image: 'https://images.unsplash.com/photo-1775765478558-3ced43bd3fcc?auto=format&fit=crop&w=1200&q=85',
+      image: '/assets/sectors/sector-healthcare.jpg',
       challenge: 'Maintaining clinical-grade disinfection, JCI accreditation readiness, and continuous portering across an 800-bed acute trauma hospital without impacting surgical workflows.',
       solution: 'NEXAAGEN deployed certified healthcare soft services specialists, automated chemical dilution systems, and smart sensor washroom replenishment protocols.',
       metrics: [
@@ -126,7 +126,7 @@ export default function CaseStudies() {
       excerpt: 'Delivering end-to-end facilities management across 12 tertiary hospitals in Jakarta, Surabaya, and Bandung with standardized clinical hygiene.',
       sector: 'Healthcare',
       service: 'Integrated FM',
-      image: 'https://images.unsplash.com/photo-1793286547376-e64485dfc1da?auto=format&fit=crop&w=1000&q=80',
+      image: '/assets/nurses/nurses-hospital-station.jpg',
       challenge: 'Managing fragmented vendor contracts, disparate maintenance logs, and hospital-acquired infection (HAI) prevention across a private hospital chain.',
       solution: 'Single unified IFM contract, centralised CAFM computerized maintenance system, and standardized biosecurity disinfection protocols.',
       metrics: [
@@ -143,7 +143,7 @@ export default function CaseStudies() {
       excerpt: 'Achieving gold-standard international accreditation through rigorous environmental infection control and continuous physical plant compliance.',
       sector: 'Healthcare',
       service: 'Integrated FM',
-      image: 'https://images.unsplash.com/photo-1792344453063-19b9e524515f?auto=format&fit=crop&w=1000&q=80',
+      image: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1000&q=80',
       challenge: 'Rigorous Joint Commission International (JCI) environment of care standards requiring traceable records for water filtration, backup power, and pathogen containment.',
       solution: 'Digital logbooks, automated water stagnation flushing, HEPA filter integrity pressure checks, and emergency generator live load testing.',
       metrics: [
@@ -194,9 +194,9 @@ export default function CaseStudies() {
       excerpt: 'Pioneering autonomous floor disinfection robots and stabilized aqueous ozone to reduce chemical footprint while exceeding hospital hygiene standards.',
       sector: 'Healthcare',
       service: 'Cleaning',
-      image: 'https://images.unsplash.com/photo-1763811939000-500631f0b0b0?auto=format&fit=crop&w=1000&q=80',
+      image: 'https://images.unsplash.com/photo-1538108149393-fbbd81895907?auto=format&fit=crop&w=1200&q=80',
       challenge: 'Reducing chemical irritants and water consumption in high-traffic pediatric and respiratory wards without compromising pathogen kill rates.',
-      solution: 'LiDAR-guided robotic scrubber scrubbers navigating hallways safely alongside human teams, paired with on-site aqueous ozone generation.',
+      solution: 'LiDAR-guided robotic scrubbers navigating hallways safely alongside human teams, paired with on-site aqueous ozone generation.',
       metrics: [
         { value: '80%', label: 'Reduction in Chemical Cleaning Agents' },
         { value: '99.99%', label: 'Pathogen Eradication Rate' },
@@ -636,78 +636,71 @@ export default function CaseStudies() {
       {/* STORY DETAIL MODAL                                                        */}
       {/* ========================================================================= */}
       {activeStory && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/60 backdrop-blur-sm animate-in fade-in duration-200">
-          <div className="bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-100 flex flex-col">
-            <div className="relative aspect-[16/9] w-full">
+        <div
+          onClick={handleCloseStory}
+          className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-5 bg-slate-950/65 backdrop-blur-sm animate-in fade-in duration-200"
+        >
+          <div
+            onClick={(e) => e.stopPropagation()}
+            className="bg-white rounded-2xl sm:rounded-3xl max-w-3xl w-full max-h-[88vh] overflow-hidden shadow-2xl flex flex-col"
+          >
+            {/* Bounded Hero Banner Image with Overlay Badges */}
+            <div className="relative h-44 sm:h-56 w-full shrink-0 overflow-hidden bg-slate-900">
               <img
                 src={activeStory.image}
                 alt={activeStory.title}
-                className="w-full h-full object-cover"
+                className="absolute inset-0 w-full h-full object-cover object-center"
               />
+              <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-900/30 to-black/20 pointer-events-none" />
+
+              {/* Top Right Close Button */}
               <button
                 type="button"
                 onClick={handleCloseStory}
-                className="absolute top-4 right-4 w-9 h-9 rounded-full bg-white/90 backdrop-blur text-slate-700 hover:text-black flex items-center justify-center transition-colors shadow-md cursor-pointer"
+                aria-label="Close story modal"
+                className="absolute top-3.5 right-3.5 w-9 h-9 rounded-full bg-white/95 text-slate-700 hover:text-black flex items-center justify-center transition-colors shadow-lg cursor-pointer z-10"
               >
                 <X className="w-5 h-5" />
               </button>
-            </div>
 
-            <div className="p-6 sm:p-8 space-y-5">
-              <div className="flex items-center space-x-2">
-                <span className="px-3 py-1 rounded-full bg-orange-100 text-[#EA580C] text-xs font-bold uppercase tracking-wider">
+              {/* Bottom Left Category Badges */}
+              <div className="absolute bottom-4 left-5 right-5 flex flex-wrap items-center gap-2 z-10">
+                <span className="px-3 py-1 rounded-full bg-[#FF5722] text-white text-[11px] font-bold uppercase tracking-wider shadow-sm">
                   {activeStory.sector}
                 </span>
-                <span className="px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-semibold">
+                <span className="px-3 py-1 rounded-full bg-white/90 backdrop-blur-sm text-brand-navy text-[11px] font-semibold">
                   {activeStory.service}
                 </span>
               </div>
+            </div>
 
-              <h2 className="text-xl sm:text-2xl font-heading font-bold text-slate-900 leading-snug">
-                {activeStory.title}
-              </h2>
-
-              <p className="text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
-                {activeStory.excerpt}
-              </p>
-
-              {/* Challenge & Solution */}
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
-                <div className="bg-slate-50 rounded-2xl p-4 border border-slate-100 space-y-1">
-                  <span className="text-xs font-bold uppercase tracking-wider text-slate-500">
-                    The Challenge
-                  </span>
-                  <p className="text-xs text-slate-600 leading-relaxed">
-                    {activeStory.challenge}
-                  </p>
-                </div>
-
-                <div className="bg-orange-50/50 rounded-2xl p-4 border border-orange-100/60 space-y-1">
-                  <span className="text-xs font-bold uppercase tracking-wider text-[#EA580C]">
-                    NEXAAGEN Solution
-                  </span>
-                  <p className="text-xs text-slate-700 leading-relaxed">
-                    {activeStory.solution}
-                  </p>
-                </div>
+            {/* Scrollable Story Body */}
+            <div className="p-5 sm:p-7 space-y-4 overflow-y-auto flex-1">
+              <div>
+                <h2 className="text-lg sm:text-2xl font-heading font-bold text-brand-navy leading-snug">
+                  {activeStory.title}
+                </h2>
+                <p className="mt-2 text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
+                  {activeStory.excerpt}
+                </p>
               </div>
 
               {/* Verified Metrics */}
               {activeStory.metrics && (
-                <div className="pt-2">
-                  <span className="text-xs font-bold uppercase tracking-wider text-slate-400 block mb-2">
+                <div>
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400 block mb-2">
                     Verified Outcomes
                   </span>
-                  <div className="grid grid-cols-3 gap-3">
+                  <div className="grid grid-cols-3 gap-2.5 sm:gap-3">
                     {activeStory.metrics.map((metric, mIdx) => (
                       <div
                         key={mIdx}
-                        className="bg-slate-50 rounded-xl p-3 border border-slate-100 text-center space-y-0.5"
+                        className="bg-slate-50 rounded-xl p-2.5 sm:p-3 text-center space-y-0.5"
                       >
-                        <div className="text-base sm:text-lg font-heading font-bold text-[#FF5722]">
+                        <div className="text-sm sm:text-lg font-heading font-extrabold text-[#FF5722]">
                           {metric.value}
                         </div>
-                        <div className="text-[10px] text-slate-500 font-medium leading-tight">
+                        <div className="text-[10px] sm:text-[11px] text-slate-600 font-medium leading-tight">
                           {metric.label}
                         </div>
                       </div>
@@ -716,9 +709,30 @@ export default function CaseStudies() {
                 </div>
               )}
 
+              {/* Challenge & Solution */}
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+                <div className="bg-slate-50 rounded-2xl p-4 space-y-1">
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-slate-500 block">
+                    The Challenge
+                  </span>
+                  <p className="text-xs sm:text-[13px] text-slate-600 leading-relaxed">
+                    {activeStory.challenge}
+                  </p>
+                </div>
+
+                <div className="bg-orange-50/70 rounded-2xl p-4 space-y-1">
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-[#EA580C] block">
+                    NEXAAGEN Solution
+                  </span>
+                  <p className="text-xs sm:text-[13px] text-slate-700 leading-relaxed">
+                    {activeStory.solution}
+                  </p>
+                </div>
+              </div>
+
               {/* Client Quote */}
               {activeStory.quote && (
-                <div className="p-4 rounded-2xl bg-slate-50/60 border-l-4 border-[#FF5722] space-y-1">
+                <div className="p-3.5 sm:p-4 rounded-2xl bg-slate-50 border-l-4 border-[#FF5722] space-y-1">
                   <p className="text-xs sm:text-sm text-slate-700 italic">
                     "{activeStory.quote}"
                   </p>
@@ -727,43 +741,43 @@ export default function CaseStudies() {
                   </span>
                 </div>
               )}
+            </div>
 
-              {/* Modal Footer */}
-              <div className="pt-4 border-t border-slate-100 flex items-center justify-between">
+            {/* Clean Fixed Modal Footer */}
+            <div className="px-5 py-3.5 sm:px-7 bg-slate-50/80 border-t border-slate-100 flex items-center justify-between shrink-0">
+              <button
+                type="button"
+                onClick={handleShare}
+                className="inline-flex items-center space-x-1.5 px-3.5 py-2 rounded-full bg-white border border-slate-200 text-xs font-semibold text-slate-600 hover:bg-slate-100 transition-colors cursor-pointer"
+              >
+                {copiedLink ? (
+                  <>
+                    <Check className="w-3.5 h-3.5 text-emerald-600" />
+                    <span className="text-emerald-600">Copied</span>
+                  </>
+                ) : (
+                  <>
+                    <Share2 className="w-3.5 h-3.5" />
+                    <span>Share Story</span>
+                  </>
+                )}
+              </button>
+
+              <div className="flex items-center space-x-2">
+                <Link
+                  to="/contact"
+                  className="inline-flex items-center px-5 py-2 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all"
+                >
+                  <span>Connect With Us</span>
+                </Link>
+
                 <button
                   type="button"
-                  onClick={handleShare}
-                  className="inline-flex items-center space-x-1.5 px-3 py-1.5 rounded-full border border-slate-200 text-xs font-semibold text-slate-600 hover:bg-slate-50 transition-colors cursor-pointer"
+                  onClick={handleCloseStory}
+                  className="px-4 py-2 rounded-full bg-slate-200/80 hover:bg-slate-300/80 text-slate-700 text-xs font-bold uppercase tracking-wider transition-colors cursor-pointer"
                 >
-                  {copiedLink ? (
-                    <>
-                      <Check className="w-3.5 h-3.5 text-emerald-600" />
-                      <span className="text-emerald-600">Copied</span>
-                    </>
-                  ) : (
-                    <>
-                      <Share2 className="w-3.5 h-3.5" />
-                      <span>Share Story</span>
-                    </>
-                  )}
+                  Close
                 </button>
-
-                <div className="flex items-center space-x-2">
-                  <Link
-                    to="/contact"
-                    className="inline-flex items-center px-5 py-2 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all"
-                  >
-                    <span>Connect With Us</span>
-                  </Link>
-
-                  <button
-                    type="button"
-                    onClick={handleCloseStory}
-                    className="px-4 py-2 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold uppercase tracking-wider transition-colors cursor-pointer"
-                  >
-                    Close
-                  </button>
-                </div>
               </div>
             </div>
           </div>

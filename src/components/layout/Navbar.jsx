@@ -119,18 +119,18 @@ export default function Navbar({ showTopBar = true }) {
         {/* Main Navigation Header */}
         <header
           className={`w-full transition-all duration-300 ${isScrolled
-              ? 'bg-white/95 backdrop-blur-md shadow-md py-3 border-b border-slate-200/80'
-              : 'bg-white py-4 sm:py-5 border-b border-slate-100/80'
+              ? 'bg-white/95 backdrop-blur-md shadow-md py-2 border-b border-slate-200/80'
+              : 'bg-white py-3 sm:py-3.5 border-b border-slate-100/80'
             }`}
         >
           <div className="w-full">
-            <div className="container-custom flex items-center justify-between">
+            <div className="container-custom flex items-center justify-between gap-4">
               {/* Official Brand Logo */}
               <Link to="/" className="flex items-center group flex-shrink-0" title="Nexaagen Integrated Facility Management">
                 <img
                   src="/assets/logo/nexaagen-logo-banner.jpg"
                   alt="Nexaagen Integrated Facility Management"
-                  className="h-12 sm:h-14 md:h-16 w-auto max-w-[205px] sm:max-w-[270px] md:max-w-[330px] object-contain rounded-xl shadow-md ring-1 ring-purple-950/15 group-hover:shadow-lg group-hover:scale-[1.03] transition-all duration-200"
+                  className="h-14 sm:h-16 md:h-20 lg:h-[84px] w-auto max-w-[220px] sm:max-w-[300px] md:max-w-[360px] lg:max-w-[400px] object-contain rounded-xl shadow-md ring-1 ring-purple-950/15 group-hover:shadow-lg group-hover:scale-[1.03] transition-all duration-200"
                 />
               </Link>
 

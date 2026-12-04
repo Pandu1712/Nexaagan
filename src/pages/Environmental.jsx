@@ -55,7 +55,7 @@ export default function Environmental() {
             </h1>
 
             <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
-              As a provider of essential services with more than 130,000 employees across 26 countries, we have a duty to bring about positive change in the communities we serve.
+              As a provider of essential services with more than 7,000 employees across 26 countries, we have a duty to bring about positive change in the communities we serve.
             </p>
 
             <div className="pt-1 flex flex-wrap gap-2.5">

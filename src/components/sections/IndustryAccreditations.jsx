@@ -92,7 +92,7 @@ export default function IndustryAccreditations() {
   ];
 
   return (
-    <section className="w-full py-4 sm:py-6 bg-transparent overflow-hidden" aria-label="Industry Accreditations and Compliance">
+    <section className="w-full py-6 sm:py-8 bg-[#FBF7EC] overflow-hidden" aria-label="Industry Accreditations and Compliance">
       <div className="container-custom">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           
@@ -109,7 +109,7 @@ export default function IndustryAccreditations() {
             <div className="pt-2">
               <Link
                 to="/about"
-                className="inline-flex items-center justify-center font-bold text-white text-xs sm:text-sm px-7 sm:px-8 py-3 sm:py-3.5 rounded-full bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:from-[#F4511E] hover:to-[#B71C1C] shadow-md hover:shadow-lg transition-all duration-300 active:scale-[0.98]"
+                className="inline-flex items-center justify-center font-bold text-brand-navy text-xs sm:text-sm px-7 sm:px-8 py-3 sm:py-3.5 rounded-full bg-gradient-to-r from-[#F3E2B8] to-[#E5C988] hover:from-[#ECD59E] hover:to-[#D9B668] border border-[#C9A452]/80 shadow-md hover:shadow-lg transition-all duration-300 active:scale-[0.98]"
               >
                 <span>Learn More</span>
               </Link>
@@ -122,7 +122,7 @@ export default function IndustryAccreditations() {
               {accreditations.map((item) => (
                 <div
                   key={item.id}
-                  className="bg-white rounded-2xl p-4 sm:p-6 border border-slate-100 shadow-sm hover:shadow-md hover:border-slate-200 transition-all duration-300 flex items-center justify-center aspect-[3/2] group"
+                  className="bg-[#F4F2EE] rounded-2xl p-4 sm:p-6 border border-[#E5E1D8] shadow-sm hover:shadow-md hover:border-[#C9A452]/60 transition-all duration-300 flex items-center justify-center aspect-[3/2] group"
                 >
                   {item.renderBadge()}
                 </div>

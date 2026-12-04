@@ -43,6 +43,9 @@ import TopBar from './TopBar';
 import NavbarSearch from './NavbarSearch';
 import { sectorsData } from '../../data/sectorsData';
 import { servicesData } from '../../data/servicesData';
+import ourServicesFeatureImg from '../../assets/hero/hero-slide-1.jpg';
+import esgFeatureImg from '../../assets/esg/esg-solar-installation.jpg';
+import aboutUsFeatureImg from '../../assets/sectors/sector-commercial.jpg';
 
 export default function Navbar({ showTopBar = true }) {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -119,8 +122,8 @@ export default function Navbar({ showTopBar = true }) {
         {/* Main Navigation Header */}
         <header
           className={`w-full transition-all duration-300 ${isScrolled
-              ? 'bg-white/95 backdrop-blur-md shadow-md py-2 border-b border-slate-200/80'
-              : 'bg-white py-3 sm:py-3.5 border-b border-slate-100/80'
+              ? 'bg-[#F3EAF3]/95 backdrop-blur-md shadow-md py-2 border-b border-[#E2D0E2]'
+              : 'bg-[#F3EAF3] py-3 sm:py-3.5 border-b border-[#E5D5E5]'
             }`}
         >
           <div className="w-full">
@@ -130,12 +133,12 @@ export default function Navbar({ showTopBar = true }) {
                 <img
                   src="/assets/logo/nexaagen-logo-banner.jpg"
                   alt="Nexaagen Integrated Facility Management"
-                  className="h-14 sm:h-16 md:h-20 lg:h-[84px] w-auto max-w-[220px] sm:max-w-[300px] md:max-w-[360px] lg:max-w-[400px] object-contain rounded-xl shadow-md ring-1 ring-purple-950/15 group-hover:shadow-lg group-hover:scale-[1.03] transition-all duration-200"
+                  className="h-14 sm:h-16 md:h-[72px] lg:h-[72px] xl:h-[84px] w-auto aspect-[3/1] object-cover rounded-xl shadow-md ring-1 ring-purple-950/20 group-hover:shadow-lg group-hover:scale-[1.03] transition-all duration-200"
                 />
               </Link>
 
               {/* Desktop Navigation (Responsive spacing for 1024px - 1920px) */}
-              <nav className="hidden lg:flex items-center space-x-3 xl:space-x-7">
+              <nav className="hidden lg:flex items-center space-x-4 xl:space-x-7">
                 {/* Our Sectors Dropdown */}
                 <div
                   className="relative"
@@ -143,7 +146,7 @@ export default function Navbar({ showTopBar = true }) {
                   onMouseLeave={() => setActiveDropdown(null)}
                 >
                   <button
-                    className={`flex items-center text-sm font-semibold py-2 transition-colors ${location.pathname.startsWith('/sectors')
+                    className={`flex items-center whitespace-nowrap text-[13px] xl:text-sm font-semibold py-2 transition-colors ${location.pathname.startsWith('/sectors')
                         ? 'text-brand-orange'
                         : 'text-slate-800 hover:text-brand-orange'
                       }`}
@@ -242,7 +245,7 @@ export default function Navbar({ showTopBar = true }) {
                   onMouseLeave={() => setActiveDropdown(null)}
                 >
                   <button
-                    className={`flex items-center text-sm font-semibold py-2 transition-colors ${location.pathname.startsWith('/services')
+                    className={`flex items-center whitespace-nowrap text-[13px] xl:text-sm font-semibold py-2 transition-colors ${location.pathname.startsWith('/services')
                         ? 'text-brand-orange'
                         : 'text-slate-800 hover:text-brand-orange'
                       }`}
@@ -259,20 +262,20 @@ export default function Navbar({ showTopBar = true }) {
                     <div className="absolute top-full -left-52 xl:-left-32 w-[860px] xl:w-[940px] pt-3 z-50 animate-in fade-in slide-in-from-top-2 duration-200">
                       <div className="bg-white rounded-3xl shadow-dropdown border border-slate-100 p-6 overflow-hidden">
                         <div className="flex items-stretch gap-6">
-                          {/* Left Feature Card (with photo of executive & Our Services callout) */}
+                          {/* Left Feature Card (with photo of FM & Engineering team & Our Services callout) */}
                           <Link
                             to="/services"
                             onClick={() => setActiveDropdown(null)}
-                            className="w-[260px] flex-shrink-0 bg-slate-50 rounded-2xl overflow-hidden border border-slate-100 flex flex-col justify-between group hover:border-slate-200 hover:shadow-sm transition-all"
+                            className="w-[260px] flex-shrink-0 bg-gradient-to-br from-[#0B1B3D] via-[#13264F] to-[#1D3566] rounded-2xl overflow-hidden border border-[#0B1B3D]/20 flex flex-col justify-between group shadow-lg hover:shadow-xl transition-all"
                           >
                             <div className="relative aspect-[4/3] overflow-hidden">
                               <img
-                                src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=800&q=85"
-                                alt="Our Services - NEXAAGEN Facilities Management"
-                                className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300"
+                                src={ourServicesFeatureImg}
+                                alt="Our Services - NEXAAGEN Integrated Facility Management"
+                                className="w-full h-full object-cover object-[70%_25%] group-hover:scale-105 transition-transform duration-300"
                               />
                             </div>
-                            <div className="p-4 bg-white -mt-3 rounded-2xl relative shadow-sm border border-slate-100/80 mx-2 mb-2">
+                            <div className="p-4 bg-white/95 backdrop-blur-sm -mt-3 rounded-2xl relative shadow-md border border-slate-100/90 mx-2 mb-2">
                               <div className="flex items-center justify-between">
                                 <h4 className="text-base font-bold text-brand-navy group-hover:text-brand-orange transition-colors">
                                   Our Services
@@ -289,12 +292,12 @@ export default function Navbar({ showTopBar = true }) {
 
                           {/* Right Area (Header + 2 Columns of Services) */}
                           <div className="flex-1 flex flex-col justify-center">
-                            {/* Top Heading */}
-                            <div className="mb-2">
+                            {/* Highlighted Top Heading (Soft Champagne Gold) */}
+                            <div className="p-3 rounded-2xl bg-gradient-to-r from-[#F5E7C6] via-[#F8EED6] to-[#F4F2EE] border border-[#E2C98A] border-l-4 border-l-[#C9A452] mb-2">
                               <h4 className="text-base sm:text-lg font-heading font-extrabold text-brand-navy">
-                                Best practice services for best customer outcomes
+                                Best Practice Services for Best Customer Outcomes
                               </h4>
-                              <p className="text-xs text-slate-500 mt-0.5">
+                              <p className="text-xs text-slate-700 mt-0.5">
                                 We're on a mission to make your people and places the best they can be.
                               </p>
                             </div>
@@ -437,7 +440,7 @@ export default function Navbar({ showTopBar = true }) {
                 >
                   <NavLink
                     to="/esg"
-                    className={`flex items-center text-sm font-semibold py-2 transition-colors ${location.pathname === '/esg'
+                    className={`flex items-center whitespace-nowrap text-[13px] xl:text-sm font-semibold py-2 transition-colors ${location.pathname === '/esg'
                         ? 'text-brand-orange'
                         : 'text-slate-800 hover:text-brand-orange'
                       }`}
@@ -453,20 +456,20 @@ export default function Navbar({ showTopBar = true }) {
                     <div className="absolute top-full -left-72 xl:-left-64 w-[780px] xl:w-[840px] pt-3 z-50 animate-in fade-in slide-in-from-top-2 duration-200">
                       <div className="bg-white rounded-3xl shadow-dropdown border border-slate-100 p-6 overflow-hidden">
                         <div className="flex items-stretch gap-6">
-                          {/* Left Feature Card (Matching Screenshot) */}
+                          {/* Left Feature Card */}
                           <Link
                             to="/esg"
                             onClick={() => setActiveDropdown(null)}
-                            className="w-[260px] flex-shrink-0 bg-slate-50 rounded-2xl overflow-hidden border border-slate-100 flex flex-col justify-between group hover:border-slate-200 hover:shadow-sm transition-all"
+                            className="w-[260px] flex-shrink-0 bg-gradient-to-br from-[#0B1B3D] via-[#13264F] to-emerald-900 rounded-2xl overflow-hidden border border-[#0B1B3D]/20 flex flex-col justify-between group shadow-lg hover:shadow-xl transition-all"
                           >
                             <div className="relative aspect-[4/3] overflow-hidden">
                               <img
-                                src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80"
+                                src={esgFeatureImg}
                                 alt="ESG - NEXAAGEN Environmental, Social and Governance"
                                 className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-300"
                               />
                             </div>
-                            <div className="p-4 bg-white -mt-3 rounded-2xl relative shadow-sm border border-slate-100/80 mx-2 mb-2">
+                            <div className="p-4 bg-white/95 backdrop-blur-sm -mt-3 rounded-2xl relative shadow-md border border-slate-100/90 mx-2 mb-2">
                               <div className="flex items-center justify-between">
                                 <h4 className="text-base font-bold text-brand-navy group-hover:text-brand-orange transition-colors">
                                   ESG
@@ -483,12 +486,12 @@ export default function Navbar({ showTopBar = true }) {
 
                           {/* Right Area (Header + 2 Columns of 12 Links) */}
                           <div className="flex-1 flex flex-col justify-center">
-                            {/* Top Heading */}
-                            <div className="mb-3">
+                            {/* Highlighted Top Heading */}
+                            <div className="p-3 rounded-2xl bg-gradient-to-r from-[#EEF2F9] via-emerald-50/50 to-white border border-slate-200/80 border-l-4 border-l-emerald-600 mb-3">
                               <h4 className="text-lg font-heading font-extrabold text-brand-navy">
                                 Doing the right things in the right way - the NEXAAGEN way
                               </h4>
-                              <p className="text-xs text-slate-500 mt-1">
+                              <p className="text-xs text-slate-600 mt-1">
                                 Our aim is to make a meaningful and lasting impact for people, planet and purpose.
                               </p>
                             </div>
@@ -623,7 +626,7 @@ export default function Navbar({ showTopBar = true }) {
                 >
                   <NavLink
                     to="/about"
-                    className={`flex items-center text-sm font-semibold py-2 transition-colors ${location.pathname === '/about' || location.pathname === '/vision-mission' || location.pathname === '/our-colleagues' || location.pathname === '/our-frontline-colleagues' || location.pathname === '/leadership-teams' || location.pathname === '/leadership' || location.pathname === '/true-values' || location.pathname === '/values' || location.pathname === '/awards-recognition' || location.pathname === '/awards' || location.pathname === '/service-awards' || location.pathname === '/careers' || location.pathname === '/jobs' || location.pathname === '/india-office-locations' || location.pathname === '/office-locations' || location.pathname === '/history-and-heritage' || location.pathname === '/history' || location.pathname.startsWith('/about')
+                    className={`flex items-center whitespace-nowrap text-[13px] xl:text-sm font-semibold py-2 transition-colors ${location.pathname === '/about' || location.pathname === '/vision-mission' || location.pathname === '/our-colleagues' || location.pathname === '/our-frontline-colleagues' || location.pathname === '/leadership-teams' || location.pathname === '/leadership' || location.pathname === '/true-values' || location.pathname === '/values' || location.pathname === '/awards-recognition' || location.pathname === '/awards' || location.pathname === '/service-awards' || location.pathname === '/careers' || location.pathname === '/jobs' || location.pathname === '/india-office-locations' || location.pathname === '/office-locations' || location.pathname === '/history-and-heritage' || location.pathname === '/history' || location.pathname.startsWith('/about')
                         ? 'text-brand-orange'
                         : 'text-slate-800 hover:text-brand-orange'
                       }`}
@@ -639,20 +642,20 @@ export default function Navbar({ showTopBar = true }) {
                     <div className="absolute top-full -right-24 xl:-right-12 w-[790px] xl:w-[850px] pt-3 z-50 animate-in fade-in slide-in-from-top-2 duration-200">
                       <div className="bg-white rounded-3xl shadow-dropdown border border-slate-100 p-6 overflow-hidden">
                         <div className="flex items-stretch gap-6">
-                          {/* Left Feature Card (Matching Screenshot) */}
+                          {/* Left Feature Card */}
                           <Link
                             to="/about"
                             onClick={() => setActiveDropdown(null)}
-                            className="w-[260px] flex-shrink-0 bg-slate-50 rounded-2xl overflow-hidden border border-slate-100 flex flex-col justify-between group hover:border-slate-200 hover:shadow-sm transition-all"
+                            className="w-[260px] flex-shrink-0 bg-gradient-to-br from-[#0B1B3D] via-[#13264F] to-[#1D3566] rounded-2xl overflow-hidden border border-[#0B1B3D]/20 flex flex-col justify-between group shadow-lg hover:shadow-xl transition-all"
                           >
                             <div className="relative aspect-[4/3] overflow-hidden">
                               <img
-                                src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=800&q=80"
+                                src={aboutUsFeatureImg}
                                 alt="About Us - NEXAAGEN"
                                 className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-300"
                               />
                             </div>
-                            <div className="p-4 bg-white -mt-3 rounded-2xl relative shadow-sm border border-slate-100/80 mx-2 mb-2">
+                            <div className="p-4 bg-white/95 backdrop-blur-sm -mt-3 rounded-2xl relative shadow-md border border-slate-100/90 mx-2 mb-2">
                               <div className="flex items-center justify-between">
                                 <h4 className="text-base font-bold text-brand-navy group-hover:text-brand-orange transition-colors">
                                   About Us
@@ -667,14 +670,14 @@ export default function Navbar({ showTopBar = true }) {
                             </div>
                           </Link>
 
-                          {/* Right Area (Header + 2 Columns of Links Matching Screenshot) */}
+                          {/* Right Area (Header + 2 Columns of Links) */}
                           <div className="flex-1 flex flex-col justify-center">
-                            {/* Top Heading */}
-                            <div className="mb-2">
+                            {/* Highlighted Top Heading */}
+                            <div className="p-3 rounded-2xl bg-gradient-to-r from-[#EEF2F9] via-[#F4F7FC] to-orange-50/60 border border-slate-200/80 border-l-4 border-l-[#0B1B3D] mb-2">
                               <h4 className="text-lg font-heading font-extrabold text-brand-navy">
                                 We're a global facilities services business
                               </h4>
-                              <p className="text-xs text-slate-500 mt-1">
+                              <p className="text-xs text-slate-600 mt-1">
                                 Join our mission to make people and places the best they can be
                               </p>
                             </div>
@@ -797,17 +800,6 @@ export default function Navbar({ showTopBar = true }) {
                                 </Link>
 
                                 <Link
-                                  to="/about/esg"
-                                  onClick={() => setActiveDropdown(null)}
-                                  className={`flex items-center space-x-2.5 p-2 rounded-xl hover:bg-slate-50 font-medium transition-all group ${
-                                    location.pathname === '/about/esg' ? 'text-brand-orange bg-orange-50/50' : 'text-slate-700 hover:text-brand-orange'
-                                  }`}
-                                >
-                                  <Leaf className="w-4 h-4 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
-                                  <span className="text-xs sm:text-[13px] font-semibold">ESG</span>
-                                </Link>
-
-                                <Link
                                   to="/about/our-brands"
                                   onClick={() => setActiveDropdown(null)}
                                   className={`flex items-center space-x-2.5 p-2 rounded-xl hover:bg-slate-50 font-medium transition-all group ${
@@ -875,7 +867,7 @@ export default function Navbar({ showTopBar = true }) {
                 >
                   <button
                     onClick={() => setActiveDropdown(activeDropdown === 'news' ? null : 'news')}
-                    className={`flex items-center text-sm font-semibold py-1.5 px-3 rounded-xl transition-all duration-200 ${
+                    className={`flex items-center whitespace-nowrap text-[13px] xl:text-sm font-semibold py-1.5 px-3 rounded-xl transition-all duration-200 ${
                       activeDropdown === 'news'
                         ? 'bg-orange-50/90 text-brand-orange'
                         : location.pathname.startsWith('/news') || location.pathname.startsWith('/case-studies') || location.pathname.startsWith('/customer-stories')
@@ -928,7 +920,7 @@ export default function Navbar({ showTopBar = true }) {
               </nav>
 
               {/* Desktop Right Actions: Search & Contact CTA */}
-              <div className="hidden lg:flex items-center space-x-2 xl:space-x-4">
+              <div className="hidden lg:flex items-center space-x-2 xl:space-x-4 flex-shrink-0">
                 {/* Desktop Search Trigger & Compact Popover (Akkade Chinnaga) */}
                 <NavbarSearch
                   isOpen={searchOpen}
@@ -947,7 +939,7 @@ export default function Navbar({ showTopBar = true }) {
               </div>
 
               {/* Mobile Controls (Search & Hamburger) */}
-              <div className="flex lg:hidden items-center space-x-2">
+              <div className="flex lg:hidden items-center space-x-2 flex-shrink-0">
                 <button
                   onClick={() => {
                     setSearchOpen(!searchOpen);
@@ -1260,10 +1252,6 @@ export default function Navbar({ showTopBar = true }) {
                         <Link to="/about/diversity-equality-and-inclusion" onClick={() => setMobileMenuOpen(false)} className="flex items-center space-x-2 px-3 py-1.5 text-slate-700 hover:text-brand-orange font-medium">
                           <HeartHandshake className="w-3.5 h-3.5 text-slate-400" />
                           <span>Diversity, Equity & Inclusion</span>
-                        </Link>
-                        <Link to="/about/esg" onClick={() => setMobileMenuOpen(false)} className="flex items-center space-x-2 px-3 py-1.5 text-slate-700 hover:text-brand-orange font-medium">
-                          <Leaf className="w-3.5 h-3.5 text-slate-400" />
-                          <span>ESG</span>
                         </Link>
                         <Link to="/about/our-brands" onClick={() => setMobileMenuOpen(false)} className="flex items-center space-x-2 px-3 py-1.5 text-slate-700 hover:text-brand-orange font-medium">
                           <Layers className="w-3.5 h-3.5 text-slate-400" />

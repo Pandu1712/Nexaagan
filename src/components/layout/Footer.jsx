@@ -41,38 +41,49 @@ const InstagramIcon = ({ className = "w-3.5 h-3.5" }) => (
 
 export default function Footer() {
   return (
-    <footer className="bg-brand-navy text-slate-300 py-6 sm:py-8 border-t border-slate-800">
+    <footer className="bg-[#F3EAF3] text-slate-800 py-6 sm:py-8 border-t border-[#E2D0E2]">
       <div className="container-custom">
         {/* Main Footer Columns */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6 lg:gap-8 pb-6 border-b border-slate-800">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6 lg:gap-8 pb-6 border-b border-[#E2D0E2]">
           {/* Column 1: Company Info */}
           <div className="lg:col-span-2 space-y-3.5">
             {/* Official Brand Logo */}
-            <Link to="/" className="inline-block group mb-2">
+            <Link to="/" className="block w-fit group mb-2">
               <img
                 src="/assets/logo/nexaagen-logo-banner.jpg"
                 alt="Nexaagen Integrated Facility Management"
-                className="h-20 sm:h-24 lg:h-28 w-auto max-w-[300px] sm:max-w-[400px] lg:max-w-[440px] object-contain rounded-2xl shadow-2xl ring-1 ring-purple-500/30 group-hover:scale-[1.03] transition-transform duration-200"
+                className="h-20 sm:h-24 lg:h-28 w-auto aspect-[3/1] object-cover rounded-2xl shadow-xl ring-1 ring-purple-950/20 group-hover:scale-[1.03] transition-transform duration-200"
               />
             </Link>
-            <p className="text-xs text-slate-400 leading-relaxed max-w-sm">
+            <p className="text-xs text-slate-700 leading-relaxed max-w-sm">
               Nexaagen Integrated Facility Management Services Private Limited is proposed as a multi-sector facility management and engineering services company delivering safe, efficient and dependable facility operations.
             </p>
 
-            <div className="space-y-1.5 text-xs text-slate-300">
-              <div className="flex items-start space-x-2.5">
-                <MapPin className="w-3.5 h-3.5 text-brand-orange flex-shrink-0 mt-0.5" />
-                <span>{companyData.headquarters.address}, {companyData.headquarters.city}</span>
-              </div>
+            <div className="space-y-2 text-xs text-slate-800">
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Shree+Nivasam+Mathrusri+Nagar+Miyapur+Hyderabad+500049"
+                target="_blank"
+                rel="noreferrer"
+                className="flex items-start space-x-2.5 p-2.5 rounded-xl bg-[#F4F2EE] border border-[#E2D0E2] hover:border-[#C9A452] transition-colors group/addr shadow-sm"
+              >
+                <MapPin className="w-4 h-4 text-brand-orange flex-shrink-0 mt-0.5" />
+                <span className="text-brand-navy font-semibold leading-relaxed group-hover/addr:text-brand-orange">
+                  {companyData.headquarters.address}, {companyData.headquarters.city}
+                  <span className="inline-flex items-center gap-0.5 ml-1.5 text-[11px] font-bold text-brand-orange">
+                    <span>Map</span>
+                    <ArrowUpRight className="w-3 h-3" />
+                  </span>
+                </span>
+              </a>
               <div className="flex items-center space-x-2.5">
                 <Phone className="w-3.5 h-3.5 text-brand-orange flex-shrink-0" />
-                <a href={`tel:${companyData.headquarters.phone.replace(/[^0-9+]/g, '')}`} className="hover:text-white transition-colors">
+                <a href={`tel:${companyData.headquarters.phone.replace(/[^0-9+]/g, '')}`} className="font-medium text-brand-navy hover:text-brand-orange transition-colors">
                   {companyData.headquarters.phone}
                 </a>
               </div>
               <div className="flex items-center space-x-2.5">
                 <Mail className="w-3.5 h-3.5 text-brand-orange flex-shrink-0" />
-                <a href={`mailto:${companyData.headquarters.email}`} className="hover:text-white transition-colors">
+                <a href={`mailto:${companyData.headquarters.email}`} className="font-medium text-brand-navy hover:text-brand-orange transition-colors">
                   {companyData.headquarters.email}
                 </a>
               </div>
@@ -125,10 +136,10 @@ export default function Footer() {
 
           {/* Column 2: Sectors */}
           <div className="space-y-2.5">
-            <h4 className="text-xs font-bold uppercase tracking-wider text-white">
+            <h4 className="text-xs font-bold uppercase tracking-wider text-brand-navy">
               Industry Sectors
             </h4>
-            <ul className="space-y-1.5 text-xs text-slate-400">
+            <ul className="space-y-1.5 text-xs text-slate-700">
               {sectorsData.slice(0, 6).map((sector) => (
                 <li key={sector.id}>
                   <Link
@@ -153,10 +164,10 @@ export default function Footer() {
 
           {/* Column 3: Services */}
           <div className="space-y-2.5">
-            <h4 className="text-xs font-bold uppercase tracking-wider text-white">
+            <h4 className="text-xs font-bold uppercase tracking-wider text-brand-navy">
               Enterprise Services
             </h4>
-            <ul className="space-y-1.5 text-xs text-slate-400">
+            <ul className="space-y-1.5 text-xs text-slate-700">
               {servicesData.slice(0, 6).map((svc) => (
                 <li key={svc.id}>
                   <Link
@@ -179,7 +190,7 @@ export default function Footer() {
               <li>
                 <Link
                   to="/a-z-of-spaces-and-places"
-                  className="text-slate-400 hover:text-brand-orange hover:underline inline-block text-[11px]"
+                  className="text-slate-700 hover:text-brand-orange hover:underline inline-block text-[11px]"
                 >
                   A-Z Places We Service →
                 </Link>
@@ -189,10 +200,10 @@ export default function Footer() {
 
           {/* Column 4: Quick Links & Accreditations */}
           <div className="space-y-2.5">
-            <h4 className="text-xs font-bold uppercase tracking-wider text-white">
+            <h4 className="text-xs font-bold uppercase tracking-wider text-brand-navy">
               Corporate & Governance
             </h4>
-            <ul className="space-y-1.5 text-xs text-slate-400">
+            <ul className="space-y-1.5 text-xs text-slate-700">
               <li>
                 <Link to="/about" className="hover:text-brand-orange transition-colors">
                   About NEXAAGEN
@@ -226,22 +237,22 @@ export default function Footer() {
             </ul>
 
             <div className="pt-2">
-              <span className="text-[10px] font-semibold uppercase tracking-wider text-slate-500 block mb-1.5">
+              <span className="text-[10px] font-semibold uppercase tracking-wider text-slate-600 block mb-1.5">
                 Certified Accreditations
               </span>
               <div className="flex flex-wrap gap-1">
                 {[
-                  { label: 'ISO 9001', icon: ShieldCheck, color: 'text-sky-400' },
-                  { label: 'ISO 14001', icon: ShieldCheck, color: 'text-emerald-400' },
-                  { label: 'ISO 45001', icon: ShieldCheck, color: 'text-orange-400' },
-                  { label: 'ISO 27001', icon: ShieldCheck, color: 'text-blue-400' },
-                  { label: 'RoSPA Gold', icon: Award, color: 'text-amber-400' }
+                  { label: 'ISO 9001', icon: ShieldCheck, color: 'text-sky-700' },
+                  { label: 'ISO 14001', icon: ShieldCheck, color: 'text-emerald-700' },
+                  { label: 'ISO 45001', icon: ShieldCheck, color: 'text-orange-600' },
+                  { label: 'ISO 27001', icon: ShieldCheck, color: 'text-blue-700' },
+                  { label: 'RoSPA Gold', icon: Award, color: 'text-amber-600' }
                 ].map((item) => {
                   const Icon = item.icon;
                   return (
                     <span
                       key={item.label}
-                      className="inline-flex items-center space-x-1 text-[9px] bg-slate-800/90 text-slate-300 px-1.5 py-0.5 rounded border border-slate-700 font-mono"
+                      className="inline-flex items-center space-x-1 text-[9px] bg-white/80 text-brand-navy px-1.5 py-0.5 rounded border border-[#D9C6D9] font-mono"
                     >
                       <Icon className={`w-2.5 h-2.5 ${item.color}`} />
                       <span>{item.label}</span>
@@ -254,19 +265,19 @@ export default function Footer() {
         </div>
 
         {/* Bottom Bar: Copyright & Legal */}
-        <div className="pt-3.5 flex flex-col sm:flex-row items-center justify-between text-[11px] text-slate-500 gap-2.5">
+        <div className="pt-3.5 flex flex-col sm:flex-row items-center justify-between text-[11px] text-slate-600 gap-2.5">
           <p>© {new Date().getFullYear()} Nexaagen Integrated Facility Management Services Private Limited. All rights reserved.</p>
-          <div className="flex flex-wrap items-center gap-4 sm:gap-5 text-slate-400">
-            <Link to="/privacy-policy" className="hover:text-slate-300 transition-colors">
+          <div className="flex flex-wrap items-center gap-4 sm:gap-5 text-slate-700">
+            <Link to="/privacy-policy" className="hover:text-brand-orange transition-colors">
               Privacy Policy
             </Link>
-            <Link to="/terms-conditions" className="hover:text-slate-300 transition-colors">
+            <Link to="/terms-conditions" className="hover:text-brand-orange transition-colors">
               Terms & Conditions
             </Link>
-            <Link to="/modern-slavery-act" className="hover:text-slate-300 transition-colors">
+            <Link to="/modern-slavery-act" className="hover:text-brand-orange transition-colors">
               Modern Slavery Statement
             </Link>
-            <Link to="/policies" className="hover:text-slate-300 transition-colors">
+            <Link to="/policies" className="hover:text-brand-orange transition-colors">
               Policy Download Centre
             </Link>
             <span className="text-slate-600">Cookie Preferences</span>

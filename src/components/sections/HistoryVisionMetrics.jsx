@@ -40,7 +40,7 @@ const cardAccents = [
 
 export default function HistoryVisionMetrics() {
   return (
-    <section className="w-full py-4 sm:py-6 bg-transparent overflow-hidden relative">
+    <section className="w-full py-6 sm:py-8 bg-[#FBF7EC] overflow-hidden relative">
       {/* Subtle Dotted Matrix Watermark Background */}
       <div
         className="absolute inset-0 pointer-events-none opacity-40"
@@ -81,7 +81,7 @@ export default function HistoryVisionMetrics() {
                 viewport={{ once: false, amount: 0.2 }}
                 transition={{ duration: 0.45, delay: idx * 0.1, ease: 'easeOut' }}
                 whileHover={{ y: -8 }}
-                className="relative bg-white rounded-3xl p-6 sm:p-8 shadow-[0_6px_28px_-8px_rgba(15,23,42,0.08)] hover:shadow-[0_22px_45px_-12px_rgba(15,23,42,0.16)] transition-shadow duration-300 flex flex-col justify-between items-start overflow-hidden group cursor-default"
+                className="relative bg-[#F4F2EE] border border-[#E5E1D8] rounded-3xl p-6 sm:p-8 shadow-[0_6px_28px_-8px_rgba(15,23,42,0.08)] hover:shadow-[0_22px_45px_-12px_rgba(15,23,42,0.16)] transition-shadow duration-300 flex flex-col justify-between items-start overflow-hidden group cursor-default"
               >
                 {/* Ambient Corner Glow on Hover */}
                 <div

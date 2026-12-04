@@ -10,11 +10,13 @@ import {
   ShieldCheck, 
   Clock, 
   Building2,
-  MessageCircle 
+  MessageCircle,
+  ArrowUpRight
 } from 'lucide-react';
 import { sectorsData } from '../../data/sectorsData';
 import { servicesData } from '../../data/servicesData';
 import { companyData } from '../../data/companyData';
+import hqOperationsImg from '../../assets/sectors/sector-commercial.jpg';
 
 export default function ContactForm({
   title = "Connect With Our Sector Specialists",
@@ -144,7 +146,7 @@ export default function ContactForm({
   const inputBaseClass = "w-full px-3.5 py-2 rounded-xl border text-xs sm:text-sm text-slate-800 placeholder:text-slate-400 focus:outline-none transition-colors";
 
   return (
-    <section id="contact-form" className="w-full py-3 sm:py-5 bg-transparent overflow-hidden">
+    <section id="contact-form" className="w-full py-6 sm:py-8 bg-[#FBF7EC] overflow-hidden">
       <div className="container-custom">
         {/* Compact Section Heading */}
         <div className="w-full max-w-3xl mb-4 sm:mb-6">
@@ -161,8 +163,8 @@ export default function ContactForm({
 
         {/* Compact Equal-Height Two-Column Layout */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-7 items-stretch">
-          {/* Left Column: Compact Form */}
-          <div className="lg:col-span-7 bg-white rounded-2xl sm:rounded-3xl p-5 sm:p-6 shadow-card-subtle flex flex-col justify-center">
+          {/* Left Column: Compact Form (Light Warm Gray Card) */}
+          <div className="lg:col-span-7 bg-[#F4F2EE] border border-[#E5E1D8] rounded-2xl sm:rounded-3xl p-5 sm:p-6 shadow-card-subtle flex flex-col justify-center">
             {submitted ? (
               <div className="py-5 text-center space-y-3 animate-in fade-in duration-300">
                 <div className="w-12 h-12 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto">
@@ -461,7 +463,7 @@ export default function ContactForm({
           <div className="lg:col-span-5 flex flex-col justify-between gap-4">
             <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg flex-1 min-h-[170px] group">
               <img
-                src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1200&q=80"
+                src={hqOperationsImg}
                 alt="NEXAAGEN Global Headquarters"
                 className="absolute inset-0 w-full h-full object-cover card-img-zoom"
                 loading="lazy"
@@ -480,21 +482,43 @@ export default function ContactForm({
               </div>
             </div>
 
-            {/* Compact Direct Contact Info Card */}
-            <div className="p-4 sm:p-5 rounded-2xl sm:rounded-3xl bg-white shadow-card-subtle space-y-2.5">
-              <h4 className="text-xs font-bold uppercase tracking-wider text-brand-navy border-b border-slate-100 pb-2">
-                Headquarters & Rapid Response
-              </h4>
+            {/* Compact Direct Contact Info Card (Light Warm Gray) */}
+            <div className="p-5 sm:p-6 rounded-2xl sm:rounded-3xl bg-[#F4F2EE] border border-[#E2C98A] border-l-4 border-l-[#C9A452] shadow-lg space-y-3.5">
+              <div className="flex items-center justify-between gap-2 border-b border-orange-200/60 pb-2.5">
+                <h4 className="text-xs sm:text-sm font-heading font-extrabold uppercase tracking-wider text-brand-navy">
+                  Headquarters &amp; Rapid Response
+                </h4>
+                <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-gradient-to-r from-[#FF5722] to-[#D8232A] text-white shadow-sm whitespace-nowrap">
+                  24/7 Active
+                </span>
+              </div>
 
-              <div className="space-y-2 text-xs text-slate-700">
-                <div className="flex items-start space-x-2.5">
-                  <MapPin className="w-4 h-4 text-brand-orange flex-shrink-0 mt-0.5" />
-                  <span className="font-semibold text-brand-navy leading-snug">
-                    #411, Flat No:201, Shree Nivasam, Mathrusri Nagar, Near Miyapur Metro Station, Miyapur, Hyderabad, 500 049
-                  </span>
+              <div className="space-y-3 text-xs sm:text-[13px] text-slate-700">
+                {/* Highlighted Address Block */}
+                <div className="p-3.5 rounded-xl bg-[#0B1B3D] text-white shadow-md border border-[#1E3A8A]/50 flex items-start space-x-3">
+                  <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-[#FF5722] to-[#D8232A] flex items-center justify-center flex-shrink-0 shadow-sm mt-0.5">
+                    <MapPin className="w-4 h-4 text-white" />
+                  </div>
+                  <div className="flex-1 min-w-0">
+                    <span className="text-[10px] uppercase tracking-widest font-bold text-orange-300 block mb-0.5">
+                      Registered Headquarters
+                    </span>
+                    <span className="font-semibold text-white leading-relaxed block">
+                      #411, Flat No:201, Shree Nivasam, Mathrusri Nagar, Near Miyapur Metro Station, Miyapur, Hyderabad, 500 049
+                    </span>
+                    <a
+                      href="https://www.google.com/maps/search/?api=1&query=Shree+Nivasam+Mathrusri+Nagar+Miyapur+Hyderabad+500049"
+                      target="_blank"
+                      rel="noreferrer"
+                      className="inline-flex items-center gap-1 mt-2 text-[11px] font-bold text-orange-300 hover:text-white transition-colors"
+                    >
+                      <span>View on Google Maps</span>
+                      <ArrowUpRight className="w-3.5 h-3.5" />
+                    </a>
+                  </div>
                 </div>
 
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-0.5">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-0.5">
                   <div className="flex items-center space-x-2">
                     <Phone className="w-4 h-4 text-brand-orange flex-shrink-0" />
                     <a href={`tel:${companyData.headquarters.phone.replace(/\s+/g, '')}`} className="font-semibold text-brand-navy hover:text-brand-orange transition-colors truncate">

@@ -126,7 +126,7 @@ export default function DiversityInclusion() {
             </h1>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal max-w-3xl mx-auto">
-              Our 130,000 colleagues represent every corner of the globe, speaking multiple languages and proudly representing many beliefs and cultures – this diversity fuels our organisation.
+              Our 7,000 colleagues represent every corner of the globe, speaking multiple languages and proudly representing many beliefs and cultures – this diversity fuels our organisation.
             </p>
           </div>
         </div>
@@ -147,7 +147,7 @@ export default function DiversityInclusion() {
                 <Link to="/true-values" className="font-semibold text-slate-900 underline decoration-[#FF5722] decoration-2 underline-offset-2 hover:text-[#FF5722] transition-colors">
                   TRUE Values
                 </Link>
-                , ethos and approach. We’re a global facilities services business that employs over 130,000 individuals speaking multiple languages and representing many cultures, religions and beliefs. The importance of an inclusive, non-discriminatory approach cannot be overstated. It’s a minimum expectation for a global enterprise striving to become the best in its field.
+                , ethos and approach. We’re a global facilities services business that employs over 7,000 individuals speaking multiple languages and representing many cultures, religions and beliefs. The importance of an inclusive, non-discriminatory approach cannot be overstated. It’s a minimum expectation for a global enterprise striving to become the best in its field.
               </p>
 
               <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">

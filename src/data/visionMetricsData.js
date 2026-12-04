@@ -10,7 +10,7 @@ export const visionMetricsData = [
   {
     id: 'colleagues',
     icon: Users,
-    value: '35,000+',
+    value: '7,000+',
     label: 'Colleagues across more than 18 countries',
   },
   {

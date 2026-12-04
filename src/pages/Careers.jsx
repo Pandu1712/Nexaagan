@@ -109,7 +109,7 @@ Sean joined our business over two decades ago as an evening janitorial cleaner. 
           </h1>
 
           <p className="text-slate-600 text-xs sm:text-sm lg:text-base leading-relaxed max-w-3xl mx-auto font-normal">
-            Ready join our 130,000 colleagues and support our mission to make people and places the best they can be? Be the difference today, connect with our careers team to learn more.
+            Ready join our 7,000 colleagues and support our mission to make people and places the best they can be? Be the difference today, connect with our careers team to learn more.
           </p>
 
           <div className="pt-1">
@@ -288,7 +288,7 @@ Sean joined our business over two decades ago as an evening janitorial cleaner. 
             </h2>
 
             <p className="text-slate-200 text-xs sm:text-sm lg:text-base leading-relaxed font-normal">
-              Find your career and join 130,000 worldwide colleagues on a mission to make people and places the best they can be.
+              Find your career and join 7,000 worldwide colleagues on a mission to make people and places the best they can be.
             </p>
 
             <div className="pt-2">

@@ -14,7 +14,7 @@ export default function ESGCommitmentCard() {
     {
       id: 'communities',
       title: 'Supporting best communities',
-      description: 'With 35,000+ colleagues, we have a responsibility to the communities in which we operate and society as a whole. Learn more about our community outreach, DE&I and People into Work scheme.',
+      description: 'With 7,000+ colleagues, we have a responsibility to the communities in which we operate and society as a whole. Learn more about our community outreach, DE&I and People into Work scheme.',
       link: '/esg#social',
     },
     {
@@ -26,7 +26,7 @@ export default function ESGCommitmentCard() {
   ];
 
   return (
-    <section className="w-full py-3 sm:py-5 bg-transparent overflow-hidden">
+    <section className="w-full py-6 sm:py-8 bg-[#FBF7EC] overflow-hidden">
       <div className="container-custom">
         {/* Section Header (Aligned strictly to Navbar container-custom width) */}
         <div className="w-full text-left space-y-1 mb-4 sm:mb-6">
@@ -57,7 +57,7 @@ export default function ESGCommitmentCard() {
             {pillars.map((pillar) => (
               <div
                 key={pillar.id}
-                className="w-full bg-slate-50/85 hover:bg-white rounded-xl sm:rounded-2xl p-3.5 sm:p-4 border-l-4 border-l-emerald-600 transition-all duration-300 shadow-sm hover:shadow-md flex-1 flex flex-col justify-between"
+                className="w-full bg-[#F4F2EE] hover:bg-[#F9F7F4] border border-[#E5E1D8] rounded-xl sm:rounded-2xl p-3.5 sm:p-4 border-l-4 border-l-emerald-600 transition-all duration-300 shadow-sm hover:shadow-md flex-1 flex flex-col justify-between"
               >
                 <div className="space-y-1">
                   <h3 className="font-heading font-bold text-slate-900 text-sm sm:text-base leading-snug">

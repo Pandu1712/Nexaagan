@@ -34,7 +34,7 @@ export default function LeadershipTeams() {
 
 Under his leadership, NEXAAGEN delivers market-leading integrated facility solutions across 18+ international markets, prioritizing colleague welfare, cutting-edge technological innovation, and measurable ESG milestones. 
 
-Rob is passionate about our 'Making People and Places the Best They Can Be' mission, championing frontline training programmes, apprentice academies, and sustainable enterprise governance across our 130,000-strong global workforce.`,
+Rob is passionate about our 'Making People and Places the Best They Can Be' mission, championing frontline training programmes, apprentice academies, and sustainable enterprise governance across our 7,000-strong global workforce.`,
       credentials: ['Founder, Servest (1997)', 'Fellow, Institute of Workplace and Facilities Management', 'Global CEO, NEXAAGEN Group'],
       location: 'London & Global HQ'
     },
@@ -163,7 +163,7 @@ The strategy is built upon five foundational pillars:
       author: 'Valerie Dale',
       date: '05 Jan, 2024',
       image: 'https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=800&q=80',
-      content: `Listening to our 130,000 frontline colleagues is central to NEXAAGEN's culture of mutual respect, equality, and operational excellence.
+      content: `Listening to our 7,000 frontline colleagues is central to NEXAAGEN's culture of mutual respect, equality, and operational excellence.
 
 Our annual group-wide colleague survey provides every team member — from hospital janitors and aviation PRM specialists to building engineers and catering staff — with a direct, confidential channel to share feedback, propose improvements, and help shape our working conditions.
 

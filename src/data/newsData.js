@@ -1,5 +1,6 @@
 import worldFmDayImg from '../assets/news/world-fm-day-2026.jpg';
 import aviationServicesImg from '../assets/news/aviation-global-services.jpg';
+import sectorDataCentresImg from '../assets/sectors/sector-data-centres.jpg';
 
 export const newsData = [
   // ==========================================
@@ -34,7 +35,7 @@ export const newsData = [
     readTime: "6 min read",
     author: "NEXAAGEN Team",
     featured: true,
-    image: "https://images.unsplash.com/photo-1737900028955-94fb6a85a1c5?auto=format&fit=crop&w=800&q=80",
+    image: sectorDataCentresImg,
     content: "During the critical pre-commissioning window, hyperscale data centre facilities must transition from industrial construction zones to sub-micron particle-free operational zones."
   },
   {
@@ -49,7 +50,7 @@ export const newsData = [
     date: "09 Jul, 2026",
     readTime: "4 min read",
     author: "NEXAAGEN Team",
-    image: "https://images.unsplash.com/photo-1737703638422-2cfa152cdcb7?auto=format&fit=crop&w=800&q=80",
+    image: aviationServicesImg,
     content: "As India's aviation network expands exponentially, NEXAAGEN's integrated facility management powers world-class terminal operations, passenger comfort, and zero-downtime maintenance."
   },
   {
@@ -64,7 +65,7 @@ export const newsData = [
     date: "06 Jul, 2026",
     readTime: "4 min read",
     author: "NEXAAGEN Team",
-    image: "https://images.unsplash.com/photo-1737227671689-63f46fdf474d?auto=format&fit=crop&w=800&q=80",
+    image: sectorDataCentresImg,
     content: "Data centre commissioning requires an uncompromising standard of environmental cleanliness. Before delicate optical transceivers and hyperscale GPU clusters are energized, the physical room must be completely cleared of conductive sub-micron construction debris."
   },
   {
@@ -453,7 +454,7 @@ export const newsData = [
   {
     id: "power-of-listening-colleague-engagement",
     title: "The Power of Listening: Why our colleague engagement survey matters",
-    excerpt: "Group-wide colleague survey launches to gather insights from over 130,000 colleagues across 35 countries, driving continuous workplace improvements.",
+    excerpt: "Group-wide colleague survey launches to gather insights from over 7,000 colleagues across 35 countries, driving continuous workplace improvements.",
     sector: "Corporate",
     service: "Facilities Management",
     country: "Global",
@@ -463,7 +464,7 @@ export const newsData = [
     readTime: "4 min read",
     author: "NEXAAGEN Team",
     image: "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=800&q=80",
-    content: "Group-wide colleague survey launches to gather insights from over 130,000 colleagues across 35 countries, driving continuous workplace improvements."
+    content: "Group-wide colleague survey launches to gather insights from over 7,000 colleagues across 35 countries, driving continuous workplace improvements."
   }
 ];
 

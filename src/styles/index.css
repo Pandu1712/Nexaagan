@@ -3,20 +3,20 @@
 @tailwind utilities;
 
 /* ========================================================
-   GLOBAL APP BACKGROUND: PURE WHITE (#FFFFFF)
+   GLOBAL APP BACKGROUND: LIGHT IVORY GOLD (#FBF7EC)
    ======================================================== */
 :root {
-  --app-bg: #FFFFFF;
-  --app-bg-blue: #FFFFFF;
-  --app-bg-yellow: #FFFFFF;
-  --app-bg-white: #FFFFFF;
+  --app-bg: #FBF7EC;
+  --app-bg-blue: #FBF7EC;
+  --app-bg-yellow: #FBF7EC;
+  --app-bg-white: #FBF7EC;
 }
 
 html,
 body,
 [data-theme] {
-  --app-bg: #FFFFFF !important;
-  background-color: #FFFFFF !important;
+  --app-bg: #FBF7EC !important;
+  background-color: #FBF7EC !important;
 }
 
 @layer base {
@@ -195,14 +195,14 @@ body,
 
 @layer components {
 
-  /* Brand Gradient Button */
+  /* Brand Button: Soft Champagne Gold */
   .btn-gradient {
-    @apply inline-flex items-center justify-center font-semibold text-white px-6 py-3.5 rounded-xl bg-gradient-to-r from-brand-orange to-brand-orange-gradientEnd hover:from-brand-orange-hover hover:to-red-600 shadow-md hover:shadow-lg transition-all duration-300 ease-out active:scale-[0.98];
+    @apply inline-flex items-center justify-center font-bold text-brand-navy px-6 py-3.5 rounded-xl bg-gradient-to-r from-[#F3E2B8] to-[#E5C988] hover:from-[#ECD59E] hover:to-[#D9B668] border border-[#C9A452]/70 shadow-md hover:shadow-lg transition-all duration-300 ease-out active:scale-[0.98];
   }
 
-  /* Secondary Navy Button */
+  /* Secondary Button: Soft Champagne Gold */
   .btn-navy {
-    @apply inline-flex items-center justify-center font-semibold text-white px-6 py-3.5 rounded-xl bg-brand-navy hover:bg-brand-navy-light shadow-md hover:shadow-lg transition-all duration-300 ease-out active:scale-[0.98];
+    @apply inline-flex items-center justify-center font-bold text-brand-navy px-6 py-3.5 rounded-xl bg-gradient-to-r from-[#F5E7C6] to-[#E8CF96] hover:from-[#ECD59E] hover:to-[#DFC07A] border border-[#C9A452]/60 shadow-md hover:shadow-lg transition-all duration-300 ease-out active:scale-[0.98];
   }
 
   /* Outline Button */

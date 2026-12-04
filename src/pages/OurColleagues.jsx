@@ -89,7 +89,7 @@ export default function OurColleagues() {
           </h1>
 
           <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-3xl mx-auto font-normal">
-            Our 130,000-strong global team are on a mission to make people and places the best they can be and they're at the heart of everything we do and all that we're able to achieve.
+            Our 7,000-strong global team are on a mission to make people and places the best they can be and they're at the heart of everything we do and all that we're able to achieve.
           </p>
         </div>
       </section>

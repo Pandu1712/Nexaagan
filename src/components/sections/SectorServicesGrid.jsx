@@ -5,11 +5,11 @@ import { sectorServicesData } from '../../data/sectorServicesData';
 
 export default function SectorServicesGrid() {
   return (
-    <section className="w-full py-4 sm:py-6 bg-transparent overflow-hidden">
+    <section className="w-full py-5 sm:py-7 bg-[#FBF7EC] overflow-hidden">
       <div className="container-custom">
-        {/* Large Rounded Container Box with Seamless borderless flow */}
-        <div className="w-full bg-white rounded-3xl sm:rounded-[36px] lg:rounded-[44px] p-5 sm:p-8 lg:p-10">
-          
+        {/* Service Section Highlight Container (Soft Champagne Gold) */}
+        <div className="w-full bg-[#F5E7C6]/85 rounded-3xl sm:rounded-[36px] lg:rounded-[44px] p-5 sm:p-8 lg:p-10 border border-[#E2C98A] shadow-sm">
+
           {/* Section Header */}
           <div className="max-w-3xl">
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
@@ -26,7 +26,7 @@ export default function SectorServicesGrid() {
               <Link
                 key={item.id}
                 to={item.link}
-                className="group flex flex-col focus:outline-none"
+                className="group flex flex-col focus:outline-none bg-[#F4F2EE] rounded-2xl p-3.5 border border-[#E5E1D8] hover:shadow-md transition-all"
               >
                 {/* Sector Image with Smooth Rounded Corners and Hover Zoom */}
                 <div className="relative aspect-[16/10] rounded-2xl overflow-hidden mb-3.5 sm:mb-4 bg-slate-200 shadow-sm group-hover:shadow-md transition-shadow">

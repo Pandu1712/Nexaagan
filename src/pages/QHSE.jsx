@@ -13,6 +13,8 @@ import {
 } from 'lucide-react';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
 import ContactForm from '../components/sections/ContactForm';
+import qhseSafetyAuditImg from '../assets/qhse/qhse-safety-audit.jpg';
+import hvacEngineersImg from '../assets/hero/hero-slide-5.jpg';
 
 export default function QHSE() {
   return (
@@ -31,7 +33,7 @@ export default function QHSE() {
           <div className="lg:col-span-6">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100">
               <img 
-                src="https://images.unsplash.com/photo-1794917307429-feb57609c65f?auto=format&fit=crop&w=1200&q=80" 
+                src={qhseSafetyAuditImg} 
                 alt="NEXAAGEN QHSE Specialist Conducting Facility Safety Audit" 
                 className="w-full h-full object-cover object-top"
               />
@@ -89,7 +91,7 @@ export default function QHSE() {
           <div className="lg:col-span-5">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100">
               <img 
-                src="https://images.unsplash.com/photo-1794818069028-8363f826d910?auto=format&fit=crop&w=1200&q=80" 
+                src={hvacEngineersImg} 
                 alt="NEXAAGEN Safety First Infrastructure Engineer" 
                 className="w-full h-full object-cover object-center"
               />
@@ -121,7 +123,7 @@ export default function QHSE() {
             </h2>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-              Globally, we have more than 130,000 colleagues across the NEXAAGEN business, and it's essential we take a proactive approach to health. After all, part of our mission is to help make people the best they can be, and this applies as much to our own colleagues as our customers, employees, visitors and clients!
+              Globally, we have more than 7,000 colleagues across the NEXAAGEN business, and it's essential we take a proactive approach to health. After all, part of our mission is to help make people the best they can be, and this applies as much to our own colleagues as our customers, employees, visitors and clients!
             </p>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
@@ -191,7 +193,7 @@ export default function QHSE() {
             </h2>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-              As a global organisation responsible for 130,000 colleagues and over 8000 customers, we understand the opportunity we have to impact the world around us positively, from changing approaches to supply chains to using environmentally friendly cleaning products.
+              As a global organisation responsible for 7,000 colleagues and over 8000 customers, we understand the opportunity we have to impact the world around us positively, from changing approaches to supply chains to using environmentally friendly cleaning products.
             </p>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">

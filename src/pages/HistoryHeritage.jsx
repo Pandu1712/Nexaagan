@@ -67,7 +67,7 @@ export default function HistoryHeritage() {
       id: 'era-6',
       year: 'Present',
       title: 'Next-Gen Global Leadership',
-      subtitle: 'A 130,000-strong global workforce empowered by smart IoT and ESG leadership.',
+      subtitle: 'A 7,000-strong global workforce empowered by smart IoT and ESG leadership.',
       image: 'https://images.unsplash.com/photo-1794705916389-6ac6b6da185a?auto=format&fit=crop&w=800&q=80',
       description: 'Today, NEXAAGEN operates across 18 countries, delivering integrated facilities management powered by predictive robotics, IoT telemetry, and verified Net Zero targets.'
     }
@@ -83,7 +83,7 @@ export default function HistoryHeritage() {
       author: 'Valerie Dale',
       date: '05 Jan, 2024',
       image: 'https://images.unsplash.com/photo-1544016768-982d1554f0b9?auto=format&fit=crop&w=1200&q=80',
-      content: `Listening to our 130,000 frontline colleagues is central to NEXAAGEN's culture of mutual respect, equality, and operational excellence.
+      content: `Listening to our 7,000 frontline colleagues is central to NEXAAGEN's culture of mutual respect, equality, and operational excellence.
 
 Our annual group-wide colleague survey provides every team member with a direct, confidential channel to share feedback, propose improvements, and help shape working conditions.
 
@@ -130,7 +130,7 @@ The CEO also outlined upcoming milestones for 2024–2026, focusing on automated
       image: 'https://images.unsplash.com/photo-1795180138375-5f25eef9dd37?auto=format&fit=crop&w=800&q=80',
       content: `The landmark consolidation between premier regional facility management operators has officially concluded, solidifying NEXAAGEN as one of the world's most formidable integrated enterprise service partners.
 
-With combined operational revenues exceeding £1.7 billion and a workforce surpassing 130,000 colleagues, the unified company brings together deep sector specialisms across healthcare hygiene, hyperscale data centres, passenger transit terminals, and corporate headquarter campuses.`
+With combined operational revenues exceeding £1.7 billion and a workforce surpassing 7,000 colleagues, the unified company brings together deep sector specialisms across healthcare hygiene, hyperscale data centres, passenger transit terminals, and corporate headquarter campuses.`
     }
   ];
 
@@ -178,7 +178,7 @@ With combined operational revenues exceeding £1.7 billion and a workforce surpa
               </h1>
 
               <p className="text-slate-600 text-xs sm:text-sm leading-relaxed font-normal">
-                Beginning as a modest one-person cleaning operation in 1900, we've expanded globally, now encompassing a diverse team of over 130,000 colleagues in facilities management worldwide.
+                Beginning as a modest one-person cleaning operation in 1900, we've expanded globally, now encompassing a diverse team of over 7,000 colleagues in facilities management worldwide.
               </p>
             </div>
           </div>
@@ -317,7 +317,7 @@ With combined operational revenues exceeding £1.7 billion and a workforce surpa
                   One person and a vision
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
-                  A vision of a customer-focused business set the stage for over a century of extraordinary growth and evolution. A founder ahead of their time likely never imagined that this small venture would transform into the global business it is today. Today, NEXAAGEN is a testament to that vision, with a team of over 130,000 serving over 8,000 customers.
+                  A vision of a customer-focused business set the stage for over a century of extraordinary growth and evolution. A founder ahead of their time likely never imagined that this small venture would transform into the global business it is today. Today, NEXAAGEN is a testament to that vision, with a team of over 7,000 serving over 8,000 customers.
                 </p>
               </div>
 

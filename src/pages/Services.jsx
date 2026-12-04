@@ -25,6 +25,7 @@ import PageHero from '../components/layout/PageHero';
 import SectionTitle from '../components/common/SectionTitle';
 import ContactForm from '../components/sections/ContactForm';
 import PlacesWeServiceDirectory from '../components/services/PlacesWeServiceDirectory';
+import servicesHeroImg from '../assets/hero/hero-slide-1.jpg';
 
 const getServiceIcon = (id) => {
   switch (id) {
@@ -89,7 +90,7 @@ export default function Services() {
         badgeLinkUrl="#services-grid"
         title="Best Practice Facilities Services for Best Customer Outcomes"
         description="We're on a mission to make your people and places the best they can be — combining technical MEP engineering rigor, hospital-grade hygiene, sustainable carbon management, and workplace hospitality into a seamless delivery model."
-        image="https://images.unsplash.com/photo-1792186046806-b61d3602c773?auto=format&fit=crop&w=2400&q=85"
+        image={servicesHeroImg}
         imageAlt="Integrated Facilities Management and Technical Engineering"
         stats={[
           { value: "10", label: "Core Practices" },

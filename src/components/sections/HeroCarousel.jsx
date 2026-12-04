@@ -75,7 +75,7 @@ export default function HeroCarousel() {
 
   return (
     <section
-      className="w-full py-3 sm:py-5 bg-gradient-to-b from-[#F3EAF3]/55 via-[#FBF7EC] to-[#FBF7EC] overflow-hidden"
+      className="w-full py-1.5 sm:py-2.5 bg-gradient-to-b from-[#F3EAF3]/55 via-[#FBF7EC] to-[#FBF7EC] overflow-hidden"
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
       onTouchStart={onTouchStart}
@@ -87,7 +87,7 @@ export default function HeroCarousel() {
         {/* Highlighted Brand-Tinted Outer Frame */}
         <div className="p-1 sm:p-1.5 rounded-[22px] sm:rounded-[30px] lg:rounded-[36px] bg-gradient-to-br from-[#2D1142] via-[#0B1B3D] to-[#DFBE76] shadow-[0_22px_55px_-12px_rgba(11,27,61,0.28)]">
           {/* Full-width Rounded Hero Frame with Shadow & Border */}
-          <div className="relative w-full rounded-[18px] sm:rounded-[26px] lg:rounded-[32px] overflow-hidden min-h-[360px] sm:min-h-[440px] md:min-h-[500px] lg:min-h-[560px] xl:min-h-[600px] flex items-center bg-brand-navy">
+          <div className="relative w-full rounded-[18px] sm:rounded-[26px] lg:rounded-[32px] overflow-hidden min-h-[260px] sm:min-h-[320px] md:min-h-[360px] lg:min-h-[400px] xl:min-h-[420px] flex items-center bg-brand-navy">
 
             {/* Background Images Layer with Smooth Framer Motion Crossfade */}
             <div className="absolute inset-0 z-0 overflow-hidden">
@@ -113,7 +113,7 @@ export default function HeroCarousel() {
             </div>
 
             {/* Content Positioned on the Left (Directly on Image, No White Box) */}
-            <div className="relative z-20 w-full p-5 sm:p-8 md:p-10 lg:p-14 flex items-center">
+            <div className="relative z-20 w-full p-4 sm:p-6 md:p-8 lg:p-10 flex items-center">
               <div className="w-full max-w-[660px] lg:max-w-[700px]">
 
                 {/* Framer Motion Animated Slide Content */}
@@ -184,8 +184,8 @@ export default function HeroCarousel() {
                             key={s.id}
                             onClick={() => handleDotClick(dotIdx)}
                             className={`h-2 rounded-full transition-all duration-300 focus:outline-none ${dotIdx === currentSlide
-                                ? 'w-8 sm:w-10 bg-brand-orange shadow-md shadow-orange-500/50'
-                                : 'w-2.5 bg-white/30 hover:bg-white/60'
+                              ? 'w-8 sm:w-10 bg-brand-orange shadow-md shadow-orange-500/50'
+                              : 'w-2.5 bg-white/30 hover:bg-white/60'
                               }`}
                             aria-label={`Go to slide ${dotIdx + 1}: ${s.badge}`}
                             aria-selected={dotIdx === currentSlide}

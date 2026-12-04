@@ -35,7 +35,7 @@ export default function CompanyOverviewSlide({ showSlideBorders = true }) {
             <img
               src="/assets/logo/nexaagen-logo-banner.jpg"
               alt="Nexaagen Integrated Facility Management"
-              className="h-10 sm:h-12 w-auto object-contain rounded-xl shadow-md border border-purple-950/20 flex-shrink-0"
+              className="h-14 sm:h-16 md:h-20 w-auto max-w-[260px] sm:max-w-[320px] object-contain rounded-2xl shadow-lg ring-1 ring-purple-950/20 flex-shrink-0"
             />
           </div>
 

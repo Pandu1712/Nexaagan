@@ -309,7 +309,7 @@ export default function AboutUs() {
                   <img
                     src="/assets/logo/nexaagen-logo-banner.jpg"
                     alt="Nexaagen Integrated Facility Management"
-                    className="h-12 sm:h-14 md:h-16 w-auto object-contain rounded-2xl shadow-xl border border-purple-500/30 backdrop-blur-md"
+                    className="h-16 sm:h-20 md:h-24 w-auto max-w-[290px] sm:max-w-[380px] object-contain rounded-2xl shadow-2xl ring-1 ring-purple-400/35 backdrop-blur-md"
                   />
                 </div>
                 <span className="inline-block px-4 py-1.5 rounded-full text-[11px] sm:text-xs font-heading font-extrabold tracking-widest text-[#F58220] bg-orange-500/10 border border-orange-500/20 uppercase">
@@ -823,7 +823,7 @@ export default function AboutUs() {
                 <img
                   src="/assets/logo/nexaagen-logo-banner.jpg"
                   alt="Nexaagen Integrated Facility Management"
-                  className="h-12 sm:h-14 w-auto object-contain rounded-xl shadow-lg border border-purple-500/20 mb-2"
+                  className="h-16 sm:h-20 w-auto max-w-[290px] sm:max-w-[360px] object-contain rounded-2xl shadow-xl ring-1 ring-purple-400/30 mb-3"
                 />
                 <h2 className="text-3xl sm:text-4xl font-heading font-black tracking-tight text-white leading-tight">
                   Building Better Facility Experiences.

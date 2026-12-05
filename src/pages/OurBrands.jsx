@@ -375,20 +375,20 @@ export default function OurBrands() {
             )}
           </div>
 
-          {/* Brands 2-Column Grid Matching Screenshots 3, 4, 5 */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+          {/* Brands 2-Column Grid */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5 lg:gap-6">
             {filteredBrands.map((brand) => (
               <div
                 key={brand.id}
-                className="group bg-[#FAF9F6] rounded-3xl overflow-hidden border border-slate-200/70 shadow-sm hover:shadow-xl hover:border-slate-300 transition-all duration-300 flex flex-col sm:flex-row justify-between"
+                className="card-fx group bg-[#F3EAF3] hover:bg-[#FAF5FC] rounded-2xl overflow-hidden shadow-sm hover:-translate-y-1 flex flex-col sm:flex-row justify-between sm:h-52"
               >
-                {/* Left Card Half: Logo, Name, Text & Find Out More */}
-                <div className="p-6 sm:p-7 sm:w-1/2 flex flex-col justify-between space-y-4">
-                  <div className="space-y-3">
+                {/* Left Card Half: Logo, Text & Find Out More */}
+                <div className="p-4 sm:p-5 sm:w-1/2 flex flex-col justify-between space-y-2">
+                  <div className="space-y-2.5">
                     {/* Brand Logo Box (White Rounded Badge) */}
-                    <div className="inline-flex items-center justify-center p-3 sm:p-4 rounded-2xl bg-white border border-slate-200/80 shadow-xs min-h-[56px] min-w-[120px]">
+                    <div className="inline-flex items-center justify-center px-3 py-2 rounded-xl bg-white shadow-xs min-h-[44px] min-w-[100px]">
                       <div className="text-center">
-                        <span className="font-heading font-black text-xl sm:text-2xl text-slate-900 tracking-tight block leading-none">
+                        <span className="font-heading font-black text-base sm:text-lg text-[#3B0764] tracking-tight block leading-none">
                           {brand.logoText}
                         </span>
                         {brand.logoSubtext && (
@@ -399,11 +399,7 @@ export default function OurBrands() {
                       </div>
                     </div>
 
-                    <h3 className="text-xl font-heading font-extrabold text-slate-900 group-hover:text-brand-orange transition-colors">
-                      {brand.name}
-                    </h3>
-
-                    <p className="text-xs sm:text-sm text-slate-600 leading-relaxed line-clamp-4">
+                    <p className="text-xs text-[#4C2A69] leading-relaxed line-clamp-3">
                       {brand.description}
                     </p>
                   </div>
@@ -412,9 +408,9 @@ export default function OurBrands() {
                     <button
                       type="button"
                       onClick={() => setActiveBrandModal(brand)}
-                      className="inline-flex items-center text-xs sm:text-sm font-bold text-[#FF5722] hover:text-[#D8232A] group/btn cursor-pointer"
+                      className="inline-flex items-center text-xs font-bold text-[#3B0764] hover:text-[#B8860B] group/btn cursor-pointer"
                     >
-                      <span className="underline decoration-[#FF5722] decoration-2 underline-offset-2">
+                      <span className="underline decoration-[#D4AF37] decoration-2 underline-offset-2">
                         Find out more
                       </span>
                       <ArrowRight className="w-3.5 h-3.5 ml-1.5 group-hover/btn:translate-x-1 transition-transform" />
@@ -423,7 +419,7 @@ export default function OurBrands() {
                 </div>
 
                 {/* Right Card Half: Image */}
-                <div className="sm:w-1/2 aspect-[4/3] sm:aspect-auto overflow-hidden relative">
+                <div className="h-40 sm:h-full sm:w-1/2 overflow-hidden relative flex-shrink-0">
                   <img
                     src={brand.image}
                     alt={brand.name}
@@ -457,7 +453,7 @@ export default function OurBrands() {
       <section className="py-4 sm:py-6 container-custom border-t border-slate-100">
         <div className="space-y-6">
           {/* Header */}
-          <div className="text-center space-y-2.5 max-w-2xl mx-auto">
+          <div className="text-left space-y-1.5 max-w-2xl">
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
               NEXAAGEN Brand News
             </h2>

@@ -20,6 +20,7 @@ import {
   Users
 } from 'lucide-react';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
+import GoToMarketSection from '../components/sections/GoToMarketSection';
 
 export default function VisionMission() {
   const [selectedStory, setSelectedStory] = useState(null);
@@ -625,6 +626,9 @@ export default function VisionMission() {
           </div>
         </div>
       </section>
+
+      {/* GO-TO-MARKET ROADMAP */}
+      <GoToMarketSection />
 
       {/* ========================================================================= */}
       {/* SECTION 14: NEXAAGEN INSIGHTS, NEWS AND UPDATES (Screenshot 14)           */}

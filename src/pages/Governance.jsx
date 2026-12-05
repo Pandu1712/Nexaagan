@@ -19,6 +19,7 @@ import {
   X
 } from 'lucide-react';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
+import FinancialPlanSection from '../components/sections/FinancialPlanSection';
 import { newsData } from '../data/newsData';
 
 export default function Governance() {
@@ -537,6 +538,9 @@ export default function Governance() {
           </div>
         </div>
       </section>
+
+      {/* FINANCIAL PLAN (3-YEAR OUTLOOK) */}
+      <FinancialPlanSection />
 
       {/* MODAL 1: CODE OF CONDUCT */}
       {showCodeModal && (

@@ -233,6 +233,99 @@ Gary brings decades of strategic financial stewardship across multinational indu
       </section>
 
       {/* ========================================================================= */}
+      {/* REGULATED-SITE LEADERSHIP TEAM HIGHLIGHTS (3-Column Slide Design)         */}
+      {/* ========================================================================= */}
+      <section className="w-full py-8 sm:py-12 bg-[#FDF8EC]">
+        <div className="container-custom space-y-8">
+          <div className="space-y-2 max-w-3xl">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-[#3B0764] tracking-tight leading-tight">
+              Team
+            </h2>
+            <p className="text-[#4C2A69] text-sm sm:text-base font-normal">
+              Why this team can win regulated-site contracts.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+            {[
+              {
+                name: 'Rob Legge',
+                role: 'Group Chief Executive Officer',
+                initials: 'RL',
+                circleClass: 'bg-gradient-to-br from-[#3B0764] to-[#581C87] text-[#F5E7C6]',
+                bullets: [
+                  'Nearly 30 years scaling integrated facilities management since 1997',
+                  'Multi-territory enterprise operations across 7,000+ colleagues',
+                  'Pioneered people-first compliance, frontline academies & ESG governance',
+                ],
+              },
+              {
+                name: 'Roland Salameh',
+                role: 'Chief Executive Officer, APAC & ME',
+                initials: 'RS',
+                circleClass: 'bg-gradient-to-br from-[#D4AF37] to-[#C59B27] text-[#240046]',
+                bullets: [
+                  '25+ years leading cross-border infrastructure and FM operations',
+                  'Delivered regulated aviation, data centre & campus contracts at scale',
+                  'Built high-reliability technical teams with digital telemetry adoption',
+                ],
+              },
+              {
+                name: 'Ketan Patel',
+                role: 'Group Chief Information Officer',
+                initials: 'KP',
+                circleClass: 'bg-gradient-to-br from-[#581C87] to-[#3B0764] text-[#F3E2B8]',
+                bullets: [
+                  'Enterprise digital transformation & smart-building IoT leadership',
+                  'Architected cloud compliance platforms & sensor-driven site reporting',
+                  'Automated audit-ready logbooks, SLA telemetry & predictive maintenance',
+                ],
+              },
+            ].map((member) => (
+              <div
+                key={member.name}
+                className="bg-[#F3EAF3] rounded-3xl p-6 sm:p-7 space-y-5 shadow-sm hover:shadow-md transition-shadow"
+              >
+                <div className="flex items-center space-x-4">
+                  <div
+                    className={`w-16 h-16 rounded-full flex items-center justify-center font-heading font-extrabold text-lg flex-shrink-0 shadow-md ${member.circleClass}`}
+                  >
+                    {member.initials}
+                  </div>
+                  <div>
+                    <h3 className="text-lg font-heading font-bold text-[#3B0764] leading-snug">
+                      {member.name}
+                    </h3>
+                    <p className="text-xs sm:text-sm font-semibold text-[#B8860B]">
+                      {member.role}
+                    </p>
+                  </div>
+                </div>
+
+                <ul className="space-y-2.5 text-xs sm:text-sm text-[#4C2A69] leading-relaxed">
+                  {member.bullets.map((b, bIdx) => (
+                    <li key={bIdx} className="flex items-start space-x-2.5">
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#D4AF37] mt-2 flex-shrink-0" />
+                      <span>{b}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+
+          <div className="rounded-2xl bg-[#3B0764] text-[#FDF8EC] px-6 py-4 flex flex-wrap items-center gap-3 text-xs sm:text-sm shadow-md">
+            <span className="font-heading font-extrabold text-[#F3E2B8] uppercase tracking-wider">
+              Advisors:
+            </span>
+            <span className="text-[#F3EAF3]">
+              cGMP Pharmaceutical Validation &amp; EHS Compliance Advisory • Smart MEP Engineering &amp; Telemetry Council
+            </span>
+          </div>
+        </div>
+      </section>
+
+      {/* ========================================================================= */}
       {/* SECTION 2: LEADERS GRID (Screenshots 2 & 3)                               */}
       {/* ========================================================================= */}
       <section className="py-4 sm:py-6 container-custom">

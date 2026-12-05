@@ -29,6 +29,7 @@ import {
   AlertTriangle
 } from 'lucide-react';
 import DocumentationWedgeSection from '../components/sections/DocumentationWedgeSection';
+import CompetitiveLandscapeSection from '../components/sections/CompetitiveLandscapeSection';
 import { companyData } from '../data/companyData';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
 import SectionTitle from '../components/common/SectionTitle';
@@ -542,6 +543,9 @@ export default function AboutUs() {
 
       {/* STRATEGIC SECTOR ROLLOUT WEDGE */}
       <DocumentationWedgeSection />
+
+      {/* COMPETITIVE LANDSCAPE & POSITIONING */}
+      <CompetitiveLandscapeSection />
 
       {/* SECTION 3: CORE MOA BUSINESS ACTIVITIES */}
       <section id="capabilities" className="py-16 sm:py-24 bg-slate-50">

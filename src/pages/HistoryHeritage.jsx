@@ -490,38 +490,6 @@ With combined operational revenues exceeding £1.7 billion and a workforce surpa
       </section>
 
       {/* ========================================================================= */}
-      {/* SECTION 8: CONNECT WITH YOUR NEXAAGEN TEAM (Screenshot 8)                 */}
-      {/* ========================================================================= */}
-      <section className="py-3 sm:py-5 container-custom">
-        <div className="relative rounded-[32px] sm:rounded-[40px] bg-[#0A192F] p-6 sm:p-8 lg:p-10 text-white text-center overflow-hidden shadow-2xl space-y-4">
-          <div
-            className="absolute left-0 top-0 bottom-0 w-1/3 opacity-25 pointer-events-none"
-            style={{
-              backgroundImage: 'radial-gradient(#FFFFFF 1.2px, transparent 1.2px)',
-              backgroundSize: '16px 16px'
-            }}
-          />
-
-          <div className="relative z-10 max-w-3xl mx-auto space-y-3">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-              Connect with your NEXAAGEN team
-            </h2>
-            <p className="text-slate-300 text-xs sm:text-sm lg:text-base leading-relaxed font-normal text-justify-center">
-              We're ready to deliver the best experiences, productivity, practices, resilience and outcomes and we look forward to connecting with you and your team.
-            </p>
-            <div className="pt-2">
-              <Link
-                to="/contact"
-                className="inline-flex items-center justify-center px-7 py-2.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/30 hover:scale-105 transition-all duration-300"
-              >
-                <span>Contact Us</span>
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ========================================================================= */}
       {/* ARTICLE PREVIEW MODAL                                                     */}
       {/* ========================================================================= */}
       {selectedArticle && (

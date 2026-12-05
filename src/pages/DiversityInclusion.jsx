@@ -17,7 +17,10 @@ import {
   HeartHandshake
 } from 'lucide-react';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
+import { newsData } from '../data/newsData';
+import esgEnvironmentalImg from '../assets/sectors/esg-environmental-forest.jpg';
 import esgSocialImg from '../assets/sectors/esg-social-colleague.jpg';
+import esgGovernanceImg from '../assets/sectors/esg-governance-architecture.jpg';
 
 export default function DiversityInclusion() {
   const location = useLocation();
@@ -41,60 +44,26 @@ export default function DiversityInclusion() {
       id: 'environmental',
       title: 'Environmental',
       description: 'We are committed to environmental stewardship, focusing on sustainable practice, carbon reduction, and protecting biodiversity.',
-      image: 'https://images.unsplash.com/photo-1795649443480-d9e7447ff426?auto=format&fit=crop&w=800&q=80',
+      image: esgEnvironmentalImg,
       link: '/environmental'
     },
     {
       id: 'social',
       title: 'Social',
       description: 'Fostering a socially responsible environment, prioritising community engagement, fair living wages, and colleague wellbeing.',
-      image: 'https://images.unsplash.com/photo-1795649549483-f07b7fe6a341?auto=format&fit=crop&w=800&q=80',
+      image: esgSocialImg,
       link: '/social'
     },
     {
       id: 'governance',
       title: 'Governance',
-      description: 'Upholds robust governance, ensuring transparency, accountability, and ethical business conduct worldwide.',
-      image: 'https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=1200&q=80',
+      description: 'Upholds robust governance, ensuring transparency, accountability, and ethical business conduct across India.',
+      image: esgGovernanceImg,
       link: '/governance'
     }
   ];
 
-  const newsArticles = [
-    {
-      id: 'aviation-services-anniversary',
-      title: 'Sixty Years of Global Aviation Services: One Standard,...',
-      image: 'https://images.unsplash.com/photo-1795263215316-fcfa9e57aade?auto=format&fit=crop&w=800&q=80',
-      author: 'NEXAAGEN Team',
-      date: '24 Aug, 2026',
-      link: '/news'
-    },
-    {
-      id: 'data-centre-pre-commissioning',
-      title: "The 60 Days That Decide a Data Centre's Life: Why Pre-...",
-      image: 'https://images.unsplash.com/photo-1795361660022-16eaf5c03767?auto=format&fit=crop&w=800&q=80',
-      author: 'NEXAAGEN Team',
-      date: '16 Jul, 2026',
-      link: '/news'
-    },
-    {
-      id: 'india-airport-transformation',
-      title: "Inside India's Airport Transformation: Why FM is...",
-      image: 'https://images.unsplash.com/photo-1793233508291-2b547fa85304?auto=format&fit=crop&w=800&q=80',
-      author: 'NEXAAGEN Team',
-      date: '09 Jul, 2026',
-      link: '/news'
-    },
-    {
-      id: 'post-construction-cleaning-critical',
-      title: 'Why Post-Construction Cleaning Is Critical for Data...',
-      excerpt: 'Post-construction cleaning is a critical milestone before sensitive hardware arrives...',
-      image: 'https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=1200&q=80',
-      author: 'NEXAAGEN Team',
-      date: '06 Jul, 2026',
-      link: '/news'
-    }
-  ];
+  const newsArticles = newsData.slice(0, 4);
 
   const handlePrev = () => {
     setCarouselIndex((prev) => (prev === 0 ? esgCards.length - 1 : prev - 1));
@@ -473,15 +442,15 @@ export default function DiversityInclusion() {
           </div>
 
           {/* 4 Article Cards Grid (2x2) */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 lg:gap-6 pt-1">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 lg:gap-5 pt-1">
             {newsArticles.map((article) => (
               <Link
                 key={article.id}
-                to={article.link}
-                className="group flex flex-col sm:flex-row bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-xl hover:border-slate-300 transition-all duration-300"
+                to={`/news/${article.id}`}
+                className="card-fx group flex flex-col sm:flex-row bg-white rounded-2xl overflow-hidden shadow-sm hover:-translate-y-1 sm:h-44"
               >
                 {/* Thumbnail Image */}
-                <div className="sm:w-2/5 aspect-[4/3] sm:aspect-auto overflow-hidden relative flex-shrink-0">
+                <div className="h-40 sm:h-full sm:w-44 overflow-hidden relative flex-shrink-0">
                   <img
                     src={article.image}
                     alt={article.title}
@@ -490,23 +459,23 @@ export default function DiversityInclusion() {
                 </div>
 
                 {/* Content */}
-                <div className="p-6 flex-1 flex flex-col justify-between space-y-3">
-                  <div className="space-y-2">
-                    <h3 className="text-base sm:text-lg font-heading font-bold text-slate-900 group-hover:text-brand-orange transition-colors leading-snug">
+                <div className="p-4 sm:p-5 flex-1 flex flex-col justify-between space-y-2">
+                  <div className="space-y-1.5">
+                    <h3 className="text-sm sm:text-base font-heading font-bold text-[#3B0764] group-hover:text-[#B8860B] transition-colors leading-snug line-clamp-2">
                       {article.title}
                     </h3>
                     {article.excerpt && (
-                      <p className="text-xs sm:text-sm text-slate-500 line-clamp-2 leading-relaxed">
+                      <p className="text-xs text-[#4C2A69] line-clamp-2 leading-relaxed">
                         {article.excerpt}
                       </p>
                     )}
                   </div>
 
-                  <div className="flex items-center space-x-2 text-xs text-slate-400 pt-2 border-t border-slate-100">
-                    <div className="w-5 h-5 rounded-full bg-orange-100 text-[#FF5722] font-black text-[9px] flex items-center justify-center flex-shrink-0">
+                  <div className="flex items-center space-x-2 text-[11px] text-slate-500 pt-2 border-t border-slate-100">
+                    <div className="w-5 h-5 rounded-full bg-[#F5E7C6] text-[#3B0764] font-black text-[9px] flex items-center justify-center flex-shrink-0">
                       N
                     </div>
-                    <span className="font-semibold text-slate-700">{article.author}</span>
+                    <span className="font-semibold text-[#3B0764]">{article.author}</span>
                     <span>•</span>
                     <span>{article.date}</span>
                   </div>

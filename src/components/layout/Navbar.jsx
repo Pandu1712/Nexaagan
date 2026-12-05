@@ -122,8 +122,8 @@ export default function Navbar({ showTopBar = true }) {
         {/* Main Navigation Header */}
         <header
           className={`w-full transition-all duration-300 ${isScrolled
-            ? 'bg-[#F3EAF3]/95 backdrop-blur-md shadow-md py-2'
-            : 'bg-[#F3EAF3] py-3 sm:py-3.5'
+            ? 'bg-[#F3EAF3]/95 backdrop-blur-md shadow-md py-1.5'
+            : 'bg-[#F3EAF3] py-2'
             }`}
         >
           <div className="w-full">
@@ -133,7 +133,7 @@ export default function Navbar({ showTopBar = true }) {
                 <img
                   src="/assets/logo/nexaagen-logo-banner.jpg"
                   alt="Nexaagen Integrated Facility Management"
-                  className="h-14 sm:h-16 md:h-[72px] lg:h-[72px] xl:h-[84px] w-auto aspect-[3/1] object-cover rounded-xl shadow-md group-hover:shadow-lg group-hover:scale-[1.03] transition-all duration-200"
+                  className="h-12 sm:h-12 md:h-14 lg:h-[58px] xl:h-[64px] w-auto aspect-[3/1] object-cover rounded-xl shadow-md group-hover:shadow-lg group-hover:scale-[1.03] transition-all duration-200"
                 />
               </Link>
 

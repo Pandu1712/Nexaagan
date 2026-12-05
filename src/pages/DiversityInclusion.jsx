@@ -416,35 +416,35 @@ export default function DiversityInclusion() {
         </div>
       </section>
 
-      {/* SECTION 6: CONNECT WITH YOUR GLOBAL TEAM (Reference Image 7) */}
+      {/* SECTION 6: CONNECT WITH OUR INDIA TEAM */}
       <section className="py-3 sm:py-5 container-custom">
-        <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden bg-[#0A192F] text-white p-6 sm:p-8 lg:p-10 text-center shadow-xl">
-          {/* Subtle dotted matrix globe aesthetic */}
+        <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden bg-[#3B0764] text-[#FDF8EC] p-6 sm:p-8 lg:px-10 shadow-xl flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          {/* Subtle dotted matrix aesthetic */}
           <div
             className="absolute inset-0 opacity-15 pointer-events-none"
             style={{
-              backgroundImage: 'radial-gradient(#FFFFFF 1.2px, transparent 1.2px)',
+              backgroundImage: 'radial-gradient(#D4AF37 1.2px, transparent 1.2px)',
               backgroundSize: '24px 24px'
             }}
           />
 
-          <div className="relative z-10 max-w-3xl mx-auto space-y-4">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-white tracking-tight leading-tight">
-              Connect with your global team
+          <div className="relative z-10 max-w-2xl space-y-2 text-left">
+            <h2 className="text-2xl sm:text-3xl font-heading font-bold text-[#FDF8EC] tracking-tight leading-tight">
+              Connect with our India team
             </h2>
 
-            <p className="text-xs sm:text-sm lg:text-base text-slate-200 leading-relaxed font-normal max-w-2xl mx-auto">
-              Visit your country's website to connect with the regional team and find out more about diversity, equity and inclusion programmes, initiatives and progress.
+            <p className="text-xs sm:text-sm lg:text-base text-[#F3EAF3] leading-relaxed font-normal">
+              Connect with our regional operations teams across India to learn more about our diversity, equity, and inclusion programmes and workforce initiatives.
             </p>
+          </div>
 
-            <div className="pt-1">
-              <Link
-                to="/india-office-locations"
-                className="inline-flex items-center px-7 py-2.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300 group"
-              >
-                <span>Global Locations</span>
-              </Link>
-            </div>
+          <div className="relative z-10 flex-shrink-0">
+            <Link
+              to="/india-office-locations"
+              className="inline-flex items-center px-7 py-2.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#F3E2B8] to-[#D4AF37] hover:from-[#E5C158] hover:to-[#B8860B] shadow-md transition-all duration-300"
+            >
+              <span>Our India Locations</span>
+            </Link>
           </div>
         </div>
       </section>

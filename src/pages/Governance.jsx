@@ -22,6 +22,7 @@ import Breadcrumbs from '../components/layout/Breadcrumbs';
 import FinancialPlanSection from '../components/sections/FinancialPlanSection';
 import TheAskSection from '../components/sections/TheAskSection';
 import { newsData } from '../data/newsData';
+import esgGovernanceImg from '../assets/sectors/esg-governance-architecture.jpg';
 
 export default function Governance() {
   const [showCodeModal, setShowCodeModal] = useState(false);
@@ -39,42 +40,44 @@ export default function Governance() {
         ]}
       />
 
-      {/* SECTION 1: HERO HEADER (Reference Image 1) */}
-      <section className="pt-4 pb-3 sm:pt-6 sm:pb-4 container-custom text-center">
-        <div className="relative rounded-3xl bg-slate-50/70 border border-slate-100/80 p-6 sm:p-8 lg:p-10 overflow-hidden shadow-sm">
-          {/* Subtle dot background pattern */}
-          <div
-            className="absolute inset-0 opacity-15 pointer-events-none -z-0"
-            style={{
-              backgroundImage: 'radial-gradient(#FF5722 1.2px, transparent 1.2px)',
-              backgroundSize: '24px 24px'
-            }}
-          />
+      {/* SECTION 1: HERO HEADER */}
+      <section className="py-2 sm:py-3 container-custom">
+        <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden min-h-[240px] sm:min-h-[280px] flex items-center p-4 sm:p-6 shadow-lg bg-[#3B0764]">
+          {/* Background Image */}
+          <div className="absolute inset-0 z-0">
+            <img
+              src={esgGovernanceImg}
+              alt="NEXAAGEN Corporate Governance & Architectural Integrity"
+              className="w-full h-full object-cover object-center"
+            />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#240046]/80 via-[#3B0764]/45 to-transparent" />
+          </div>
 
-          <div className="relative z-10 max-w-4xl mx-auto space-y-6">
-            <span className="inline-flex items-center px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider bg-orange-100/80 text-[#D8232A] border border-orange-200">
+          {/* Left-Side Floating Card */}
+          <div className="relative z-10 bg-white/95 backdrop-blur-md rounded-2xl p-5 sm:p-6 max-w-lg shadow-xl space-y-3 text-left">
+            <span className="inline-flex items-center px-3 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-[#F5E7C6] text-[#3B0764]">
               Governance Framework
             </span>
 
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-heading font-extrabold text-brand-navy tracking-tight leading-tight">
+            <h1 className="text-xl sm:text-2xl lg:text-3xl font-heading font-extrabold text-[#3B0764] tracking-tight leading-tight">
               Governance (ESG)
             </h1>
 
-            <p className="text-base sm:text-lg lg:text-xl text-slate-600 leading-relaxed font-normal max-w-3xl mx-auto">
-              Learn more about our ethical framework, our commitment to responsible and sustainable management practices, and our governing initiatives in the following sections.
+            <p className="text-xs sm:text-sm text-[#4C2A69] leading-relaxed font-normal">
+              Learn more about our ethical framework, our commitment to responsible and sustainable management practices, and our governing initiatives.
             </p>
 
-            <div className="pt-2 flex flex-wrap items-center justify-center gap-3">
+            <div className="pt-1 flex flex-wrap items-center gap-2.5">
               <a
                 href="#transparency"
-                className="inline-flex items-center px-6 py-3 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300 group"
+                className="inline-flex items-center px-4 sm:px-5 py-2 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#F3E2B8] to-[#D4AF37] hover:from-[#E5C158] hover:to-[#B8860B] shadow-md transition-all group"
               >
                 <span>Ethical Framework</span>
-                <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
+                <ArrowRight className="w-3.5 h-3.5 ml-1.5 group-hover:translate-x-1 transition-transform" />
               </a>
               <a
                 href="#code-of-conduct"
-                className="inline-flex items-center px-6 py-3 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-slate-700 bg-white border border-slate-200 hover:bg-slate-100 transition-all duration-300 shadow-sm"
+                className="inline-flex items-center px-4 sm:px-5 py-2 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#3B0764] bg-[#F3EAF3] hover:bg-[#E7D8E7] transition-all"
               >
                 <span>Code of Conduct</span>
               </a>

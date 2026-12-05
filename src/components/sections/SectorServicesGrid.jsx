@@ -40,10 +40,9 @@ export default function SectorServicesGrid() {
   const loopItems = [...sectorServicesData, ...sectorServicesData];
 
   return (
-    <section className="w-full py-5 sm:py-7 bg-[#FDF8EC] overflow-hidden">
+    <section className="w-full py-6 sm:py-8 bg-[#F5E7C6]/65 overflow-hidden">
       <div className="container-custom">
-        {/* Borderless Service Section Highlight Container (Logo Soft Gold) */}
-        <div className="w-full bg-[#F5E7C6]/85 rounded-3xl sm:rounded-[36px] lg:rounded-[44px] p-5 sm:p-8 lg:p-10">
+        <div className="w-full">
 
           {/* Section Header + Manual Controls */}
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
@@ -90,7 +89,7 @@ export default function SectorServicesGrid() {
               <Link
                 key={`${item.id}-${idx}`}
                 to={item.link}
-                className="group flex flex-col flex-shrink-0 w-[270px] sm:w-[310px] lg:w-[340px] xl:w-[370px] focus:outline-none bg-[#F3EAF3] rounded-2xl p-3.5 hover:shadow-md transition-all"
+                className="group flex flex-col flex-shrink-0 w-[270px] sm:w-[310px] lg:w-[340px] xl:w-[370px] focus:outline-none bg-[#F3EAF3] rounded-2xl p-3.5 border-0 transition-all"
               >
                 {/* Sector Image (Rounded, Borderless) */}
                 <div className="relative aspect-[16/10] rounded-2xl overflow-hidden mb-3.5 sm:mb-4 bg-[#3B0764]/10">

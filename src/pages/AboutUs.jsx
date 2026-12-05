@@ -290,13 +290,13 @@ export default function AboutUs() {
   ];
 
   return (
-    <div className="w-full flex flex-col flex-1 bg-white">
+    <div className="w-full flex flex-col flex-1 bg-[#FDF8EC]">
       <Breadcrumbs items={[{ label: 'About Us' }]} />
 
       {/* ULTRA-PREMIUM EXECUTIVE HERO SECTION (Equal to Navbar Width) */}
       <section className="w-full py-2 sm:py-3.5 bg-transparent overflow-hidden">
         <div className="container-custom">
-          <div className="relative w-full rounded-2xl sm:rounded-[28px] lg:rounded-[36px] overflow-hidden bg-gradient-to-br from-[#0B1B3D] via-[#160A2A] to-[#0B1B3D] text-white p-6 sm:p-10 lg:p-12 shadow-xl border border-purple-500/20">
+          <div className="relative w-full rounded-2xl sm:rounded-[28px] lg:rounded-[36px] overflow-hidden bg-[#3B0764] bg-gradient-to-br from-[#3B0764] via-[#240046] to-[#3B0764] text-[#FDF8EC] p-6 sm:p-10 lg:p-12 shadow-xl">
             {/* Subtle Ambient Lighting Accents */}
             <div className="absolute top-0 right-0 w-96 h-96 bg-purple-600/15 rounded-full blur-3xl pointer-events-none" />
             <div className="absolute bottom-0 left-0 w-96 h-96 bg-amber-500/10 rounded-full blur-3xl pointer-events-none" />
@@ -312,20 +312,20 @@ export default function AboutUs() {
                     className="h-16 sm:h-20 md:h-24 w-auto aspect-[3/1] object-cover rounded-2xl shadow-2xl ring-1 ring-purple-400/35 backdrop-blur-md"
                   />
                 </div>
-                <span className="inline-block px-4 py-1.5 rounded-full text-[11px] sm:text-xs font-heading font-extrabold tracking-widest text-[#F58220] bg-orange-500/10 border border-orange-500/20 uppercase">
+                <span className="inline-block px-4 py-1.5 rounded-full text-[11px] sm:text-xs font-heading font-extrabold tracking-widest text-[#F5E7C6] bg-[#D4AF37]/15 border border-[#D4AF37]/30 uppercase">
                   Corporate Profile | Core Business Activities
                 </span>
               </div>
 
               {/* Title & Tagline */}
               <div className="space-y-2 max-w-4xl text-left">
-                <h1 className="text-2xl sm:text-4xl lg:text-5xl font-heading font-black tracking-tight leading-[1.15] text-white">
+                <h1 className="text-2xl sm:text-4xl lg:text-5xl font-heading font-black tracking-tight leading-[1.15] text-[#FDF8EC]">
                   Nexaagen Integrated Facility Management Services Private Limited
                 </h1>
-                <p className="text-base sm:text-xl font-heading font-bold text-[#00A3E0] tracking-wider uppercase">
+                <p className="text-base sm:text-xl font-heading font-bold text-[#F3E2B8] tracking-wider uppercase">
                   SMARTER SPACES. SEAMLESS OPERATIONS.
                 </p>
-                <p className="text-xs sm:text-sm lg:text-base text-slate-300 font-normal leading-relaxed pt-1">
+                <p className="text-xs sm:text-sm lg:text-base text-[#F3EAF3] font-normal leading-relaxed pt-1">
                   An integrated facility management partner for specialized and everyday operating environments, delivering safe, efficient, and dependable operations across corporate, healthcare, pharmaceutical, hospitality, and industrial sectors.
                 </p>
               </div>
@@ -812,7 +812,7 @@ export default function AboutUs() {
       </section>
 
       {/* SECTION 7: CORPORATE ENGAGEMENT & CONTACT SUMMARY */}
-      <section className="py-16 sm:py-20 bg-gradient-to-br from-[#0B1B3D] via-[#160A2A] to-[#0B1B3D] text-white">
+      <section className="py-16 sm:py-20 bg-[#3B0764] bg-gradient-to-br from-[#3B0764] via-[#240046] to-[#3B0764] text-[#FDF8EC]">
         <div className="container-custom">
           <div className="rounded-3xl p-8 sm:p-14 bg-white/5 border border-white/10 backdrop-blur-md">
             
@@ -828,7 +828,7 @@ export default function AboutUs() {
                 <h2 className="text-3xl sm:text-4xl font-heading font-black tracking-tight text-white leading-tight">
                   Building Better Facility Experiences.
                 </h2>
-                <p className="text-sm sm:text-base text-[#00A3E0] font-heading font-bold uppercase tracking-wider">
+                <p className="text-sm sm:text-base text-[#F3E2B8] font-heading font-bold uppercase tracking-wider">
                   NEXAAGEN INTEGRATED FACILITY MANAGEMENT SERVICES PRIVATE LIMITED
                 </p>
                 <p className="text-xs sm:text-sm text-slate-300 leading-relaxed max-w-xl">

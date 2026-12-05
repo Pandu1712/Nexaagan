@@ -74,56 +74,58 @@ export default function Footer() {
   };
 
   return (
-    <footer className="bg-[#F3EAF3] text-slate-800 py-6 sm:py-8">
+    <footer className="bg-[#F3EAF3] text-slate-800 py-4 sm:py-5">
       <div className="container-custom">
         {/* Main Footer Columns */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6 lg:gap-8 pb-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4 lg:gap-6 pb-3.5">
           {/* Column 1: Company Info */}
-          <div className="lg:col-span-2 space-y-3.5">
+          <div className="lg:col-span-2 space-y-2">
             {/* Official Brand Logo */}
-            <Link to="/" className="block w-fit group mb-2">
+            <Link to="/" className="block w-fit group mb-1">
               <img
                 src="/assets/logo/nexaagen-logo-banner.jpg"
                 alt="Nexaagen Integrated Facility Management"
-                className="h-20 sm:h-24 lg:h-28 w-auto aspect-[3/1] object-cover rounded-2xl shadow-xl group-hover:scale-[1.03] transition-transform duration-200"
+                className="h-12 sm:h-14 lg:h-16 w-auto aspect-[3/1] object-cover rounded-xl shadow-md group-hover:scale-[1.03] transition-transform duration-200"
               />
             </Link>
-            <p className="text-xs text-slate-700 leading-relaxed max-w-sm">
+            <p className="text-[11px] sm:text-xs text-slate-700 leading-snug max-w-md">
               Nexaagen Integrated Facility Management Services Private Limited is a multi-sector facility management and engineering services company delivering safe, efficient and dependable facility operations.
             </p>
 
-            <div className="space-y-2 text-xs text-slate-800">
+            <div className="space-y-1.5 text-[11px] sm:text-xs text-slate-800">
               <a
                 href="https://www.google.com/maps/search/?api=1&query=Shree+Nivasam+Mathrusri+Nagar+Miyapur+Hyderabad+500049"
                 target="_blank"
                 rel="noreferrer"
-                className="flex items-start space-x-2.5 p-2.5 rounded-xl bg-[#F4F2EE] transition-colors group/addr shadow-sm"
+                className="flex items-start space-x-2 p-2 rounded-xl bg-[#F4F2EE] transition-colors group/addr shadow-sm"
               >
-                <MapPin className="w-4 h-4 text-brand-orange flex-shrink-0 mt-0.5" />
-                <span className="text-brand-navy font-semibold leading-relaxed group-hover/addr:text-brand-orange">
+                <MapPin className="w-3.5 h-3.5 text-brand-orange flex-shrink-0 mt-0.5" />
+                <span className="text-brand-navy font-semibold leading-snug group-hover/addr:text-brand-orange">
                   {companyData.headquarters.address}, {companyData.headquarters.city}
-                  <span className="inline-flex items-center gap-0.5 ml-1.5 text-[11px] font-bold text-brand-orange">
+                  <span className="inline-flex items-center gap-0.5 ml-1.5 text-[10px] font-bold text-brand-orange">
                     <span>Map</span>
                     <ArrowUpRight className="w-3 h-3" />
                   </span>
                 </span>
               </a>
-              <div className="flex items-center space-x-2.5">
-                <Phone className="w-3.5 h-3.5 text-brand-orange flex-shrink-0" />
-                <a href={`tel:${companyData.headquarters.phone.replace(/[^0-9+]/g, '')}`} className="font-medium text-brand-navy hover:text-brand-orange transition-colors">
-                  {companyData.headquarters.phone}
-                </a>
-              </div>
-              <div className="flex items-center space-x-2.5">
-                <Mail className="w-3.5 h-3.5 text-brand-orange flex-shrink-0" />
-                <a href={`mailto:${companyData.headquarters.email}`} className="font-medium text-brand-navy hover:text-brand-orange transition-colors">
-                  {companyData.headquarters.email}
-                </a>
+              <div className="flex flex-wrap items-center gap-x-4 gap-y-1 pt-0.5">
+                <div className="flex items-center space-x-1.5">
+                  <Phone className="w-3.5 h-3.5 text-brand-orange flex-shrink-0" />
+                  <a href={`tel:${companyData.headquarters.phone.replace(/[^0-9+]/g, '')}`} className="font-medium text-brand-navy hover:text-brand-orange transition-colors">
+                    {companyData.headquarters.phone}
+                  </a>
+                </div>
+                <div className="flex items-center space-x-1.5">
+                  <Mail className="w-3.5 h-3.5 text-brand-orange flex-shrink-0" />
+                  <a href={`mailto:${companyData.headquarters.email}`} className="font-medium text-brand-navy hover:text-brand-orange transition-colors">
+                    {companyData.headquarters.email}
+                  </a>
+                </div>
               </div>
             </div>
 
             {/* Original Brand Social Media Icons (Always in Full Authentic Brand Colors) */}
-            <div className="flex items-center space-x-2 pt-1.5">
+            <div className="flex items-center space-x-2 pt-1">
               <a
                 href="https://linkedin.com"
                 target="_blank"
@@ -168,12 +170,12 @@ export default function Footer() {
           </div>
 
           {/* Column 2: Sectors */}
-          <div className="space-y-2.5">
+          <div className="space-y-1.5">
             <h4 className="text-xs font-bold uppercase tracking-wider text-brand-navy">
               Industry Sectors
             </h4>
-            <ul className="space-y-1.5 text-xs text-slate-700">
-              {sectorsData.slice(0, 6).map((sector) => (
+            <ul className="space-y-1 text-xs text-slate-700">
+              {sectorsData.slice(0, 5).map((sector) => (
                 <li key={sector.id}>
                   <Link
                     to={`/sectors/${sector.id}`}
@@ -196,12 +198,12 @@ export default function Footer() {
           </div>
 
           {/* Column 3: Services */}
-          <div className="space-y-2.5">
+          <div className="space-y-1.5">
             <h4 className="text-xs font-bold uppercase tracking-wider text-brand-navy">
               Enterprise Services
             </h4>
-            <ul className="space-y-1.5 text-xs text-slate-700">
-              {servicesData.slice(0, 6).map((svc) => (
+            <ul className="space-y-1 text-xs text-slate-700">
+              {servicesData.slice(0, 5).map((svc) => (
                 <li key={svc.id}>
                   <Link
                     to={`/services/${svc.id}`}
@@ -220,23 +222,15 @@ export default function Footer() {
                   View All 10 Services →
                 </Link>
               </li>
-              <li>
-                <Link
-                  to="/a-z-of-spaces-and-places"
-                  className="text-slate-700 hover:text-brand-orange hover:underline inline-block text-[11px]"
-                >
-                  A-Z Places We Service →
-                </Link>
-              </li>
             </ul>
           </div>
 
           {/* Column 4: Quick Links & Accreditations */}
-          <div className="space-y-2.5">
+          <div className="space-y-1.5">
             <h4 className="text-xs font-bold uppercase tracking-wider text-brand-navy">
               Corporate & Governance
             </h4>
-            <ul className="space-y-1.5 text-xs text-slate-700">
+            <ul className="space-y-1 text-xs text-slate-700">
               <li>
                 <Link to="/about" className="hover:text-brand-orange transition-colors">
                   About NEXAAGEN
@@ -264,13 +258,13 @@ export default function Footer() {
               </li>
               <li>
                 <Link to="/contact" className="hover:text-brand-orange transition-colors">
-                  Contact & Global Offices
+                  Contact & Offices
                 </Link>
               </li>
             </ul>
 
-            <div className="pt-2">
-              <span className="text-[10px] font-semibold uppercase tracking-wider text-slate-600 block mb-1.5">
+            <div className="pt-1">
+              <span className="text-[10px] font-semibold uppercase tracking-wider text-slate-600 block mb-1">
                 Certified Accreditations
               </span>
               <div className="flex flex-wrap gap-1">
@@ -298,7 +292,7 @@ export default function Footer() {
         </div>
 
         {/* Bottom Bar: Copyright & Legal */}
-        <div className="pt-3.5 flex flex-col sm:flex-row items-center justify-between text-[11px] text-slate-600 gap-2.5">
+        <div className="pt-2.5 flex flex-col sm:flex-row items-center justify-between text-[11px] text-slate-600 gap-2">
           <p>© {new Date().getFullYear()} Nexaagen Integrated Facility Management Services Private Limited. All rights reserved.</p>
           <div className="flex flex-wrap items-center gap-4 sm:gap-5 text-slate-700">
             <Link to="/privacy-policy" className="hover:text-brand-orange transition-colors">

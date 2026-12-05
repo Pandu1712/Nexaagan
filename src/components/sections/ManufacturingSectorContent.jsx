@@ -5,7 +5,7 @@ import { Check, ChevronLeft, ChevronRight, CheckCircle2, ArrowRight, MessageCirc
 
 /**
  * ManufacturingSectorContent Component
- * Directly replicates all sections from the user reference screenshots (OCS Manufacturing Sector):
+ * Manufacturing Sector section content:
  * 1. "A Partner on Your Floor" (Text left with 3 winning tools, Plant Engineer photo right)
  * 2. "Manufacturing Solutions by NEXAAGEN" (5-tab interactive capsule with detailed Why & What delivers)
  * 3. "Sustainability in Action: Responsible Manufacturing" (Forklift operator photo left, 3 sustainability pillars right)
@@ -290,8 +290,8 @@ export default function ManufacturingSectorContent() {
                     key={tab.id}
                     onClick={() => setActiveTab(tab.id)}
                     className={`px-5 sm:px-6 py-2.5 rounded-full text-xs sm:text-sm font-semibold whitespace-nowrap flex-shrink-0 transition-all duration-300 ${isActive
-                        ? 'bg-gradient-to-r from-[#FF5722] to-[#D8232A] text-white shadow-md shadow-orange-500/25'
-                        : 'bg-white text-slate-700 hover:text-brand-orange border border-slate-200/80 hover:border-orange-200'
+                      ? 'bg-gradient-to-r from-[#FF5722] to-[#D8232A] text-white shadow-md shadow-orange-500/25'
+                      : 'bg-white text-slate-700 hover:text-brand-orange border border-slate-200/80 hover:border-orange-200'
                       }`}
                   >
                     {tab.label}

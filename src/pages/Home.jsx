@@ -21,16 +21,16 @@ export default function Home() {
       {/* 3. SECTOR SPECIFIC SERVICES */}
       <SectorServicesGrid />
 
-      {/* 3. HISTORY, COLLEAGUES, CUSTOMERS AND VISION (OCS Reference: 4 Metric Cards + Dotted Matrix) */}
+      {/* 3. HISTORY, COLLEAGUES, CUSTOMERS AND VISION */}
       <HistoryVisionMetrics />
 
-      {/* 4. NEXAAGEN ESG COMMITMENT (OCS Reference: Large Rounded Container with Solar Image + 3 Pillars) */}
+      {/* 4. NEXAAGEN ESG COMMITMENT */}
       <ESGCommitmentCard />
 
-      {/* 5. NEXAAGEN INSIGHTS AND UPDATES (OCS Reference: Photo Slider with Progress Bar & Navigation) */}
+      {/* 5. NEXAAGEN INSIGHTS AND UPDATES */}
       <NewsCarousel news={newsData} />
 
-      {/* 6. INDUSTRY ACCREDITATIONS (OCS Reference: Quality Control & Compliance Grid) */}
+      {/* 6. INDUSTRY ACCREDITATIONS */}
       <IndustryAccreditations />
 
       {/* 7. CONTACT FORM SECTION */}

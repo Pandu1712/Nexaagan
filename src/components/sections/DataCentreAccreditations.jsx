@@ -2,7 +2,7 @@ import React from 'react';
 
 /**
  * DataCentreAccreditations component
- * Recreates the "Proven, Trusted, Accredited" section from the OCS Data Centres reference.
+ * Renders the "Proven, Trusted, Accredited" section for Data Centres.
  * Features an infinite smooth marquee row with official ISO certification cards.
  */
 export default function DataCentreAccreditations() {

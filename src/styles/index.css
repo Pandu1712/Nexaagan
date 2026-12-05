@@ -222,7 +222,7 @@ body,
     @apply inline-flex items-center justify-center font-semibold text-[#3B0764] px-6 py-3.5 rounded-xl bg-[#FDF8EC] hover:bg-[#F5E7C6] shadow-md hover:shadow-lg transition-all duration-300 ease-out active:scale-[0.98];
   }
 
-  /* Container wrapper - Enterprise Wide Layout matching OCS (Up to 1680px) */
+  /* Container wrapper - Enterprise Wide Layout (Up to 1680px) */
   .container-custom {
     @apply w-full max-w-[1680px] mx-auto px-4 sm:px-8 lg:px-12;
   }
@@ -528,4 +528,50 @@ section.pb-10 {
 .bg-gradient-to-br.from-\[\#FF5722\].to-\[\#D8232A\] {
   background-image: linear-gradient(to bottom right, #E5C158, #C59B27) !important;
   color: #240046 !important;
+}
+
+/* ========================================================
+   INTERACTIVE CARD EFFECTS (SHIMMER SWEEP + GLOW + LIFT)
+   ======================================================== */
+.card-fx {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+              background-color 0.3s ease;
+}
+
+.card-fx::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    115deg,
+    transparent 20%,
+    rgba(212, 175, 55, 0.14) 45%,
+    rgba(255, 255, 255, 0.28) 50%,
+    rgba(212, 175, 55, 0.14) 55%,
+    transparent 80%
+  );
+  transform: translateX(-125%);
+  transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.card-fx:hover::after {
+  transform: translateX(125%);
+}
+
+.card-fx:hover {
+  box-shadow: 0 22px 44px -14px rgba(59, 7, 100, 0.22),
+              0 8px 20px -8px rgba(212, 175, 55, 0.24);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card-fx,
+  .card-fx::after {
+    transition: none !important;
+    transform: none !important;
+  }
 }

@@ -78,17 +78,19 @@ export default function RegulatedSitesProblem() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: false, amount: 0.2 }}
                 transition={{ duration: 0.45, delay: idx * 0.12, ease: 'easeOut' }}
-                whileHover={{ y: -6 }}
-                className="relative bg-[#F3EAF3] text-[#2E1047] rounded-3xl p-6 sm:p-8 flex flex-col justify-between overflow-hidden group shadow-xl transition-all duration-300"
+                whileHover={{ y: -8, scale: 1.015 }}
+                whileTap={{ scale: 0.99 }}
+                className="card-fx relative bg-[#F3EAF3] hover:bg-[#FAF5FC] text-[#2E1047] rounded-3xl p-6 sm:p-8 flex flex-col justify-between group shadow-xl"
               >
-                <Icon className="absolute -right-4 -bottom-4 w-24 h-24 text-[#3B0764]/[0.05] group-hover:scale-110 transition-transform duration-500 pointer-events-none" />
+                <span className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#D4AF37] via-[#F3E2B8] to-[#3B0764] scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-500 z-20" />
+                <Icon className="absolute -right-4 -bottom-4 w-24 h-24 text-[#3B0764]/[0.05] group-hover:text-[#D4AF37]/15 group-hover:scale-115 group-hover:-rotate-6 transition-all duration-500 pointer-events-none" />
 
                 <div className="relative z-10 space-y-4">
                   <div className="flex items-center justify-between">
-                    <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#F3E2B8] to-[#D4AF37] text-[#240046] flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
+                    <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#F3E2B8] to-[#D4AF37] text-[#240046] flex items-center justify-center shadow-sm group-hover:scale-110 group-hover:rotate-6 transition-transform duration-300">
                       <Icon className="w-5 h-5" />
                     </div>
-                    <span className="text-xs font-mono font-extrabold px-2.5 py-1 rounded-full bg-[#3B0764] text-[#F5E7C6]">
+                    <span className="text-xs font-mono font-extrabold px-2.5 py-1 rounded-full bg-[#3B0764] text-[#F5E7C6] group-hover:bg-[#D4AF37] group-hover:text-[#240046] transition-colors duration-300">
                       {card.number}
                     </span>
                   </div>

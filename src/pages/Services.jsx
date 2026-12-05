@@ -26,6 +26,8 @@ import SectionTitle from '../components/common/SectionTitle';
 import ContactForm from '../components/sections/ContactForm';
 import PlacesWeServiceDirectory from '../components/services/PlacesWeServiceDirectory';
 import RegulatedSitesProblem from '../components/sections/RegulatedSitesProblem';
+import ThreeServiceLayersSection from '../components/sections/ThreeServiceLayersSection';
+import HowWeDeliverSection from '../components/sections/HowWeDeliverSection';
 import servicesHeroImg from '../assets/hero/hero-slide-1.jpg';
 
 const getServiceIcon = (id) => {
@@ -111,6 +113,12 @@ export default function Services() {
 
       {/* Why Integrated Compliance-Grade FM Matters */}
       <RegulatedSitesProblem />
+
+      {/* One Contract, Three Service Layers */}
+      <ThreeServiceLayersSection />
+
+      {/* How We Deliver */}
+      <HowWeDeliverSection />
 
       {/* Services Grid */}
       <section id="services-grid" className="section-padding bg-transparent">

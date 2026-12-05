@@ -21,7 +21,7 @@ export default function ContactUs() {
     <div className="w-full flex flex-col flex-1">
       <Breadcrumbs items={[{ label: 'Contact Us' }]} />
 
-      {/* Signature OCS Enterprise Hero with Premium Photography & Floating Card */}
+      {/* Enterprise Hero with Photography & Floating Card */}
       <PageHero
         badge="Global Operations Desk"
         badgeLinkText="Rapid 2-hr response"

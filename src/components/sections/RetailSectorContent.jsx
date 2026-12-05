@@ -5,7 +5,7 @@ import { Plus, Minus, ArrowUpRight, Check, ArrowRight, ShieldCheck, Sparkles, Bu
 
 /**
  * RetailSectorContent Component
- * Directly replicates all sections from the 9 user reference screenshots (OCS Retail Sector):
+ * Retail Sector section content:
  * 1. "We're helping deliver the best retail experience for your customers" (Content left, Colleague photo right)
  * 2. "Retail FM" (5 BEST Accordions on right, card on left)
  * 3. "Services to overcome the daily challenges for retailers" (4 Service Accordions on left, card on right)

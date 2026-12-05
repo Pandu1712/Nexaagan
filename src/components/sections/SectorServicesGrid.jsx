@@ -89,7 +89,7 @@ export default function SectorServicesGrid() {
               <Link
                 key={`${item.id}-${idx}`}
                 to={item.link}
-                className="group flex flex-col flex-shrink-0 w-[270px] sm:w-[310px] lg:w-[340px] xl:w-[370px] focus:outline-none bg-[#F3EAF3] rounded-2xl p-3.5 border-0 transition-all"
+                className="card-fx group flex flex-col flex-shrink-0 w-[270px] sm:w-[310px] lg:w-[340px] xl:w-[370px] focus:outline-none bg-[#F3EAF3] hover:bg-[#FAF5FC] rounded-2xl p-3.5 border-0 hover:-translate-y-1.5"
               >
                 {/* Sector Image (Rounded, Borderless) */}
                 <div className="relative aspect-[16/10] rounded-2xl overflow-hidden mb-3.5 sm:mb-4 bg-[#3B0764]/10">

@@ -67,18 +67,22 @@ export default function NexaagenAtAGlance() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: false, amount: 0.2 }}
                 transition={{ duration: 0.45, delay: idx * 0.1, ease: 'easeOut' }}
-                whileHover={{ y: -6 }}
-                className="relative bg-[#F3EAF3] rounded-3xl p-6 sm:p-7 flex flex-col justify-between overflow-hidden group shadow-[0_8px_28px_-10px_rgba(59,7,100,0.12)] hover:shadow-[0_20px_42px_-12px_rgba(59,7,100,0.2)] transition-all duration-300"
+                whileHover={{ y: -8, scale: 1.015 }}
+                whileTap={{ scale: 0.99 }}
+                className="card-fx relative bg-[#F3EAF3] hover:bg-[#FAF5FC] rounded-3xl p-6 sm:p-7 flex flex-col justify-between group shadow-[0_8px_28px_-10px_rgba(59,7,100,0.12)]"
               >
+                {/* Top animated gold-purple accent bar */}
+                <span className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#D4AF37] via-[#F3E2B8] to-[#3B0764] scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-500 z-20" />
+
                 {/* Subtle Watermark Icon */}
-                <Icon className="absolute -right-4 -bottom-4 w-24 h-24 text-[#3B0764]/[0.05] group-hover:scale-110 group-hover:-rotate-6 transition-transform duration-500 pointer-events-none" />
+                <Icon className="absolute -right-4 -bottom-4 w-24 h-24 text-[#3B0764]/[0.05] group-hover:text-[#D4AF37]/15 group-hover:scale-115 group-hover:-rotate-6 transition-all duration-500 pointer-events-none" />
 
                 <div className="relative z-10 space-y-5">
                   <div className="flex items-center justify-between gap-2">
-                    <div className="w-11 h-11 rounded-2xl bg-[#3B0764] text-[#F5E7C6] group-hover:bg-gradient-to-br group-hover:from-[#E5C158] group-hover:to-[#C59B27] group-hover:text-[#240046] flex items-center justify-center shadow-sm transition-all duration-300">
+                    <div className="w-11 h-11 rounded-2xl bg-[#3B0764] text-[#F5E7C6] group-hover:bg-gradient-to-br group-hover:from-[#E5C158] group-hover:to-[#C59B27] group-hover:text-[#240046] group-hover:rotate-6 group-hover:scale-110 flex items-center justify-center shadow-sm transition-all duration-300">
                       <Icon className="w-5 h-5" />
                     </div>
-                    <span className="px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-[#F5E7C6] text-[#3B0764]">
+                    <span className="px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-[#F5E7C6] text-[#3B0764] group-hover:bg-[#3B0764] group-hover:text-[#F5E7C6] transition-colors duration-300">
                       {item.tag}
                     </span>
                   </div>

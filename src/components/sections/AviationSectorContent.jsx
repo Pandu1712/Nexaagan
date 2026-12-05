@@ -5,7 +5,7 @@ import { Plus, Minus, ArrowUpRight, Check, ArrowRight, Plane, ShieldCheck, Spark
 
 /**
  * AviationSectorContent Component
- * Directly implements all sections from the user reference screenshots (OCS Aviation Sector):
+ * Aviation Sector section content:
  * 1. "Aviation sector services" (5 checkmark items left + sunset tarmac runway image right)
  * 2. "Aviation Facilities Management" (5 BEST Accordions on right, card on left)
  * 3. "Services to help aviation spaces operate at their best" (4 Service Accordions on left, card on right)
@@ -156,7 +156,7 @@ export default function AviationSectorContent() {
 
   return (
     <div className="w-full flex flex-col space-y-6 sm:space-y-8 py-4 sm:py-6 bg-transparent overflow-hidden">
-      
+
       {/* ------------------------------------------------------------------ */}
       {/* SECTION 2: AVIATION SECTOR SERVICES (Matches User Screenshot 2)     */}
       {/* ------------------------------------------------------------------ */}
@@ -222,7 +222,7 @@ export default function AviationSectorContent() {
       {/* (Matches User Screenshot 3)                                        */}
       {/* ------------------------------------------------------------------ */}
       <section className="container-custom space-y-6 sm:space-y-8">
-        
+
         {/* PART 3A: Aviation Facilities Management (Card Left, 5 BEST Accordions Right) */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
           {/* Left Card */}

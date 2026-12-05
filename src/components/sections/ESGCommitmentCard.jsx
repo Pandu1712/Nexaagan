@@ -74,8 +74,9 @@ export default function ESGCommitmentCard() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: false, amount: 0.2 }}
                 transition={{ duration: 0.45, delay: idx * 0.12, ease: 'easeOut' }}
-                whileHover={{ x: 6 }}
-                className="w-full bg-[#F3EAF3] hover:bg-[#FAF5FC] rounded-xl sm:rounded-2xl p-3.5 sm:p-4 transition-all duration-300 shadow-sm hover:shadow-md flex-1 flex flex-col justify-between"
+                whileHover={{ x: 6, scale: 1.01 }}
+                whileTap={{ scale: 0.99 }}
+                className="card-fx w-full bg-[#F3EAF3] hover:bg-[#FAF5FC] rounded-xl sm:rounded-2xl p-3.5 sm:p-4 shadow-sm flex-1 flex flex-col justify-between group"
               >
                 <div className="space-y-1">
                   <h3 className="font-heading font-bold text-[#3B0764] text-sm sm:text-base leading-snug">

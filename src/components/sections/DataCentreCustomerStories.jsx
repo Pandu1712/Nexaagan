@@ -3,7 +3,7 @@ import { ArrowLeft, ArrowRight } from 'lucide-react';
 
 /**
  * DataCentreCustomerStories
- * Directly replicates the "Customer Stories" carousel from the OCS Data Centres page.
+ * Renders the "Customer Stories" carousel for the Data Centres page.
  * Left: Fixed headline, description, "Connect with us" CTA, and left/right navigation arrows.
  * Right: Smooth scrollable row of customer story cards with zero visible scrollbar.
  */

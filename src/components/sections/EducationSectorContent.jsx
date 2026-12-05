@@ -5,7 +5,7 @@ import { Plus, Check, ArrowUpRight } from 'lucide-react';
 
 /**
  * EducationSectorContent Component
- * Directly replicates the entire suite of sections from OCS Education sector:
+ * Education sector section content:
  * 1. "Building environments that enable success"
  * 2. "Education FM" (5 BEST Accordions)
  * 3. "Services to help students and educators be their best" (4 Services Accordions)
@@ -371,7 +371,7 @@ export default function EducationSectorContent() {
         </div>
       </section>
 
-      {/* SECTION 5: Supporting the Education sector sustainably (Matching OCS Screenshot 2) */}
+      {/* SECTION 5: Supporting the Education sector sustainably */}
       <section className="w-full">
         <div className="container-custom">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">

@@ -86,16 +86,17 @@ export default function CompetitiveLandscapeSection() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: false, amount: 0.2 }}
                   transition={{ duration: 0.45, delay: idx * 0.09, ease: 'easeOut' }}
-                  whileHover={{ y: -4 }}
-                  className={`rounded-3xl p-6 flex flex-col justify-between space-y-4 transition-all duration-300 ${
+                  whileHover={{ y: -6, scale: 1.015 }}
+                  whileTap={{ scale: 0.99 }}
+                  className={`card-fx group rounded-3xl p-6 flex flex-col justify-between space-y-4 ${
                     card.highlight
                       ? 'bg-[#F5E7C6] shadow-[0_10px_28px_-10px_rgba(212,175,55,0.35)]'
-                      : 'bg-[#F3EAF3] shadow-[0_8px_24px_-10px_rgba(59,7,100,0.1)]'
+                      : 'bg-[#F3EAF3] hover:bg-[#FAF5FC] shadow-[0_8px_24px_-10px_rgba(59,7,100,0.1)]'
                   }`}
                 >
                   <div className="flex items-center justify-between gap-2">
                     <div
-                      className={`w-10 h-10 rounded-2xl flex items-center justify-center shadow-sm ${
+                      className={`w-10 h-10 rounded-2xl flex items-center justify-center shadow-sm group-hover:scale-110 group-hover:rotate-6 transition-transform duration-300 ${
                         card.highlight
                           ? 'bg-[#3B0764] text-[#F5E7C6]'
                           : 'bg-gradient-to-br from-[#F3E2B8] to-[#D4AF37] text-[#240046]'

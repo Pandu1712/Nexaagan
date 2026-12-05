@@ -31,11 +31,11 @@ export default function PageHero({
             <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/40 to-black/20 lg:bg-gradient-to-r lg:from-black/35 lg:via-black/10 lg:to-transparent" />
           </div>
 
-          {/* Floating White Card (Signature OCS Enterprise Design - Compact Proportions) */}
+          {/* Floating Card (Enterprise Design - Compact Proportions) */}
           <div className="relative z-20 w-full p-2.5 sm:p-4 md:p-5 lg:p-6 flex items-center">
             <div className="w-full max-w-[500px] lg:max-w-[520px] bg-white rounded-xl sm:rounded-2xl p-4 sm:p-5 md:p-6 shadow-xl border border-white/80 relative overflow-hidden">
 
-              {/* OCS Dotted Radial Wave Watermark */}
+              {/* Dotted Radial Wave Watermark */}
               <div className="absolute -left-16 top-1/2 -translate-y-1/2 w-80 h-80 pointer-events-none opacity-[0.14] hidden sm:block">
                 <svg viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <circle cx="150" cy="150" r="40" stroke="#FF5722" strokeWidth="2" strokeDasharray="4 6" />

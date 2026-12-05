@@ -86,7 +86,7 @@ export default function SectorDetail() {
 
       {/* SECTION 1: HERO */}
       {isDataCentres ? (
-        /* OCS Signature Data Centre Hero: Full-Bleed Dark Server Banner with Direct Typography */
+        /* Data Centre Hero: Full-Bleed Dark Server Banner with Direct Typography */
         <section className="w-full py-1.5 sm:py-2.5 bg-transparent overflow-hidden">
           <div className="container-custom">
             <div className="relative w-full rounded-2xl sm:rounded-[24px] lg:rounded-[28px] overflow-hidden min-h-[220px] sm:min-h-[250px] lg:min-h-[280px] flex items-center shadow-lg border border-slate-200/60 bg-brand-navy">
@@ -123,7 +123,7 @@ export default function SectorDetail() {
                 </div>
               </div>
 
-              {/* Bottom Right Floating "Download White Paper" Pill Button (matches OCS Screenshot 1) */}
+              {/* Bottom Right Floating "Download White Paper" Pill Button */}
               <div className="absolute bottom-5 right-5 z-20 hidden sm:block">
                 <a
                   href="#contact-form"
@@ -137,7 +137,7 @@ export default function SectorDetail() {
           </div>
         </section>
       ) : (isHealthcare || isManufacturing) ? (
-        /* OCS Signature Dark Card Hero: Dark Card with background image positioned right matching User Screenshot 1 */
+        /* Dark Card Hero: Dark Card with background image positioned right */
         <section className="w-full py-1.5 sm:py-2.5 bg-transparent overflow-hidden">
           <div className="container-custom">
             <div className="relative w-full rounded-2xl sm:rounded-[24px] lg:rounded-[28px] overflow-hidden min-h-[240px] sm:min-h-[270px] lg:min-h-[300px] flex items-center shadow-lg border border-slate-200/60 bg-[#0B1528]">
@@ -192,7 +192,7 @@ export default function SectorDetail() {
           </div>
         </section>
       ) : (isEducation || isCommercial || isAviation || isRetail || isHospitality) ? (
-        /* OCS Signature Hero: Photo with Left Floating White Card matching User Screenshot */
+        /* Sector Hero: Photo with Left Floating Card */
         <section className="w-full py-1.5 sm:py-2.5 bg-transparent overflow-hidden">
           <div className="container-custom">
             <div className="relative w-full rounded-2xl sm:rounded-[24px] lg:rounded-[28px] overflow-hidden min-h-[220px] sm:min-h-[250px] lg:min-h-[280px] flex items-center shadow-lg border border-slate-200/60 bg-slate-100">
@@ -206,7 +206,7 @@ export default function SectorDetail() {
                 />
               </div>
 
-              {/* Left Elevated White Card (matching OCS Reference Screenshot) */}
+              {/* Left Elevated Card */}
               <div className="relative z-20 w-full p-3 sm:p-5 max-w-lg">
                 <div className="bg-white/95 backdrop-blur-md rounded-xl sm:rounded-2xl p-4 sm:p-5 shadow-xl border border-slate-100/90 space-y-2 sm:space-y-2.5">
                   {/* We're hiring + NEXAAGEN Careers link */}
@@ -426,7 +426,7 @@ export default function SectorDetail() {
         </section>
       )}
 
-      {/* SECTION 4: STANDARD INTRODUCTION (For sectors without the OCS custom layout) */}
+      {/* SECTION 4: STANDARD INTRODUCTION */}
       {!sector.performanceHeading && !isEducation && !isHealthcare && !isAviation && !isManufacturing && !isRetail && !isHospitality && (
         <section className="section-padding bg-transparent">
           <div className="container-custom">
@@ -575,7 +575,7 @@ export default function SectorDetail() {
         news={sectorNews}
       />
 
-      {/* SECTION 8B: FREQUENTLY ASKED QUESTIONS (Data Centres specific matching OCS reference) */}
+      {/* SECTION 8B: FREQUENTLY ASKED QUESTIONS (Data Centres) */}
       {isDataCentres && <DataCentreFAQ />}
 
       {/* SECTION 9: CONTACT FORM */}

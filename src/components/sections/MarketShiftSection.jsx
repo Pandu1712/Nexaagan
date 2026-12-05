@@ -127,11 +127,12 @@ export default function MarketShiftSection() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: false, amount: 0.2 }}
                   transition={{ duration: 0.45, delay: idx * 0.12, ease: 'easeOut' }}
-                  whileHover={{ x: 6 }}
-                  className="flex-1 bg-[#F3EAF3] rounded-2xl p-5 sm:p-6 flex items-center gap-5 shadow-[0_8px_24px_-10px_rgba(59,7,100,0.1)] hover:shadow-md transition-all"
+                  whileHover={{ x: 6, scale: 1.015 }}
+                  whileTap={{ scale: 0.99 }}
+                  className="card-fx flex-1 bg-[#F3EAF3] hover:bg-[#FAF5FC] rounded-2xl p-5 sm:p-6 flex items-center gap-5 shadow-[0_8px_24px_-10px_rgba(59,7,100,0.1)] group"
                 >
                   <div className="flex items-center gap-4 min-w-[140px] sm:min-w-[165px]">
-                    <div className="w-11 h-11 rounded-2xl bg-gradient-to-br from-[#F3E2B8] to-[#D4AF37] text-[#240046] flex items-center justify-center flex-shrink-0 shadow-sm">
+                    <div className="w-11 h-11 rounded-2xl bg-gradient-to-br from-[#F3E2B8] to-[#D4AF37] text-[#240046] flex items-center justify-center flex-shrink-0 shadow-sm group-hover:scale-110 group-hover:rotate-6 transition-transform duration-300">
                       <Icon className="w-5 h-5" />
                     </div>
                     <span className="text-2xl sm:text-3xl font-heading font-extrabold text-[#3B0764] tracking-tight">

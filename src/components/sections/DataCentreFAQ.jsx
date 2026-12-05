@@ -4,7 +4,7 @@ import { Plus, Minus } from 'lucide-react';
 
 /**
  * DataCentreFAQ Component
- * Directly replicates the 2-column FAQ accordion from the OCS Data Centres page.
+ * Renders the 2-column FAQ accordion for the Data Centres page.
  * Uses NEXAAGEN branding, authentic answers, and smooth accessible accordion toggles.
  */
 export default function DataCentreFAQ() {

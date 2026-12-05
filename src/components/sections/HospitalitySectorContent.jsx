@@ -5,7 +5,7 @@ import { Plus, Minus, ArrowUpRight, Check, ArrowRight, ShieldCheck, Sparkles, Bu
 
 /**
  * HospitalitySectorContent Component
- * Directly replicates all sections from the 8 user reference screenshots (OCS Hospitality Sector):
+ * Hospitality Sector section content:
  * 1. "Facilities services for the Hospitality Industry" (5 checkpoints left, businessman lobby photo right)
  * 2. "Hospitality FM" (5 BEST Accordions on right, card on left)
  * 3. "Services to overcome the challenges of Hospitality" (6 Service Accordions on left, card on right)

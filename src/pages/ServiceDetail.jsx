@@ -154,7 +154,7 @@ export default function ServiceDetail() {
         ]}
       />
 
-      {/* Hero Header (Signature OCS Enterprise Hero with Premium Photography & Floating Card) */}
+      {/* Hero Header (Enterprise Hero with Photography & Floating Card) */}
       <PageHero
         badge={service.category || "Enterprise Service"}
         badgeLinkText="Explore deliverables"

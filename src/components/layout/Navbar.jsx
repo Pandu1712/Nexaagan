@@ -708,25 +708,6 @@ export default function Navbar({ showTopBar = true }) {
                                   <Flag className="w-4 h-4 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
                                   <span className="text-xs sm:text-[13px] font-semibold">Careers</span>
                                 </Link>
-
-                                <Link
-                                  to="/india-office-locations"
-                                  onClick={() => setActiveDropdown(null)}
-                                  className={`flex items-center space-x-2.5 p-2 rounded-xl hover:bg-slate-50 font-medium transition-all group ${location.pathname === '/india-office-locations' || location.pathname === '/office-locations' ? 'text-brand-orange bg-orange-50/50' : 'text-slate-700 hover:text-brand-orange'
-                                    }`}
-                                >
-                                  <MapPin className="w-4 h-4 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
-                                  <span className="text-xs sm:text-[13px] font-semibold">NEXAAGEN India Office Locations</span>
-                                </Link>
-
-                                <Link
-                                  to="/a-z-of-spaces-and-places"
-                                  onClick={() => setActiveDropdown(null)}
-                                  className="flex items-center space-x-2.5 p-2 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-brand-orange font-medium transition-all group"
-                                >
-                                  <Compass className="w-4 h-4 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
-                                  <span className="text-xs sm:text-[13px] font-semibold">NEXAAGEN A-Z of Spaces and Places</span>
-                                </Link>
                               </div>
 
                               {/* Column 2 */}
@@ -787,18 +768,6 @@ export default function Navbar({ showTopBar = true }) {
                                 >
                                   <Heart className="w-4 h-4 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
                                   <span className="text-xs sm:text-[13px] font-semibold">NEXAAGEN Foundation</span>
-                                </Link>
-
-                                <Link
-                                  to="/about/global-locations"
-                                  onClick={() => setActiveDropdown(null)}
-                                  className={`flex items-center space-x-2.5 p-2 rounded-xl hover:bg-slate-50 font-medium transition-all group ${(location.pathname === '/about/global-locations' || location.pathname === '/global-locations' || location.pathname === '/locations' || location.pathname === '/about/locations')
-                                      ? 'text-brand-orange bg-orange-50/50'
-                                      : 'text-slate-700 hover:text-brand-orange'
-                                    }`}
-                                >
-                                  <Globe className="w-4 h-4 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
-                                  <span className="text-xs sm:text-[13px] font-semibold">Global Locations</span>
                                 </Link>
                               </div>
                             </div>
@@ -1180,18 +1149,6 @@ export default function Navbar({ showTopBar = true }) {
                         <Link to="/about/foundation" onClick={() => setMobileMenuOpen(false)} className="flex items-center space-x-2 px-3 py-1.5 text-slate-700 hover:text-brand-orange font-medium">
                           <Heart className="w-3.5 h-3.5 text-slate-400" />
                           <span>NEXAAGEN Foundation</span>
-                        </Link>
-                        <Link to="/about/global-locations" onClick={() => setMobileMenuOpen(false)} className="flex items-center space-x-2 px-3 py-1.5 text-slate-700 hover:text-brand-orange font-medium">
-                          <Globe className="w-3.5 h-3.5 text-slate-400" />
-                          <span>Global Locations</span>
-                        </Link>
-                        <Link to="/india-office-locations" onClick={() => setMobileMenuOpen(false)} className="flex items-center space-x-2 px-3 py-1.5 text-slate-700 hover:text-brand-orange font-medium">
-                          <MapPin className="w-3.5 h-3.5 text-slate-400" />
-                          <span>NEXAAGEN India Office Locations</span>
-                        </Link>
-                        <Link to="/a-z-of-spaces-and-places" onClick={() => setMobileMenuOpen(false)} className="flex items-center space-x-2 px-3 py-1.5 text-slate-700 hover:text-brand-orange font-medium">
-                          <Compass className="w-3.5 h-3.5 text-slate-400" />
-                          <span>NEXAAGEN A-Z of Spaces and Places</span>
                         </Link>
                       </div>
                     )}

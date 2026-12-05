@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import {
   Building2,
@@ -8,7 +8,8 @@ import {
   ShieldCheck,
   ArrowUpRight,
   Globe,
-  Award
+  Award,
+  Cookie
 } from 'lucide-react';
 import { companyData } from '../../data/companyData';
 import { sectorsData } from '../../data/sectorsData';
@@ -42,6 +43,35 @@ const InstagramIcon = ({ className = "w-3.5 h-3.5" }) => (
 
 export default function Footer() {
   const [cookieModalOpen, setCookieModalOpen] = useState(false);
+  const [showCookieBanner, setShowCookieBanner] = useState(false);
+
+  useEffect(() => {
+    try {
+      const saved = localStorage.getItem('nexaagen_cookie_preferences');
+      if (!saved) {
+        setShowCookieBanner(true);
+      }
+    } catch {
+      setShowCookieBanner(true);
+    }
+  }, []);
+
+  const handleQuickCookieChoice = (acceptAll) => {
+    try {
+      localStorage.setItem(
+        'nexaagen_cookie_preferences',
+        JSON.stringify({
+          necessary: true,
+          analytics: acceptAll,
+          functional: acceptAll,
+          updatedAt: new Date().toISOString(),
+        })
+      );
+    } catch {
+      // Ignore storage write errors
+    }
+    setShowCookieBanner(false);
+  };
 
   return (
     <footer className="bg-[#F3EAF3] text-slate-800 py-6 sm:py-8">
@@ -293,6 +323,60 @@ export default function Footer() {
           </div>
         </div>
       </div>
+
+      {/* First-Visit Cookie Consent Banner */}
+      {showCookieBanner && !cookieModalOpen && (
+        <div
+          className="fixed bottom-4 left-4 right-4 sm:left-6 sm:right-auto sm:max-w-xl z-[90] rounded-2xl bg-[#3B0764] text-[#FDF8EC] p-4 sm:p-5 shadow-2xl border border-[#D4AF37]/50"
+          role="region"
+          aria-label="Cookie Consent Banner"
+        >
+          <div className="flex items-start space-x-3">
+            <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-[#F3E2B8] to-[#D4AF37] text-[#240046] flex items-center justify-center flex-shrink-0 mt-0.5">
+              <Cookie className="w-4 h-4" />
+            </div>
+            <div className="flex-1 space-y-3">
+              <div>
+                <h4 className="text-sm font-heading font-bold text-[#FDF8EC]">
+                  We value your privacy
+                </h4>
+                <p className="text-xs text-[#F5E7C6] leading-relaxed mt-1">
+                  NEXAAGEN uses essential and performance cookies to deliver a seamless browsing experience. You can accept all cookies or customize your preferences.{' '}
+                  <Link to="/privacy-policy" className="underline font-semibold text-[#F3E2B8] hover:text-white">
+                    Privacy Policy
+                  </Link>
+                </p>
+              </div>
+              <div className="flex flex-wrap items-center gap-2">
+                <button
+                  type="button"
+                  onClick={() => handleQuickCookieChoice(true)}
+                  className="px-3.5 py-1.5 rounded-xl text-xs font-bold bg-gradient-to-r from-[#F3E2B8] to-[#D4AF37] hover:from-[#E5C158] hover:to-[#B8860B] text-[#240046] transition-all shadow-sm"
+                >
+                  Accept All
+                </button>
+                <button
+                  type="button"
+                  onClick={() => handleQuickCookieChoice(false)}
+                  className="px-3.5 py-1.5 rounded-xl text-xs font-bold text-[#FDF8EC] bg-white/10 hover:bg-white/20 transition-colors"
+                >
+                  Reject Non-Essential
+                </button>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setShowCookieBanner(false);
+                    setCookieModalOpen(true);
+                  }}
+                  className="px-3 py-1.5 rounded-xl text-xs font-semibold text-[#F5E7C6] hover:text-white underline transition-colors"
+                >
+                  Manage Preferences
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
 
       <CookiePreferencesModal
         isOpen={cookieModalOpen}

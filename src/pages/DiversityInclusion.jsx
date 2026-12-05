@@ -464,11 +464,6 @@ export default function DiversityInclusion() {
                     <h3 className="text-sm sm:text-base font-heading font-bold text-[#3B0764] group-hover:text-[#B8860B] transition-colors leading-snug line-clamp-2">
                       {article.title}
                     </h3>
-                    {article.excerpt && (
-                      <p className="text-xs text-[#4C2A69] line-clamp-2 leading-relaxed">
-                        {article.excerpt}
-                      </p>
-                    )}
                   </div>
 
                   <div className="flex items-center space-x-2 text-[11px] text-slate-500 pt-2 border-t border-slate-100">

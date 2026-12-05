@@ -383,11 +383,6 @@ export default function NewsMedia() {
                     <h3 className="text-sm sm:text-base font-heading font-bold text-brand-navy group-hover:text-[#FF5722] transition-colors line-clamp-2 leading-snug">
                       {article.title}
                     </h3>
-
-                    {/* Excerpt */}
-                    <p className="text-xs text-slate-500 line-clamp-2 leading-relaxed">
-                      {article.excerpt}
-                    </p>
                   </div>
 
                   {/* Author & Date Footer */}

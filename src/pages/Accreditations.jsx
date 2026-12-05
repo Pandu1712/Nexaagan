@@ -1200,11 +1200,6 @@ export default function Accreditations() {
                     <h3 className="text-sm sm:text-base font-heading font-bold text-slate-900 group-hover:text-brand-orange transition-colors leading-snug line-clamp-2">
                       {article.title}
                     </h3>
-                    {article.excerpt && (
-                      <p className="text-xs text-slate-500 line-clamp-2 leading-relaxed">
-                        {article.excerpt}
-                      </p>
-                    )}
                   </div>
 
                   <div className="flex items-center space-x-2 text-xs text-slate-400 pt-2 border-t border-slate-100">

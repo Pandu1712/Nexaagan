@@ -1,15 +1,15 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { 
-  ArrowRight, 
-  GraduationCap, 
-  BookOpen, 
-  Briefcase, 
-  Users, 
-  Sparkles, 
-  Award, 
-  MapPin, 
-  Compass, 
+import {
+  ArrowRight,
+  GraduationCap,
+  BookOpen,
+  Briefcase,
+  Users,
+  Sparkles,
+  Award,
+  MapPin,
+  Compass,
   CheckCircle2,
   ChevronRight,
   TrendingUp,
@@ -224,11 +224,6 @@ export default function Apprenticeships() {
                     <h3 className="text-sm sm:text-base font-heading font-bold text-slate-900 group-hover:text-brand-orange transition-colors leading-snug line-clamp-2">
                       {item.title}
                     </h3>
-                    {item.excerpt && (
-                      <p className="text-xs text-slate-500 line-clamp-2 leading-relaxed">
-                        {item.excerpt}
-                      </p>
-                    )}
                   </div>
 
                   <div className="flex items-center space-x-2 text-xs text-slate-400 pt-2 border-t border-slate-100">

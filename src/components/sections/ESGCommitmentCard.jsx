@@ -1,5 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import { motion } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
 import esgSolarImg from '../../assets/esg/esg-solar-installation.jpg';
 
@@ -29,19 +30,31 @@ export default function ESGCommitmentCard() {
     <section className="w-full py-6 sm:py-8 bg-[#FDF8EC] overflow-hidden">
       <div className="container-custom">
         {/* Section Header (Aligned strictly to Navbar container-custom width) */}
-        <div className="w-full text-left space-y-1 mb-4 sm:mb-6">
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight whitespace-normal break-words xl:whitespace-nowrap">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: false, amount: 0.25 }}
+          transition={{ duration: 0.5, ease: 'easeOut' }}
+          className="w-full text-left space-y-1 mb-4 sm:mb-6"
+        >
+          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-[#3B0764] tracking-tight leading-tight whitespace-normal break-words xl:whitespace-nowrap">
             NEXAAGEN ESG commitment
           </h2>
-          <p className="text-slate-600 text-xs sm:text-sm font-normal">
+          <p className="text-[#4C2A69] text-xs sm:text-sm font-normal">
             Doing the right things in the right way – the NEXAAGEN way.
           </p>
-        </div>
+        </motion.div>
 
         {/* Two-Column Grid: Equal 50% / 50% Width & Compact Equal Heights */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 items-stretch">
-          {/* Left Column: Rooftop Solar Panel Infrastructure Photo */}
-          <div className="w-full flex flex-col">
+          {/* Left Column: Rooftop Solar Panel Infrastructure Photo (Left-to-Right Scroll Reveal) */}
+          <motion.div
+            initial={{ opacity: 0, x: -36 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: false, amount: 0.2 }}
+            transition={{ duration: 0.6, ease: 'easeOut' }}
+            className="w-full flex flex-col"
+          >
             <div className="relative rounded-2xl overflow-hidden shadow-md group w-full h-full flex-1 min-h-[250px] sm:min-h-[300px]">
               <img
                 src={esgSolarImg}
@@ -50,33 +63,38 @@ export default function ESGCommitmentCard() {
                 loading="lazy"
               />
             </div>
-          </div>
+          </motion.div>
 
-          {/* Right Column: 3 Compact ESG Pillars matching Left Image Height */}
+          {/* Right Column: 3 Compact ESG Pillars matching Left Image Height (Staggered Scroll & Hover Effects) */}
           <div className="w-full flex flex-col justify-between space-y-2.5 sm:space-y-3">
-            {pillars.map((pillar) => (
-              <div
+            {pillars.map((pillar, idx) => (
+              <motion.div
                 key={pillar.id}
+                initial={{ opacity: 0, y: 24 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: false, amount: 0.2 }}
+                transition={{ duration: 0.45, delay: idx * 0.12, ease: 'easeOut' }}
+                whileHover={{ x: 6 }}
                 className="w-full bg-[#F3EAF3] hover:bg-[#FAF5FC] rounded-xl sm:rounded-2xl p-3.5 sm:p-4 transition-all duration-300 shadow-sm hover:shadow-md flex-1 flex flex-col justify-between"
               >
                 <div className="space-y-1">
-                  <h3 className="font-heading font-bold text-slate-900 text-sm sm:text-base leading-snug">
+                  <h3 className="font-heading font-bold text-[#3B0764] text-sm sm:text-base leading-snug">
                     {pillar.title}
                   </h3>
-                  <p className="text-slate-600 text-xs sm:text-[13px] leading-relaxed">
+                  <p className="text-[#4C2A69] text-xs sm:text-[13px] leading-relaxed">
                     {pillar.description}
                   </p>
                 </div>
                 <div className="pt-2">
                   <Link
                     to={pillar.link}
-                    className="inline-flex items-center text-xs font-semibold text-[#D8232A] hover:underline group/link"
+                    className="inline-flex items-center text-xs font-semibold text-[#3B0764] hover:text-[#B8860B] hover:underline group/link transition-colors"
                   >
                     <span>Find out more</span>
                     <ArrowRight className="w-3.5 h-3.5 ml-1 transition-transform group-hover/link:translate-x-1" />
                   </Link>
                 </div>
-              </div>
+              </motion.div>
             ))}
           </div>
         </div>

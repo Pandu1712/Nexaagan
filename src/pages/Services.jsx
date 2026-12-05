@@ -25,6 +25,7 @@ import PageHero from '../components/layout/PageHero';
 import SectionTitle from '../components/common/SectionTitle';
 import ContactForm from '../components/sections/ContactForm';
 import PlacesWeServiceDirectory from '../components/services/PlacesWeServiceDirectory';
+import RegulatedSitesProblem from '../components/sections/RegulatedSitesProblem';
 import servicesHeroImg from '../assets/hero/hero-slide-1.jpg';
 
 const getServiceIcon = (id) => {
@@ -107,6 +108,9 @@ export default function Services() {
           url: "/a-z-of-spaces-and-places"
         }}
       />
+
+      {/* Why Integrated Compliance-Grade FM Matters */}
+      <RegulatedSitesProblem />
 
       {/* Services Grid */}
       <section id="services-grid" className="section-padding bg-transparent">

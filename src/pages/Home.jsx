@@ -2,7 +2,6 @@ import React from 'react';
 import { newsData } from '../data/newsData';
 import HeroCarousel from '../components/sections/HeroCarousel';
 import NexaagenAtAGlance from '../components/sections/NexaagenAtAGlance';
-import RegulatedSitesProblem from '../components/sections/RegulatedSitesProblem';
 import SectorServicesGrid from '../components/sections/SectorServicesGrid';
 import HistoryVisionMetrics from '../components/sections/HistoryVisionMetrics';
 import ESGCommitmentCard from '../components/sections/ESGCommitmentCard';
@@ -19,10 +18,7 @@ export default function Home() {
       {/* 2. NEXAAGEN AT A GLANCE */}
       <NexaagenAtAGlance />
 
-      {/* 3. REGULATED SITES PROBLEM */}
-      <RegulatedSitesProblem />
-
-      {/* 4. SECTOR SPECIFIC SERVICES */}
+      {/* 3. SECTOR SPECIFIC SERVICES */}
       <SectorServicesGrid />
 
       {/* 3. HISTORY, COLLEAGUES, CUSTOMERS AND VISION (OCS Reference: 4 Metric Cards + Dotted Matrix) */}

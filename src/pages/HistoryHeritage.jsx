@@ -7,8 +7,6 @@ import {
   Award,
   CheckCircle2,
   ArrowRight,
-  ChevronLeft,
-  ChevronRight,
   Building2,
   Users,
   Globe2,
@@ -19,62 +17,9 @@ import {
 import Breadcrumbs from '../components/layout/Breadcrumbs';
 
 export default function HistoryHeritage() {
-  const [activeTimelineIndex, setActiveTimelineIndex] = useState(0);
   const [selectedArticle, setSelectedArticle] = useState(null);
 
-  // Timeline milestones (Screenshot 2)
-  const timelineMilestones = [
-    {
-      id: 'era-1',
-      year: '1900',
-      title: 'Humble Beginnings & Vision',
-      subtitle: 'NEXAAGEN was founded on principles of meticulous care, consistency and customer trust.',
-      image: 'https://images.unsplash.com/photo-1788823524724-81190adb3e65?auto=format&fit=crop&w=800&q=80',
-      description: 'Starting with dedicated individual commitment, our founders set out with a simple premise: provide unmatched operational reliability and treat every building with meticulous dignity.'
-    },
-    {
-      id: 'era-2',
-      year: '1928',
-      title: 'Commercial Scale & Expansion',
-      subtitle: 'Pioneering structured multi-service contracts for landmark civic estates.',
-      image: 'https://images.unsplash.com/photo-1474302770737-173ee21bab63?auto=format&fit=crop&w=1200&q=80',
-      description: 'As urban skylines grew, NEXAAGEN introduced structured shift engineering, standardized cleaning chemistry, and formal apprentice training programmes.'
-    },
-    {
-      id: 'era-3',
-      year: '1930',
-      title: 'Unified Corporate Identity',
-      subtitle: 'Adopting a unified enterprise brand to serve national commercial customers.',
-      image: 'https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=800&q=80',
-      description: 'A major rebrand unified regional branches under a single standard of excellence, setting new benchmarks for corporate hygiene, hospitality and security.'
-    },
-    {
-      id: 'era-4',
-      year: '1950',
-      title: 'Post-War Reconstruction & Tech',
-      subtitle: 'Deploying motorized sweepers, air filtration and specialized hospital protocols.',
-      image: 'https://images.unsplash.com/photo-1795508614077-063c642fd4d4?auto=format&fit=crop&w=800&q=80',
-      description: 'Rapid modernization saw NEXAAGEN introduce scientific dust-removal technologies and calibrated sanitization for critical healthcare infrastructure.'
-    },
-    {
-      id: 'era-5',
-      year: '1958',
-      title: 'Aviation & Critical Hubs',
-      subtitle: 'Pioneering international passenger terminal operations and PRM mobility.',
-      image: 'https://images.unsplash.com/photo-1795162761440-d2182692dc49?auto=format&fit=crop&w=800&q=80',
-      description: 'NEXAAGEN entered the aviation sector, engineering round-the-clock ground mobility, passenger escort services, and cleanroom maintenance for high-tempo terminals.'
-    },
-    {
-      id: 'era-6',
-      year: 'Present',
-      title: 'Next-Gen Global Leadership',
-      subtitle: 'A 7,000-strong global workforce empowered by smart IoT and ESG leadership.',
-      image: 'https://images.unsplash.com/photo-1794705916389-6ac6b6da185a?auto=format&fit=crop&w=800&q=80',
-      description: 'Today, NEXAAGEN operates across 18 countries, delivering integrated facilities management powered by predictive robotics, IoT telemetry, and verified Net Zero targets.'
-    }
-  ];
-
-  // Recent History News Items (Screenshot 7)
+  // Recent History News Items
   const recentHistoryArticles = [
     {
       id: 'recent-1',
@@ -135,14 +80,6 @@ With combined operational revenues exceeding £1.7 billion and a workforce surpa
     }
   ];
 
-  const nextMilestone = () => {
-    setActiveTimelineIndex((prev) => (prev + 1) % timelineMilestones.length);
-  };
-
-  const prevMilestone = () => {
-    setActiveTimelineIndex((prev) => (prev - 1 + timelineMilestones.length) % timelineMilestones.length);
-  };
-
   return (
     <div className="w-full flex flex-col flex-1 bg-transparent text-slate-900 font-sans overflow-hidden">
       {/* Breadcrumbs */}
@@ -193,85 +130,6 @@ With combined operational revenues exceeding £1.7 billion and a workforce surpa
             />
             <div className="absolute inset-0 bg-gradient-to-t lg:bg-gradient-to-r from-[#3B0764] via-transparent to-transparent pointer-events-none" />
           </div>
-        </div>
-      </section>
-
-      {/* ========================================================================= */}
-      {/* SECTION 2: OUR HISTORY TIMELINE STRIP (Screenshot 2)                      */}
-      {/* ========================================================================= */}
-      <section className="py-3 sm:py-5 container-custom">
-        {/* Header & Controls */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-4 sm:mb-6">
-          <div className="max-w-2xl space-y-1.5">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-              Our history
-            </h2>
-            <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-              From the beginning to present day, the NEXAAGEN story is one of dedication to people, consistency and outcomes.
-            </p>
-          </div>
-
-          <div className="flex items-center space-x-2 shrink-0">
-            <button
-              onClick={prevMilestone}
-              className="w-9 h-9 rounded-full border border-slate-200 text-slate-600 hover:text-black hover:border-slate-400 hover:bg-slate-50 flex items-center justify-center transition-colors shadow-sm"
-              aria-label="Previous era"
-            >
-              <ChevronLeft className="w-4 h-4" />
-            </button>
-            <button
-              onClick={nextMilestone}
-              className="w-9 h-9 rounded-full border border-slate-200 text-slate-600 hover:text-black hover:border-slate-400 hover:bg-slate-50 flex items-center justify-center transition-colors shadow-sm"
-              aria-label="Next era"
-            >
-              <ChevronRight className="w-4 h-4" />
-            </button>
-          </div>
-        </div>
-
-        {/* Milestone Cards Strip */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-3 sm:gap-4">
-          {timelineMilestones.map((item, idx) => {
-            const isSelected = activeTimelineIndex === idx;
-            return (
-              <div
-                key={item.id}
-                onClick={() => setActiveTimelineIndex(idx)}
-                className={`relative rounded-3xl overflow-hidden cursor-pointer transition-all duration-500 group ${isSelected
-                    ? 'lg:col-span-2 shadow-2xl ring-2 ring-[#FF5722]'
-                    : 'lg:col-span-1 opacity-80 hover:opacity-100 shadow-md hover:shadow-lg'
-                  } aspect-[3/5] sm:aspect-[3/4] lg:aspect-[2/3]`}
-              >
-                <img
-                  src={item.image}
-                  alt={item.title}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
-                />
-
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/95 via-slate-950/50 to-transparent" />
-
-                {/* Year Badge */}
-                <div className="absolute top-3 left-3">
-                  <div className={`px-2.5 py-0.5 rounded-full text-xs font-bold shadow-md transition-colors ${isSelected
-                      ? 'bg-[#FF5722] text-white'
-                      : 'bg-white/90 backdrop-blur text-slate-900'
-                    }`}>
-                    {item.year}
-                  </div>
-                </div>
-
-                {/* Text Content */}
-                <div className="absolute bottom-3 left-3 right-3 text-white space-y-0.5">
-                  <h3 className="text-xs sm:text-sm font-heading font-bold leading-tight">
-                    {item.title}
-                  </h3>
-                  <p className="text-[11px] text-slate-200 line-clamp-2 leading-relaxed font-normal">
-                    {item.subtitle}
-                  </p>
-                </div>
-              </div>
-            );
-          })}
         </div>
       </section>
 

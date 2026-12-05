@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, Building2, MapPin, Search } from 'lucide-react';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
 import PlacesWeServiceDirectory from '../components/services/PlacesWeServiceDirectory';
-import SectorLocationsDirectory from '../components/sectors/SectorLocationsDirectory';
 import ContactForm from '../components/sections/ContactForm';
 
 export default function SpacesAndPlaces() {
@@ -21,9 +20,9 @@ export default function SpacesAndPlaces() {
         <div className="relative rounded-2xl sm:rounded-[24px] lg:rounded-[28px] overflow-hidden min-h-[220px] sm:min-h-[250px] lg:min-h-[280px] flex items-center shadow-lg bg-slate-950 border border-slate-800">
           {/* Waterfront Skyline Background Photography */}
           <div className="absolute inset-0 z-0">
-            <img 
-              src="https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=2400&q=85" 
-              alt="A-Z of Spaces and Places - Waterfront Skyline" 
+            <img
+              src="https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=2400&q=85"
+              alt="A-Z of Spaces and Places - Waterfront Skyline"
               className="w-full h-full object-cover object-center"
             />
             {/* Smooth gradient overlay to ensure card readability */}
@@ -78,13 +77,10 @@ export default function SpacesAndPlaces() {
       {/* FULL A-Z OF PLACES WE SERVICE DIRECTORY */}
       <PlacesWeServiceDirectory />
 
-      {/* A-Z OF MANAGED SECTOR LOCATIONS */}
-      <SectorLocationsDirectory />
-
       {/* CONTACT FORM */}
       <section id="contact-form" className="py-3 sm:py-5 container-custom">
         <div className="bg-slate-50/70 rounded-3xl p-5 sm:p-8 border border-slate-200/80">
-          <ContactForm 
+          <ContactForm
             title="Inquire About Your Facility or Sector Location"
             subtitle="Connect with our facility specialists to discuss tailored engineering, hygiene, carbon reduction, and concierge services."
           />

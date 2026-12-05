@@ -24,23 +24,23 @@ export default function PrivacyPolicy() {
       </section>
 
       <section className="section-padding bg-transparent">
-        <div className="container-custom space-y-10 text-slate-700">
+        <div className="container-custom space-y-6 text-[#2E1047]">
           {privacyPolicyData.sections.map((sec, idx) => (
-            <div key={idx} className="space-y-3 pb-8 border-b border-slate-100 last:border-b-0">
-              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
+            <div key={idx} className="space-y-2.5 p-6 rounded-2xl bg-[#F3EAF3] border border-[#D4AF37]/35 shadow-sm">
+              <h2 className="text-xl sm:text-2xl lg:text-3xl font-heading font-bold text-[#3B0764] tracking-tight leading-tight">
                 {sec.heading}
               </h2>
-              <p className="text-sm sm:text-base leading-relaxed text-slate-600">
+              <p className="text-sm sm:text-base leading-relaxed text-[#2E1047]">
                 {sec.text}
               </p>
             </div>
           ))}
 
-          <div className="p-6 rounded-2xl bg-slate-50 border border-slate-100 flex items-start space-x-4">
-            <ShieldCheck className="w-6 h-6 text-emerald-600 flex-shrink-0 mt-0.5" />
-            <div className="text-xs sm:text-sm text-slate-600 space-y-1">
-              <span className="font-bold text-brand-navy block">Data Protection Officer Contact</span>
-              <p>For data access requests, rectification, or privacy inquiries, contact our Data Protection Office at <span className="font-semibold text-brand-orange">privacy@nexaagen.com</span>.</p>
+          <div className="p-6 rounded-2xl bg-[#F5E7C6] border border-[#D4AF37]/60 flex items-start space-x-4 shadow-sm">
+            <ShieldCheck className="w-6 h-6 text-[#3B0764] flex-shrink-0 mt-0.5" />
+            <div className="text-xs sm:text-sm text-[#2E1047] space-y-1">
+              <span className="font-bold text-[#3B0764] block">Data Protection Officer Contact</span>
+              <p>For data access requests, rectification, or privacy inquiries, contact our Data Protection Office at <span className="font-semibold text-[#3B0764] underline">nexaagen@gmail.com</span> or call <span className="font-semibold text-[#3B0764]">+91 99 88 33 1575</span>.</p>
             </div>
           </div>
         </div>

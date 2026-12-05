@@ -75,7 +75,7 @@ export default function HeroCarousel() {
 
   return (
     <section
-      className="w-full py-1.5 sm:py-2.5 bg-gradient-to-b from-[#F3EAF3]/55 via-[#FBF7EC] to-[#FBF7EC] overflow-hidden"
+      className="w-full py-1.5 sm:py-2.5 bg-gradient-to-b from-[#F3EAF3]/60 via-[#FDF8EC] to-[#FDF8EC] overflow-hidden"
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
       onTouchStart={onTouchStart}
@@ -84,10 +84,10 @@ export default function HeroCarousel() {
       aria-label="Homepage Featured Hero Carousel"
     >
       <div className="container-custom">
-        {/* Highlighted Brand-Tinted Outer Frame */}
-        <div className="p-1 sm:p-1.5 rounded-[22px] sm:rounded-[30px] lg:rounded-[36px] bg-gradient-to-br from-[#2D1142] via-[#0B1B3D] to-[#DFBE76] shadow-[0_22px_55px_-12px_rgba(11,27,61,0.28)]">
+        {/* Highlighted Brand-Tinted Outer Frame (Logo Purple & Gold) */}
+        <div className="p-1 sm:p-1.5 rounded-[22px] sm:rounded-[30px] lg:rounded-[36px] bg-gradient-to-br from-[#3B0764] via-[#581C87] to-[#D4AF37] shadow-[0_22px_55px_-12px_rgba(59,7,100,0.3)]">
           {/* Full-width Rounded Hero Frame with Shadow & Border */}
-          <div className="relative w-full rounded-[18px] sm:rounded-[26px] lg:rounded-[32px] overflow-hidden min-h-[260px] sm:min-h-[320px] md:min-h-[360px] lg:min-h-[400px] xl:min-h-[420px] flex items-center bg-brand-navy">
+          <div className="relative w-full rounded-[18px] sm:rounded-[26px] lg:rounded-[32px] overflow-hidden min-h-[260px] sm:min-h-[320px] md:min-h-[360px] lg:min-h-[400px] xl:min-h-[420px] flex items-center bg-[#240046]">
 
             {/* Background Images Layer with Smooth Framer Motion Crossfade */}
             <div className="absolute inset-0 z-0 overflow-hidden">
@@ -109,7 +109,7 @@ export default function HeroCarousel() {
               </AnimatePresence>
 
               {/* Dark Subtle Image Overlay for Text Readability directly on background */}
-              <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/40 to-black/15 lg:bg-gradient-to-r lg:from-brand-navy-dark/85 lg:via-brand-navy-dark/35 lg:to-transparent pointer-events-none" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#240046]/90 via-[#3B0764]/45 to-transparent lg:bg-gradient-to-r lg:from-[#240046]/90 lg:via-[#3B0764]/40 lg:to-transparent pointer-events-none" />
             </div>
 
             {/* Content Positioned on the Left (Directly on Image, No White Box) */}
@@ -129,7 +129,7 @@ export default function HeroCarousel() {
                     {/* Top Row: Category Badge */}
                     <div>
                       {/* Small Category Badge */}
-                      <span className="inline-flex items-center px-3.5 sm:px-4 py-1 rounded-full text-white font-bold text-[11px] sm:text-xs bg-gradient-to-r from-[#FF5722] to-[#D8232A] shadow-md shadow-orange-500/20 uppercase tracking-wider">
+                      <span className="inline-flex items-center px-3.5 sm:px-4 py-1 rounded-full text-[#240046] font-bold text-[11px] sm:text-xs bg-gradient-to-r from-[#F3E2B8] to-[#D4AF37] shadow-md uppercase tracking-wider">
                         {current.badge}
                       </span>
                     </div>

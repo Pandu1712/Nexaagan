@@ -45,7 +45,7 @@ export default function CompanyOverviewSlide({ showSlideBorders = true }) {
             {/* Left Column: Bold statement + 4 Bullet Points */}
             <div className="lg:col-span-7 space-y-6">
               <h3 className="text-lg sm:text-xl lg:text-2xl font-heading font-bold text-[#0B1B3D] leading-snug">
-                Nexaagen Integrated Facility Management Services Private Limited is proposed as a multi-sector facility management and engineering services company.
+                Nexaagen Integrated Facility Management Services Private Limited is a multi-sector facility management and engineering services company.
               </h3>
 
               {/* Clean Bullet Points matching slide */}

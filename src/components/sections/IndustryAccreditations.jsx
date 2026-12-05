@@ -92,7 +92,7 @@ export default function IndustryAccreditations() {
   ];
 
   return (
-    <section className="w-full py-6 sm:py-8 bg-[#FBF7EC] overflow-hidden" aria-label="Industry Accreditations and Compliance">
+    <section className="w-full py-6 sm:py-8 bg-[#FDF8EC] overflow-hidden" aria-label="Industry Accreditations and Compliance">
       <div className="container-custom">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           
@@ -122,7 +122,7 @@ export default function IndustryAccreditations() {
               {accreditations.map((item) => (
                 <div
                   key={item.id}
-                  className="bg-[#F4F2EE] rounded-2xl p-4 sm:p-6 border border-[#E5E1D8] shadow-sm hover:shadow-md hover:border-[#C9A452]/60 transition-all duration-300 flex items-center justify-center aspect-[3/2] group"
+                  className="bg-[#F3EAF3] rounded-2xl p-4 sm:p-6 border border-[#D4AF37]/35 shadow-sm hover:shadow-md hover:border-[#D4AF37] transition-all duration-300 flex items-center justify-center aspect-[3/2] group"
                 >
                   {item.renderBadge()}
                 </div>

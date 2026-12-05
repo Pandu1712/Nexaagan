@@ -2,8 +2,8 @@ export const companyData = {
   name: "NEXAAGEN",
   legalName: "Nexaagen Integrated Facility Management Services Private Limited",
   tagline: "Integrated Facility Management Services & Engineering Solutions",
-  description: "Nexaagen Integrated Facility Management Services Private Limited is proposed as a multi-sector facility management and engineering services company delivering safe, efficient and dependable facility operations.",
-  aboutUs: "Nexaagen Integrated Facility Management Services Private Limited is proposed as a multi-sector facility management and engineering services company.",
+  description: "Nexaagen Integrated Facility Management Services Private Limited is a multi-sector facility management and engineering services company delivering safe, efficient and dependable facility operations.",
+  aboutUs: "Nexaagen Integrated Facility Management Services Private Limited is a multi-sector facility management and engineering services company.",
   aboutBullets: [
     "Integrated management of facility operations, upkeep and support services",
     "Specialised solutions for pharmaceutical, healthcare, hospitality, industrial and commercial facilities",

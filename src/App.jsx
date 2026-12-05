@@ -246,7 +246,10 @@ export default function App() {
             <Route path="/a-z-of-spaces-and-places" element={<SpacesAndPlaces />} />
             <Route path="/spaces-and-places" element={<SpacesAndPlaces />} />
             <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+            <Route path="/privacy" element={<PrivacyPolicy />} />
             <Route path="/terms-conditions" element={<TermsConditions />} />
+            <Route path="/terms-and-conditions" element={<TermsConditions />} />
+            <Route path="/terms" element={<TermsConditions />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </main>

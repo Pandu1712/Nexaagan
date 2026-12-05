@@ -146,7 +146,7 @@ export default function ContactForm({
   const inputBaseClass = "w-full px-3.5 py-2 rounded-xl border text-xs sm:text-sm text-slate-800 placeholder:text-slate-400 focus:outline-none transition-colors";
 
   return (
-    <section id="contact-form" className="w-full py-6 sm:py-8 bg-[#FBF7EC] overflow-hidden">
+    <section id="contact-form" className="w-full py-6 sm:py-8 bg-[#FDF8EC] overflow-hidden">
       <div className="container-custom">
         {/* Compact Section Heading */}
         <div className="w-full max-w-3xl mb-4 sm:mb-6">
@@ -163,8 +163,8 @@ export default function ContactForm({
 
         {/* Compact Equal-Height Two-Column Layout */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-7 items-stretch">
-          {/* Left Column: Compact Form (Light Warm Gray Card) */}
-          <div className="lg:col-span-7 bg-[#F4F2EE] border border-[#E5E1D8] rounded-2xl sm:rounded-3xl p-5 sm:p-6 shadow-card-subtle flex flex-col justify-center">
+          {/* Left Column: Compact Form (Logo Soft Purple Card) */}
+          <div className="lg:col-span-7 bg-[#F3EAF3] border border-[#D4AF37]/35 rounded-2xl sm:rounded-3xl p-5 sm:p-6 shadow-card-subtle flex flex-col justify-center">
             {submitted ? (
               <div className="py-5 text-center space-y-3 animate-in fade-in duration-300">
                 <div className="w-12 h-12 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto">
@@ -482,35 +482,35 @@ export default function ContactForm({
               </div>
             </div>
 
-            {/* Compact Direct Contact Info Card (Light Warm Gray) */}
-            <div className="p-5 sm:p-6 rounded-2xl sm:rounded-3xl bg-[#F4F2EE] border border-[#E2C98A] border-l-4 border-l-[#C9A452] shadow-lg space-y-3.5">
-              <div className="flex items-center justify-between gap-2 border-b border-orange-200/60 pb-2.5">
-                <h4 className="text-xs sm:text-sm font-heading font-extrabold uppercase tracking-wider text-brand-navy">
+            {/* Compact Direct Contact Info Card (Logo Soft Purple + Gold Accent) */}
+            <div className="p-5 sm:p-6 rounded-2xl sm:rounded-3xl bg-[#F3EAF3] border border-[#D4AF37]/45 border-l-4 border-l-[#D4AF37] shadow-lg space-y-3.5">
+              <div className="flex items-center justify-between gap-2 border-b border-[#D4AF37]/30 pb-2.5">
+                <h4 className="text-xs sm:text-sm font-heading font-extrabold uppercase tracking-wider text-[#3B0764]">
                   Headquarters &amp; Rapid Response
                 </h4>
-                <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-gradient-to-r from-[#FF5722] to-[#D8232A] text-white shadow-sm whitespace-nowrap">
+                <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-gradient-to-r from-[#E5C158] to-[#C59B27] text-[#240046] shadow-sm whitespace-nowrap">
                   24/7 Active
                 </span>
               </div>
 
-              <div className="space-y-3 text-xs sm:text-[13px] text-slate-700">
+              <div className="space-y-3 text-xs sm:text-[13px] text-[#2E1047]">
                 {/* Highlighted Address Block */}
-                <div className="p-3.5 rounded-xl bg-[#0B1B3D] text-white shadow-md border border-[#1E3A8A]/50 flex items-start space-x-3">
-                  <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-[#FF5722] to-[#D8232A] flex items-center justify-center flex-shrink-0 shadow-sm mt-0.5">
-                    <MapPin className="w-4 h-4 text-white" />
+                <div className="p-3.5 rounded-xl bg-[#3B0764] text-[#FDF8EC] shadow-md border border-[#D4AF37]/40 flex items-start space-x-3">
+                  <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-[#E5C158] to-[#C59B27] flex items-center justify-center flex-shrink-0 shadow-sm mt-0.5">
+                    <MapPin className="w-4 h-4 text-[#240046]" />
                   </div>
                   <div className="flex-1 min-w-0">
-                    <span className="text-[10px] uppercase tracking-widest font-bold text-orange-300 block mb-0.5">
+                    <span className="text-[10px] uppercase tracking-widest font-bold text-[#F3E2B8] block mb-0.5">
                       Registered Headquarters
                     </span>
-                    <span className="font-semibold text-white leading-relaxed block">
+                    <span className="font-semibold text-[#FDF8EC] leading-relaxed block">
                       #411, Flat No:201, Shree Nivasam, Mathrusri Nagar, Near Miyapur Metro Station, Miyapur, Hyderabad, 500 049
                     </span>
                     <a
                       href="https://www.google.com/maps/search/?api=1&query=Shree+Nivasam+Mathrusri+Nagar+Miyapur+Hyderabad+500049"
                       target="_blank"
                       rel="noreferrer"
-                      className="inline-flex items-center gap-1 mt-2 text-[11px] font-bold text-orange-300 hover:text-white transition-colors"
+                      className="inline-flex items-center gap-1 mt-2 text-[11px] font-bold text-[#F3E2B8] hover:text-white transition-colors"
                     >
                       <span>View on Google Maps</span>
                       <ArrowUpRight className="w-3.5 h-3.5" />

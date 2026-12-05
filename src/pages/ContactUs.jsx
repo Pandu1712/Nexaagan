@@ -10,38 +10,10 @@ export default function ContactUs() {
   const hubs = [
     {
       city: "Hyderabad (Current Location & HQ)",
-      role: "Current Location & Corporate Headquarters",
-      address: "#411, Flat No:201, Shree Nivasam, Mathrusri Nagar, Near Miyapur Metro Station, Miyapur, Hyderabad, 500 049",
+      role: "Corporate Headquarters — India",
+      address: "#411, Flat No:201, Shree Nivasam, Mathrusri Nagar, Near Miyapur Metro Station, Miyapur, Hyderabad, 500 049, India",
       phone: "+91 99 88 33 1575",
       email: "nexaagen@gmail.com"
-    },
-    {
-      city: "London (European HQ)",
-      role: "European Operations & Strategic Desk",
-      address: "One Nexaagen Plaza, Financial District, Tower 4, Level 32, London, UK",
-      phone: "+44 (0) 20 7946 0982",
-      email: "london@nexaagen.com"
-    },
-    {
-      city: "Singapore (APAC HQ)",
-      role: "Asia-Pacific Regional Command Hub",
-      address: "Marina Bay Financial Centre, Tower 2, Level 40, Singapore",
-      phone: "+65 6789 0123",
-      email: "singapore@nexaagen.com"
-    },
-    {
-      city: "Frankfurt (Central Europe)",
-      role: "Continental Europe & Critical Infrastructure",
-      address: "Mainzer Landstraße 180, 60327 Frankfurt am Main, Germany",
-      phone: "+49 (0) 69 9000 1234",
-      email: "frankfurt@nexaagen.com"
-    },
-    {
-      city: "New York (Americas Desk)",
-      role: "North American Enterprise Advisory",
-      address: "375 Park Avenue, 28th Floor, New York, NY 10152, USA",
-      phone: "+1 (212) 555-0199",
-      email: "americas@nexaagen.com"
     }
   ];
 
@@ -60,8 +32,8 @@ export default function ContactUs() {
         imageAlt="NEXAAGEN Enterprise Reception and Global Client Service Hub"
         stats={[
           { value: "< 2 Hrs", label: "Response SLA" },
-          { value: "24/7/365", label: "Global Helpdesk" },
-          { value: "4", label: "Continental Hubs" }
+          { value: "24/7/365", label: "Operations Desk" },
+          { value: "India", label: "Headquarters" }
         ]}
         primaryCta={{
           text: "Start Inquiry",
@@ -79,9 +51,9 @@ export default function ContactUs() {
       <section id="hubs" className="section-padding bg-transparent">
         <div className="container-custom">
           <SectionTitle
-            badge="Global Footprint"
-            title="Strategic Regional Headquarters"
-            subtitle="Our operational hubs provide continuous coverage across time zones, managing client portfolios with localized compliance and global rigor."
+            badge="India Headquarters"
+            title="Registered Corporate Headquarters"
+            subtitle="Our India headquarters in Hyderabad manages nationwide facility operations, engineering coordination, and rapid client support."
             align="left"
           />
 

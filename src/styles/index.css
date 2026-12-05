@@ -3,20 +3,26 @@
 @tailwind utilities;
 
 /* ========================================================
-   GLOBAL APP BACKGROUND: LIGHT IVORY GOLD (#FBF7EC)
+   GLOBAL APP BACKGROUND: LOGO 2-COLOR PALETTE (PURPLE & GOLD)
+   Main Background: Soft Light Gold (#FDF8EC)
    ======================================================== */
 :root {
-  --app-bg: #FBF7EC;
-  --app-bg-blue: #FBF7EC;
-  --app-bg-yellow: #FBF7EC;
-  --app-bg-white: #FBF7EC;
+  --app-bg: #FDF8EC;
+  --app-bg-blue: #FDF8EC;
+  --app-bg-yellow: #FDF8EC;
+  --app-bg-white: #FDF8EC;
+  --logo-purple: #3B0764;
+  --logo-purple-dark: #240046;
+  --logo-purple-soft: #F3EAF3;
+  --logo-gold: #D4AF37;
+  --logo-gold-soft: #F5E7C6;
 }
 
 html,
 body,
 [data-theme] {
-  --app-bg: #FBF7EC !important;
-  background-color: #FBF7EC !important;
+  --app-bg: #FDF8EC !important;
+  background-color: #FDF8EC !important;
 }
 
 @layer base {
@@ -76,7 +82,7 @@ body,
 
   body {
     background-color: var(--app-bg) !important;
-    color: #334155;
+    color: #2E1047;
     transition: background-color 0.25s ease-in-out;
     font-feature-settings: "cv02", "cv03", "cv04", "cv11";
   }
@@ -195,24 +201,24 @@ body,
 
 @layer components {
 
-  /* Brand Button: Soft Champagne Gold */
+  /* Brand Button: Logo Metallic Gold with Deep Purple Text */
   .btn-gradient {
-    @apply inline-flex items-center justify-center font-bold text-brand-navy px-6 py-3.5 rounded-xl bg-gradient-to-r from-[#F3E2B8] to-[#E5C988] hover:from-[#ECD59E] hover:to-[#D9B668] border border-[#C9A452]/70 shadow-md hover:shadow-lg transition-all duration-300 ease-out active:scale-[0.98];
+    @apply inline-flex items-center justify-center font-bold text-[#240046] px-6 py-3.5 rounded-xl bg-gradient-to-r from-[#F3E2B8] to-[#D4AF37] hover:from-[#E5C158] hover:to-[#B8860B] border border-[#B8860B]/60 shadow-md hover:shadow-lg transition-all duration-300 ease-out active:scale-[0.98];
   }
 
-  /* Secondary Button: Soft Champagne Gold */
+  /* Secondary Button: Deep Logo Purple with Gold Text */
   .btn-navy {
-    @apply inline-flex items-center justify-center font-bold text-brand-navy px-6 py-3.5 rounded-xl bg-gradient-to-r from-[#F5E7C6] to-[#E8CF96] hover:from-[#ECD59E] hover:to-[#DFC07A] border border-[#C9A452]/60 shadow-md hover:shadow-lg transition-all duration-300 ease-out active:scale-[0.98];
+    @apply inline-flex items-center justify-center font-bold text-[#F5E7C6] px-6 py-3.5 rounded-xl bg-[#3B0764] hover:bg-[#240046] border border-[#D4AF37]/50 shadow-md hover:shadow-lg transition-all duration-300 ease-out active:scale-[0.98];
   }
 
   /* Outline Button */
   .btn-outline {
-    @apply inline-flex items-center justify-center font-semibold text-brand-navy px-6 py-3.5 rounded-xl border-2 border-slate-200 hover:border-brand-navy hover:bg-slate-50 transition-all duration-300 ease-out active:scale-[0.98];
+    @apply inline-flex items-center justify-center font-semibold text-[#3B0764] px-6 py-3.5 rounded-xl border-2 border-[#3B0764]/40 hover:border-[#3B0764] hover:bg-[#F3EAF3] transition-all duration-300 ease-out active:scale-[0.98];
   }
 
   /* White Button */
   .btn-white {
-    @apply inline-flex items-center justify-center font-semibold text-brand-navy px-6 py-3.5 rounded-xl bg-white hover:bg-slate-100 shadow-md hover:shadow-lg transition-all duration-300 ease-out active:scale-[0.98];
+    @apply inline-flex items-center justify-center font-semibold text-[#3B0764] px-6 py-3.5 rounded-xl bg-[#FDF8EC] hover:bg-[#F5E7C6] border border-[#D4AF37]/50 shadow-md hover:shadow-lg transition-all duration-300 ease-out active:scale-[0.98];
   }
 
   /* Container wrapper - Enterprise Wide Layout matching OCS (Up to 1680px) */
@@ -489,4 +495,36 @@ section.pb-10 {
     transform: none !important;
     transition: none !important;
   }
+}
+
+/* ========================================================
+   STRICT 2-COLOR LOGO PALETTE ENFORCEMENT (PURPLE & GOLD)
+   Maps remaining hardcoded red/orange/blue/green utility accents
+   to Logo Royal Purple (#3B0764 / #F3EAF3) & Logo Gold (#D4AF37 / #F5E7C6)
+   ======================================================== */
+.text-\[\#0B1B3D\] {
+  color: #3B0764 !important;
+}
+
+.bg-\[\#0B1B3D\] {
+  background-color: #3B0764 !important;
+}
+
+.text-\[\#D8232A\],
+.text-\[\#FF5722\] {
+  color: #B8860B !important;
+}
+
+.border-l-emerald-600 {
+  border-left-color: #D4AF37 !important;
+}
+
+.bg-gradient-to-r.from-\[\#FF5722\].to-\[\#D8232A\] {
+  background-image: linear-gradient(to right, #E5C158, #C59B27) !important;
+  color: #240046 !important;
+}
+
+.bg-gradient-to-br.from-\[\#FF5722\].to-\[\#D8232A\] {
+  background-image: linear-gradient(to bottom right, #E5C158, #C59B27) !important;
+  color: #240046 !important;
 }

@@ -1,61 +1,61 @@
 export const privacyPolicyData = {
   title: "Privacy Policy",
-  lastUpdated: "November 1, 2026",
+  lastUpdated: "December 1, 2026",
   sections: [
     {
       heading: "1. Introduction & Scope",
-      text: "NEXAAGEN Group and its global affiliates ('NEXAAGEN', 'we', 'us', or 'our') respect your privacy and are committed to protecting your personal data. This privacy policy applies to personal data collected through our corporate website (nexaagen.com), client portals, customer communications, supplier onboarding, and recruitment inquiries."
+      text: "Nexaagen Integrated Facility Management Services Private Limited ('NEXAAGEN', 'we', 'us', or 'our'), headquartered in Hyderabad, Telangana, India, respects your privacy and is committed to protecting your personal data. This Privacy Policy applies to personal data collected through our website, service inquiry forms, client communications, vendor onboarding, and recruitment inquiries."
     },
     {
-      heading: "2. The Data We Collect",
-      text: "We may collect, use, store, and transfer different kinds of personal data including Identity Data (first name, last name, job title), Contact Data (company email address, telephone numbers, postal address, company name), Technical Data (IP address, browser type and version, time zone setting, operating system), and Usage Data (how you interact with our website and digital resources)."
+      heading: "2. Information We Collect",
+      text: "We may collect, use, and store personal data you voluntarily provide—including Identity Data (first name, last name, designation), Contact Data (business email address, telephone/WhatsApp number, postal code, organization name), Inquiry Details (sector, facility service requirements), as well as standard Technical Data (IP address, browser type, device type, and page interaction metrics) for website performance and security."
     },
     {
-      heading: "3. How We Use Your Data",
-      text: "We only process personal data where we have a lawful basis under applicable data protection laws (including the UK GDPR, EU GDPR, and international data protection regulations). Uses include responding to service inquiries, providing facility management solutions, administering contracts, maintaining website security, and sending corporate newsletters where opted in."
+      heading: "3. How We Use Your Information",
+      text: "We process personal data lawfully in accordance with India's Digital Personal Data Protection Act, 2023 (DPDPA) and the Information Technology Act, 2000. We use your information strictly to respond to consultation and tender inquiries, deliver integrated facility management and engineering services, manage vendor and client relationships, maintain site security, and comply with statutory obligations."
     },
     {
-      heading: "4. Data Sharing & International Transfers",
-      text: "We do not sell personal data. We may share information with trusted third-party service providers (such as cloud hosting providers and CRM vendors) bound by strict confidentiality and data protection agreements. When data is transferred internationally, we ensure appropriate safeguards such as Standard Contractual Clauses (SCCs) are in place."
+      heading: "4. Data Sharing & Confidentiality",
+      text: "NEXAAGEN does not sell, rent, or trade your personal data to third parties. Information may be shared strictly on a need-to-know basis with authorized internal operations teams or trusted IT/cloud infrastructure providers bound by confidentiality and data security obligations, or where required by applicable Indian law."
     },
     {
       heading: "5. Data Security & Retention",
-      text: "We implement robust physical, technical, and organizational security measures, certified under ISO 27001, to prevent unauthorized access, loss, or disclosure. We retain personal data only for as long as necessary to fulfill the purposes for which it was gathered, including legal and accounting statutory requirements."
+      text: "We implement strict physical, technical, and organizational safeguards aligned with ISO 27001 information security practices to prevent unauthorized access, loss, or misuse of personal data. We retain personal information only for as long as necessary to fulfill inquiry, contractual, legal, and regulatory requirements."
     },
     {
-      heading: "6. Your Legal Rights",
-      text: "Depending on your jurisdiction, you have rights to access, rectify, erase, restrict processing of, or port your personal data, as well as the right to object to processing. To exercise these rights, please contact our Data Protection Officer at privacy@nexaagen.com."
+      heading: "6. Your Rights & Contact",
+      text: "You have the right to request access to, correction of, or erasure of your personal data, and to withdraw consent for non-essential communications at any time. To exercise these rights, please write to our Grievance & Data Protection Desk at nexaagen@gmail.com or call +91 99 88 33 1575."
     }
   ]
 };
 
 export const termsConditionsData = {
   title: "Terms & Conditions",
-  lastUpdated: "November 1, 2026",
+  lastUpdated: "December 1, 2026",
   sections: [
     {
       heading: "1. Acceptance of Terms",
-      text: "By accessing and using the NEXAAGEN website (nexaagen.com), you acknowledge that you have read, understood, and agree to be bound by these Terms & Conditions and our Privacy Policy. If you do not agree to these terms, please refrain from using our digital services."
+      text: "By accessing and using the Nexaagen Integrated Facility Management Services Private Limited ('NEXAAGEN') website, you acknowledge that you have read, understood, and agree to be bound by these Terms & Conditions and our Privacy Policy. If you do not agree with any part of these terms, please discontinue use of this website."
     },
     {
       heading: "2. Intellectual Property Rights",
-      text: "All text, graphics, logos, icons, images, audiovisual clips, whitepapers, and software available on this website are the property of NEXAAGEN or its content licensors and are protected by international copyright, trademark, and intellectual property laws. Unauthorized reproduction, modification, or distribution is strictly prohibited."
+      text: "All content on this website—including text, graphics, NEXAAGEN logos, icons, photographs, service documentation, and interface designs—is the exclusive intellectual property of NEXAAGEN or its licensors and is protected under Indian and international copyright and trademark laws. Unauthorized reproduction, redistribution, or commercial exploitation is prohibited."
     },
     {
       heading: "3. Permitted Website Use",
-      text: "You are granted a limited, revocable, non-exclusive license to access and view website materials for internal informational purposes. You agree not to use automated data extraction tools, scrapers, or scripts, nor attempt to breach the website's firewall, hosting environment, or digital infrastructure."
+      text: "You are granted a limited, non-exclusive, revocable license to view and use this website for legitimate business evaluation and service inquiry purposes. You must not use automated scraping tools, attempt unauthorized access to servers or forms, or transmit malicious code or misleading submissions."
     },
     {
-      heading: "4. Disclaimer & Informational Purposes",
-      text: "The information on this website is provided on an 'as is' basis for general business guidance. While NEXAAGEN endeavors to ensure accuracy, we make no representations or warranties of any kind regarding completeness, reliability, or timeliness. Formal commercial commitments are governed exclusively by executed master service agreements."
+      heading: "4. Service Information & Proposals",
+      text: "Descriptions of facility management, technical MEP engineering, housekeeping, hygiene, and consultancy services on this website are provided for general informational guidance. All commercial pricing, service level agreements (SLAs), staffing commitments, and operational deliverables are governed exclusively by formally executed Master Service Agreements (MSAs) or work orders."
     },
     {
       heading: "5. Limitation of Liability",
-      text: "To the maximum extent permitted by applicable law, NEXAAGEN and its officers, directors, and employees shall not be liable for any indirect, incidental, special, consequential, or punitive damages resulting from your access to or inability to access this website."
+      text: "To the fullest extent permitted under applicable law, NEXAAGEN, its directors, officers, and employees shall not be liable for any indirect, incidental, consequential, or punitive damages arising from your access to, reliance upon, or temporary unavailability of this website."
     },
     {
       heading: "6. Governing Law & Jurisdiction",
-      text: "These terms and any dispute or claim arising out of or in connection with them shall be governed by and construed in accordance with the laws of England and Wales, with exclusive jurisdiction in the courts of London, United Kingdom."
+      text: "These Terms & Conditions and any disputes arising out of or in connection with them shall be governed by and construed in accordance with the laws of India, with exclusive jurisdiction vested in the competent courts of Hyderabad, Telangana, India."
     }
   ]
 };

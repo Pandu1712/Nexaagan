@@ -5,42 +5,42 @@ import AnimatedCounter from '../common/AnimatedCounter';
 
 const cardAccents = [
   {
-    glow: 'bg-orange-500/15',
-    iconBox: 'bg-orange-50 text-[#FF5722] group-hover:bg-gradient-to-br group-hover:from-[#FF5722] group-hover:to-[#D8232A] group-hover:text-white',
-    bar: 'from-[#FF5722] to-[#D8232A]',
-    numberColor: 'text-[#D8232A]',
-    tagBg: 'bg-orange-50 text-[#FF5722]',
+    glow: 'bg-[#D4AF37]/20',
+    iconBox: 'bg-[#F5E7C6] text-[#3B0764] group-hover:bg-[#3B0764] group-hover:text-[#F5E7C6]',
+    bar: 'from-[#3B0764] to-[#D4AF37]',
+    numberColor: 'text-[#3B0764]',
+    tagBg: 'bg-[#F5E7C6] text-[#3B0764]',
     tagText: 'Heritage',
   },
   {
-    glow: 'bg-blue-500/15',
-    iconBox: 'bg-blue-50 text-[#0066CC] group-hover:bg-gradient-to-br group-hover:from-[#0066CC] group-hover:to-[#0B1B3D] group-hover:text-white',
-    bar: 'from-[#0066CC] to-[#0B1B3D]',
-    numberColor: 'text-brand-navy',
-    tagBg: 'bg-blue-50 text-[#0066CC]',
+    glow: 'bg-[#3B0764]/15',
+    iconBox: 'bg-[#F5E7C6] text-[#3B0764] group-hover:bg-[#3B0764] group-hover:text-[#F5E7C6]',
+    bar: 'from-[#D4AF37] to-[#3B0764]',
+    numberColor: 'text-[#3B0764]',
+    tagBg: 'bg-[#F5E7C6] text-[#3B0764]',
     tagText: 'Global Team',
   },
   {
-    glow: 'bg-emerald-500/15',
-    iconBox: 'bg-emerald-50 text-emerald-600 group-hover:bg-gradient-to-br group-hover:from-emerald-500 group-hover:to-teal-700 group-hover:text-white',
-    bar: 'from-emerald-500 to-teal-700',
-    numberColor: 'text-emerald-700',
-    tagBg: 'bg-emerald-50 text-emerald-700',
+    glow: 'bg-[#D4AF37]/20',
+    iconBox: 'bg-[#F5E7C6] text-[#3B0764] group-hover:bg-[#3B0764] group-hover:text-[#F5E7C6]',
+    bar: 'from-[#3B0764] to-[#D4AF37]',
+    numberColor: 'text-[#3B0764]',
+    tagBg: 'bg-[#F5E7C6] text-[#3B0764]',
     tagText: 'Partnerships',
   },
   {
-    glow: 'bg-amber-500/15',
-    iconBox: 'bg-amber-50 text-amber-600 group-hover:bg-gradient-to-br group-hover:from-amber-500 group-hover:to-[#FF5722] group-hover:text-white',
-    bar: 'from-amber-500 to-[#FF5722]',
-    numberColor: 'text-[#D8232A]',
-    tagBg: 'bg-amber-50 text-amber-700',
+    glow: 'bg-[#3B0764]/15',
+    iconBox: 'bg-[#F5E7C6] text-[#3B0764] group-hover:bg-[#3B0764] group-hover:text-[#F5E7C6]',
+    bar: 'from-[#D4AF37] to-[#3B0764]',
+    numberColor: 'text-[#3B0764]',
+    tagBg: 'bg-[#F5E7C6] text-[#3B0764]',
     tagText: 'Shared Mission',
   },
 ];
 
 export default function HistoryVisionMetrics() {
   return (
-    <section className="w-full py-6 sm:py-8 bg-[#FBF7EC] overflow-hidden relative">
+    <section className="w-full py-6 sm:py-8 bg-[#FDF8EC] overflow-hidden relative">
       {/* Subtle Dotted Matrix Watermark Background */}
       <div
         className="absolute inset-0 pointer-events-none opacity-40"
@@ -81,7 +81,7 @@ export default function HistoryVisionMetrics() {
                 viewport={{ once: false, amount: 0.2 }}
                 transition={{ duration: 0.45, delay: idx * 0.1, ease: 'easeOut' }}
                 whileHover={{ y: -8 }}
-                className="relative bg-[#F4F2EE] border border-[#E5E1D8] rounded-3xl p-6 sm:p-8 shadow-[0_6px_28px_-8px_rgba(15,23,42,0.08)] hover:shadow-[0_22px_45px_-12px_rgba(15,23,42,0.16)] transition-shadow duration-300 flex flex-col justify-between items-start overflow-hidden group cursor-default"
+                className="relative bg-[#F3EAF3] border border-[#D4AF37]/30 rounded-3xl p-6 sm:p-8 shadow-[0_6px_28px_-8px_rgba(59,7,100,0.08)] hover:shadow-[0_22px_45px_-12px_rgba(59,7,100,0.16)] transition-shadow duration-300 flex flex-col justify-between items-start overflow-hidden group cursor-default"
               >
                 {/* Ambient Corner Glow on Hover */}
                 <div

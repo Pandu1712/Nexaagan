@@ -56,7 +56,7 @@ export default function Footer() {
               />
             </Link>
             <p className="text-xs text-slate-700 leading-relaxed max-w-sm">
-              Nexaagen Integrated Facility Management Services Private Limited is proposed as a multi-sector facility management and engineering services company delivering safe, efficient and dependable facility operations.
+              Nexaagen Integrated Facility Management Services Private Limited is a multi-sector facility management and engineering services company delivering safe, efficient and dependable facility operations.
             </p>
 
             <div className="space-y-2 text-xs text-slate-800">

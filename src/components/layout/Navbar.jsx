@@ -122,8 +122,8 @@ export default function Navbar({ showTopBar = true }) {
         {/* Main Navigation Header */}
         <header
           className={`w-full transition-all duration-300 ${isScrolled
-              ? 'bg-[#F3EAF3]/95 backdrop-blur-md shadow-md py-2 border-b border-[#E2D0E2]'
-              : 'bg-[#F3EAF3] py-3 sm:py-3.5 border-b border-[#E5D5E5]'
+            ? 'bg-[#F3EAF3]/95 backdrop-blur-md shadow-md py-2 border-b border-[#E2D0E2]'
+            : 'bg-[#F3EAF3] py-3 sm:py-3.5 border-b border-[#E5D5E5]'
             }`}
         >
           <div className="w-full">
@@ -147,8 +147,8 @@ export default function Navbar({ showTopBar = true }) {
                 >
                   <button
                     className={`flex items-center whitespace-nowrap text-[13px] xl:text-sm font-semibold py-2 transition-colors ${location.pathname.startsWith('/sectors')
-                        ? 'text-brand-orange'
-                        : 'text-slate-800 hover:text-brand-orange'
+                      ? 'text-brand-orange'
+                      : 'text-slate-800 hover:text-brand-orange'
                       }`}
                   >
                     <span>Our Sectors</span>
@@ -197,42 +197,6 @@ export default function Navbar({ showTopBar = true }) {
                             </Link>
                           ))}
                         </div>
-
-                        {/* A-Z of Sector Locations Footer */}
-                        <div className="pt-3 border-t border-slate-100 mt-3 flex items-center justify-between">
-                          <Link
-                            to="/sectors#a-z-locations"
-                            onClick={() => setActiveDropdown(null)}
-                            className="inline-flex items-center space-x-2.5 text-xs sm:text-[13px] font-semibold text-[#0066CC] hover:text-brand-orange transition-colors group"
-                          >
-                            <svg
-                              className="w-4 h-4 flex-shrink-0 text-slate-700 group-hover:text-brand-orange transition-colors"
-                              viewBox="0 0 24 24"
-                              fill="none"
-                              stroke="currentColor"
-                              strokeWidth="1.8"
-                            >
-                              <circle cx="10" cy="10" r="7.5" stroke="currentColor" />
-                              <path d="M15.5 15.5L20.5 20.5" stroke="currentColor" strokeLinecap="round" />
-                              <text
-                                x="10"
-                                y="12.5"
-                                textAnchor="middle"
-                                fontSize="6"
-                                fontWeight="bold"
-                                fill="currentColor"
-                                stroke="none"
-                                fontFamily="'Inter', system-ui, -apple-system, sans-serif"
-                              >
-                                A-Z
-                              </text>
-                            </svg>
-                            <span>A-Z of Sector Locations</span>
-                          </Link>
-                          <span className="text-[11px] font-medium text-slate-400">
-                            1,200+ Sites
-                          </span>
-                        </div>
                       </div>
                     </div>
                   )}
@@ -246,8 +210,8 @@ export default function Navbar({ showTopBar = true }) {
                 >
                   <button
                     className={`flex items-center whitespace-nowrap text-[13px] xl:text-sm font-semibold py-2 transition-colors ${location.pathname.startsWith('/services')
-                        ? 'text-brand-orange'
-                        : 'text-slate-800 hover:text-brand-orange'
+                      ? 'text-brand-orange'
+                      : 'text-slate-800 hover:text-brand-orange'
                       }`}
                   >
                     <span>Our Services</span>
@@ -441,8 +405,8 @@ export default function Navbar({ showTopBar = true }) {
                   <NavLink
                     to="/esg"
                     className={`flex items-center whitespace-nowrap text-[13px] xl:text-sm font-semibold py-2 transition-colors ${location.pathname === '/esg'
-                        ? 'text-brand-orange'
-                        : 'text-slate-800 hover:text-brand-orange'
+                      ? 'text-brand-orange'
+                      : 'text-slate-800 hover:text-brand-orange'
                       }`}
                   >
                     <span>ESG</span>
@@ -541,9 +505,8 @@ export default function Navbar({ showTopBar = true }) {
                                 <Link
                                   to="/esg/diversity-equality-and-inclusion"
                                   onClick={() => setActiveDropdown(null)}
-                                  className={`flex items-center space-x-2.5 p-2 rounded-xl hover:bg-slate-50 font-medium transition-all group ${
-                                    location.pathname.startsWith('/esg/diversity') ? 'text-brand-orange bg-orange-50/50' : 'text-slate-700 hover:text-brand-orange'
-                                  }`}
+                                  className={`flex items-center space-x-2.5 p-2 rounded-xl hover:bg-slate-50 font-medium transition-all group ${location.pathname.startsWith('/esg/diversity') ? 'text-brand-orange bg-orange-50/50' : 'text-slate-700 hover:text-brand-orange'
+                                    }`}
                                 >
                                   <HeartHandshake className="w-4 h-4 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
                                   <span className="text-xs sm:text-[13px] font-semibold">Diversity, Equity and Inclusion</span>
@@ -591,11 +554,10 @@ export default function Navbar({ showTopBar = true }) {
                                 <Link
                                   to="/about/foundation"
                                   onClick={() => setActiveDropdown(null)}
-                                  className={`flex items-center space-x-2.5 p-2 rounded-xl hover:bg-slate-50 font-medium transition-all group ${
-                                    location.pathname.includes('foundation')
+                                  className={`flex items-center space-x-2.5 p-2 rounded-xl hover:bg-slate-50 font-medium transition-all group ${location.pathname.includes('foundation')
                                       ? 'text-brand-orange bg-orange-50/50'
                                       : 'text-slate-700 hover:text-brand-orange'
-                                  }`}
+                                    }`}
                                 >
                                   <Heart className="w-4 h-4 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
                                   <span className="text-xs sm:text-[13px] font-semibold">NEXAAGEN Foundation</span>
@@ -627,8 +589,8 @@ export default function Navbar({ showTopBar = true }) {
                   <NavLink
                     to="/about"
                     className={`flex items-center whitespace-nowrap text-[13px] xl:text-sm font-semibold py-2 transition-colors ${location.pathname === '/about' || location.pathname === '/vision-mission' || location.pathname === '/our-colleagues' || location.pathname === '/our-frontline-colleagues' || location.pathname === '/leadership-teams' || location.pathname === '/leadership' || location.pathname === '/true-values' || location.pathname === '/values' || location.pathname === '/awards-recognition' || location.pathname === '/awards' || location.pathname === '/service-awards' || location.pathname === '/careers' || location.pathname === '/jobs' || location.pathname === '/india-office-locations' || location.pathname === '/office-locations' || location.pathname === '/history-and-heritage' || location.pathname === '/history' || location.pathname.startsWith('/about')
-                        ? 'text-brand-orange'
-                        : 'text-slate-800 hover:text-brand-orange'
+                      ? 'text-brand-orange'
+                      : 'text-slate-800 hover:text-brand-orange'
                       }`}
                   >
                     <span>About Us</span>
@@ -700,9 +662,8 @@ export default function Navbar({ showTopBar = true }) {
                                 <Link
                                   to="/our-colleagues"
                                   onClick={() => setActiveDropdown(null)}
-                                  className={`flex items-center space-x-2.5 p-2 rounded-xl hover:bg-slate-50 font-medium transition-all group ${
-                                    location.pathname === '/our-colleagues' ? 'text-brand-orange bg-orange-50/50' : 'text-slate-700 hover:text-brand-orange'
-                                  }`}
+                                  className={`flex items-center space-x-2.5 p-2 rounded-xl hover:bg-slate-50 font-medium transition-all group ${location.pathname === '/our-colleagues' ? 'text-brand-orange bg-orange-50/50' : 'text-slate-700 hover:text-brand-orange'
+                                    }`}
                                 >
                                   <Users className="w-4 h-4 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
                                   <span className="text-xs sm:text-[13px] font-semibold">Our Colleagues</span>
@@ -711,9 +672,8 @@ export default function Navbar({ showTopBar = true }) {
                                 <Link
                                   to="/leadership-teams"
                                   onClick={() => setActiveDropdown(null)}
-                                  className={`flex items-center space-x-2.5 p-2 rounded-xl hover:bg-slate-50 font-medium transition-all group ${
-                                    location.pathname === '/leadership-teams' || location.pathname === '/leadership' ? 'text-brand-orange bg-orange-50/50' : 'text-slate-700 hover:text-brand-orange'
-                                  }`}
+                                  className={`flex items-center space-x-2.5 p-2 rounded-xl hover:bg-slate-50 font-medium transition-all group ${location.pathname === '/leadership-teams' || location.pathname === '/leadership' ? 'text-brand-orange bg-orange-50/50' : 'text-slate-700 hover:text-brand-orange'
+                                    }`}
                                 >
                                   <Building2 className="w-4 h-4 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
                                   <span className="text-xs sm:text-[13px] font-semibold">Leadership Team</span>
@@ -722,9 +682,8 @@ export default function Navbar({ showTopBar = true }) {
                                 <Link
                                   to="/true-values"
                                   onClick={() => setActiveDropdown(null)}
-                                  className={`flex items-center space-x-2.5 p-2 rounded-xl hover:bg-slate-50 font-medium transition-all group ${
-                                    location.pathname === '/true-values' || location.pathname === '/values' ? 'text-brand-orange bg-orange-50/50' : 'text-slate-700 hover:text-brand-orange'
-                                  }`}
+                                  className={`flex items-center space-x-2.5 p-2 rounded-xl hover:bg-slate-50 font-medium transition-all group ${location.pathname === '/true-values' || location.pathname === '/values' ? 'text-brand-orange bg-orange-50/50' : 'text-slate-700 hover:text-brand-orange'
+                                    }`}
                                 >
                                   <Award className="w-4 h-4 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
                                   <span className="text-xs sm:text-[13px] font-semibold">TRUE Values</span>
@@ -733,9 +692,8 @@ export default function Navbar({ showTopBar = true }) {
                                 <Link
                                   to="/awards-recognition"
                                   onClick={() => setActiveDropdown(null)}
-                                  className={`flex items-center space-x-2.5 p-2 rounded-xl hover:bg-slate-50 font-medium transition-all group ${
-                                    location.pathname === '/awards-recognition' || location.pathname === '/awards' || location.pathname === '/service-awards' ? 'text-brand-orange bg-orange-50/50' : 'text-slate-700 hover:text-brand-orange'
-                                  }`}
+                                  className={`flex items-center space-x-2.5 p-2 rounded-xl hover:bg-slate-50 font-medium transition-all group ${location.pathname === '/awards-recognition' || location.pathname === '/awards' || location.pathname === '/service-awards' ? 'text-brand-orange bg-orange-50/50' : 'text-slate-700 hover:text-brand-orange'
+                                    }`}
                                 >
                                   <Trophy className="w-4 h-4 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
                                   <span className="text-xs sm:text-[13px] font-semibold">Awards & Recognition</span>
@@ -744,9 +702,8 @@ export default function Navbar({ showTopBar = true }) {
                                 <Link
                                   to="/careers"
                                   onClick={() => setActiveDropdown(null)}
-                                  className={`flex items-center space-x-2.5 p-2 rounded-xl hover:bg-slate-50 font-medium transition-all group ${
-                                    location.pathname === '/careers' || location.pathname === '/jobs' ? 'text-brand-orange bg-orange-50/50' : 'text-slate-700 hover:text-brand-orange'
-                                  }`}
+                                  className={`flex items-center space-x-2.5 p-2 rounded-xl hover:bg-slate-50 font-medium transition-all group ${location.pathname === '/careers' || location.pathname === '/jobs' ? 'text-brand-orange bg-orange-50/50' : 'text-slate-700 hover:text-brand-orange'
+                                    }`}
                                 >
                                   <Flag className="w-4 h-4 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
                                   <span className="text-xs sm:text-[13px] font-semibold">Careers</span>
@@ -755,9 +712,8 @@ export default function Navbar({ showTopBar = true }) {
                                 <Link
                                   to="/india-office-locations"
                                   onClick={() => setActiveDropdown(null)}
-                                  className={`flex items-center space-x-2.5 p-2 rounded-xl hover:bg-slate-50 font-medium transition-all group ${
-                                    location.pathname === '/india-office-locations' || location.pathname === '/office-locations' ? 'text-brand-orange bg-orange-50/50' : 'text-slate-700 hover:text-brand-orange'
-                                  }`}
+                                  className={`flex items-center space-x-2.5 p-2 rounded-xl hover:bg-slate-50 font-medium transition-all group ${location.pathname === '/india-office-locations' || location.pathname === '/office-locations' ? 'text-brand-orange bg-orange-50/50' : 'text-slate-700 hover:text-brand-orange'
+                                    }`}
                                 >
                                   <MapPin className="w-4 h-4 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
                                   <span className="text-xs sm:text-[13px] font-semibold">NEXAAGEN India Office Locations</span>
@@ -778,9 +734,8 @@ export default function Navbar({ showTopBar = true }) {
                                 <Link
                                   to="/history-and-heritage"
                                   onClick={() => setActiveDropdown(null)}
-                                  className={`flex items-center space-x-2.5 p-2 rounded-xl hover:bg-slate-50 font-medium transition-all group ${
-                                    location.pathname === '/history-and-heritage' || location.pathname === '/history' ? 'text-brand-orange bg-orange-50/50' : 'text-slate-700 hover:text-brand-orange'
-                                  }`}
+                                  className={`flex items-center space-x-2.5 p-2 rounded-xl hover:bg-slate-50 font-medium transition-all group ${location.pathname === '/history-and-heritage' || location.pathname === '/history' ? 'text-brand-orange bg-orange-50/50' : 'text-slate-700 hover:text-brand-orange'
+                                    }`}
                                 >
                                   <History className="w-4 h-4 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
                                   <span className="text-xs sm:text-[13px] font-semibold">History & Heritage</span>
@@ -789,11 +744,10 @@ export default function Navbar({ showTopBar = true }) {
                                 <Link
                                   to="/about/diversity-equality-and-inclusion"
                                   onClick={() => setActiveDropdown(null)}
-                                  className={`flex items-center space-x-2.5 p-2 rounded-xl hover:bg-slate-50 font-medium transition-all group ${
-                                    location.pathname.startsWith('/about/diversity') || (location.pathname.includes('diversity') && !location.pathname.startsWith('/esg'))
+                                  className={`flex items-center space-x-2.5 p-2 rounded-xl hover:bg-slate-50 font-medium transition-all group ${location.pathname.startsWith('/about/diversity') || (location.pathname.includes('diversity') && !location.pathname.startsWith('/esg'))
                                       ? 'text-brand-orange bg-orange-50/50'
                                       : 'text-slate-700 hover:text-brand-orange'
-                                  }`}
+                                    }`}
                                 >
                                   <HeartHandshake className="w-4 h-4 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
                                   <span className="text-xs sm:text-[13px] font-semibold">Diversity, Equity & Inclusion</span>
@@ -802,11 +756,10 @@ export default function Navbar({ showTopBar = true }) {
                                 <Link
                                   to="/about/our-brands"
                                   onClick={() => setActiveDropdown(null)}
-                                  className={`flex items-center space-x-2.5 p-2 rounded-xl hover:bg-slate-50 font-medium transition-all group ${
-                                    location.pathname.includes('our-brands') || location.pathname.includes('brands')
+                                  className={`flex items-center space-x-2.5 p-2 rounded-xl hover:bg-slate-50 font-medium transition-all group ${location.pathname.includes('our-brands') || location.pathname.includes('brands')
                                       ? 'text-brand-orange bg-orange-50/50'
                                       : 'text-slate-700 hover:text-brand-orange'
-                                  }`}
+                                    }`}
                                 >
                                   <Layers className="w-4 h-4 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
                                   <span className="text-xs sm:text-[13px] font-semibold">Our Brands</span>
@@ -815,11 +768,10 @@ export default function Navbar({ showTopBar = true }) {
                                 <Link
                                   to="/about/accreditations"
                                   onClick={() => setActiveDropdown(null)}
-                                  className={`flex items-center space-x-2.5 p-2 rounded-xl hover:bg-slate-50 font-medium transition-all group ${
-                                    location.pathname.includes('accreditations')
+                                  className={`flex items-center space-x-2.5 p-2 rounded-xl hover:bg-slate-50 font-medium transition-all group ${location.pathname.includes('accreditations')
                                       ? 'text-brand-orange bg-orange-50/50'
                                       : 'text-slate-700 hover:text-brand-orange'
-                                  }`}
+                                    }`}
                                 >
                                   <ShieldCheck className="w-4 h-4 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
                                   <span className="text-xs sm:text-[13px] font-semibold">Accreditations & Certification</span>
@@ -828,11 +780,10 @@ export default function Navbar({ showTopBar = true }) {
                                 <Link
                                   to="/about/foundation"
                                   onClick={() => setActiveDropdown(null)}
-                                  className={`flex items-center space-x-2.5 p-2 rounded-xl hover:bg-slate-50 font-medium transition-all group ${
-                                    location.pathname.includes('foundation')
+                                  className={`flex items-center space-x-2.5 p-2 rounded-xl hover:bg-slate-50 font-medium transition-all group ${location.pathname.includes('foundation')
                                       ? 'text-brand-orange bg-orange-50/50'
                                       : 'text-slate-700 hover:text-brand-orange'
-                                  }`}
+                                    }`}
                                 >
                                   <Heart className="w-4 h-4 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
                                   <span className="text-xs sm:text-[13px] font-semibold">NEXAAGEN Foundation</span>
@@ -841,11 +792,10 @@ export default function Navbar({ showTopBar = true }) {
                                 <Link
                                   to="/about/global-locations"
                                   onClick={() => setActiveDropdown(null)}
-                                  className={`flex items-center space-x-2.5 p-2 rounded-xl hover:bg-slate-50 font-medium transition-all group ${
-                                    (location.pathname === '/about/global-locations' || location.pathname === '/global-locations' || location.pathname === '/locations' || location.pathname === '/about/locations')
+                                  className={`flex items-center space-x-2.5 p-2 rounded-xl hover:bg-slate-50 font-medium transition-all group ${(location.pathname === '/about/global-locations' || location.pathname === '/global-locations' || location.pathname === '/locations' || location.pathname === '/about/locations')
                                       ? 'text-brand-orange bg-orange-50/50'
                                       : 'text-slate-700 hover:text-brand-orange'
-                                  }`}
+                                    }`}
                                 >
                                   <Globe className="w-4 h-4 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
                                   <span className="text-xs sm:text-[13px] font-semibold">Global Locations</span>
@@ -867,19 +817,17 @@ export default function Navbar({ showTopBar = true }) {
                 >
                   <button
                     onClick={() => setActiveDropdown(activeDropdown === 'news' ? null : 'news')}
-                    className={`flex items-center whitespace-nowrap text-[13px] xl:text-sm font-semibold py-1.5 px-3 rounded-xl transition-all duration-200 ${
-                      activeDropdown === 'news'
+                    className={`flex items-center whitespace-nowrap text-[13px] xl:text-sm font-semibold py-1.5 px-3 rounded-xl transition-all duration-200 ${activeDropdown === 'news'
                         ? 'bg-orange-50/90 text-brand-orange'
                         : location.pathname.startsWith('/news') || location.pathname.startsWith('/case-studies') || location.pathname.startsWith('/customer-stories')
                           ? 'text-brand-orange'
                           : 'text-slate-800 hover:text-brand-orange'
-                    }`}
+                      }`}
                   >
                     <span>News & Media</span>
                     <ChevronDown
-                      className={`ml-1.5 w-4 h-4 transition-transform duration-200 ${
-                        activeDropdown === 'news' ? 'rotate-180 text-brand-orange' : 'text-slate-400'
-                      }`}
+                      className={`ml-1.5 w-4 h-4 transition-transform duration-200 ${activeDropdown === 'news' ? 'rotate-180 text-brand-orange' : 'text-slate-400'
+                        }`}
                     />
                   </button>
 
@@ -890,11 +838,10 @@ export default function Navbar({ showTopBar = true }) {
                         <Link
                           to="/news"
                           onClick={() => setActiveDropdown(null)}
-                          className={`flex items-center space-x-3 px-3.5 py-2.5 rounded-xl transition-all duration-150 group ${
-                            location.pathname === '/news' || (location.pathname.startsWith('/news') && !location.pathname.includes('case-studies'))
+                          className={`flex items-center space-x-3 px-3.5 py-2.5 rounded-xl transition-all duration-150 group ${location.pathname === '/news' || (location.pathname.startsWith('/news') && !location.pathname.includes('case-studies'))
                               ? 'bg-orange-50/70 text-brand-orange font-semibold'
                               : 'text-slate-800 hover:bg-slate-50 hover:text-brand-orange font-medium'
-                          }`}
+                            }`}
                         >
                           <ArrowRight className="w-4 h-4 text-slate-500 group-hover:text-brand-orange group-hover:translate-x-0.5 transition-all flex-shrink-0" />
                           <span className="text-sm">News</span>
@@ -904,11 +851,10 @@ export default function Navbar({ showTopBar = true }) {
                         <Link
                           to="/case-studies"
                           onClick={() => setActiveDropdown(null)}
-                          className={`flex items-center space-x-3 px-3.5 py-2.5 rounded-xl transition-all duration-150 group ${
-                            location.pathname.startsWith('/case-studies') || location.pathname.startsWith('/customer-stories')
+                          className={`flex items-center space-x-3 px-3.5 py-2.5 rounded-xl transition-all duration-150 group ${location.pathname.startsWith('/case-studies') || location.pathname.startsWith('/customer-stories')
                               ? 'bg-orange-50/70 text-brand-orange font-semibold'
                               : 'text-slate-800 hover:bg-slate-50 hover:text-brand-orange font-medium'
-                          }`}
+                            }`}
                         >
                           <Contact className="w-4 h-4 text-slate-500 group-hover:text-brand-orange transition-colors flex-shrink-0" />
                           <span className="text-sm">Case Studies</span>
@@ -945,11 +891,10 @@ export default function Navbar({ showTopBar = true }) {
                     setSearchOpen(!searchOpen);
                     if (mobileMenuOpen) setMobileMenuOpen(false);
                   }}
-                  className={`p-2 rounded-lg transition-colors ${
-                    searchOpen
+                  className={`p-2 rounded-lg transition-colors ${searchOpen
                       ? 'text-brand-orange bg-orange-50'
                       : 'text-slate-600 hover:text-brand-navy'
-                  }`}
+                    }`}
                   aria-label="Search"
                 >
                   {searchOpen ? <X className="w-5 h-5" /> : <Search className="w-5 h-5" />}
@@ -1013,35 +958,6 @@ export default function Navbar({ showTopBar = true }) {
                             All Sectors Overview →
                           </Link>
                         </div>
-                        <Link
-                          to="/sectors#a-z-locations"
-                          onClick={() => setMobileMenuOpen(false)}
-                          className="flex items-center space-x-2 px-3 py-2 text-sm font-semibold text-[#0066CC] hover:text-brand-orange"
-                        >
-                          <svg
-                            className="w-4 h-4 flex-shrink-0 text-[#0066CC]"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            strokeWidth="1.8"
-                          >
-                            <circle cx="10" cy="10" r="7.5" stroke="currentColor" />
-                            <path d="M15.5 15.5L20.5 20.5" stroke="currentColor" strokeLinecap="round" />
-                            <text
-                              x="10"
-                              y="12.5"
-                              textAnchor="middle"
-                              fontSize="6"
-                              fontWeight="bold"
-                              fill="currentColor"
-                              stroke="none"
-                              fontFamily="'Inter', system-ui, -apple-system, sans-serif"
-                            >
-                              A-Z
-                            </text>
-                          </svg>
-                          <span>A-Z of Sector Locations</span>
-                        </Link>
                         {sectorsData.map((s) => (
                           <Link
                             key={s.id}
@@ -1289,9 +1205,8 @@ export default function Navbar({ showTopBar = true }) {
                     >
                       <span>News & Media</span>
                       <ChevronDown
-                        className={`w-4 h-4 transition-transform duration-200 ${
-                          mobileSubmenu === 'news' ? 'rotate-180 text-brand-orange' : 'text-slate-400'
-                        }`}
+                        className={`w-4 h-4 transition-transform duration-200 ${mobileSubmenu === 'news' ? 'rotate-180 text-brand-orange' : 'text-slate-400'
+                          }`}
                       />
                     </button>
 

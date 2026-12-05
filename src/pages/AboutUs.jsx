@@ -313,7 +313,7 @@ export default function AboutUs() {
                   />
                 </div>
                 <span className="inline-block px-4 py-1.5 rounded-full text-[11px] sm:text-xs font-heading font-extrabold tracking-widest text-[#F58220] bg-orange-500/10 border border-orange-500/20 uppercase">
-                  Corporate Profile | Proposed Business Activities
+                  Corporate Profile | Core Business Activities
                 </span>
               </div>
 
@@ -326,7 +326,7 @@ export default function AboutUs() {
                   SMARTER SPACES. SEAMLESS OPERATIONS.
                 </p>
                 <p className="text-xs sm:text-sm lg:text-base text-slate-300 font-normal leading-relaxed pt-1">
-                  An integrated facility management partner proposed for specialized and everyday operating environments, delivering safe, efficient, and dependable operations across corporate, healthcare, pharmaceutical, hospitality, and industrial sectors.
+                  An integrated facility management partner for specialized and everyday operating environments, delivering safe, efficient, and dependable operations across corporate, healthcare, pharmaceutical, hospitality, and industrial sectors.
                 </p>
               </div>
 
@@ -346,7 +346,7 @@ export default function AboutUs() {
                 </div>
                 <div className="p-4 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm">
                   <span className="text-2xl sm:text-3xl font-black text-purple-400 block">10</span>
-                  <span className="text-xs text-slate-300 font-medium">Proposed MOA Activities</span>
+                  <span className="text-xs text-slate-300 font-medium">MOA Activities</span>
                 </div>
               </div>
 
@@ -362,7 +362,7 @@ export default function AboutUs() {
                   href="#capabilities"
                   className="px-6 py-3 rounded-full text-xs sm:text-sm font-bold text-white bg-white/10 hover:bg-white/20 border border-white/20 transition-all"
                 >
-                  Proposed Activities (10 Objects)
+                  Core Activities (10 Objects)
                 </a>
               </div>
 
@@ -548,10 +548,10 @@ export default function AboutUs() {
               Comprehensive Service Matrix
             </span>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-heading font-black text-[#0B1B3D] tracking-tight">
-              Proposed MOA Business Activities
+              MOA Business Activities
             </h2>
             <p className="text-sm sm:text-base text-slate-600 mt-3 leading-relaxed">
-              Core business streams proposed for NEXAAGEN in its Memorandum of Association, spanning specialized and everyday facility operations.
+              Core business streams for NEXAAGEN in its Memorandum of Association, spanning specialized and everyday facility operations.
             </p>
           </div>
 
@@ -832,7 +832,7 @@ export default function AboutUs() {
                   NEXAAGEN INTEGRATED FACILITY MANAGEMENT SERVICES PRIVATE LIMITED
                 </p>
                 <p className="text-xs sm:text-sm text-slate-300 leading-relaxed max-w-xl">
-                  Proposed business activities cover integrated facility management, sector-specific operations, housekeeping, technical maintenance, engineering, project management, hygiene services and consultancy.
+                  Business activities cover integrated facility management, sector-specific operations, housekeeping, technical maintenance, engineering, project management, hygiene services and consultancy.
                 </p>
               </div>
 

@@ -37,7 +37,7 @@ export default function GlobalLocations() {
 
   const regions = ['All', 'Asia Pacific', 'Middle East', 'UK & Europe'];
 
-  // All 13 Global Locations matching reference screenshots exactly
+  // Registered Indian Location
   const globalLocations = [
     {
       id: 'india',
@@ -51,126 +51,6 @@ export default function GlobalLocations() {
       hasSubBranches: true,
       subBranchesCount: 14,
       subBranchesLink: '/india-office-locations'
-    },
-    {
-      id: 'uk-ireland',
-      country: 'UK & Ireland',
-      flag: '🇬🇧',
-      region: 'UK & Europe',
-      address: 'New Century House, The Havens, Ipswich, Suffolk, IP3 9SJ, United Kingdom',
-      phone: '0800 614 678',
-      displayUrl: 'nexaagen.com/uk',
-      webLink: '/contact'
-    },
-    {
-      id: 'thailand',
-      country: 'Thailand',
-      flag: '🇹🇭',
-      region: 'Asia Pacific',
-      address: '235 Soi Sukhumvit 101 (Punnavithi), Sukhumvit Road, Bangchak, Prakanong, Bangkok, 10260, Thailand',
-      phone: '+66 2 741 8800',
-      displayUrl: 'nexaagen.com/th',
-      webLink: '/contact'
-    },
-    {
-      id: 'australia',
-      country: 'Australia',
-      flag: '🇦🇺',
-      region: 'Asia Pacific',
-      address: '183 Great Eastern Hwy, Belmont 6104, Australia',
-      phone: '+61 1300 723 777',
-      displayUrl: 'nexaagen.com/au',
-      webLink: '/contact'
-    },
-    {
-      id: 'new-zealand',
-      country: 'New Zealand',
-      flag: '🇳🇿',
-      region: 'Asia Pacific',
-      address: 'Level 4, 26 Virginia Avenue East, Eden Terrace, Auckland, 1021, New Zealand',
-      phone: '+64 9 300 9900',
-      displayUrl: 'nexaagen.com/nz',
-      webLink: '/contact'
-    },
-    {
-      id: 'cambodia',
-      country: 'Cambodia',
-      flag: '🇰🇭',
-      region: 'Asia Pacific',
-      address: 'Ground Floor, Building B5 (Factory Phnom Penh) No 1159, Road National No 2, Sangkat Chak Ang-Re Leu, Khan Mean Chey, Phnom Penh 120601, Cambodia',
-      phone: '+855 17 997 111',
-      displayUrl: 'nexaagen.com/kh/',
-      webLink: '/contact'
-    },
-    {
-      id: 'indonesia',
-      country: 'Indonesia',
-      flag: '🇮🇩',
-      region: 'Asia Pacific',
-      address: 'DKI Jakarta Cibis Park Lot 411, Jl. TB Simatupang No.2, RT.13/RW.5, Cilandak Tim., Kec. Ps. Minggu, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12560 Indonesia',
-      phone: '+62 21 39705055',
-      displayUrl: 'nexaagen.com/id/',
-      webLink: '/contact'
-    },
-    {
-      id: 'malaysia',
-      country: 'Malaysia',
-      flag: '🇲🇾',
-      region: 'Asia Pacific',
-      address: 'Unit 10-01, Level 10, Tower 2A, UOA Business Park, No.1, Jalan Pengaturcara U1/51A, 40150 Shah Alam Selangor, Malaysia',
-      phone: '+60 3 5569 1188',
-      displayUrl: 'nexaagen.com/my',
-      webLink: '/contact'
-    },
-    {
-      id: 'saudi-arabia',
-      country: 'Saudi Arabia',
-      flag: '🇸🇦',
-      region: 'Middle East',
-      address: '8312, King Saudi Rd, Zahid Business Park, Al-Swaryee Dist, Jeddah, Saudi Arabia. P.O. Box 1588',
-      phone: '+966 12 607 6108',
-      displayUrl: 'nexaagen.com/sa/',
-      webLink: '/contact'
-    },
-    {
-      id: 'singapore',
-      country: 'Singapore',
-      flag: '🇸🇬',
-      region: 'Asia Pacific',
-      address: '750 Chai Chee Road, #03-01 ESR BizPark @ Chai Chee, Singapore 469000',
-      phone: '+65 6841 4498',
-      displayUrl: 'nexaagen.com/sg/',
-      webLink: '/contact'
-    },
-    {
-      id: 'uae',
-      country: 'United Arab Emirates',
-      flag: '🇦🇪',
-      region: 'Middle East',
-      address: 'PO Box 116426, Al Quoz 3, Dubai, United Arab Emirates',
-      phone: '+971 (0) 4 454 6090',
-      displayUrl: 'nexaagen.com/ae/',
-      webLink: '/contact'
-    },
-    {
-      id: 'philippines',
-      country: 'Philippines',
-      flag: '🇵🇭',
-      region: 'Asia Pacific',
-      address: 'Unit 1001, 10/F Mega Tower, EDSA cor. J. Vargas Avenue, Mandaluyong City 1550',
-      phone: '+63 2 8721 4324',
-      displayUrl: 'nexaagen.com/ph/',
-      webLink: '/contact'
-    },
-    {
-      id: 'abu-dhabi',
-      country: 'Abu Dhabi',
-      flag: '🇦🇪',
-      region: 'Middle East',
-      address: 'NEXAAGEN United Service Emirates LLC, Po Box 35561, office 308 Al Fahim HQ Building Mussafah, Abu Dhabi, UAE',
-      phone: '+971 2 671 8455',
-      displayUrl: 'nexaagen.com/ae/',
-      webLink: '/contact'
     }
   ];
 

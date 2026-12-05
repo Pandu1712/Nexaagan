@@ -175,65 +175,20 @@ export default function Apprenticeships() {
         </div>
       </section>
 
-      {/* SECTION 4: GLOBAL LOCATIONS FOR REGIONAL OPPORTUNITY (Reference Image 4) */}
-      <section className="py-3 sm:py-5 container-custom">
-        <div className="relative rounded-3xl overflow-hidden min-h-[300px] sm:min-h-[340px] flex items-center justify-center p-6 sm:p-10 lg:p-12 text-center text-white shadow-2xl">
-          {/* Background: Modern architectural glass atrium with colleagues */}
-          <div className="absolute inset-0 z-0">
-            <img
-              src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=2000&q=85"
-              alt="Global corporate glass architecture with colleagues"
-              className="w-full h-full object-cover object-center"
-            />
-            <div className="absolute inset-0 bg-slate-950/65" />
-          </div>
-
-          {/* Dot Matrix Pattern Overlay */}
-          <div 
-            className="absolute inset-0 opacity-25 pointer-events-none z-10"
-            style={{
-              backgroundImage: 'radial-gradient(#ffffff 1.2px, transparent 1.2px)',
-              backgroundSize: '24px 24px'
-            }}
-          />
-
-          {/* Center Content */}
-          <div className="relative z-20 max-w-3xl mx-auto space-y-6">
-            <h2 className="text-xl sm:text-2xl lg:text-3xl xl:text-[34px] font-heading font-bold text-white tracking-tight leading-snug">
-              <span className="block sm:inline sm:whitespace-nowrap">View our Global Locations</span>{' '}
-              <br className="hidden sm:inline" />
-              <span className="block sm:inline sm:whitespace-nowrap">for Regional Opportunity</span>
-            </h2>
-
-            <p className="text-slate-200 text-sm sm:text-base lg:text-lg font-normal max-w-2xl mx-auto leading-relaxed">
-              We’re always on the lookout for passionate, dynamic, and talented individuals who are seek opportunity and learning.
-            </p>
-
-            <div className="pt-2">
-              <Link
-                to="/a-z-of-spaces-and-places"
-                className="inline-flex items-center justify-center px-8 py-3.5 rounded-full font-heading font-bold text-sm text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/30 hover:scale-105 transition-all duration-300 group"
-              >
-                <MapPin className="w-4 h-4 mr-2" />
-                <span>Global Locations</span>
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* SECTION 5: TEAM STORIES (Reference Image 5) */}
-      <section className="py-4 sm:py-6 container-custom border-t border-slate-100">
+      {/* SECTION 5: TEAM STORIES */}
+      <section className="py-4 sm:py-6 container-custom">
         <div className="space-y-6">
           {/* Header & View All Button */}
-          <div className="text-center space-y-4 max-w-2xl mx-auto">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-              NEXAAGEN team stories
-            </h2>
-            <p className="text-base sm:text-lg text-slate-600">
-              Inspiring career stories from the NEXAAGEN team
-            </p>
-            <div className="pt-2">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 text-left">
+            <div className="space-y-1.5 max-w-2xl">
+              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
+                NEXAAGEN team stories
+              </h2>
+              <p className="text-base sm:text-lg text-slate-600">
+                Inspiring career stories from the NEXAAGEN team
+              </p>
+            </div>
+            <div className="flex-shrink-0">
               <Link
                 to="/news"
                 className="inline-flex items-center px-7 py-3 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300"

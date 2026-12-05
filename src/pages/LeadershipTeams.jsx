@@ -23,104 +23,6 @@ export default function LeadershipTeams() {
   const [selectedArticle, setSelectedArticle] = useState(null);
   const [activeTab, setActiveTab] = useState('group');
 
-  // Executive Leaders Data (Matching Screenshots 1, 2, 3)
-  const groupLeaders = [
-    {
-      id: 'rob-legge',
-      name: 'Rob Legge',
-      title: 'Group Chief Executive Officer',
-      image: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80',
-      bio: 'Rob Legge has been pivotal in the facilities management sector since establishing Servest in 1997. His strategic leadership was critical in scaling multinational operations, pioneering people-first facility services, and leading NEXAAGEN through transformational global growth.',
-      fullBio: `Rob Legge has dedicated nearly three decades to elevating facilities management into a core strategic driver for global enterprises. 
-
-Under his leadership, NEXAAGEN delivers market-leading integrated facility solutions across 18+ international markets, prioritizing colleague welfare, cutting-edge technological innovation, and measurable ESG milestones. 
-
-Rob is passionate about our 'Making People and Places the Best They Can Be' mission, championing frontline training programmes, apprentice academies, and sustainable enterprise governance across our 7,000-strong global workforce.`,
-      credentials: ['Founder, Servest (1997)', 'Fellow, Institute of Workplace and Facilities Management', 'Global CEO, NEXAAGEN Group'],
-      location: 'London & Global HQ'
-    },
-    {
-      id: 'gary-mcgaghey',
-      name: 'Gary McGaghey',
-      title: 'Group Chief Financial Officer',
-      image: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=600&q=80',
-      bio: 'Gary joined NEXAAGEN in 2023 bringing a wealth of experience in building world class finance teams and delivering organic and acquisitive growth across multi-territory industrial and commercial operations.',
-      fullBio: `Gary McGaghey brings extensive international C-suite leadership across FTSE and private-equity-backed enterprises. 
-
-At NEXAAGEN, Gary steers global financial strategy, capital allocation, M&A integration, and digital financial governance to support sustainable long-term enterprise value creation. 
-
-His background spans leading complex balance-sheet transformations, enterprise ERP modernizations, and cross-border commercial joint ventures across the UK, Europe, and the Asia-Pacific region.`,
-      credentials: ['Chartered Management Accountant (FCMA)', 'Ex-CFO, Multinational Industrial Groups', 'Harvard Business School Executive Alum'],
-      location: 'London Corporate Office'
-    },
-    {
-      id: 'daniel-dickson',
-      name: 'Daniel Dickson',
-      title: 'Chief Executive Officer, UK & Ireland',
-      image: 'https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=600&q=80',
-      bio: 'Daniel started his career in a leading M&A consultancy firm, before moving into facilities management in 2012. He quickly excelled through senior operational roles and now heads regional UK and Ireland operations.',
-      fullBio: `Daniel Dickson oversees comprehensive service delivery across critical commercial hubs, government infrastructure, healthcare facilities, and major private estates throughout the UK and Ireland.
-
-Having joined the industry in 2012 after early work in corporate finance, Daniel combines rigorous analytical precision with an empathetic, people-centred operational leadership style. 
-
-He champions workplace wellness, operational safety excellence, and our pioneering apprentice academies.`,
-      credentials: ['BSc (Hons) Economics', 'Board Member, Business Leaders Council', 'CEO, NEXAAGEN UK & Ireland'],
-      location: 'London & Manchester Operations'
-    },
-    {
-      id: 'roland-salameh',
-      name: 'Roland Salameh',
-      title: 'Chief Executive Officer, APAC & ME',
-      image: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=600&q=80',
-      bio: 'Roland has a strong track record in business growth, transformation and change management. He has led various organisations around the Asia Pacific and Middle East regions to record operational heights.',
-      fullBio: `Roland Salameh leads NEXAAGEN's rapidly expanding footprint across the Asia-Pacific and Middle East regions, overseeing landmark contracts across premier international aviation hubs, hyperscale data centres, technology parks, and educational campuses.
-
-With over 25 years of cross-border management experience, Roland is recognized for building agile operational teams, driving large-scale digital telemetry adoption, and delivering high-impact social value initiatives across diverse cultural markets.`,
-      credentials: ['MBA International Business', 'Member, Asia-Pacific Infrastructure Forum', 'CEO, NEXAAGEN APAC & ME'],
-      location: 'Singapore Regional Hub'
-    },
-    {
-      id: 'scott-thorn-davis',
-      name: 'Scott Thorn Davis',
-      title: 'Group General Counsel',
-      image: 'https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=600&q=80',
-      bio: 'Scott has been in the facilities management industry since 2019. He started his career at Rentokil Initial before joining NEXAAGEN, overseeing international legal governance and compliance.',
-      fullBio: `Scott Thorn Davis leads NEXAAGEN's legal, regulatory, and corporate governance division globally. 
-
-Before joining NEXAAGEN, Scott developed extensive in-house legal expertise at Rentokil Initial and leading international commercial law firms. 
-
-His purview encompasses multinational contract negotiations, joint ventures, data ethics, modern human rights compliance, and maintaining transparent corporate accountability across all operating jurisdictions.`,
-      credentials: ['Solicitor of the Senior Courts of England & Wales', 'LL.B (Hons) Corporate Law', 'Group General Counsel, NEXAAGEN'],
-      location: 'London HQ'
-    },
-    {
-      id: 'ketan-patel',
-      name: 'Ketan Patel',
-      title: 'Group Chief Information Officer',
-      image: 'https://images.unsplash.com/photo-1531891437562-4301cf35b7e4?auto=format&fit=crop&w=600&q=80',
-      bio: 'Ketan joined NEXAAGEN in 2023, bringing a wealth of experience in leading digital strategy. He has been the driving force behind our cloud data platforms and smart building IoT sensor rollouts.',
-      fullBio: `Ketan Patel directs NEXAAGEN's digital transformation roadmap, implementing real-time facility telemetry, predictive maintenance AI, and enterprise-grade cybersecurity architectures across all client facilities.
-
-With deep experience across retail, logistics, and technical infrastructure sectors, Ketan's mandate is to transform frontline data into actionable operational insights for facility managers, reducing energy consumption and optimizing physical space utilization.`,
-      credentials: ['MSc Information Systems', 'Certified Information Security Manager (CISM)', 'Group CIO, NEXAAGEN'],
-      location: 'London & Tech Labs'
-    },
-    {
-      id: 'dan-barber',
-      name: 'Dan Barber',
-      title: 'Group Chief Communications Officer',
-      image: 'https://images.unsplash.com/photo-1501196354995-cbb51c65aaea?auto=format&fit=crop&w=600&q=80',
-      bio: 'Dan’s three-decade-long communications and brand management career has been marked by significant launches, achievements and collaborations with top-tier international corporations.',
-      fullBio: `Dan Barber directs NEXAAGEN's global brand strategy, internal colleague engagement, corporate media relations, and stakeholder communications. 
-
-With more than thirty years of executive communications experience across multinational consumer and enterprise brands, Dan spearheads campaigns that reinforce our mission: making people and places the best they can be.
-
-He also oversees our frontline recognition programmes, including NEXAAGEN TRUE Stars, celebrating everyday operational excellence.`,
-      credentials: ['BA (Hons) Media & Communications', 'Chartered Institute of Public Relations (FCIPR)', 'Group CCO, NEXAAGEN'],
-      location: 'London HQ'
-    }
-  ];
-
   // Leadership Team News Data (Matching Screenshot 4)
   const leadershipNews = [
     {
@@ -255,42 +157,45 @@ Gary brings decades of strategic financial stewardship across multinational indu
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
             {[
               {
-                name: 'Rob Legge',
-                role: 'Group Chief Executive Officer',
-                initials: 'RL',
+                id: 'leader-1',
+                name: '[Name]',
+                role: '[Role]',
+                initials: '01',
                 circleClass: 'bg-gradient-to-br from-[#3B0764] to-[#581C87] text-[#F5E7C6]',
                 bullets: [
-                  'Nearly 30 years scaling integrated facilities management since 1997',
-                  'Multi-territory enterprise operations across 7,000+ colleagues',
-                  'Pioneered people-first compliance, frontline academies & ESG governance',
+                  '[Years in FM, pharma or healthcare operations]',
+                  '[Companies and sites run, with scale]',
+                  '[One concrete achievement]',
                 ],
               },
               {
-                name: 'Roland Salameh',
-                role: 'Chief Executive Officer, APAC & ME',
-                initials: 'RS',
+                id: 'leader-2',
+                name: '[Name]',
+                role: '[Role]',
+                initials: '02',
                 circleClass: 'bg-gradient-to-br from-[#D4AF37] to-[#C59B27] text-[#240046]',
                 bullets: [
-                  '25+ years leading cross-border infrastructure and FM operations',
-                  'Delivered regulated aviation, data centre & campus contracts at scale',
-                  'Built high-reliability technical teams with digital telemetry adoption',
+                  '[Years in FM, pharma or healthcare operations]',
+                  '[Companies and sites run, with scale]',
+                  '[One concrete achievement]',
                 ],
               },
               {
-                name: 'Ketan Patel',
-                role: 'Group Chief Information Officer',
-                initials: 'KP',
+                id: 'leader-3',
+                name: '[Name]',
+                role: '[Role]',
+                initials: '03',
                 circleClass: 'bg-gradient-to-br from-[#581C87] to-[#3B0764] text-[#F3E2B8]',
                 bullets: [
-                  'Enterprise digital transformation & smart-building IoT leadership',
-                  'Architected cloud compliance platforms & sensor-driven site reporting',
-                  'Automated audit-ready logbooks, SLA telemetry & predictive maintenance',
+                  '[Years in FM, pharma or healthcare operations]',
+                  '[Companies and sites run, with scale]',
+                  '[One concrete achievement]',
                 ],
               },
             ].map((member) => (
               <div
-                key={member.name}
-                className="bg-[#F3EAF3] rounded-3xl p-6 sm:p-7 space-y-5 shadow-sm hover:shadow-md transition-shadow"
+                key={member.id}
+                className="card-fx bg-[#F3EAF3] hover:bg-[#FAF5FC] rounded-3xl p-6 sm:p-7 space-y-5 shadow-sm hover:-translate-y-1.5"
               >
                 <div className="flex items-center space-x-4">
                   <div
@@ -325,74 +230,25 @@ Gary brings decades of strategic financial stewardship across multinational indu
               Advisors:
             </span>
             <span className="text-[#F3EAF3]">
-              cGMP Pharmaceutical Validation &amp; EHS Compliance Advisory • Smart MEP Engineering &amp; Telemetry Council
+              [Name, background] &nbsp;•&nbsp; [Name, background]
             </span>
           </div>
         </div>
       </section>
 
       {/* ========================================================================= */}
-      {/* SECTION 2: LEADERS GRID (Screenshots 2 & 3)                               */}
-      {/* ========================================================================= */}
-      <section className="py-4 sm:py-6 container-custom">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 lg:gap-x-12 gap-y-6 sm:gap-y-8">
-          {groupLeaders.map((leader) => (
-            <div
-              key={leader.id}
-              className="flex items-start space-x-6 sm:space-x-7 group"
-            >
-              {/* Circular Avatar / Headshot */}
-              <div className="relative w-28 h-28 sm:w-32 sm:h-32 rounded-full overflow-hidden shrink-0 shadow-md border-2 border-white ring-2 ring-slate-100 group-hover:ring-[#FF5722]/40 transition-all duration-300 bg-slate-100">
-                <img
-                  src={leader.image}
-                  alt={`${leader.name} - ${leader.title}`}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  loading="lazy"
-                />
-              </div>
-
-              {/* Bio & Details */}
-              <div className="flex-1 space-y-1.5 pt-1">
-                <h3 className="text-xl sm:text-2xl font-heading font-bold text-brand-navy tracking-tight group-hover:text-[#FF5722] transition-colors">
-                  {leader.name}
-                </h3>
-
-                <p className="text-xs sm:text-[13px] font-normal text-slate-500">
-                  {leader.title}
-                </p>
-
-                <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal pt-1 line-clamp-3">
-                  {leader.bio}
-                </p>
-
-                <div className="pt-1.5">
-                  <button
-                    onClick={() => setSelectedLeader(leader)}
-                    className="text-xs sm:text-[13px] font-semibold text-[#FF5722] hover:underline inline-flex items-center gap-1 group/btn"
-                  >
-                    <span>Learn more</span>
-                    <ArrowRight className="w-3 h-3 group-hover/btn:translate-x-0.5 transition-transform" />
-                  </button>
-                </div>
-              </div>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      {/* ========================================================================= */}
-      {/* SECTION 3: LEADERSHIP NEWS, INSIGHTS & UPDATES (Screenshots 3 & 4)        */}
+      {/* SECTION 3: LEADERSHIP NEWS, INSIGHTS & UPDATES                            */}
       {/* ========================================================================= */}
       <section className="py-4 sm:py-6 container-custom">
         {/* Soft Container Card */}
-        <div className="bg-[#FAF8F5] rounded-3xl p-5 sm:p-8 lg:p-10 border border-slate-100/80 shadow-sm">
+        <div className="bg-[#FAF8F5] rounded-3xl p-5 sm:p-8 lg:p-10 shadow-sm">
           {/* Section Heading */}
-          <div className="text-center space-y-3 mb-4 sm:mb-6">
+          <div className="text-left space-y-2 mb-4 sm:mb-6">
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
               Leadership team news, insights and updates
             </h2>
             <p className="text-slate-500 text-xs sm:text-sm sm:text-base font-normal">
-              Learn more about the NEXAAGEN leadership team and global initiatives.
+              Learn more about the NEXAAGEN leadership team and initiatives.
             </p>
           </div>
 

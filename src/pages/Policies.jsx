@@ -383,30 +383,31 @@ or by emailing compliance@nexaagen.com.
       {/* SECTION 3: NEED CUSTOM GOVERNANCE OR COMPLIANCE AUDITS BANNER             */}
       {/* ========================================================================= */}
       <section className="py-3 sm:py-5 container-custom mb-4 sm:mb-6">
-        <div className="relative rounded-3xl overflow-hidden bg-[#0A192F] text-white p-6 sm:p-10 text-center shadow-2xl">
+        <div className="relative rounded-3xl overflow-hidden bg-[#3B0764] text-[#FDF8EC] p-6 sm:p-8 lg:px-10 shadow-2xl flex flex-col lg:flex-row lg:items-center justify-between gap-6">
           <div 
             className="absolute inset-0 opacity-20 pointer-events-none"
             style={{
-              backgroundImage: 'radial-gradient(#60A5FA 1.2px, transparent 1.2px)',
+              backgroundImage: 'radial-gradient(#D4AF37 1.2px, transparent 1.2px)',
               backgroundSize: '20px 20px'
             }}
           />
 
-          <div className="relative z-10 max-w-2xl mx-auto space-y-4">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
+          <div className="relative z-10 max-w-2xl space-y-2 text-left">
+            <h2 className="text-2xl sm:text-3xl font-heading font-bold text-[#FDF8EC] tracking-tight leading-tight">
               Have questions about our policies or certifications?
             </h2>
-            <p className="text-slate-300 text-xs sm:text-sm font-normal max-w-xl mx-auto leading-relaxed">
+            <p className="text-[#F3EAF3] text-xs sm:text-sm font-normal leading-relaxed">
               Our QHSE, Legal, and ESG compliance officers are ready to assist with enterprise client questionnaires, vendor onboarding audits, or compliance disclosures.
             </p>
-            <div className="pt-2">
-              <Link
-                to="/contact"
-                className="inline-flex items-center justify-center px-8 py-3 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/30 hover:scale-105 transition-all duration-300"
-              >
-                <span>Contact Governance Team</span>
-              </Link>
-            </div>
+          </div>
+
+          <div className="relative z-10 flex-shrink-0">
+            <Link
+              to="/contact"
+              className="inline-flex items-center justify-center px-7 py-3 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#F3E2B8] to-[#D4AF37] hover:from-[#E5C158] hover:to-[#B8860B] shadow-md transition-all duration-300"
+            >
+              <span>Contact Governance Team</span>
+            </Link>
           </div>
         </div>
       </section>

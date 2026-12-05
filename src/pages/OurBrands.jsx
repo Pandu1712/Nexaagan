@@ -251,66 +251,6 @@ export default function OurBrands() {
         </div>
       </section>
 
-      {/* SECTION 2: DISCOVER THE NEXAAGEN BRANDS (Reference Image 2) */}
-      <section className="py-3 sm:py-5 container-custom">
-        <div className="rounded-[32px] sm:rounded-[40px] bg-[#FAF9F6] border border-slate-200/60 p-5 sm:p-7 lg:p-8">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-            {/* Left Column: Modern Architecture / Skyscrapers Image */}
-            <div className="lg:col-span-5">
-              <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl h-[260px] sm:h-[300px] lg:h-[340px] w-full border border-slate-200/60 group">
-                <img
-                  src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1200&q=80"
-                  alt="Modern NEXAAGEN Corporate Infrastructure & Brands"
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/20 via-transparent to-transparent pointer-events-none" />
-              </div>
-            </div>
-
-            {/* Right Column: Narrative & 3 Bullets */}
-            <div className="lg:col-span-7 space-y-4">
-              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-                Discover the NEXAAGEN brands
-              </h2>
-
-              <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-                NEXAAGEN is our primary brand, central to our operations across various regions. In Thailand and Bangladesh, we operate under the PCS brand, catering to the specific needs of these markets. In New Zealand and Australia, we have specialized hard services brands: 1M and Midcity, respectively, focusing on specific industry requirements. Additionally, our portfolio includes several food service and catering brands. In Thailand, we operate Foodhouse, while in the UK, we have Angel Hill. Complementing these, we also have Groundhouse, our own coffee brand. These diverse brands under our umbrella allow us to offer a range of services tailored to different markets and customer needs.
-              </p>
-
-              {/* 3 Red Checkmark Bullets */}
-              <div className="space-y-2.5 pt-1">
-                <div className="flex items-center space-x-3">
-                  <div className="w-4 h-4 rounded-full bg-[#D8232A] text-white flex items-center justify-center flex-shrink-0 shadow-sm">
-                    <CheckCircle2 className="w-3 h-3 text-white" />
-                  </div>
-                  <span className="text-xs sm:text-sm text-slate-700 font-medium">
-                    NEXAAGEN is the core and primary brand.
-                  </span>
-                </div>
-
-                <div className="flex items-center space-x-3">
-                  <div className="w-4 h-4 rounded-full bg-[#D8232A] text-white flex items-center justify-center flex-shrink-0 shadow-sm">
-                    <CheckCircle2 className="w-3 h-3 text-white" />
-                  </div>
-                  <span className="text-xs sm:text-sm text-slate-700 font-medium">
-                    Shared TRUE Values, Commitments and Code of Conduct.
-                  </span>
-                </div>
-
-                <div className="flex items-center space-x-3">
-                  <div className="w-4 h-4 rounded-full bg-[#D8232A] text-white flex items-center justify-center flex-shrink-0 shadow-sm">
-                    <CheckCircle2 className="w-3 h-3 text-white" />
-                  </div>
-                  <span className="text-xs sm:text-sm text-slate-700 font-medium">
-                    Single shared vision, mission and purpose.
-                  </span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* SECTION 3: BRANDS DIRECTORY & FILTERS (Reference Images 3, 4, 5) */}
       <section className="py-4 sm:py-6 container-custom">
         <div className="space-y-8">

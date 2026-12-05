@@ -204,10 +204,10 @@ export default function Apprenticeships() {
               <Link
                 key={item.id}
                 to={`/news/${item.id}`}
-                className="group flex flex-col sm:flex-row bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-xl hover:border-slate-300 transition-all duration-300"
+                className="card-fx group flex flex-col sm:flex-row bg-white rounded-2xl overflow-hidden shadow-sm hover:-translate-y-1 sm:h-44"
               >
                 {/* Thumbnail Image */}
-                <div className="sm:w-2/5 aspect-[4/3] sm:aspect-auto overflow-hidden relative flex-shrink-0">
+                <div className="h-40 sm:h-full sm:w-44 overflow-hidden relative flex-shrink-0">
                   <img
                     src={item.image}
                     alt={item.title}
@@ -216,16 +216,16 @@ export default function Apprenticeships() {
                 </div>
 
                 {/* Content */}
-                <div className="p-6 sm:p-7 flex-1 flex flex-col justify-between space-y-4">
-                  <div className="space-y-2">
+                <div className="p-4 sm:p-5 flex-1 flex flex-col justify-between space-y-2">
+                  <div className="space-y-1.5">
                     <span className="text-[11px] font-bold uppercase tracking-wider text-[#FF5722]">
                       {item.category}
                     </span>
-                    <h3 className="text-lg sm:text-xl font-heading font-bold text-slate-900 group-hover:text-brand-orange transition-colors leading-snug line-clamp-2">
+                    <h3 className="text-sm sm:text-base font-heading font-bold text-slate-900 group-hover:text-brand-orange transition-colors leading-snug line-clamp-2">
                       {item.title}
                     </h3>
                     {item.excerpt && (
-                      <p className="text-xs sm:text-sm text-slate-500 line-clamp-2 leading-relaxed">
+                      <p className="text-xs text-slate-500 line-clamp-2 leading-relaxed">
                         {item.excerpt}
                       </p>
                     )}

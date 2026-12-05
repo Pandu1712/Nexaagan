@@ -1183,10 +1183,10 @@ export default function Accreditations() {
               <Link
                 key={article.id}
                 to={article.link}
-                className="group flex flex-col sm:flex-row bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-xl hover:border-slate-300 transition-all duration-300"
+                className="card-fx group flex flex-col sm:flex-row bg-white rounded-2xl overflow-hidden shadow-sm hover:-translate-y-1 sm:h-44"
               >
                 {/* Thumbnail Image */}
-                <div className="sm:w-2/5 aspect-[4/3] sm:aspect-auto overflow-hidden relative flex-shrink-0">
+                <div className="h-40 sm:h-full sm:w-44 overflow-hidden relative flex-shrink-0">
                   <img
                     src={article.image}
                     alt={article.title}
@@ -1195,7 +1195,7 @@ export default function Accreditations() {
                 </div>
 
                 {/* Content */}
-                <div className="p-5 flex-1 flex flex-col justify-between space-y-2.5">
+                <div className="p-4 sm:p-5 flex-1 flex flex-col justify-between space-y-2">
                   <div className="space-y-1.5">
                     <h3 className="text-sm sm:text-base font-heading font-bold text-slate-900 group-hover:text-brand-orange transition-colors leading-snug line-clamp-2">
                       {article.title}

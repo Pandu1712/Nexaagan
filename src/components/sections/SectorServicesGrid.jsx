@@ -43,7 +43,7 @@ export default function SectorServicesGrid() {
     <section className="w-full py-5 sm:py-7 bg-[#FDF8EC] overflow-hidden">
       <div className="container-custom">
         {/* Borderless Service Section Highlight Container (Logo Soft Gold) */}
-        <div className="w-full bg-[#F5E7C6]/85 rounded-none p-5 sm:p-8 lg:p-10">
+        <div className="w-full bg-[#F5E7C6]/85 rounded-3xl sm:rounded-[36px] lg:rounded-[44px] p-5 sm:p-8 lg:p-10">
 
           {/* Section Header + Manual Controls */}
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
@@ -60,7 +60,7 @@ export default function SectorServicesGrid() {
               <button
                 type="button"
                 onClick={() => handleManualScroll('left')}
-                className="w-9 h-9 bg-[#3B0764] text-[#F5E7C6] hover:bg-[#240046] flex items-center justify-center transition-colors"
+                className="w-9 h-9 rounded-full bg-[#3B0764] text-[#F5E7C6] hover:bg-[#240046] flex items-center justify-center transition-colors"
                 aria-label="Scroll sectors left"
               >
                 <ChevronLeft className="w-4 h-4" />
@@ -68,7 +68,7 @@ export default function SectorServicesGrid() {
               <button
                 type="button"
                 onClick={() => handleManualScroll('right')}
-                className="w-9 h-9 bg-[#3B0764] text-[#F5E7C6] hover:bg-[#240046] flex items-center justify-center transition-colors"
+                className="w-9 h-9 rounded-full bg-[#3B0764] text-[#F5E7C6] hover:bg-[#240046] flex items-center justify-center transition-colors"
                 aria-label="Scroll sectors right"
               >
                 <ChevronRight className="w-4 h-4" />
@@ -90,10 +90,10 @@ export default function SectorServicesGrid() {
               <Link
                 key={`${item.id}-${idx}`}
                 to={item.link}
-                className="group flex flex-col flex-shrink-0 w-[270px] sm:w-[310px] lg:w-[340px] xl:w-[370px] focus:outline-none bg-[#F3EAF3] rounded-none p-3.5 hover:shadow-md transition-all"
+                className="group flex flex-col flex-shrink-0 w-[270px] sm:w-[310px] lg:w-[340px] xl:w-[370px] focus:outline-none bg-[#F3EAF3] rounded-2xl p-3.5 hover:shadow-md transition-all"
               >
-                {/* Sector Image (Sharp Square, Borderless) */}
-                <div className="relative aspect-[16/10] rounded-none overflow-hidden mb-3.5 sm:mb-4 bg-[#3B0764]/10">
+                {/* Sector Image (Rounded, Borderless) */}
+                <div className="relative aspect-[16/10] rounded-2xl overflow-hidden mb-3.5 sm:mb-4 bg-[#3B0764]/10">
                   <img
                     src={item.image}
                     alt={item.title}
@@ -107,7 +107,7 @@ export default function SectorServicesGrid() {
                   <h3 className="font-heading font-bold text-[#3B0764] group-hover:text-[#B8860B] text-lg sm:text-[19px] transition-colors leading-snug">
                     {item.title}
                   </h3>
-                  <div className="w-6 h-6 sm:w-7 sm:h-7 rounded-none bg-gradient-to-r from-[#E5C158] to-[#C59B27] text-[#240046] flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform duration-300">
+                  <div className="w-6 h-6 sm:w-7 sm:h-7 rounded-full bg-gradient-to-r from-[#E5C158] to-[#C59B27] text-[#240046] flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform duration-300">
                     <ArrowRight className="w-3.5 h-3.5" />
                   </div>
                 </div>

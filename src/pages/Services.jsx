@@ -28,6 +28,7 @@ import PlacesWeServiceDirectory from '../components/services/PlacesWeServiceDire
 import RegulatedSitesProblem from '../components/sections/RegulatedSitesProblem';
 import ThreeServiceLayersSection from '../components/sections/ThreeServiceLayersSection';
 import HowWeDeliverSection from '../components/sections/HowWeDeliverSection';
+import BusinessModelSection from '../components/sections/BusinessModelSection';
 import servicesHeroImg from '../assets/hero/hero-slide-1.jpg';
 
 const getServiceIcon = (id) => {
@@ -119,6 +120,9 @@ export default function Services() {
 
       {/* How We Deliver */}
       <HowWeDeliverSection />
+
+      {/* Business Model & Unit Economics */}
+      <BusinessModelSection />
 
       {/* Services Grid */}
       <section id="services-grid" className="section-padding bg-transparent">

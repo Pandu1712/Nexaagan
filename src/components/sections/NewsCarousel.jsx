@@ -54,7 +54,7 @@ export default function NewsCarousel({ news = newsData }) {
     <section className="w-full py-6 sm:py-8 bg-[#FDF8EC] overflow-hidden" aria-label="News and Insights Section">
       <div className="container-custom">
         {/* Section Header */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-4 sm:mb-6">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-2 sm:mb-3">
           <div className="space-y-1.5 sm:space-y-2 max-w-2xl">
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
               NEXAAGEN Insights and Updates
@@ -77,16 +77,16 @@ export default function NewsCarousel({ news = newsData }) {
       </div>
 
       {/* Horizontal Carousel Track (Cards slide with peek edges) */}
-      <div className="w-full mt-8 sm:mt-12">
+      <div className="w-full mt-2 sm:mt-3">
         <div
           ref={scrollRef}
-          className="flex gap-5 sm:gap-6 lg:gap-8 overflow-x-auto scrollbar-none px-4 sm:px-8 lg:px-12 py-3 scroll-smooth"
+          className="flex gap-5 sm:gap-6 lg:gap-8 overflow-x-auto scrollbar-none px-4 sm:px-8 lg:px-12 py-2 scroll-smooth"
           style={{ scrollSnapType: 'x mandatory' }}
         >
           {articles.map((item) => (
             <div
               key={item.id}
-              className="w-[calc(100vw-2.5rem)] sm:w-[340px] md:w-[380px] lg:w-[420px] min-h-[360px] sm:min-h-[400px] lg:min-h-[420px] rounded-3xl overflow-hidden flex-shrink-0 relative group shadow-md hover:shadow-xl transition-all duration-300 snap-center sm:snap-start"
+              className="card-fx w-[calc(100vw-2.5rem)] sm:w-[340px] md:w-[380px] lg:w-[420px] min-h-[360px] sm:min-h-[400px] lg:min-h-[420px] rounded-3xl overflow-hidden flex-shrink-0 relative group shadow-md hover:-translate-y-1.5 snap-center sm:snap-start"
               style={{ scrollSnapAlign: 'start' }}
             >
               {/* Background Photographic Image with Hover Scale */}

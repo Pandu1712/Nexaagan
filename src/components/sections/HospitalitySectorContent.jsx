@@ -121,13 +121,13 @@ export default function HospitalitySectorContent() {
 
   return (
     <div className="w-full flex flex-col space-y-6 sm:space-y-8 py-4 sm:py-6 bg-transparent overflow-hidden">
-      
+
       {/* ------------------------------------------------------------------ */}
       {/* SECTION 2: FACILITIES SERVICES FOR HOSPITALITY (Screenshot 2)      */}
       {/* ------------------------------------------------------------------ */}
       <section className="container-custom">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-          
+
           {/* Left Column: Heading, Paragraphs, 5 Checkpoints & CTA */}
           <div className="lg:col-span-6 space-y-5 sm:space-y-6">
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
@@ -197,7 +197,7 @@ export default function HospitalitySectorContent() {
       {/* (Matches User Screenshots 3 & 4)                                   */}
       {/* ------------------------------------------------------------------ */}
       <section className="container-custom space-y-6 sm:space-y-8">
-        
+
         {/* PART 3A: Hospitality FM (Card Left, 5 BEST Accordions Right) */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
           {/* Left Card */}
@@ -327,7 +327,7 @@ export default function HospitalitySectorContent() {
       {/* ------------------------------------------------------------------ */}
       <section className="container-custom">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
-          
+
           {/* Left Column: Golden Autumn Trees / Luxury Resort Facilities */}
           <div className="lg:col-span-6">
             <div className="relative rounded-3xl sm:rounded-[36px] overflow-hidden shadow-xl border border-slate-100 aspect-[4/3] sm:aspect-[4/3.4] group">
@@ -430,7 +430,7 @@ export default function HospitalitySectorContent() {
       {/* ------------------------------------------------------------------ */}
       <section id="esg-change" className="container-custom scroll-mt-20">
         <div className="space-y-6 sm:space-y-8">
-          
+
           <div className="space-y-2">
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
               Responsibility and opportunity for change
@@ -442,7 +442,7 @@ export default function HospitalitySectorContent() {
 
           {/* 3 Pillar Cards */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
-            
+
             {/* Environmental */}
             <div className="bg-[#F8F9FA] rounded-3xl overflow-hidden border border-slate-200/60 shadow-sm flex flex-col group hover:shadow-xl transition-all duration-300">
               <div className="relative aspect-[16/10] overflow-hidden">

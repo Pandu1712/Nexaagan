@@ -23,6 +23,7 @@ import {
   X
 } from 'lucide-react';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
+import foundationHeroImg from '../assets/sectors/education-garden-sustainable.jpg';
 
 export default function Foundation() {
   const location = useLocation();
@@ -118,26 +119,32 @@ export default function Foundation() {
       <Breadcrumbs items={breadcrumbItems} />
 
       {/* ========================================================================= */}
-      {/* SECTION 1: HERO - NEXAAGEN FOUNDATION A FORCE FOR GOOD (Screenshot 1)     */}
+      {/* SECTION 1: HERO - NEXAAGEN FOUNDATION A FORCE FOR GOOD                    */}
       {/* ========================================================================= */}
-      <section className="relative pt-4 pb-3 sm:pt-6 sm:pb-4 px-4 sm:px-6 lg:px-8 bg-[#F3F8F5] overflow-hidden">
-        {/* Curved Green Dot Pattern Watermark matching reference */}
-        <div
-          className="absolute inset-0 opacity-[0.25] pointer-events-none"
-          style={{
-            backgroundImage: 'radial-gradient(#059669 1.1px, transparent 1.1px)',
-            backgroundSize: '24px 24px'
-          }}
-        />
+      <section className="py-2 sm:py-3 container-custom">
+        <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden min-h-[260px] sm:min-h-[300px] flex items-center p-4 sm:p-6 shadow-lg bg-[#3B0764]">
+          <div className="absolute inset-0 z-0">
+            <img
+              src={foundationHeroImg}
+              alt="NEXAAGEN Foundation — A Force for Good"
+              className="w-full h-full object-cover object-center"
+            />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#240046]/80 via-[#3B0764]/45 to-transparent" />
+          </div>
 
-        <div className="relative max-w-4xl mx-auto text-center space-y-3">
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-heading font-extrabold text-brand-navy tracking-tight leading-tight">
-            NEXAAGEN Foundation – a force for good
-          </h1>
+          <div className="relative z-10 bg-white/95 backdrop-blur-md rounded-2xl p-5 sm:p-6 max-w-lg shadow-xl space-y-2.5 text-left">
+            <span className="inline-flex items-center px-3 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-[#F5E7C6] text-[#3B0764]">
+              Social Impact &amp; Communities
+            </span>
 
-          <p className="text-slate-600 text-xs sm:text-sm lg:text-base leading-relaxed max-w-3xl mx-auto font-normal">
-            Making people and places the best they can be, driven by our six (best) foundational pillars and supported through the impactful work and legacy of the NEXAAGEN Foundation.
-          </p>
+            <h1 className="text-xl sm:text-2xl lg:text-3xl font-heading font-extrabold text-[#3B0764] tracking-tight leading-tight">
+              NEXAAGEN Foundation – a force for good
+            </h1>
+
+            <p className="text-xs sm:text-sm text-[#4C2A69] leading-relaxed font-normal">
+              Making people and places the best they can be, driven by our six foundational pillars and the impactful legacy of the NEXAAGEN Foundation.
+            </p>
+          </div>
         </div>
       </section>
 

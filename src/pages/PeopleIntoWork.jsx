@@ -18,6 +18,7 @@ import {
   MessageSquare
 } from 'lucide-react';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
+import peopleWorkHeroImg from '../assets/sectors/esg-social-colleague.jpg';
 
 export default function PeopleIntoWork() {
   const [openFaq, setOpenFaq] = useState(null);
@@ -144,26 +145,32 @@ export default function PeopleIntoWork() {
       />
 
       {/* ========================================================================= */}
-      {/* SECTION 1: HERO - PIONEERING 'PEOPLE INTO WORK' (Screenshot 1)            */}
+      {/* SECTION 1: HERO - PIONEERING 'PEOPLE INTO WORK'                           */}
       {/* ========================================================================= */}
-      <section className="relative pt-4 pb-3 sm:pt-6 sm:pb-4 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-[#FDFBF9] via-[#FAF7F2] to-white overflow-hidden">
-        {/* Soft Coral/Orange Dotted Pattern Watermark */}
-        <div
-          className="absolute inset-0 opacity-[0.25] pointer-events-none"
-          style={{
-            backgroundImage: 'radial-gradient(#EA580C 1.1px, transparent 1.1px)',
-            backgroundSize: '24px 24px'
-          }}
-        />
+      <section className="py-2 sm:py-3 container-custom">
+        <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden min-h-[260px] sm:min-h-[300px] flex items-center p-4 sm:p-6 shadow-lg bg-[#3B0764]">
+          <div className="absolute inset-0 z-0">
+            <img
+              src={peopleWorkHeroImg}
+              alt="NEXAAGEN Pioneering People into Work"
+              className="w-full h-full object-cover object-top"
+            />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#240046]/80 via-[#3B0764]/45 to-transparent" />
+          </div>
 
-        <div className="relative max-w-4xl mx-auto text-center space-y-6">
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-heading font-extrabold text-brand-navy tracking-tight leading-tight">
-            Pioneering ‘People into Work’
-          </h1>
+          <div className="relative z-10 bg-white/95 backdrop-blur-md rounded-2xl p-5 sm:p-6 max-w-lg shadow-xl space-y-2.5 text-left">
+            <span className="inline-flex items-center px-3 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-[#F5E7C6] text-[#3B0764]">
+              Workforce Empowerment
+            </span>
 
-          <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-3xl mx-auto font-normal">
-            Launched by the NEXAAGEN Foundation, People into Work is a mentoring programme created for and shared with the wider facilities management industry to help deliver social value.
-          </p>
+            <h1 className="text-xl sm:text-2xl lg:text-3xl font-heading font-extrabold text-[#3B0764] tracking-tight leading-tight">
+              Pioneering ‘People into Work’
+            </h1>
+
+            <p className="text-xs sm:text-sm text-[#4C2A69] leading-relaxed font-normal">
+              Launched by the NEXAAGEN Foundation, People into Work is a mentoring programme created to build skills and deliver lasting social value.
+            </p>
+          </div>
         </div>
       </section>
 

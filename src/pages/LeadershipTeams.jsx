@@ -1,21 +1,22 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { 
-  Users, 
-  ArrowRight, 
-  ChevronRight, 
-  ExternalLink, 
-  Sparkles, 
-  Award, 
-  ShieldCheck, 
-  Globe2, 
-  Building2, 
-  Calendar, 
+import {
+  Users,
+  ArrowRight,
+  ChevronRight,
+  ExternalLink,
+  Sparkles,
+  Award,
+  ShieldCheck,
+  Globe2,
+  Building2,
+  Calendar,
   X,
   Mail,
   Linkedin
 } from 'lucide-react';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
+import leadershipHeroImg from '../assets/hero/hero-slide-1.jpg';
 
 export default function LeadershipTeams() {
   const [selectedLeader, setSelectedLeader] = useState(null);
@@ -199,35 +200,40 @@ Gary brings decades of strategic financial stewardship across multinational indu
       />
 
       {/* ========================================================================= */}
-      {/* SECTION 1: HERO - NEXAAGEN LEADERSHIP TEAMS (Screenshot 1)                 */}
+      {/* SECTION 1: HERO - NEXAAGEN LEADERSHIP TEAMS                               */}
       {/* ========================================================================= */}
-      <section className="relative pt-4 pb-3 sm:pt-6 sm:pb-4 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-[#FDFBF9] via-[#FAF7F2] to-white overflow-hidden">
-        {/* Soft Coral/Orange Dotted Pattern Watermark on both sides */}
-        <div 
-          className="absolute inset-0 opacity-[0.25] pointer-events-none"
-          style={{
-            backgroundImage: 'radial-gradient(#EA580C 1.1px, transparent 1.1px)',
-            backgroundSize: '24px 24px'
-          }}
-        />
+      <section className="py-2 sm:py-3 container-custom">
+        <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden min-h-[260px] sm:min-h-[300px] flex items-center p-4 sm:p-6 shadow-lg bg-[#3B0764]">
+          <div className="absolute inset-0 z-0">
+            <img
+              src={leadershipHeroImg}
+              alt="NEXAAGEN Leadership Teams"
+              className="w-full h-full object-cover object-center"
+            />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#240046]/80 via-[#3B0764]/45 to-transparent" />
+          </div>
 
-        <div className="relative max-w-4xl mx-auto text-center space-y-6">
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-heading font-extrabold text-brand-navy tracking-tight leading-tight">
-            NEXAAGEN Leadership Teams
-          </h1>
+          <div className="relative z-10 bg-white/95 backdrop-blur-md rounded-2xl p-5 sm:p-6 max-w-lg shadow-xl space-y-3 text-left">
+            <span className="inline-flex items-center px-3 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-[#F5E7C6] text-[#3B0764]">
+              Executive Governance
+            </span>
 
-          <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-3xl mx-auto font-normal">
-            Our leadership teams are intent on making people and places the best they can be, providing colleagues, customers and communities with the best conditions and opportunities to thrive.
-          </p>
+            <h1 className="text-xl sm:text-2xl lg:text-3xl font-heading font-extrabold text-[#3B0764] tracking-tight leading-tight">
+              NEXAAGEN Leadership Teams
+            </h1>
 
-          {/* Filter / Category Pill Button (Screenshots 1 & 2) */}
-          <div className="pt-4 flex items-center justify-center">
-            <button
-              onClick={() => setActiveTab('group')}
-              className="inline-flex items-center justify-center px-8 py-3 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] shadow-md shadow-orange-500/20 hover:shadow-lg hover:shadow-orange-500/30 transition-all duration-300"
-            >
-              <span>Group Leadership Team</span>
-            </button>
+            <p className="text-xs sm:text-sm text-[#4C2A69] leading-relaxed font-normal">
+              Our leadership teams are dedicated to making people and places the best they can be, creating safe, compliant environments where teams thrive.
+            </p>
+
+            <div className="pt-1">
+              <button
+                onClick={() => setActiveTab('group')}
+                className="inline-flex items-center justify-center px-5 py-2 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#F3E2B8] to-[#D4AF37] hover:from-[#E5C158] hover:to-[#B8860B] shadow-md transition-all"
+              >
+                <span>Group Leadership Team</span>
+              </button>
+            </div>
           </div>
         </div>
       </section>
@@ -331,8 +337,8 @@ Gary brings decades of strategic financial stewardship across multinational indu
       <section className="py-4 sm:py-6 container-custom">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 lg:gap-x-12 gap-y-6 sm:gap-y-8">
           {groupLeaders.map((leader) => (
-            <div 
-              key={leader.id} 
+            <div
+              key={leader.id}
               className="flex items-start space-x-6 sm:space-x-7 group"
             >
               {/* Circular Avatar / Headshot */}

@@ -16,6 +16,7 @@ import {
   Award
 } from 'lucide-react';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
+import careersHeroImg from '../assets/sectors/commercial-receptionist.jpg';
 
 export default function Careers() {
   const [selectedStory, setSelectedStory] = useState(null);
@@ -91,34 +92,40 @@ Sean joined our business over two decades ago as an evening janitorial cleaner. 
       />
 
       {/* ========================================================================= */}
-      {/* SECTION 1: HERO - CAREERS AT NEXAAGEN (Screenshot 1)                      */}
+      {/* SECTION 1: HERO - CAREERS AT NEXAAGEN                                     */}
       {/* ========================================================================= */}
-      <section className="relative pt-4 pb-3 sm:pt-6 sm:pb-4 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-[#FDFBF9] via-[#FAF7F2] to-white overflow-hidden">
-        {/* Soft Coral/Orange Dotted Pattern Watermark */}
-        <div
-          className="absolute inset-0 opacity-[0.25] pointer-events-none"
-          style={{
-            backgroundImage: 'radial-gradient(#EA580C 1.1px, transparent 1.1px)',
-            backgroundSize: '24px 24px'
-          }}
-        />
+      <section className="py-2 sm:py-3 container-custom">
+        <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden min-h-[260px] sm:min-h-[300px] flex items-center p-4 sm:p-6 shadow-lg bg-[#3B0764]">
+          <div className="absolute inset-0 z-0">
+            <img
+              src={careersHeroImg}
+              alt="Careers at NEXAAGEN"
+              className="w-full h-full object-cover object-top"
+            />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#240046]/80 via-[#3B0764]/45 to-transparent" />
+          </div>
 
-        <div className="relative max-w-4xl mx-auto text-center space-y-4">
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-heading font-extrabold text-brand-navy tracking-tight leading-tight">
-            Careers at NEXAAGEN
-          </h1>
+          <div className="relative z-10 bg-white/95 backdrop-blur-md rounded-2xl p-5 sm:p-6 max-w-lg shadow-xl space-y-3 text-left">
+            <span className="inline-flex items-center px-3 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-[#F5E7C6] text-[#3B0764]">
+              Join Our Team
+            </span>
 
-          <p className="text-slate-600 text-xs sm:text-sm lg:text-base leading-relaxed max-w-3xl mx-auto font-normal">
-            Ready join our 7,000 colleagues and support our mission to make people and places the best they can be? Be the difference today, connect with our careers team to learn more.
-          </p>
+            <h1 className="text-xl sm:text-2xl lg:text-3xl font-heading font-extrabold text-[#3B0764] tracking-tight leading-tight">
+              Careers at NEXAAGEN
+            </h1>
 
-          <div className="pt-1">
-            <Link
-              to="/a-z-of-spaces-and-places"
-              className="inline-flex items-center justify-center px-7 py-2.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300"
-            >
-              <span>Find Your Career Location</span>
-            </Link>
+            <p className="text-xs sm:text-sm text-[#4C2A69] leading-relaxed font-normal">
+              Ready to join our 7,000+ colleagues and support our mission to make people and places the best they can be?
+            </p>
+
+            <div className="pt-1">
+              <Link
+                to="/india-office-locations"
+                className="inline-flex items-center justify-center px-5 py-2 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#F3E2B8] to-[#D4AF37] hover:from-[#E5C158] hover:to-[#B8860B] shadow-md transition-all"
+              >
+                <span>Explore India Locations</span>
+              </Link>
+            </div>
           </div>
         </div>
       </section>

@@ -164,7 +164,7 @@ export default function ContactForm({
         {/* Compact Equal-Height Two-Column Layout */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-7 items-stretch">
           {/* Left Column: Compact Form (Logo Soft Purple Card) */}
-          <div className="lg:col-span-7 bg-[#F3EAF3] border border-[#D4AF37]/35 rounded-2xl sm:rounded-3xl p-5 sm:p-6 shadow-card-subtle flex flex-col justify-center">
+          <div className="lg:col-span-7 bg-[#F3EAF3] rounded-2xl sm:rounded-3xl p-5 sm:p-6 shadow-card-subtle flex flex-col justify-center">
             {submitted ? (
               <div className="py-5 text-center space-y-3 animate-in fade-in duration-300">
                 <div className="w-12 h-12 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto">
@@ -482,9 +482,9 @@ export default function ContactForm({
               </div>
             </div>
 
-            {/* Compact Direct Contact Info Card (Logo Soft Purple + Gold Accent) */}
-            <div className="p-5 sm:p-6 rounded-2xl sm:rounded-3xl bg-[#F3EAF3] border border-[#D4AF37]/45 border-l-4 border-l-[#D4AF37] shadow-lg space-y-3.5">
-              <div className="flex items-center justify-between gap-2 border-b border-[#D4AF37]/30 pb-2.5">
+            {/* Compact Direct Contact Info Card (Logo Soft Purple) */}
+            <div className="p-5 sm:p-6 rounded-2xl sm:rounded-3xl bg-[#F3EAF3] shadow-lg space-y-3.5">
+              <div className="flex items-center justify-between gap-2 pb-2.5">
                 <h4 className="text-xs sm:text-sm font-heading font-extrabold uppercase tracking-wider text-[#3B0764]">
                   Headquarters &amp; Rapid Response
                 </h4>
@@ -495,7 +495,7 @@ export default function ContactForm({
 
               <div className="space-y-3 text-xs sm:text-[13px] text-[#2E1047]">
                 {/* Highlighted Address Block */}
-                <div className="p-3.5 rounded-xl bg-[#3B0764] text-[#FDF8EC] shadow-md border border-[#D4AF37]/40 flex items-start space-x-3">
+                <div className="p-3.5 rounded-xl bg-[#3B0764] text-[#FDF8EC] shadow-md flex items-start space-x-3">
                   <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-[#E5C158] to-[#C59B27] flex items-center justify-center flex-shrink-0 shadow-sm mt-0.5">
                     <MapPin className="w-4 h-4 text-[#240046]" />
                   </div>

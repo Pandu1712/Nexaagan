@@ -122,7 +122,7 @@ export default function IndustryAccreditations() {
               {accreditations.map((item) => (
                 <div
                   key={item.id}
-                  className="bg-[#F3EAF3] rounded-2xl p-4 sm:p-6 border border-[#D4AF37]/35 shadow-sm hover:shadow-md hover:border-[#D4AF37] transition-all duration-300 flex items-center justify-center aspect-[3/2] group"
+                  className="bg-[#F3EAF3] rounded-2xl p-4 sm:p-6 shadow-sm hover:shadow-md transition-all duration-300 flex items-center justify-center aspect-[3/2] group"
                 >
                   {item.renderBadge()}
                 </div>

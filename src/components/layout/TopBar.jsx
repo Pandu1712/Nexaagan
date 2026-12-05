@@ -6,7 +6,7 @@ export default function TopBar({ visible = true }) {
   if (!visible) return null;
 
   return (
-    <div className="bg-[#F3EAF3] text-slate-700 text-xs py-2 border-b border-[#E5D5E5] transition-all hidden md:block">
+    <div className="bg-[#F3EAF3] text-slate-700 text-xs py-2 transition-all hidden md:block">
       <div className="container-custom flex items-center justify-end">
         <div className="flex items-center space-x-6 flex-shrink-0">
           {/* Single Contact Number */}

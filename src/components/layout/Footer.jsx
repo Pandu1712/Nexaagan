@@ -44,10 +44,10 @@ export default function Footer() {
   const [cookieModalOpen, setCookieModalOpen] = useState(false);
 
   return (
-    <footer className="bg-[#F3EAF3] text-slate-800 py-6 sm:py-8 border-t border-[#E2D0E2]">
+    <footer className="bg-[#F3EAF3] text-slate-800 py-6 sm:py-8">
       <div className="container-custom">
         {/* Main Footer Columns */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6 lg:gap-8 pb-6 border-b border-[#E2D0E2]">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6 lg:gap-8 pb-6">
           {/* Column 1: Company Info */}
           <div className="lg:col-span-2 space-y-3.5">
             {/* Official Brand Logo */}
@@ -67,7 +67,7 @@ export default function Footer() {
                 href="https://www.google.com/maps/search/?api=1&query=Shree+Nivasam+Mathrusri+Nagar+Miyapur+Hyderabad+500049"
                 target="_blank"
                 rel="noreferrer"
-                className="flex items-start space-x-2.5 p-2.5 rounded-xl bg-[#F4F2EE] border border-[#E2D0E2] hover:border-[#C9A452] transition-colors group/addr shadow-sm"
+                className="flex items-start space-x-2.5 p-2.5 rounded-xl bg-[#F4F2EE] transition-colors group/addr shadow-sm"
               >
                 <MapPin className="w-4 h-4 text-brand-orange flex-shrink-0 mt-0.5" />
                 <span className="text-brand-navy font-semibold leading-relaxed group-hover/addr:text-brand-orange">

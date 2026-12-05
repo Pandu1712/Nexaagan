@@ -122,8 +122,8 @@ export default function Navbar({ showTopBar = true }) {
         {/* Main Navigation Header */}
         <header
           className={`w-full transition-all duration-300 ${isScrolled
-            ? 'bg-[#F3EAF3]/95 backdrop-blur-md shadow-md py-2 border-b border-[#E2D0E2]'
-            : 'bg-[#F3EAF3] py-3 sm:py-3.5 border-b border-[#E5D5E5]'
+            ? 'bg-[#F3EAF3]/95 backdrop-blur-md shadow-md py-2'
+            : 'bg-[#F3EAF3] py-3 sm:py-3.5'
             }`}
         >
           <div className="w-full">

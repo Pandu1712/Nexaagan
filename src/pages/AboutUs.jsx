@@ -28,6 +28,7 @@ import {
   TrendingUp,
   AlertTriangle
 } from 'lucide-react';
+import DocumentationWedgeSection from '../components/sections/DocumentationWedgeSection';
 import { companyData } from '../data/companyData';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
 import SectionTitle from '../components/common/SectionTitle';
@@ -539,7 +540,10 @@ export default function AboutUs() {
         </div>
       </section>
 
-      {/* SECTION 3: PROPOSED MOA BUSINESS ACTIVITIES */}
+      {/* STRATEGIC SECTOR ROLLOUT WEDGE */}
+      <DocumentationWedgeSection />
+
+      {/* SECTION 3: CORE MOA BUSINESS ACTIVITIES */}
       <section id="capabilities" className="py-16 sm:py-24 bg-slate-50">
         <div className="container-custom">
           

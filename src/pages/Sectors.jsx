@@ -7,6 +7,7 @@ import PageHero from '../components/layout/PageHero';
 import SectionTitle from '../components/common/SectionTitle';
 import ContactForm from '../components/sections/ContactForm';
 import AnimatedCounter from '../components/common/AnimatedCounter';
+import MarketShiftSection from '../components/sections/MarketShiftSection';
 
 export default function Sectors() {
   const [searchQuery, setSearchQuery] = useState('');
@@ -186,6 +187,9 @@ export default function Sectors() {
           )}
         </div>
       </section>
+
+      {/* India IFM Market Outlook */}
+      <MarketShiftSection />
 
       {/* Contact Form Section */}
       <ContactForm

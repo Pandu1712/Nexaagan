@@ -426,37 +426,6 @@ export default function HospitalitySectorContent() {
       </section>
 
       {/* ------------------------------------------------------------------ */}
-      {/* SECTION 6: CONNECT WITH YOUR NEXAAGEN TEAM (Screenshot 7)          */}
-      {/* ------------------------------------------------------------------ */}
-      <section className="container-custom">
-        <div className="relative rounded-3xl sm:rounded-[36px] p-6 sm:p-10 lg:p-12 overflow-hidden bg-[#0B1B3D] text-white shadow-2xl border border-slate-700/50 flex flex-col md:flex-row items-center justify-between gap-6">
-          {/* Subtle Background Glow */}
-          <div className="absolute top-0 right-0 w-96 h-96 bg-brand-orange/15 rounded-full blur-3xl pointer-events-none" />
-          <div className="absolute bottom-0 left-0 w-80 h-80 bg-blue-600/10 rounded-full blur-3xl pointer-events-none" />
-
-          {/* Left Text */}
-          <div className="relative z-10 max-w-2xl space-y-3 text-center md:text-left">
-            <h3 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-extrabold text-white tracking-tight leading-tight">
-              Connect with your NEXAAGEN team
-            </h3>
-            <p className="text-slate-300 text-sm sm:text-base leading-relaxed text-justify-center">
-              We're ready to deliver the best experiences, productivity, practices, resilience and outcomes and we look forward to connecting with you and your team.
-            </p>
-          </div>
-
-          {/* Right Button */}
-          <div className="relative z-10 flex-shrink-0">
-            <a
-              href="#contact-form"
-              className="inline-flex items-center justify-center font-bold text-white px-8 py-4 rounded-full text-xs sm:text-sm bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:from-[#F4511E] hover:to-[#B71C1C] shadow-xl hover:shadow-orange-500/30 transition-all duration-300 ease-out active:scale-[0.98]"
-            >
-              Contact Us
-            </a>
-          </div>
-        </div>
-      </section>
-
-      {/* ------------------------------------------------------------------ */}
       {/* SECTION 7: RESPONSIBILITY AND OPPORTUNITY FOR CHANGE (Screenshot 8)*/}
       {/* ------------------------------------------------------------------ */}
       <section id="esg-change" className="container-custom scroll-mt-20">

@@ -327,40 +327,6 @@ export default function GlobalLocations() {
         </div>
       </section>
 
-      {/* ========================================================================= */}
-      {/* SECTION 5: CONNECT WITH YOUR NEXAAGEN TEAM BANNER (Navy)                  */}
-      {/* ========================================================================= */}
-      <section className="py-3 sm:py-5 container-custom">
-        <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden bg-[#0A192F] text-white p-6 sm:p-8 lg:p-10 text-center shadow-xl">
-          {/* Subtle dotted matrix globe aesthetic */}
-          <div 
-            className="absolute inset-0 opacity-15 pointer-events-none"
-            style={{
-              backgroundImage: 'radial-gradient(#FFFFFF 1.2px, transparent 1.2px)',
-              backgroundSize: '24px 24px'
-            }}
-          />
-
-          <div className="relative z-10 max-w-3xl mx-auto space-y-4">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-white tracking-tight leading-tight">
-              Connect with your NEXAAGEN team
-            </h2>
-
-            <p className="text-xs sm:text-sm lg:text-base text-slate-200 leading-relaxed font-normal max-w-2xl mx-auto text-justify-center">
-              We're ready to deliver the best experiences, productivity, practices, resilience and outcomes and we look forward to connecting with you and your team worldwide.
-            </p>
-
-            <div className="pt-1">
-              <Link
-                to="/contact"
-                className="inline-flex items-center px-8 py-2.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300 group"
-              >
-                <span>Contact Us</span>
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
     </div>
   );
 }

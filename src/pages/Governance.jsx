@@ -512,39 +512,6 @@ export default function Governance() {
         </div>
       </section>
 
-      {/* SECTION 10: CONNECT WITH YOUR NEXAAGEN TEAM BANNER (Reference Image 11) */}
-      <section className="py-3 sm:py-5 container-custom">
-        <div className="relative rounded-3xl overflow-hidden bg-[#3B0764] text-[#FDF8EC] p-6 sm:p-10 lg:p-12 text-center shadow-2xl">
-          {/* Subtle Dot Grid Pattern */}
-          <div
-            className="absolute inset-0 opacity-20 pointer-events-none"
-            style={{
-              backgroundImage: 'radial-gradient(#D4AF37 1.2px, transparent 1.2px)',
-              backgroundSize: '20px 20px'
-            }}
-          />
-
-          <div className="relative z-10 max-w-3xl mx-auto space-y-5">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-[#FDF8EC] tracking-tight leading-tight">
-              Connect with your NEXAAGEN team
-            </h2>
-
-            <p className="text-[#F3EAF3] text-sm sm:text-base lg:text-lg font-normal max-w-2xl mx-auto leading-relaxed">
-              We’re ready to deliver the best experiences, productivity, practices, resilience and outcomes and we look forward to connecting with you and your team.
-            </p>
-
-            <div className="pt-4">
-              <Link
-                to="/contact"
-                className="inline-flex items-center justify-center px-8 py-3.5 rounded-full font-heading font-bold text-sm text-[#240046] bg-gradient-to-r from-[#F3E2B8] to-[#D4AF37] hover:from-[#E5C158] hover:to-[#B8860B] shadow-lg transition-all duration-300"
-              >
-                <span>Contact Us</span>
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* FINANCIAL PLAN (3-YEAR OUTLOOK) */}
       <FinancialPlanSection />
 

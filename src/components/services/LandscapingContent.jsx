@@ -570,41 +570,6 @@ export default function LandscapingContent({ service }) {
         </div>
       </section>
 
-      {/* ============================================================== */}
-      {/* SECTION 9: CONNECT WITH YOUR NEXAAGEN TEAM (Screenshot 9)       */}
-      {/* ============================================================== */}
-      <section className="py-3 sm:py-5 bg-transparent border-t border-slate-100">
-        <div className="container-custom">
-          <div className="relative rounded-3xl sm:rounded-[36px] overflow-hidden bg-gradient-to-br from-[#0B1E36] to-[#0D2E5C] text-white p-6 sm:p-10 lg:p-12 shadow-2xl text-center">
-            {/* Dotted pattern overlay */}
-            <div
-              className="absolute inset-0 opacity-15 pointer-events-none"
-              style={{
-                backgroundImage: 'radial-gradient(circle, #ffffff 1px, transparent 1px)',
-                backgroundSize: '24px 24px'
-              }}
-            />
-
-            <div className="relative z-10 max-w-3xl mx-auto space-y-5">
-              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-white tracking-tight leading-tight">
-                Connect with your NEXAAGEN team
-              </h2>
-              <p className="text-slate-200 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto text-justify-center">
-                We're ready to deliver the best experiences, productivity, practices, resilience and outcomes and we look forward to connecting with you and your team.
-              </p>
-              <div className="pt-4">
-                <a
-                  href="#contact-form"
-                  className="inline-flex items-center justify-center px-9 py-4 rounded-full text-sm font-bold text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:from-[#F4511E] hover:to-[#B71C1C] shadow-xl hover:shadow-orange-500/30 transition-all duration-300"
-                >
-                  Contact Us
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* Contact Form Component */}
       <ContactForm
         title="Consult Our Commercial Landscaping Experts"

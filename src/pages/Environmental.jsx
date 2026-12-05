@@ -336,46 +336,43 @@ export default function Environmental() {
 
       {/* SECTION 7: INDIA LOCATIONS BANNER */}
       <section className="py-3 sm:py-4 container-custom">
-        <div className="relative rounded-3xl overflow-hidden bg-[#3B0764] text-[#FDF8EC] p-6 sm:p-8 text-center shadow-xl">
-          <div className="relative z-10 max-w-2xl mx-auto space-y-3">
+        <div className="relative rounded-3xl overflow-hidden bg-[#3B0764] text-[#FDF8EC] p-6 sm:p-8 lg:px-10 shadow-xl flex flex-col lg:flex-row lg:items-center justify-between gap-5">
+          <div className="relative z-10 max-w-2xl space-y-2 text-left">
             <h2 className="text-xl sm:text-2xl lg:text-3xl font-heading font-bold text-[#FDF8EC] tracking-tight leading-tight">
               Explore our India operations
             </h2>
             <p className="text-[#F3EAF3] text-xs sm:text-sm leading-relaxed">
               Discover how our Hyderabad headquarters and regional teams deliver sustainable facility operations across India.
             </p>
-            <div className="pt-1">
-              <Link
-                to="/india-office-locations"
-                className="inline-flex items-center justify-center px-6 py-2.5 rounded-full font-heading font-bold text-xs sm:text-sm text-[#240046] bg-gradient-to-r from-[#F3E2B8] to-[#D4AF37] hover:from-[#E5C158] hover:to-[#B8860B] shadow-md transition-all"
-              >
-                <MapPin className="w-4 h-4 mr-2" />
-                <span>Our India Locations</span>
-              </Link>
-            </div>
+          </div>
+
+          <div className="relative z-10 flex-shrink-0">
+            <Link
+              to="/india-office-locations"
+              className="inline-flex items-center justify-center px-6 py-2.5 rounded-full font-heading font-bold text-xs sm:text-sm text-[#240046] bg-gradient-to-r from-[#F3E2B8] to-[#D4AF37] hover:from-[#E5C158] hover:to-[#B8860B] shadow-md transition-all"
+            >
+              <MapPin className="w-4 h-4 mr-2" />
+              <span>Our India Locations</span>
+            </Link>
           </div>
         </div>
       </section>
 
       {/* SECTION 8: INQUIRY / CONTACT SECTION */}
-      <section id="contact-form" className="py-4 sm:py-6 container-custom">
-        <div className="max-w-4xl mx-auto space-y-5">
-          <div className="text-center space-y-2">
-            <span className="inline-flex items-center px-3.5 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-[#F5E7C6] text-[#3B0764]">
-              Connect With Us
-            </span>
-            <h2 className="text-2xl sm:text-3xl font-heading font-bold text-[#3B0764] tracking-tight leading-tight">
-              Partner with NEXAAGEN for Net Zero &amp; Sustainability
-            </h2>
-            <p className="text-xs sm:text-sm text-[#4C2A69] max-w-2xl mx-auto">
-              Learn how our energy management and zero-carbon facility solutions can help your organization reach its ESG milestones.
-            </p>
-          </div>
-
-          <div className="bg-[#F3EAF3] rounded-3xl p-5 sm:p-8 shadow-sm">
-            <ContactForm defaultService="Environmental & Net Zero Solutions" />
-          </div>
+      <section id="contact-form" className="py-4 sm:py-6">
+        <div className="container-custom space-y-2 mb-2 text-left">
+          <span className="inline-flex items-center px-3.5 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-[#F5E7C6] text-[#3B0764]">
+            Connect With Us
+          </span>
+          <h2 className="text-2xl sm:text-3xl font-heading font-bold text-[#3B0764] tracking-tight leading-tight">
+            Partner with NEXAAGEN for Net Zero &amp; Sustainability
+          </h2>
+          <p className="text-xs sm:text-sm text-[#4C2A69] max-w-2xl">
+            Learn how our energy management and zero-carbon facility solutions can help your organization reach its ESG milestones.
+          </p>
         </div>
+
+        <ContactForm defaultService="Environmental & Net Zero Solutions" />
       </section>
     </div>
   );

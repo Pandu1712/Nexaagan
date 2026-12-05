@@ -74,7 +74,7 @@ export default function CodeOfConduct() {
       </section>
 
       {/* MAIN DOCUMENT CONTAINER */}
-      <div className="py-6 sm:py-8 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto w-full space-y-8 sm:space-y-10">
+      <div className="py-6 sm:py-8 container-custom space-y-8 sm:space-y-10">
 
         {/* SECTION 2: INTRODUCTION FROM ROB LEGGE, GROUP CEO (Reference Image 2) */}
         <section id="introduction" className="space-y-6 border-b border-slate-100 pb-14">

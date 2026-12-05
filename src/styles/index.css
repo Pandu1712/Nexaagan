@@ -68,6 +68,7 @@ body,
 
   /* Prevent long heading spans from overflowing on mobile & tablet viewports */
   @media (max-width: 1279px) {
+
     h1 .sm\:whitespace-nowrap,
     h2 .sm\:whitespace-nowrap,
     h3 .sm\:whitespace-nowrap {
@@ -203,22 +204,22 @@ body,
 
   /* Brand Button: Logo Metallic Gold with Deep Purple Text */
   .btn-gradient {
-    @apply inline-flex items-center justify-center font-bold text-[#240046] px-6 py-3.5 rounded-xl bg-gradient-to-r from-[#F3E2B8] to-[#D4AF37] hover:from-[#E5C158] hover:to-[#B8860B] border border-[#B8860B]/60 shadow-md hover:shadow-lg transition-all duration-300 ease-out active:scale-[0.98];
+    @apply inline-flex items-center justify-center font-bold text-[#240046] px-6 py-3.5 rounded-none bg-gradient-to-r from-[#F3E2B8] to-[#D4AF37] hover:from-[#E5C158] hover:to-[#B8860B] shadow-md hover:shadow-lg transition-all duration-300 ease-out active:scale-[0.98];
   }
 
   /* Secondary Button: Deep Logo Purple with Gold Text */
   .btn-navy {
-    @apply inline-flex items-center justify-center font-bold text-[#F5E7C6] px-6 py-3.5 rounded-xl bg-[#3B0764] hover:bg-[#240046] border border-[#D4AF37]/50 shadow-md hover:shadow-lg transition-all duration-300 ease-out active:scale-[0.98];
+    @apply inline-flex items-center justify-center font-bold text-[#F5E7C6] px-6 py-3.5 rounded-none bg-[#3B0764] hover:bg-[#240046] shadow-md hover:shadow-lg transition-all duration-300 ease-out active:scale-[0.98];
   }
 
   /* Outline Button */
   .btn-outline {
-    @apply inline-flex items-center justify-center font-semibold text-[#3B0764] px-6 py-3.5 rounded-xl border-2 border-[#3B0764]/40 hover:border-[#3B0764] hover:bg-[#F3EAF3] transition-all duration-300 ease-out active:scale-[0.98];
+    @apply inline-flex items-center justify-center font-semibold text-[#3B0764] px-6 py-3.5 rounded-none border-2 border-[#3B0764]/40 hover:border-[#3B0764] hover:bg-[#F3EAF3] transition-all duration-300 ease-out active:scale-[0.98];
   }
 
   /* White Button */
   .btn-white {
-    @apply inline-flex items-center justify-center font-semibold text-[#3B0764] px-6 py-3.5 rounded-xl bg-[#FDF8EC] hover:bg-[#F5E7C6] border border-[#D4AF37]/50 shadow-md hover:shadow-lg transition-all duration-300 ease-out active:scale-[0.98];
+    @apply inline-flex items-center justify-center font-semibold text-[#3B0764] px-6 py-3.5 rounded-none bg-[#FDF8EC] hover:bg-[#F5E7C6] shadow-md hover:shadow-lg transition-all duration-300 ease-out active:scale-[0.98];
   }
 
   /* Container wrapper - Enterprise Wide Layout matching OCS (Up to 1680px) */
@@ -322,15 +323,15 @@ section.text-center {
   text-align: left !important;
 }
 
-section.text-center > .mx-auto,
-section > div > .text-center[class*="max-w-"],
-section > .container-custom > .text-center[class*="max-w-"],
-section > .container-custom > .text-center[class*="mb-"],
-section > .text-center[class*="max-w-"],
-section > .text-center[class*="mb-"],
-section > .rounded-\[32px\] > .text-center[class*="max-w-"],
-section > .rounded-\[40px\] > .text-center[class*="max-w-"],
-section > .rounded-3xl > .text-center[class*="max-w-"] {
+section.text-center>.mx-auto,
+section>div>.text-center[class*="max-w-"],
+section>.container-custom>.text-center[class*="max-w-"],
+section>.container-custom>.text-center[class*="mb-"],
+section>.text-center[class*="max-w-"],
+section>.text-center[class*="mb-"],
+section>.rounded-\[32px\]>.text-center[class*="max-w-"],
+section>.rounded-\[40px\]>.text-center[class*="max-w-"],
+section>.rounded-3xl>.text-center[class*="max-w-"] {
   text-align: left !important;
   margin-left: 0 !important;
   margin-right: auto !important;
@@ -338,11 +339,11 @@ section > .rounded-3xl > .text-center[class*="max-w-"] {
 }
 
 section.text-center p,
-section > div > .text-center[class*="max-w-"] p,
-section > .container-custom > .text-center[class*="max-w-"] p,
-section > .container-custom > .text-center[class*="mb-"] p,
-section > .text-center[class*="max-w-"] p,
-section > .text-center[class*="mb-"] p {
+section>div>.text-center[class*="max-w-"] p,
+section>.container-custom>.text-center[class*="max-w-"] p,
+section>.container-custom>.text-center[class*="mb-"] p,
+section>.text-center[class*="max-w-"] p,
+section>.text-center[class*="mb-"] p {
   margin-left: 0 !important;
   margin-right: auto !important;
 }
@@ -527,4 +528,17 @@ section.pb-10 {
 .bg-gradient-to-br.from-\[\#FF5722\].to-\[\#D8232A\] {
   background-image: linear-gradient(to bottom right, #E5C158, #C59B27) !important;
   color: #240046 !important;
+}
+
+/* ========================================================
+   SHARP SQUARE CORNERS & BORDERLESS CARDS ACROSS WEBSITE
+   ======================================================== */
+.rounded-md,
+.rounded-lg,
+.rounded-xl,
+.rounded-2xl,
+.rounded-3xl,
+.rounded-4xl,
+[class*="rounded-["] {
+  border-radius: 0px !important;
 }

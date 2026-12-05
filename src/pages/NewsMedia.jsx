@@ -473,57 +473,6 @@ export default function NewsMedia() {
       </section>
 
       {/* ========================================================================= */}
-      {/* SECTION 5: BROWSE NEWS BY SECTOR & SERVICE (Screenshot 4)                  */}
-      {/* ========================================================================= */}
-      <section className="py-3 sm:py-5 container-custom border-t border-slate-100">
-        <div className="space-y-4">
-          {/* Browse by Sector */}
-          <div className="space-y-1.5">
-            <span className="text-xs font-bold text-slate-400 uppercase tracking-wider block">
-              Browse news by sector
-            </span>
-            <div className="flex flex-wrap gap-x-6 gap-y-2 text-xs sm:text-sm font-semibold text-slate-700">
-              {['Aviation', 'Data Centers', 'Manufacturing', 'Retail'].map((sec) => (
-                <button
-                  key={sec}
-                  type="button"
-                  onClick={() => {
-                    setSelectedSector(sec);
-                    window.scrollTo({ top: 400, behavior: 'smooth' });
-                  }}
-                  className="hover:text-[#FF5722] underline decoration-slate-300 hover:decoration-[#FF5722] transition-colors cursor-pointer"
-                >
-                  {sec}
-                </button>
-              ))}
-            </div>
-          </div>
-
-          {/* Browse by Service */}
-          <div className="space-y-1.5 pt-1">
-            <span className="text-xs font-bold text-slate-400 uppercase tracking-wider block">
-              Browse news by service
-            </span>
-            <div className="flex flex-wrap gap-x-6 gap-y-2 text-xs sm:text-sm font-semibold text-slate-700">
-              {['Cleaning', 'Facilities Management', 'Hard Services'].map((srv) => (
-                <button
-                  key={srv}
-                  type="button"
-                  onClick={() => {
-                    setSelectedService(srv);
-                    window.scrollTo({ top: 400, behavior: 'smooth' });
-                  }}
-                  className="hover:text-[#FF5722] underline decoration-slate-300 hover:decoration-[#FF5722] transition-colors cursor-pointer"
-                >
-                  {srv}
-                </button>
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ========================================================================= */}
       {/* ARTICLE READER MODAL                                                      */}
       {/* ========================================================================= */}
       {selectedArticle && (

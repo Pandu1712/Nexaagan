@@ -182,7 +182,7 @@ export default function CommercialSectorContent() {
     {
       id: 'story-2',
       tag: 'Sustainability',
-      title: "Driving sustainability goals to enhance London's natural heritage with The Royal Parks",
+      title: "Driving sustainability goals to enhance India's corporate campus greenery & biodiversity",
       image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80',
       link: '/contact',
     },

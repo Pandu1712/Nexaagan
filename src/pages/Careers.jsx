@@ -24,18 +24,18 @@ export default function Careers() {
   // Team stories data (Screenshot 6)
   const stories = [
     {
-      id: 'story-nz-student',
+      id: 'story-india-student',
       tag: 'Social Value',
-      title: 'NEXAAGEN New Zealand: College student set to soar with life-changing internship',
-      excerpt: 'A college student with a passion for electrical engineering gains hands-on aviation facility experience through our sponsored vocational programme.',
+      title: 'NEXAAGEN India: Engineering graduate set to soar with hands-on internship',
+      excerpt: 'A college graduate with a passion for electrical engineering gains hands-on critical facility experience through our sponsored vocational programme.',
       author: 'NEXAAGEN Foundation',
-      date: '17 Nov, 2023',
+      date: '17 Nov, 2025',
       image: 'https://images.unsplash.com/photo-1795204788955-171326bb0f60?auto=format&fit=crop&w=800&q=80',
-      content: `Through a pioneering partnership between the NEXAAGEN Foundation and local educational institutions in Auckland, college student Tane gained a fully funded 12-month vocational apprenticeship with our airport engineering teams.
+      content: `Through a pioneering partnership between the NEXAAGEN Foundation and technical institutes in Hyderabad, engineering trainee Arjun gained a fully funded 12-month vocational apprenticeship with our critical MEP engineering teams.
 
-Starting with ground baggage-conveyor telemetry and terminal lighting diagnostics, Tane received direct one-on-one mentorship from senior facility managers.
+Starting with HVAC telemetry and campus power diagnostics, Arjun received direct one-on-one mentorship from senior facility managers.
 
-"Before this opportunity, getting into commercial facility engineering felt impossible without prior industry connections," says Tane. "NEXAAGEN not only provided funded qualifications and PPE, but trusted me with real-world infrastructure challenges from day one."`
+"Before this opportunity, getting into regulated facility engineering felt impossible without prior industry connections," says Arjun. "NEXAAGEN not only provided funded certifications and PPE, but trusted me with real-world infrastructure challenges from day one."`
     },
     {
       id: 'story-graduating-style',
@@ -63,21 +63,21 @@ The NEXAAGEN Academy fully funds training, study leave, and exam fees for collea
 
 The platform provides bite-sized certifications spanning chemical safety, data centre cleanroom standards, customer hospitality etiquette, and energy decarbonization fundamentals.
 
-By democratizing access to accredited education, the academy ensures that every team member — whether stationed in a corporate tower in Mumbai or an airport hub in London — has an equal pathway to develop their career.`
+By democratizing access to accredited education, the academy ensures that every team member — whether stationed in a pharmaceutical plant in Hyderabad or a corporate tower in Mumbai — has an equal pathway to develop their career.`
     },
     {
-      id: 'story-sean-fisher',
-      tag: 'Cleaning | Leadership',
-      title: "Sean Fisher's NEXAAGEN Journey to Cleaning CEO: From Frontline to Boardroom",
-      excerpt: 'Career progression, pathway and authentic frontline leadership: how Sean started as an evening janitor and rose to executive leadership.',
+      id: 'story-frontline-leader',
+      tag: 'Operations | Leadership',
+      title: "From Frontline Technician to Operations Director: A NEXAAGEN Career Journey",
+      excerpt: 'Career progression, pathway and authentic frontline leadership: how starting on the floor shapes operational excellence.',
       author: 'NEXAAGEN Team',
-      date: '22 Dec, 2023',
+      date: '22 Dec, 2025',
       image: 'https://images.unsplash.com/photo-1793717804085-27230cd282f4?auto=format&fit=crop&w=800&q=80',
-      content: `Sean Fisher's journey is one of the most inspiring examples of frontline career progression in the facilities management industry.
+      content: `Advancing from a frontline site technician to Operations Director is one of the most inspiring career pathways in facilities management.
 
-Sean joined our business over two decades ago as an evening janitorial cleaner. Driven by attention to detail, curiosity about automated floor robotics, and a natural ability to support his fellow colleagues, Sean quickly advanced to site supervisor, regional contract director, and ultimately Chief Executive Officer of Cleaning for UK & Ireland.
+Joining our business over two decades ago as an evening site technician, consistent attention to detail, technical curiosity, and a natural ability to support fellow colleagues paved the path to site supervisor, regional contract director, and executive operations leadership in India.
 
-"I know what it feels like to push a mop bucket at 2 AM, and I know the exact challenges our frontline staff face every day," Sean reflects. "That experience shapes every operational and safety decision we make at board level."`
+"Knowing the exact challenges our frontline staff face every day shapes every operational and safety decision we make," our leadership team reflects.`
     }
   ];
 
@@ -321,7 +321,7 @@ Sean joined our business over two decades ago as an evening janitorial cleaner. 
               NEXAAGEN team stories
             </h2>
             <p className="text-slate-600 text-xs sm:text-sm leading-relaxed font-normal">
-              Our UK & Ireland CEO of Cleaning began his career with our business as a cleaner. Discover more inspirational stories from the world of NEXAAGEN.
+              Many of our regional operations leaders began their careers on the frontline. Discover more inspirational stories from NEXAAGEN India.
             </p>
           </div>
 

@@ -36,7 +36,7 @@ export default function GlobalLocations() {
         { label: 'Global Locations' }
       ];
 
-  const regions = ['All', 'Asia Pacific', 'Middle East', 'UK & Europe'];
+  const regions = ['All', 'India'];
 
   // Registered Indian Location
   const globalLocations = [
@@ -44,7 +44,7 @@ export default function GlobalLocations() {
       id: 'india',
       country: 'India',
       flag: '🇮🇳',
-      region: 'Asia Pacific',
+      region: 'India',
       address: '#411, Flat No:201, Shree Nivasam, Mathrusri Nagar, Near Miyapur Metro Station, Miyapur, Hyderabad, 500 049, India',
       phone: '+91 99 88 33 1575',
       displayUrl: 'nexaagen.com/in/',

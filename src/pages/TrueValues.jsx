@@ -154,7 +154,7 @@ Today, female security specialists lead major airport terminal checkpoints, data
     {
       id: 'story-3',
       category: 'Sustainability',
-      title: "Driving sustainability goals to enhance London's natural heritage with The Royal Parks",
+      title: "Driving sustainability goals to enhance India's urban green campuses & biodiversity",
       excerpt: 'Partnering across historic green spaces with electric maintenance fleets, rainwater harvesting, and zero-chemical landscaping.',
       image: 'https://images.unsplash.com/photo-1596111615483-098e629aae2e?auto=format&fit=crop&w=800&q=80',
       client: 'Historic Parks & Heritage Estate',

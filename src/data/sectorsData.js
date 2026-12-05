@@ -630,7 +630,7 @@ export const sectorsData = [
     hiringBadge: "We're hiring",
     hiringLinkText: "NEXAAGEN Careers →",
     hiringLinkUrl: "/careers",
-    tagline: "From the world's largest IKEA in the Philippines to London's Canary Wharf and outlet villages in the UK, we help create calm, safe and premium retail spaces that customers enjoy spending time in.",
+    tagline: "From flagship shopping malls in Hyderabad, Bengaluru, and Mumbai to high-street retail hubs across India, we help create calm, safe, and premium retail spaces that customers enjoy spending time in.",
     heroImage: "https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=1200&q=80",
     introImage: "https://images.unsplash.com/photo-1735200896762-740a563715e0?auto=format&fit=crop&w=1200&q=80",
     stats: [

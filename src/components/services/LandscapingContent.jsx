@@ -34,7 +34,7 @@ export default function LandscapingContent({ service }) {
     {
       id: 'royal-parks',
       tag: 'Public Sector & Heritage',
-      title: 'Driving sustainability goals to enhance London\'s natural heritage with The Royal Parks',
+      title: "Driving sustainability goals to enhance India's corporate park greenery & natural heritage",
       image: 'https://images.unsplash.com/photo-1641236709008-1b30ad669194?auto=format&fit=crop&w=800&q=80',
       summary: 'Preserving over 5,000 acres of historic parkland, integrating biodiversity meadows, and establishing closed-loop composting cycles.'
     },

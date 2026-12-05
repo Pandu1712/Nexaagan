@@ -137,7 +137,7 @@ export default function AwardsRecognition() {
       </section>
 
       {/* ========================================================================= */}
-      {/* SECTION 3: UK & IRELAND FACILITIES SERVICES AWARDS (Screenshot 3)         */}
+      {/* SECTION 3: INDIA FACILITIES SERVICES AWARDS & RECOGNITION                 */}
       {/* ========================================================================= */}
       <section className="py-4 sm:py-6 bg-transparent border-y border-slate-100">
         <div className="container-custom">
@@ -145,16 +145,16 @@ export default function AwardsRecognition() {
             {/* Left Column: Narrative Copy & Checkmark Accolades */}
             <div className="lg:col-span-7 space-y-6">
               <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-                UK & Ireland facilities services awards
+                India facilities services awards
               </h2>
 
               <div className="space-y-4 text-slate-600 text-sm sm:text-base leading-relaxed font-normal">
                 <p>
-                  Our team in the UK and Ireland has been consistently recognised for their dedication and excellence, receiving multiple prestigious industry awards across various categories.
+                  Our teams across India are consistently recognised for operational discipline, workplace safety, and audit-ready service delivery across regulated and commercial sites.
                 </p>
 
                 <p>
-                  Accolades include recognition as Newcomer Employer of the Year, several RoSPA Gold Awards totalling 31, In-House Payroll Team of the Year, Best Security Team in regional categories, Frontline honours in the Women in Security Awards, and the Security Officer of the Year Award from the Irish Security Industry Association. Additionally, our achievements in facilities management have been highlighted with the NISO Award and the FM Project of the Year, alongside innovative contributions to security and customer service, as acknowledged by the Irish Security Industry Association.
+                  Accolades include recognition for zero-incident site safety, Best Integrated FM Partner across industrial and life-science clusters, Frontline Excellence honours, and ESG sustainability leadership across Hyderabad, Bengaluru, and Mumbai.
                 </p>
               </div>
 
@@ -164,21 +164,21 @@ export default function AwardsRecognition() {
                   <div className="w-5 h-5 rounded-full bg-gradient-to-br from-[#FF5722] to-[#D8232A] text-white flex items-center justify-center shrink-0">
                     <CheckCircle2 className="w-3.5 h-3.5" />
                   </div>
-                  <span>Women in Security Awards – Frontline</span>
+                  <span>Frontline Safety &amp; Zero-Incident Excellence</span>
                 </div>
 
                 <div className="flex items-center space-x-3 text-sm text-slate-800 font-medium">
                   <div className="w-5 h-5 rounded-full bg-gradient-to-br from-[#FF5722] to-[#D8232A] text-white flex items-center justify-center shrink-0">
                     <CheckCircle2 className="w-3.5 h-3.5" />
                   </div>
-                  <span>ISIA Customer Services Awards</span>
+                  <span>Regulated Pharma &amp; Healthcare Audit Recognition</span>
                 </div>
 
                 <div className="flex items-center space-x-3 text-sm text-slate-800 font-medium">
                   <div className="w-5 h-5 rounded-full bg-gradient-to-br from-[#FF5722] to-[#D8232A] text-white flex items-center justify-center shrink-0">
                     <CheckCircle2 className="w-3.5 h-3.5" />
                   </div>
-                  <span>Newcomer Employer of the Year</span>
+                  <span>Workplace Operations &amp; Employer Excellence</span>
                 </div>
               </div>
             </div>
@@ -188,7 +188,7 @@ export default function AwardsRecognition() {
               <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
                 <img
                   src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=1200&q=80"
-                  alt="UK and Ireland Facilities Services Award Winner"
+                  alt="India Facilities Services Award Winner"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/20 via-transparent to-transparent pointer-events-none" />
@@ -199,7 +199,7 @@ export default function AwardsRecognition() {
       </section>
 
       {/* ========================================================================= */}
-      {/* SECTION 4: NEW ZEALAND FACILITIES SERVICES AWARDS (Screenshot 4)          */}
+      {/* SECTION 4: AVIATION & INFRASTRUCTURE AWARDS                               */}
       {/* ========================================================================= */}
       <section className="py-4 sm:py-6 container-custom">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
@@ -208,7 +208,7 @@ export default function AwardsRecognition() {
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl h-[260px] sm:h-[300px] lg:h-[340px] w-full border border-slate-100 group">
               <img
                 src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1200&q=80"
-                alt="New Zealand Airport Facilities Services at Sunset"
+                alt="India Aviation & Infrastructure Facilities Services"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/20 via-transparent to-transparent pointer-events-none" />
@@ -218,12 +218,12 @@ export default function AwardsRecognition() {
           {/* Right Column: Narrative Copy & Accolade List */}
           <div className="lg:col-span-7 order-1 lg:order-2 space-y-6">
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-              New Zealand facilities services awards
+              Aviation &amp; critical infrastructure awards
             </h2>
 
             <div className="space-y-4 text-slate-600 text-sm sm:text-base leading-relaxed font-normal">
               <p>
-                Our team in New Zealand has been distinguished with the 2019 New Zealand CFO Awards for the Financial Innovation Project of the Year, underscoring our innovative approach to financial management. The 2019 Air Transport Awards also recognised us as the Best Airport Facilities Management Company, highlighting our excellence in enhancing the aviation sector’s infrastructure and services. These awards reflect our team’s expertise in integrating financial innovation with superior facilities management to deliver exceptional service across various sectors in New Zealand.
+                Our Indian operations teams have been recognised for operational transformation, high-uptime technical maintenance, and disciplined service delivery across high-footfall terminals, campuses, and critical infrastructure estates.
               </p>
             </div>
 
@@ -320,18 +320,18 @@ export default function AwardsRecognition() {
       </section>
 
       {/* ========================================================================= */}
-      {/* SECTION 6: THAILAND'S FACILITIES SERVICES AWARDS (Screenshot 6)           */}
+      {/* SECTION 6: INDIA CSR & COMMUNITY RECOGNITION                              */}
       {/* ========================================================================= */}
       <section className="py-4 sm:py-6 container-custom">
         {/* Soft Container Card */}
         <div className="bg-[#FAF8F5] rounded-3xl p-5 sm:p-7 lg:p-8 border border-slate-100/80 shadow-sm">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
-            {/* Left Column: Thai Schoolgirl at Desk */}
+            {/* Left Column: Community Photo */}
             <div className="lg:col-span-5 flex justify-center lg:justify-start">
               <div className="relative rounded-[24px] sm:rounded-[32px] overflow-hidden shadow-lg aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 bg-white group">
                 <img
                   src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=1200&q=80"
-                  alt="CSR Educational and School Support in Thailand"
+                  alt="CSR Educational and Community Support in India"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/20 via-transparent to-transparent pointer-events-none" />
@@ -341,12 +341,12 @@ export default function AwardsRecognition() {
             {/* Right Column: Narrative Copy & Accolade List */}
             <div className="lg:col-span-7 space-y-6">
               <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-                Thailand’s facilities services awards and recognition
+                CSR &amp; community sustainability recognition
               </h2>
 
               <div className="space-y-4 text-slate-600 text-sm sm:text-base leading-relaxed font-normal">
                 <p>
-                  In Thailand, our commitment to sustainability, diversity, and inclusion has been distinguished by the AMCHAM, with our team being a finalist for the CSR Excellence Special Award and receiving the CSR Excellence Recognition Award at the Bronze level, alongside a previous year’s recognition for our CSR efforts.
+                  Across India, our commitment to workforce skilling, diversity, and environmental stewardship has earned recognition from enterprise clients and industry sustainability forums.
                 </p>
               </div>
 

@@ -256,12 +256,12 @@ export default function Foundation() {
             </div>
 
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-              PCS Foundation (Thailand)
+              NEXAAGEN Community Foundation (India)
             </h2>
 
             <div className="space-y-3.5 text-slate-600 text-xs sm:text-sm lg:text-[15px] leading-relaxed font-normal">
               <p>
-                PCS Thailand, part of the NEXAAGEN Group, is our operating division in Thailand which employs close to 40,000 colleagues. The PCS Foundation, established to support local communities, is dedicated to supporting local communities through various means, including volunteer work, financial contributions, and equipment donations.
+                NEXAAGEN India, with over 7,000 dedicated colleagues, established its community foundation initiatives to support local neighbourhoods through volunteer work, skilling programmes, and essential equipment donations.
               </p>
 
               <p>
@@ -283,7 +283,7 @@ export default function Foundation() {
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
               <img
                 src="https://images.unsplash.com/photo-1569154941061-e231b4725ef1?auto=format&fit=crop&w=1200&q=80"
-                alt="PCS Foundation Thailand team and community volunteers"
+                alt="NEXAAGEN Foundation India team and community volunteers"
                 className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/25 via-transparent to-transparent pointer-events-none" />

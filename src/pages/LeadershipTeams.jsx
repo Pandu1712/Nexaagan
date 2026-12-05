@@ -26,18 +26,16 @@ export default function LeadershipTeams() {
   // Leadership Team News Data (Matching Screenshot 4)
   const leadershipNews = [
     {
-      id: 'news-jun-sochi',
-      tags: ['APAC&ME', 'Appointment', 'Leadership'],
-      title: 'Jun Sochi appointed as APAC Chief Strategy Officer and CEO Thailand',
-      excerpt: 'Our APAC & Middle East region welcomes veteran operational leader to drive regional strategy, expansion, and service elevation across Southeast Asia.',
-      author: 'NEXAAGEN Group',
-      date: '25 Sep, 2023',
+      id: 'news-india-strategy',
+      tags: ['India', 'Strategy', 'Leadership'],
+      title: 'NEXAAGEN India Expands Regulated-Site Leadership Across Key Clusters',
+      excerpt: 'Our India operations team welcomes senior engineering and compliance specialists to lead pharmaceutical, healthcare, and industrial hubs.',
+      author: 'NEXAAGEN India',
+      date: '25 Sep, 2025',
       image: 'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80',
-      content: `NEXAAGEN is proud to announce the appointment of Jun Sochi as Chief Strategy Officer for the APAC & Middle East region and Chief Executive Officer for NEXAAGEN Thailand.
+      content: `NEXAAGEN India is expanding its regulated-site leadership bench across Hyderabad, Bengaluru, and Mumbai to support growing demand for single-contract, audit-ready integrated facility management.
 
-Jun brings over 25 years of executive experience across international business management, corporate strategy, and integrated facility operations. In this dual capacity, he will focus on scaling regional partnerships, accelerating the deployment of smart cleaning robotics, and expanding our sustainable facilities management offerings across Southeast Asia.
-
-"Jun's deep regional knowledge and proven operational leadership will be invaluable as we continue our trajectory of sustainable growth throughout the Asia-Pacific region," remarked Roland Salameh, CEO APAC & Middle East.`
+Bringing decades of experience across cGMP pharma plants, acute care hospitals, and Grade-A industrial parks, our regional leads focus on standardised SOPs, digital telemetry, and measurable ESG compliance.`
     },
     {
       id: 'news-rob-legge-strategy',

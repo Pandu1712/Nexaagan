@@ -64,7 +64,7 @@ Frontline customer care ambassadors and security officers now undergo specialize
 
 "Over the past 12 months, we have demonstrated that putting people first is the strongest commercial strategy in existence," Rob remarked. "By unifying our brand, accelerating robotics deployment, and investing heavily in apprentice career development, we are redefining what modern facilities management delivers."
 
-The CEO also outlined upcoming milestones for 2024–2026, focusing on automated IoT telemetry, predictive ESG carbon accounting, and landmark contract expansions across Asia-Pacific and the Middle East.`
+The CEO also outlined upcoming milestones for 2024–2026, focusing on automated IoT telemetry, predictive ESG carbon accounting, and landmark contract expansions across India's pharmaceutical, healthcare, and industrial clusters.`
     },
     {
       id: 'recent-4',

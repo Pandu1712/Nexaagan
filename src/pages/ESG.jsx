@@ -35,7 +35,7 @@ export default function ESG() {
     {
       id: 'esg-director-appointment',
       category: 'Leadership & Strategy',
-      title: 'NEXAAGEN welcomes Jacky So as ESG Director for the UK & Ireland',
+      title: 'NEXAAGEN Expands India ESG & Net Zero 2035 Leadership Desk',
       excerpt: 'Jacky So has been appointed as ESG Director to lead regional sustainability initiatives and net-zero roadmaps across commercial operations...',
       image: 'https://images.unsplash.com/photo-1598837218686-a456fdaa5cf3?auto=format&fit=crop&w=1200&q=80',
       author: 'ESG Team',

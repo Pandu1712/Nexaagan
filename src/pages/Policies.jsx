@@ -88,7 +88,7 @@ export default function Policies() {
       relatedPage: '/governance',
       description: 'Clear corporate guidelines prohibiting any form of active or passive bribery, improper gifts, hospitality, facilitation payments, political contributions, or corrupt commercial inducements.',
       keyPoints: [
-        'Compliance with the UK Bribery Act 2010 and Prevention of Corruption Act (India)',
+        'Compliance with the Prevention of Corruption Act, 1988 (India) & Companies Act, 2013',
         'Strict financial limits and mandatory logging for gifts and hospitality',
         'Prohibition of facilitation payments to public officials anywhere in the world',
         'Disciplinary consequences up to immediate contract termination and criminal referral'

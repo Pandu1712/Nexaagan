@@ -271,19 +271,19 @@ export default function Accreditations() {
       )
     },
     {
-      id: 'city-of-london-police',
-      name: 'City of London Crime Prevention',
-      badgeSubtitle: 'Crime Prevention Association',
+      id: 'physical-security-compliance',
+      name: 'Enterprise Physical Security',
+      badgeSubtitle: 'Site Security & Resilience',
       category: 'Security & Intelligence',
       type: 'Membership',
       service: 'Security',
       sector: 'Commercial & Corporate',
-      description: 'City of London Crime Prevention Association corporate partner for counter-terrorism resilience and financial district safety.',
+      description: 'Certified site security, visitor access control, and counter-risk resilience for Indian commercial and regulated districts.',
       accentColor: '#C2185B',
       renderLogo: () => (
         <div className="text-center">
           <div className="w-8 h-8 mx-auto bg-red-700 text-white rounded flex items-center justify-center font-bold text-xs mb-1">🏛️</div>
-          <span className="text-[7px] font-bold text-slate-700 block uppercase leading-tight">City of London Crime Prevention</span>
+          <span className="text-[7px] font-bold text-slate-700 block uppercase leading-tight">Site Security Resilience</span>
         </div>
       )
     },
@@ -343,7 +343,7 @@ export default function Accreditations() {
       type: 'Accreditation',
       service: 'Security',
       sector: 'Aviation',
-      description: 'Approved and security vetted by the UK Home Office for airside aviation clearance, critical government facilities, and judicial sites.',
+      description: 'Approved and security-vetted under Indian aviation and critical infrastructure clearance standards for airport and government sites.',
       accentColor: '#4A148C',
       renderLogo: () => (
         <div className="text-center">
@@ -442,7 +442,7 @@ export default function Accreditations() {
       type: 'Membership',
       service: 'Hard Services & HVAC',
       sector: 'Commercial & Corporate',
-      description: 'Member of the Fire Industry Association guaranteeing certified compliance with UK fire safety legislation and British Standards.',
+      description: 'Member of fire safety associations guaranteeing certified compliance with National Building Code (NBC) fire safety norms and IS standards.',
       accentColor: '#D50000',
       renderLogo: () => (
         <div className="flex items-center space-x-1.5">
@@ -492,7 +492,7 @@ export default function Accreditations() {
       type: 'Certification',
       service: 'Hard Services & HVAC',
       sector: 'Commercial & Corporate',
-      description: 'Official gas registration in the UK for commercial boilers, heating systems, and commercial kitchen gas safety appliances.',
+      description: 'Certified statutory gas and utility safety compliance across India for commercial boilers, HVAC, and industrial kitchen systems.',
       accentColor: '#F57F17',
       renderLogo: () => (
         <div className="bg-amber-400 text-slate-900 px-2 py-1 rounded text-center font-heading font-black text-xs">
@@ -559,7 +559,7 @@ export default function Accreditations() {
       type: 'Certification',
       service: 'Facilities Management',
       sector: 'Commercial & Corporate',
-      description: 'Registered with the Information Commissioner’s Office upholding UK GDPR, strict visitor data protection, and privacy.',
+      description: 'Compliant with India DPDP Act 2023 and ISO 27001 standards upholding strict visitor data protection and privacy.',
       accentColor: '#0D47A1',
       renderLogo: () => (
         <div className="bg-[#0B1B3D] text-white px-3 py-1.5 rounded">

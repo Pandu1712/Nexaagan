@@ -151,7 +151,7 @@ export default function RetailSectorContent() {
   ];
 
   const accreditations = [
-    { name: 'UKCMA', label: 'UK Crowd Management Association' },
+    { name: 'RAI', label: 'Retailers Association of India Compliance' },
     { name: 'JSARC', label: 'Joint Security and Resilience Centre' },
     { name: 'bsi.', label: 'British Standards Institution' },
     { name: 'wrap', label: 'Waste & Resources Action Programme' },

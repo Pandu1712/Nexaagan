@@ -264,7 +264,7 @@ export default function DiversityInclusion() {
                     <CheckCircle2 className="w-3 h-3 text-white" />
                   </div>
                   <span className="text-xs sm:text-sm text-slate-700 font-medium">
-                    UK corporate member of LGBT+ in FM
+                    Equal Opportunity &amp; Workplace Inclusion Charter (India)
                   </span>
                 </div>
               </div>

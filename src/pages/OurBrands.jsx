@@ -26,121 +26,121 @@ export default function OurBrands() {
 
   const brandsList = [
     {
-      id: 'pcs',
-      name: 'PCS',
+      id: 'nexaagen-ifm',
+      name: 'NEXAAGEN IFM',
       tagline: 'To be your best',
-      region: 'Asia Pacific',
+      region: 'Pan-India',
       service: 'Facilities Management',
-      logoText: 'pcs',
-      logoSubtext: 'to be your best',
-      description: 'PCS is our operating brand in Thailand and Bangladesh. PCS is the largest UK employer in Thailand with close to 40,000 colleagues.',
+      logoText: 'NEXAAGEN',
+      logoSubtext: 'integrated fm',
+      description: 'NEXAAGEN IFM is our core integrated facilities management division across India with 7,000+ deployed colleagues.',
       image: 'https://images.unsplash.com/photo-1572021335469-31706a17aaef?auto=format&fit=crop&w=1200&q=80',
-      longBio: 'PCS delivers end-to-end integrated facilities services across Thailand and Bangladesh. With nearly four decades of local leadership, PCS provides commercial cleaning, property security, technical engineering, and catering solutions to international aviation hubs, manufacturing plants, retail destinations, and major medical institutions.',
-      keyMetrics: ['40,000+ Colleagues', 'Thailand & Bangladesh', 'Founded 1968']
+      longBio: 'NEXAAGEN delivers end-to-end integrated facilities services across India, providing cleanroom housekeeping, technical MEP engineering, and audit-ready compliance to pharmaceutical plants, hospitals, and commercial campuses.',
+      keyMetrics: ['7,000+ Colleagues', 'Pan-India Coverage', 'Audit-Ready FM']
     },
     {
       id: '1m',
-      name: '1M',
-      tagline: '1M Maintenance LLC',
-      region: 'Middle East & South Asia',
+      name: '1M Engineering',
+      tagline: 'Critical HVAC & MEP',
+      region: 'South India',
       service: 'Hard Services & HVAC',
       logoText: '1M',
-      logoSubtext: '1M Maintenance LLC',
-      description: '1M specializes in advanced HVAC design and services, ensuring efficient, comfortable workspaces with expert installation and ongoing maintenance.',
+      logoSubtext: 'MEP & HVAC Services',
+      description: 'Specialized in advanced HVAC design, chillers, and MEP maintenance, ensuring compliant, uninterrupted workspaces across Indian clusters.',
       image: 'https://images.unsplash.com/photo-1581092795360-fd1ca04f0952?auto=format&fit=crop&w=800&q=80',
-      longBio: '1M provides critical mechanical, electrical, and HVAC maintenance engineering across commercial real estate, corporate headquarters, and high-performance industrial spaces. Our certified HVAC specialists ensure uninterrupted indoor air quality, thermal efficiency, and planned preventive maintenance.',
+      longBio: 'Provides critical mechanical, electrical, and HVAC maintenance engineering across commercial real estate, pharma facilities, and high-performance industrial spaces in India.',
       keyMetrics: ['HVAC Specialism', '24/7 Rapid Response', 'Critical Environments']
     },
     {
       id: 'midcity',
-      name: 'Midcity',
-      tagline: 'A NEXAAGEN Company',
-      region: 'Australia & New Zealand',
+      name: 'Midcity Maintenance',
+      tagline: 'A NEXAAGEN Division',
+      region: 'West & North India',
       service: 'Hard Services & HVAC',
       logoText: 'Midcity',
-      logoSubtext: 'A NEXAAGEN Company',
-      description: 'Midcity Group offers insurance services and reactive maintenance, ensuring swift, expert solutions for property repairs and emergencies.',
+      logoSubtext: 'A NEXAAGEN Division',
+      description: 'Offers rapid reactive maintenance and building repairs, ensuring swift, expert solutions for Indian commercial and industrial properties.',
       image: 'https://images.unsplash.com/photo-1795023383394-7081aad3402f?auto=format&fit=crop&w=800&q=80',
-      longBio: 'Midcity Group is Australasia’s leading specialist insurance repair and reactive building maintenance provider. Partnering with major institutional insurers and property owners, Midcity delivers rapid disaster recovery, structural restoration, and emergency repairs.',
-      keyMetrics: ['Australasia Coverage', 'Insurance Partnerships', 'Disaster Restoration']
+      longBio: 'Delivers rapid reactive building maintenance, structural upkeep, and emergency utility repairs across major Indian business corridors.',
+      keyMetrics: ['Pan-India Coverage', 'Rapid Restoration', 'Preventive Upkeep']
     },
     {
       id: 'swc',
-      name: 'SWC',
+      name: 'SWC Specialist Cleaning',
       tagline: 'Your specialist cleaning team',
-      region: 'UK & Ireland',
+      region: 'Pan-India',
       service: 'Specialist Cleaning',
       logoText: 'SWC',
       logoSubtext: 'Your specialist cleaning team',
-      description: 'Specialist cleaning services that go beyond the surface, creating clean, safe and high-performing spaces across every sector and environment.',
+      description: 'Specialist deep cleaning and cleanroom sanitation services creating safe, high-performing spaces across every regulated sector.',
       image: 'https://images.unsplash.com/photo-1527689368864-3a821dbccc34?auto=format&fit=crop&w=800&q=80',
-      longBio: 'SWC is our specialist high-level access and industrial cleaning division. From IRATA-certified abseiling rope access on iconic glass skyscrapers to deep chemical decontaminations, SWC sets the benchmark for complex facade and high-level architectural maintenance.',
-      keyMetrics: ['IRATA Abseiling', 'High-Rise Facades', 'Zero-Accident Safety']
+      longBio: 'Sets the benchmark for complex facade, cleanroom, and post-construction industrial cleaning across India.',
+      keyMetrics: ['Cleanroom Protocols', 'High-Rise Facades', 'Zero-Accident Safety']
     },
     {
       id: 'amika',
       name: 'Amika Guest Services',
       tagline: 'Front of House & Hospitality',
-      region: 'UK & Ireland',
+      region: 'South India',
       service: 'Guest Services',
       logoText: 'amika',
       logoSubtext: 'Guest Services',
-      description: 'Amika provides front-of-house and guest services, enhancing your facility with the best guest experiences.',
+      description: 'Amika provides front-of-house and guest services, enhancing your corporate campus with seamless hospitality experiences.',
       image: 'https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=800&q=80',
-      longBio: 'Amika transforms corporate receptions and visitor experiences into 5-star hospitality encounters. Delivering curated concierge, executive meeting-room management, security greeting, and switchboard operations for global financial institutions and prestigious commercial addresses.',
+      longBio: 'Transforms corporate receptions and visitor experiences across Indian business parks into 5-star hospitality encounters.',
       keyMetrics: ['5-Star Hospitality', 'Corporate Concierge', 'Executive Front-of-House']
     },
     {
       id: 'groundhouse',
       name: 'Groundhouse Coffee',
       tagline: 'Seed • Track • Roast • Relish',
-      region: 'UK & Ireland',
+      region: 'West & North India',
       service: 'Coffee & Beverage',
       logoText: 'GROUNDHOUSE',
       logoSubtext: 'seed track roast relish',
-      description: 'Groundhouse Coffee elevates workplaces with vibrant, quality blends and ethical practices through its Give Back Programme.',
+      description: 'Groundhouse Coffee elevates Indian workplaces with vibrant, quality blends sourced from ethical estates.',
       image: 'https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=800&q=80',
-      longBio: 'Groundhouse Coffee is our artisanal, ethically sourced workplace cafe brand. Featuring 100% certified fair-trade beans with traceable supply chains, trained baristas, and our signature Give Back Programme supporting coffee-growing communities worldwide.',
-      keyMetrics: ['100% Fairtrade', 'Give Back Programme', 'Workplace Baristas']
+      longBio: 'Artisanal, ethically sourced workplace cafe concept featuring Indian specialty estate beans and trained baristas.',
+      keyMetrics: ['Ethically Sourced', 'Indian Estate Blends', 'Workplace Baristas']
     },
     {
       id: 'goodness',
       name: 'Goodness',
       tagline: 'Nutrition for Mind & Body',
-      region: 'UK & Ireland',
+      region: 'Pan-India',
       service: 'Catering & Nutrition',
       logoText: 'goodness',
       logoSubtext: 'healthy workplace dining',
-      description: 'Goodness emphasises connection between nutrition, brain and gut health through wholesome, balanced diets.',
+      description: 'Goodness emphasises balanced workplace nutrition through wholesome, freshly prepared meals.',
       image: 'https://images.unsplash.com/photo-1771280776230-7cfdc28fa0aa?auto=format&fit=crop&w=800&q=80',
-      longBio: 'Goodness is our health-focused workplace dining concept, developed by clinical nutritionists to fuel productivity, mental clarity, and microbiome wellness with wholesome, plant-forward, seasonal meal options.',
-      keyMetrics: ['Nutritional Science', 'Plant-Forward', 'Gut & Brain Health']
+      longBio: 'Health-focused workplace dining concept developed to fuel productivity and wellness with fresh, seasonal menus.',
+      keyMetrics: ['FSSAI Compliant', 'Fresh Menus', 'Workplace Wellness']
     },
     {
       id: 'essential-goodness',
       name: 'Essential Goodness',
       tagline: 'Clinical & Patient Dining',
-      region: 'UK & Ireland',
+      region: 'South India',
       service: 'Catering & Nutrition',
       logoText: 'essential goodness',
       logoSubtext: 'healthcare nourishment',
-      description: 'Essential Goodness combines great taste with nutrition, offering balanced, fresh and innovative food experience to support patient recovery.',
+      description: 'Essential Goodness combines great taste with clinical nutrition to support patient recovery across Indian hospitals.',
       image: 'https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=800&q=80',
-      longBio: 'Essential Goodness provides specialized therapeutic and recovery-focused catering for hospitals, clinics, and healthcare facilities. Combining medical dietary compliance with delicious taste to aid healing and patient comfort.',
-      keyMetrics: ['Clinical Compliance', 'Patient Nutrition', 'Fresh Prep Daily']
+      longBio: 'Provides specialized therapeutic and recovery-focused catering for Indian hospitals and healthcare facilities.',
+      keyMetrics: ['NABH Hygiene', 'Patient Nutrition', 'Fresh Prep Daily']
     },
     {
       id: 'angel-hill',
-      name: 'Angel Hill Food Co',
+      name: 'Fresh Table Catering',
       tagline: 'Fresh Seasonal Catering',
-      region: 'UK & Ireland',
+      region: 'Pan-India',
       service: 'Catering & Nutrition',
-      logoText: 'ANGEL HILL',
+      logoText: 'FRESH TABLE',
       logoSubtext: 'FOOD CO.',
-      description: 'Angel Hill Food Co. delivers fresh, seasonal catering with global flavours. Food that fuels energy, connection and lasting impact.',
+      description: 'Delivers fresh, seasonal corporate catering with regional Indian and global flavours.',
       image: 'https://images.unsplash.com/photo-1794654727842-59e3144b7751?auto=format&fit=crop&w=800&q=80',
-      longBio: 'Angel Hill Food Co. crafts bespoke catering, corporate hospitality, and event dining across premier business campuses. Chef-led and driven by locally sourced ingredients, vibrant street-food flavours, and sustainable zero-waste culinary preparation.',
-      keyMetrics: ['Chef-Led Menus', 'Award-Winning', 'Zero Waste Target']
+      longBio: 'Crafts bespoke corporate catering across premier Indian business campuses with locally sourced ingredients.',
+      keyMetrics: ['Chef-Led Menus', 'Local Sourcing', 'Zero Waste Target']
     }
   ];
 
@@ -187,10 +187,9 @@ export default function OurBrands() {
 
   const regionOptions = [
     'Showing All',
-    'UK & Ireland',
-    'Asia Pacific',
-    'Middle East & South Asia',
-    'Australia & New Zealand'
+    'Pan-India',
+    'South India',
+    'West & North India'
   ];
 
   const serviceOptions = [

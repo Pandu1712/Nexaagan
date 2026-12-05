@@ -334,11 +334,11 @@ export default function Governance() {
             </h2>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-              NEXAAGEN Group is an ethical business committed to eradicating modern slavery and human trafficking from its operations and supply chains, both in the UK and overseas – collaborating with industry experts like the Slave-Free Alliance, conducting risk assessments on suppliers, and providing comprehensive colleague training.
+              NEXAAGEN is an ethical business committed to eradicating forced labour and human trafficking across our operations and supply chains in India – collaborating with compliance auditors, conducting vendor risk assessments, and providing comprehensive colleague training.
             </p>
 
             <p className="text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
-              We’re also working closely with organisations such as{' '}
+              We uphold strict ethical procurement standards aligned with{' '}
               <a
                 href="https://www.cips.org"
                 target="_blank"
@@ -347,7 +347,7 @@ export default function Governance() {
               >
                 www.cips.org
               </a>
-              , where we’ve achieved their corporate ethics mark. The mark is awarded to businesses that have taken proactive steps in the last 12 months to safeguard against unethical procurement and supply management conduct. The mark also signifies our commitment to best practice. Daniel Dickson, CEO – UK & Ireland, signed a commitment statement for best practice. NEXAAGEN UK & Ireland are listed in the Chartered Institute of Procurement & Supply's (CIPS) register.
+              {' '}and Indian statutory labour codes, ensuring transparent vendor onboarding, fair wages, and auditable supply chain accountability across every site.
             </p>
 
             <div className="pt-2">
@@ -411,11 +411,11 @@ export default function Governance() {
       {/* SECTION 8: GENERAL COUNSEL QUOTE BANNER (Reference Image 8) */}
       <section className="py-3 sm:py-5 container-custom">
         <div className="relative rounded-3xl overflow-hidden min-h-[320px] sm:min-h-[380px] flex items-center p-5 sm:p-8 lg:p-10 shadow-2xl">
-          {/* Background: Nighttime London Big Ben light trails */}
+          {/* Background: Corporate governance architecture */}
           <div className="absolute inset-0 z-0">
             <img
-              src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=2000&q=85"
-              alt="Night light trails over Westminster London Big Ben"
+              src={esgGovernanceImg}
+              alt="NEXAAGEN Corporate Governance & Compliance Architecture"
               className="w-full h-full object-cover object-center"
             />
             <div className="absolute inset-0 bg-slate-950/40" />

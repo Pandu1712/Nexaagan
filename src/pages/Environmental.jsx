@@ -5,70 +5,120 @@ import {
   Leaf,
   Globe2,
   Zap,
-  CheckCircle2,
   Award,
   Recycle,
   Droplets,
   Sun,
-  ShieldCheck,
   Building2,
-  ExternalLink,
   MapPin,
   TrendingDown,
-  Sparkles
 } from 'lucide-react';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
 import ContactForm from '../components/sections/ContactForm';
+import esgSolarImg from '../assets/esg/esg-solar-installation.jpg';
+import esgForestImg from '../assets/sectors/esg-environmental-forest.jpg';
+import fleetVanImg from '../assets/sectors/commercial-fleet-van-nexaagen.jpg';
+import gardenImg from '../assets/sectors/education-garden-sustainable.jpg';
+
+const netZeroScopes = [
+  {
+    scope: 'Scope 1',
+    text: 'Direct emissions from site equipment, backup generators, and service vehicles we operate.',
+  },
+  {
+    scope: 'Scope 2',
+    text: 'Indirect emissions from purchased electricity, HVAC cooling, and utility loads.',
+  },
+  {
+    scope: 'Scope 3',
+    text: 'Value-chain emissions across consumables, waste streams, and vendor logistics.',
+  },
+];
+
+const milestones = [
+  'Transitioning India regional offices and hubs toward 100% renewable power.',
+  'Phasing in electric and low-emission utility vehicles across urban clusters by 2034.',
+  '70% reduction in direct Scope 1 operational emissions by 2030.',
+  'Aligning key consumables and equipment suppliers with Science-Based Targets (SBTs).',
+];
+
+const resourceSteps = [
+  'Reducing chemical load with biodegradable, concentrated, and deionised cleaning solutions.',
+  'Segregating dry, wet, e-waste, and bio-medical streams to divert waste from landfills.',
+  'Optimising HVAC schedules, chiller setpoints, and water fixtures for client sites.',
+  'Eliminating single-use plastics across housekeeping and facility consumables.',
+];
+
+const outcomes = [
+  {
+    icon: Award,
+    title: 'Solar-Powered Site Operations',
+    text: 'Deploying rooftop solar and energy telemetry to lower grid dependence across managed industrial and commercial campuses.',
+  },
+  {
+    icon: Sun,
+    title: 'Zero-Landfill Waste Audits',
+    text: 'Structured waste-stream tracking and recycling partnerships helping regulated facilities cut landfill disposal.',
+  },
+  {
+    icon: Recycle,
+    title: 'Green Chemical Standardisation',
+    text: 'Replacing harsh solvents with eco-certified, low-VOC formulations across pharma, healthcare, and hospitality sites.',
+  },
+  {
+    icon: Building2,
+    title: 'HVAC & Water Efficiency',
+    text: 'Preventive MEP tuning and water-saving retrofits delivering measurable kWh and kilolitre reductions.',
+  },
+];
 
 export default function Environmental() {
   return (
-    <div className="w-full flex flex-col flex-1 bg-transparent text-slate-900 font-sans overflow-hidden">
+    <div className="w-full flex flex-col flex-1 bg-transparent text-[#2E1047] font-sans overflow-hidden">
       <Breadcrumbs
         items={[
           { label: 'ESG', link: '/esg' },
-          { label: 'Environmental' }
+          { label: 'Environmental' },
         ]}
       />
 
-      {/* SECTION 1: HERO SECTION (Reference Image 1) */}
-      <section className="py-1.5 sm:py-2.5 container-custom">
-        <div className="relative rounded-2xl sm:rounded-[24px] lg:rounded-[28px] overflow-hidden min-h-[220px] sm:min-h-[250px] lg:min-h-[280px] flex items-center p-3 sm:p-5 shadow-lg">
-          {/* Background Image: Lush Green Beech Tree Foliage & Canopy */}
+      {/* SECTION 1: HERO SECTION */}
+      <section className="py-2 sm:py-3 container-custom">
+        <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden min-h-[220px] sm:min-h-[260px] flex items-center p-4 sm:p-6 shadow-lg bg-[#3B0764]">
           <div className="absolute inset-0 z-0">
             <img
-              src="https://images.unsplash.com/photo-1598821095265-8c705f4e56e3?auto=format&fit=crop&w=2000&q=85"
-              alt="Lush green tree canopy against blue sky - NEXAAGEN Environmental ESG"
-              className="w-full h-full object-cover object-center transform scale-105"
+              src={esgForestImg}
+              alt="NEXAAGEN Environmental ESG & Sustainable Facility Operations"
+              className="w-full h-full object-cover object-center"
             />
-            <div className="absolute inset-0 bg-gradient-to-r from-black/40 via-black/10 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#240046]/80 via-[#3B0764]/45 to-transparent" />
           </div>
 
-          {/* Floating White Card on Left (Exactly as shown in screenshot) */}
-          <div className="relative z-10 bg-white/95 backdrop-blur-md rounded-xl sm:rounded-2xl p-4 sm:p-5 max-w-lg shadow-xl border border-white/60 space-y-2 sm:space-y-2.5">
-            <div className="inline-flex items-center space-x-2 px-2.5 py-0.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-[11px] font-bold tracking-wide">
-              <Leaf className="w-3.5 h-3.5 text-emerald-600" />
-              <span>Sustainability & Climate Action</span>
+          <div className="relative z-10 bg-white/95 backdrop-blur-md rounded-2xl p-4 sm:p-6 max-w-lg shadow-xl space-y-2.5">
+            <div className="inline-flex items-center space-x-2 px-3 py-0.5 rounded-full bg-[#F5E7C6] text-[#3B0764] text-[11px] font-bold tracking-wide">
+              <Leaf className="w-3.5 h-3.5 text-[#3B0764]" />
+              <span>Sustainability &amp; Climate Action</span>
             </div>
 
-            <h1 className="text-xl sm:text-2xl lg:text-3xl font-heading font-extrabold text-brand-navy tracking-tight leading-tight">
+            <h1 className="text-xl sm:text-2xl lg:text-3xl font-heading font-extrabold text-[#3B0764] tracking-tight leading-tight">
               Environmental (ESG)
             </h1>
 
-            <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
-              As a provider of essential services with more than 7,000 employees across 26 countries, we have a duty to bring about positive change in the communities we serve.
+            <p className="text-xs sm:text-sm text-[#4C2A69] leading-relaxed font-normal">
+              With 7,000+ colleagues across India, we embed energy efficiency, waste reduction, and safer chemistry into every facility we manage.
             </p>
 
             <div className="pt-1 flex flex-wrap gap-2.5">
               <a
                 href="#net-zero-2040"
-                className="inline-flex items-center px-4 sm:px-5 py-2 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300 group"
+                className="inline-flex items-center px-4 sm:px-5 py-2 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#F3E2B8] to-[#D4AF37] hover:from-[#E5C158] hover:to-[#B8860B] shadow-md transition-all group"
               >
-                <span>2040 Net Zero Target</span>
+                <span>2035 / 2040 Net Zero</span>
                 <ArrowRight className="w-3.5 h-3.5 ml-1.5 group-hover:translate-x-1 transition-transform" />
               </a>
               <a
                 href="#natural-resources"
-                className="inline-flex items-center px-4 sm:px-5 py-2 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-slate-700 bg-slate-100 hover:bg-slate-200 transition-all duration-300"
+                className="inline-flex items-center px-4 sm:px-5 py-2 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#3B0764] bg-[#F3EAF3] hover:bg-[#E7D8E7] transition-all"
               >
                 <span>Protecting Resources</span>
               </a>
@@ -77,423 +127,252 @@ export default function Environmental() {
         </div>
       </section>
 
-      {/* SECTION 2: 2040 NET ZERO TARGET (Reference Image 2) */}
-      <section id="net-zero-2040" className="py-4 sm:py-6 container-custom border-t border-slate-100">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-          {/* Left Column: Scope 1, 2, 3 commitments */}
-          <div className="lg:col-span-7 space-y-6">
-            <div className="inline-flex items-center space-x-2 text-xs font-bold uppercase tracking-wider text-[#FF5722]">
+      {/* SECTION 2: NET ZERO TARGET */}
+      <section id="net-zero-2040" className="py-4 sm:py-6 container-custom">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-stretch">
+          <div className="lg:col-span-7 flex flex-col justify-center space-y-4">
+            <div className="inline-flex items-center space-x-2 text-xs font-bold uppercase tracking-wider text-[#B8860B]">
               <TrendingDown className="w-4 h-4" />
               <span>Full-Scope Decarbonisation</span>
             </div>
 
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-              2040 Net Zero target
+            <h2 className="text-2xl sm:text-3xl font-heading font-bold text-[#3B0764] tracking-tight leading-tight">
+              Net Zero 2035–2040 roadmap
             </h2>
 
-            <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-              Every NEXAAGEN company in the UK, Ireland, Australia, and New Zealand commits to being net zero by 2040. We will do this by adopting a full-scope approach. Our targets cover:
+            <p className="text-sm sm:text-base text-[#4C2A69] leading-relaxed font-normal">
+              NEXAAGEN commits to measurable decarbonisation across our Indian operations and client campuses, covering all three emission scopes:
             </p>
 
-            <ul className="space-y-4 pt-2">
-              <li className="flex items-start space-x-3 text-slate-700 leading-relaxed">
-                <span className="w-2 h-2 rounded-full bg-[#FF5722] mt-2.5 flex-shrink-0" />
-                <span className="text-sm sm:text-base">
-                  <strong className="text-slate-900 font-bold">Scope 1:</strong> direct emissions from the buildings and assets we own or lease.
-                </span>
-              </li>
-
-              <li className="flex items-start space-x-3 text-slate-700 leading-relaxed">
-                <span className="w-2 h-2 rounded-full bg-[#FF5722] mt-2.5 flex-shrink-0" />
-                <span className="text-sm sm:text-base">
-                  <strong className="text-slate-900 font-bold">Scope 2:</strong> indirect emissions from purchased electricity, steam, heating and cooling systems.
-                </span>
-              </li>
-
-              <li className="flex items-start space-x-3 text-slate-700 leading-relaxed">
-                <span className="w-2 h-2 rounded-full bg-[#FF5722] mt-2.5 flex-shrink-0" />
-                <span className="text-sm sm:text-base">
-                  <strong className="text-slate-900 font-bold">Scope 3:</strong> indirect emissions throughout our value chain, for example from our suppliers and customers. We know this, in particular, is complex, and we will need to influence many different partners. However, we believe that our commitment should include all those we work with to achieve net zero authentically.
-                </span>
-              </li>
+            <ul className="space-y-2.5">
+              {netZeroScopes.map((item) => (
+                <li key={item.scope} className="flex items-start space-x-3 text-[#4C2A69] leading-relaxed">
+                  <span className="w-2 h-2 rounded-full bg-[#D4AF37] mt-2 flex-shrink-0" />
+                  <span className="text-xs sm:text-sm">
+                    <strong className="text-[#3B0764] font-bold">{item.scope}:</strong> {item.text}
+                  </span>
+                </li>
+              ))}
             </ul>
           </div>
 
-          {/* Right Column: Commercial Zero Emissions Van Image */}
           <div className="lg:col-span-5">
-            <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[1/1] border border-slate-100 group">
+            <div className="card-fx relative rounded-3xl overflow-hidden shadow-xl h-full min-h-[240px] sm:min-h-[270px] group">
               <img
-                src="https://images.unsplash.com/photo-1570710891163-6d3b5c47248b?auto=format&fit=crop&w=1200&q=80"
-                alt="NEXAAGEN Electric Fleet Commercial Van Zero Emissions"
+                src={fleetVanImg}
+                alt="NEXAAGEN Sustainable Fleet Operations"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent" />
-
-              {/* Overlaid Fleet Badge mirroring reference photograph */}
-              <div className="absolute bottom-6 left-6 right-6 p-4 sm:p-5 rounded-2xl bg-white/95 backdrop-blur-md shadow-xl border border-white/80 space-y-1.5">
+              <div className="absolute inset-0 bg-gradient-to-t from-[#240046]/80 via-transparent to-transparent" />
+              <div className="absolute bottom-4 left-4 right-4 p-3.5 rounded-2xl bg-white/95 backdrop-blur-md shadow-lg space-y-1">
                 <div className="flex items-center justify-between">
-                  <span className="text-xs font-black tracking-wider uppercase text-brand-navy">
-                    NEXA<span className="text-[#FF5722]">AGEN</span> FLEET
+                  <span className="text-[11px] font-black tracking-wider uppercase text-[#3B0764]">
+                    NEXAAGEN FLEET
                   </span>
-                  <span className="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-emerald-100 text-emerald-800">
-                    Zero Emissions
+                  <span className="px-2 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-[#F5E7C6] text-[#3B0764]">
+                    Low Emissions
                   </span>
                 </div>
-                <div className="text-xs sm:text-sm font-semibold text-slate-800">
-                  Driving a Sustainable Future across Commercial Fleet Operations
-                </div>
-                <div className="text-[11px] text-slate-500">
-                  Facilities Services • Making people & places the best they can be
-                </div>
+                <p className="text-xs font-semibold text-[#3B0764]">
+                  Transitioning urban service fleets toward clean mobility across India
+                </p>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      {/* SECTION 3: COUNTRY COMMITMENTS & SCIENCE-BASED TARGETS (Reference Image 3) */}
-      <section className="py-4 sm:py-6 container-custom bg-transparent rounded-3xl my-3 sm:">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-          {/* Left Column: Forest Canopy Image looking up */}
+      {/* SECTION 3: KEY MILESTONES & SCIENCE-BASED TARGETS */}
+      <section className="py-4 sm:py-6 container-custom">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-stretch">
           <div className="lg:col-span-5 order-2 lg:order-1">
-            <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl h-[260px] sm:h-[300px] lg:h-[340px] w-full border border-slate-100 group">
+            <div className="card-fx relative rounded-3xl overflow-hidden shadow-xl h-full min-h-[240px] sm:min-h-[270px] group">
               <img
-                src="https://images.unsplash.com/photo-1598837724439-5b861e2285ef?auto=format&fit=crop&w=1200&q=80"
-                alt="Looking up at sunny green tree canopy in forest - NEXAAGEN Net Zero"
+                src={esgSolarImg}
+                alt="NEXAAGEN Renewable Solar Energy Infrastructure"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent" />
-              <div className="absolute bottom-6 left-6 right-6 p-4 rounded-2xl bg-white/90 backdrop-blur-md text-xs text-slate-700 font-medium">
-                🌲 Protecting ancient forestry & expanding green carbon sinks across all global territories.
+              <div className="absolute inset-0 bg-gradient-to-t from-[#240046]/70 via-transparent to-transparent" />
+              <div className="absolute bottom-4 left-4 right-4 p-3.5 rounded-2xl bg-white/95 backdrop-blur-md text-xs text-[#3B0764] font-semibold shadow-md">
+                Expanding clean energy &amp; carbon-reduction discipline aligned with the Paris Agreement.
               </div>
             </div>
           </div>
 
-          {/* Right Column: Country Targets & Science-Based Targets */}
-          <div className="lg:col-span-7 order-1 lg:order-2 space-y-6">
-            <div className="space-y-4">
-              <p className="text-base sm:text-lg text-slate-700 leading-relaxed font-normal">
-                Every NEXAAGEN company in other countries commits to being net zero for Scope 1 and 2 by 2040, and full scope by 2050.
-              </p>
+          <div className="lg:col-span-7 order-1 lg:order-2 flex flex-col justify-center space-y-4">
+            <h3 className="text-xl sm:text-2xl font-heading font-bold text-[#3B0764]">
+              Key decarbonisation milestones
+            </h3>
 
-              <p className="text-base sm:text-lg text-slate-700 leading-relaxed font-normal">
-                However, it is our ambition to achieve net zero ahead of our own targets, where infrastructure and available green resources allow.
-              </p>
-            </div>
-
-            <div className="pt-2 space-y-4">
-              <h3 className="text-lg font-heading font-bold text-slate-900">
-                To achieve our net zero targets, we have committed to several key milestones:
-              </h3>
-
-              <ul className="space-y-3.5">
-                <li className="flex items-start space-x-3 text-slate-700 leading-relaxed">
-                  <span className="w-2 h-2 rounded-full bg-[#FF5722] mt-2.5 flex-shrink-0" />
-                  <span className="text-sm sm:text-base">
-                    100% renewable energy in our UK, Ireland, Australia and New Zealand offices by 2025.
-                  </span>
+            <ul className="space-y-2.5">
+              {milestones.map((m, idx) => (
+                <li key={idx} className="flex items-start space-x-3 text-[#4C2A69] leading-relaxed">
+                  <span className="w-2 h-2 rounded-full bg-[#D4AF37] mt-2 flex-shrink-0" />
+                  <span className="text-xs sm:text-sm">{m}</span>
                 </li>
+              ))}
+            </ul>
 
-                <li className="flex items-start space-x-3 text-slate-700 leading-relaxed">
-                  <span className="w-2 h-2 rounded-full bg-[#FF5722] mt-2.5 flex-shrink-0" />
-                  <span className="text-sm sm:text-base">
-                    100% electric or hybrid vehicles across our global business by 2034.
-                  </span>
-                </li>
-
-                <li className="flex items-start space-x-3 text-slate-700 leading-relaxed">
-                  <span className="w-2 h-2 rounded-full bg-[#FF5722] mt-2.5 flex-shrink-0" />
-                  <span className="text-sm sm:text-base">
-                    70% reduction in our Scope 1 emissions by 2030 in NEXAAGEN companies in the UK, Ireland, Australia and New Zealand.
-                  </span>
-                </li>
-
-                <li className="flex items-start space-x-3 text-slate-700 leading-relaxed">
-                  <span className="w-2 h-2 rounded-full bg-[#FF5722] mt-2.5 flex-shrink-0" />
-                  <span className="text-sm sm:text-base">
-                    NEXAAGEN commits those suppliers in the UK, Ireland, Australia, and New Zealand, representing 76% of its scope 3 emissions from purchased goods, services, and capital goods, will set SBTs by 2030.
-                  </span>
-                </li>
-              </ul>
-            </div>
-
-            {/* Science-Based Targets Note */}
-            <div className="pt-4 border-t border-slate-200/80">
-              <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
-                Our net zero commitment is made in line with science-based targets to reduce emissions in line with the{' '}
-                <span className="font-semibold text-slate-800 underline decoration-[#FF5722] decoration-2 underline-offset-2">
-                  Paris Agreement
-                </span>{' '}
-                goals. Science-based targets provide resilience against new regulations, drive innovation and demonstrate our commitments are authentic.
-              </p>
-            </div>
+            <p className="text-xs sm:text-sm text-[#4C2A69] bg-[#F3EAF3] rounded-2xl p-4 leading-relaxed">
+              Our roadmap aligns with{' '}
+              <span className="font-bold text-[#3B0764] underline decoration-[#D4AF37] decoration-2 underline-offset-2">
+                Science-Based Targets (SBTi)
+              </span>{' '}
+              and Paris Agreement goals—giving clients auditable ESG metrics for regulatory reporting.
+            </p>
           </div>
         </div>
       </section>
 
-      {/* SECTIONS 4 & 5: PROTECTING OUR PLANET'S NATURAL RESOURCES (Reference Images 4 & 5) */}
+      {/* SECTION 4: PROTECTING NATURAL RESOURCES */}
       <section id="natural-resources" className="py-4 sm:py-6 container-custom">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-          {/* Left Column: Natural Resources Bullet Points */}
-          <div className="lg:col-span-7 space-y-6">
-            <div className="inline-flex items-center space-x-2 text-xs font-bold uppercase tracking-wider text-emerald-600">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-stretch">
+          <div className="lg:col-span-7 flex flex-col justify-center space-y-4">
+            <div className="inline-flex items-center space-x-2 text-xs font-bold uppercase tracking-wider text-[#B8860B]">
               <Droplets className="w-4 h-4" />
-              <span>Conservation & Circularity</span>
+              <span>Conservation &amp; Circularity</span>
             </div>
 
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-              Protecting our planet’s natural resources
+            <h2 className="text-2xl sm:text-3xl font-heading font-bold text-[#3B0764] tracking-tight leading-tight">
+              Protecting natural resources
             </h2>
 
-            <p className="text-base sm:text-lg text-slate-700 font-medium">
-              Some of the steps we’re taking to protect our environment include:
-            </p>
-
-            <ul className="space-y-4 pt-1">
-              <li className="flex items-start space-x-3 text-slate-700 leading-relaxed">
-                <span className="w-2 h-2 rounded-full bg-[#FF5722] mt-2.5 flex-shrink-0" />
-                <span className="text-sm sm:text-base">
-                  Reducing chemical use through innovative, biodegradable cleaning solutions, including deionised water.
-                </span>
-              </li>
-
-              <li className="flex items-start space-x-3 text-slate-700 leading-relaxed">
-                <span className="w-2 h-2 rounded-full bg-[#FF5722] mt-2.5 flex-shrink-0" />
-                <span className="text-sm sm:text-base">
-                  Improving waste management systems to reduce the amount of waste going to landfill.
-                </span>
-              </li>
-
-              <li className="flex items-start space-x-3 text-slate-700 leading-relaxed">
-                <span className="w-2 h-2 rounded-full bg-[#FF5722] mt-2.5 flex-shrink-0" />
-                <span className="text-sm sm:text-base">
-                  Working with our customers to improve their energy efficiency.
-                </span>
-              </li>
-
-              <li className="flex items-start space-x-3 text-slate-700 leading-relaxed">
-                <span className="w-2 h-2 rounded-full bg-[#FF5722] mt-2.5 flex-shrink-0" />
-                <span className="text-sm sm:text-base">
-                  Working with suppliers that share our sustainability goals, through a responsible and sustainable procurement policy.
-                </span>
-              </li>
-
-              <li className="flex items-start space-x-3 text-slate-700 leading-relaxed">
-                <span className="w-2 h-2 rounded-full bg-[#FF5722] mt-2.5 flex-shrink-0" />
-                <span className="text-sm sm:text-base">
-                  Working with our suppliers to eradicate single-use plastics in our supply chain.
-                </span>
-              </li>
-
-              <li className="flex items-start space-x-3 text-slate-700 leading-relaxed">
-                <span className="w-2 h-2 rounded-full bg-[#FF5722] mt-2.5 flex-shrink-0" />
-                <span className="text-sm sm:text-base">
-                  Expanding our partnerships with governments, NGOs and customers, to develop effective sustainability strategies.
-                </span>
-              </li>
-
-              <li className="flex items-start space-x-3 text-slate-700 leading-relaxed">
-                <span className="w-2 h-2 rounded-full bg-[#FF5722] mt-2.5 flex-shrink-0" />
-                <span className="text-sm sm:text-base">
-                  Embedding sustainable behaviours into everything we do.
-                </span>
-              </li>
+            <ul className="space-y-2.5">
+              {resourceSteps.map((step, idx) => (
+                <li key={idx} className="flex items-start space-x-3 text-[#4C2A69] leading-relaxed">
+                  <span className="w-2 h-2 rounded-full bg-[#D4AF37] mt-2 flex-shrink-0" />
+                  <span className="text-xs sm:text-sm">{step}</span>
+                </li>
+              ))}
             </ul>
           </div>
 
-          {/* Right Column: Scuba Diver & Vibrant Coral Reef Image */}
           <div className="lg:col-span-5">
-            <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl h-[260px] sm:h-[300px] lg:h-[340px] w-full border border-slate-100 group">
+            <div className="card-fx relative rounded-3xl overflow-hidden shadow-xl h-full min-h-[230px] sm:min-h-[260px] group">
               <img
-                src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1200&q=80"
-                alt="Scuba diver by vibrant coral reef with tropical orange fish - Protecting marine biodiversity"
+                src={gardenImg}
+                alt="Sustainable campus grounds and biodiversity care"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent" />
-              <div className="absolute bottom-6 left-6 right-6 p-4 rounded-2xl bg-white/90 backdrop-blur-md text-xs text-slate-800 font-medium shadow-lg">
-                🌊 Preserving marine ecosystems & freshwater reserves through sustainable supply chain mandates.
+              <div className="absolute inset-0 bg-gradient-to-t from-[#240046]/70 via-transparent to-transparent" />
+              <div className="absolute bottom-4 left-4 right-4 p-3.5 rounded-2xl bg-white/95 backdrop-blur-md text-xs text-[#3B0764] font-semibold shadow-md">
+                Preserving water, soil, and campus greenery through responsible procurement.
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      {/* SECTION 6: USING OUR INFLUENCE FOR GOOD (Reference Image 6) */}
-      <section className="py-4 sm:py-6 container-custom border-t border-slate-100">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-          {/* Left Column: Butterflies Image on Wildflowers */}
-          <div className="lg:col-span-5">
-            <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[4/3] border border-slate-100 group">
-              <img
-                src="https://images.unsplash.com/photo-1535083783855-76ae62b2914e?auto=format&fit=crop&w=1200&q=80"
-                alt="Butterflies on yellow flowers - Biodiversity and natural ecosystem influence"
-                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-slate-950/40 via-transparent to-transparent" />
-            </div>
+      {/* SECTION 5: USING OUR INFLUENCE FOR GOOD */}
+      <section className="py-4 sm:py-6 container-custom">
+        <div className="rounded-3xl bg-[#F3EAF3] p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+          <div className="lg:col-span-5 space-y-2">
+            <h2 className="text-2xl sm:text-3xl font-heading font-bold text-[#3B0764] tracking-tight leading-tight">
+              Using our influence for good
+            </h2>
+            <p className="text-xs sm:text-sm text-[#4C2A69] leading-relaxed">
+              We help our clients reach their own Net Zero goals by embedding smart telemetry and practical sustainability into daily site operations.
+            </p>
           </div>
 
-          {/* Right Column: Using Our Influence for Good */}
-          <div className="lg:col-span-7 space-y-6">
-            <div className="space-y-3">
-              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-                Using our influence for good
-              </h2>
-
-              <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-                The nature of our work means that we are in a unique position to support other businesses in their drive towards net zero.
+          <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div className="card-fx rounded-2xl bg-[#FDF8EC] p-4 sm:p-5 flex items-start space-x-3 shadow-sm">
+              <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-[#F3E2B8] to-[#D4AF37] text-[#240046] flex items-center justify-center flex-shrink-0">
+                <Globe2 className="w-4 h-4" />
+              </div>
+              <p className="text-xs sm:text-sm text-[#4C2A69] leading-relaxed">
+                Partnering with site heads to design practical waste, water, and energy-saving initiatives.
               </p>
             </div>
 
-            <div className="space-y-6 pt-2">
-              {/* Highlight Point 1 */}
-              <div className="flex items-start space-x-4">
-                <div className="w-10 h-10 rounded-full bg-[#FF5722] text-white flex items-center justify-center flex-shrink-0 shadow-md shadow-orange-500/20 mt-1">
-                  <Globe2 className="w-5 h-5" />
-                </div>
-                <div className="text-sm sm:text-base text-slate-700 leading-relaxed font-medium pt-1">
-                  As a trusted partner, we use our influence to help customers achieve their own sustainability targets by developing sustainability initiatives.
-                </div>
+            <div className="card-fx rounded-2xl bg-[#FDF8EC] p-4 sm:p-5 flex items-start space-x-3 shadow-sm">
+              <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-[#F3E2B8] to-[#D4AF37] text-[#240046] flex items-center justify-center flex-shrink-0">
+                <Zap className="w-4 h-4" />
               </div>
-
-              {/* Highlight Point 2 */}
-              <div className="flex items-start space-x-4">
-                <div className="w-10 h-10 rounded-full bg-[#FF5722] text-white flex items-center justify-center flex-shrink-0 shadow-md shadow-orange-500/20 mt-1">
-                  <Zap className="w-5 h-5" />
-                </div>
-                <div className="text-sm sm:text-base text-slate-700 leading-relaxed font-medium pt-1">
-                  We leverage technology to drive building efficiencies, transition to electric vehicles, and reduce our reliance on natural resources in our operations.
-                </div>
-              </div>
+              <p className="text-xs sm:text-sm text-[#4C2A69] leading-relaxed">
+                Using IoT monitoring and preventive maintenance to cut HVAC energy waste and resource draw.
+              </p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* SECTION 7: ENVIRONMENTAL ACTION AND OUTCOMES (Reference Image 7) */}
-      <section className="py-4 sm:py-6 container-custom bg-transparent rounded-3xl my-3 sm:">
-        <div className="max-w-6xl mx-auto space-y-6 sm:space-y-8">
-          <div className="space-y-3">
-            <span className="inline-flex items-center space-x-2 text-xs font-bold uppercase tracking-wider text-[#FF5722]">
+      {/* SECTION 6: ENVIRONMENTAL ACTION & OUTCOMES */}
+      <section className="py-4 sm:py-6 container-custom">
+        <div className="space-y-5">
+          <div className="space-y-1.5">
+            <span className="inline-flex items-center space-x-2 text-xs font-bold uppercase tracking-wider text-[#B8860B]">
               <Award className="w-4 h-4" />
-              <span>Verified Global Achievements</span>
+              <span>Operational Outcomes</span>
             </span>
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
+            <h2 className="text-2xl sm:text-3xl font-heading font-bold text-[#3B0764] tracking-tight leading-tight">
               Environmental action and outcomes
             </h2>
           </div>
 
-          {/* 4 Cards Grid (2x2 layout matching reference screenshot) */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
-            {/* Card 1: UK EcoVadis */}
-            <div className="space-y-3 p-6 sm:p-8 rounded-2xl bg-white border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
-              <div className="w-10 h-10 rounded-xl bg-orange-50 text-[#FF5722] flex items-center justify-center mb-2">
-                <Award className="w-5 h-5" />
-              </div>
-              <h3 className="text-xl sm:text-2xl font-heading font-bold text-slate-900">
-                UK retains EcoVadis silver rating
-              </h3>
-              <p className="text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
-                NEXAAGEN UK has proudly earned a silver <span className="text-slate-900 font-semibold underline decoration-slate-300 underline-offset-2">EcoVadis</span> sustainability rating, reflecting our commitment to responsible practices. EcoVadis, with a vast network of over 100,000+ rated companies, is the world's foremost provider of business sustainability ratings.
-              </p>
-            </div>
-
-            {/* Card 2: Thailand GHG Certification */}
-            <div className="space-y-3 p-6 sm:p-8 rounded-2xl bg-white border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
-              <div className="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center mb-2">
-                <Sun className="w-5 h-5" />
-              </div>
-              <h3 className="text-xl sm:text-2xl font-heading font-bold text-slate-900">
-                Thailand’s greenhouse gas certification
-              </h3>
-              <p className="text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
-                Our Thailand HQ is now powered by solar panels. Our sustainability efforts in Thailand earned us the{' '}
-                <span className="text-slate-900 font-semibold underline decoration-slate-300 underline-offset-2">
-                  Thailand Greenhouse Gas Management Organisation
-                </span>{' '}
-                certification for our carbon footprint. We are the first facilities services company to receive the award.
-              </p>
-            </div>
-
-            {/* Card 3: New Zealand sustainability partnerships */}
-            <div className="space-y-3 p-6 sm:p-8 rounded-2xl bg-white border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
-              <div className="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center mb-2">
-                <Recycle className="w-5 h-5" />
-              </div>
-              <h3 className="text-xl sm:text-2xl font-heading font-bold text-slate-900">
-                New Zealand sustainability partnerships
-              </h3>
-              <p className="text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
-                In New Zealand, our team has formed strategic partnerships with leading sustainability experts to help accelerate our customers’ sustainability ambitions and reach their goals and targets – helping one customer divert over 200 tonnes of office equipment from landfills.
-              </p>
-            </div>
-
-            {/* Card 4: UK Government contract waste reduction */}
-            <div className="space-y-3 p-6 sm:p-8 rounded-2xl bg-white border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
-              <div className="w-10 h-10 rounded-xl bg-purple-50 text-purple-600 flex items-center justify-center mb-2">
-                <Building2 className="w-5 h-5" />
-              </div>
-              <h3 className="text-xl sm:text-2xl font-heading font-bold text-slate-900">
-                UK Government contract waste reduction
-              </h3>
-              <p className="text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
-                Our UK team have made strides in sustainability by tackling the challenge of recycling seemingly impossible items, such as paper towels. Innovation has meant a 20% reduction in waste on just one of our government contracts, showcasing our approach to finding practical and sustainable solutions.
-              </p>
-            </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+            {outcomes.map((item, idx) => {
+              const Icon = item.icon;
+              return (
+                <div
+                  key={idx}
+                  className="card-fx space-y-2.5 p-5 sm:p-6 rounded-2xl bg-[#F3EAF3] hover:bg-[#FAF5FC] shadow-sm hover:-translate-y-1 group"
+                >
+                  <div className="w-10 h-10 rounded-xl bg-[#3B0764] text-[#F5E7C6] group-hover:bg-gradient-to-br group-hover:from-[#E5C158] group-hover:to-[#C59B27] group-hover:text-[#240046] flex items-center justify-center transition-colors">
+                    <Icon className="w-5 h-5" />
+                  </div>
+                  <h3 className="text-lg font-heading font-bold text-[#3B0764]">
+                    {item.title}
+                  </h3>
+                  <p className="text-xs sm:text-sm text-[#4C2A69] leading-relaxed">
+                    {item.text}
+                  </p>
+                </div>
+              );
+            })}
           </div>
         </div>
       </section>
 
-      {/* SECTION 8: VISIT OUR COUNTRY-SPECIFIC SITES BANNER (Reference Image 8) */}
-      <section className="py-3 sm:py-5 container-custom">
-        <div className="relative rounded-3xl overflow-hidden bg-[#0A192F] text-white p-6 sm:p-10 lg:p-12 text-center shadow-2xl">
-          {/* Subtle Dot Grid Pattern */}
-          <div
-            className="absolute inset-0 opacity-20 pointer-events-none"
-            style={{
-              backgroundImage: 'radial-gradient(#60A5FA 1.2px, transparent 1.2px)',
-              backgroundSize: '20px 20px'
-            }}
-          />
-
-          <div className="relative z-10 max-w-3xl mx-auto space-y-4">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-              Visit our country-specific sites
+      {/* SECTION 7: INDIA LOCATIONS BANNER */}
+      <section className="py-3 sm:py-4 container-custom">
+        <div className="relative rounded-3xl overflow-hidden bg-[#3B0764] text-[#FDF8EC] p-6 sm:p-8 text-center shadow-xl">
+          <div className="relative z-10 max-w-2xl mx-auto space-y-3">
+            <h2 className="text-xl sm:text-2xl lg:text-3xl font-heading font-bold text-[#FDF8EC] tracking-tight leading-tight">
+              Explore our India operations
             </h2>
-
-            <p className="text-slate-300 text-sm sm:text-base lg:text-lg font-normal max-w-2xl mx-auto leading-relaxed">
-              And discover more actions we are taking to have a positive impact on the communities we serve.
+            <p className="text-[#F3EAF3] text-xs sm:text-sm leading-relaxed">
+              Discover how our Hyderabad headquarters and regional teams deliver sustainable facility operations across India.
             </p>
-
-            <div className="pt-2">
+            <div className="pt-1">
               <Link
-                to="/a-z-of-spaces-and-places"
-                className="inline-flex items-center justify-center px-8 py-3.5 rounded-full font-heading font-bold text-sm text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/30 hover:scale-105 transition-all duration-300 group"
+                to="/india-office-locations"
+                className="inline-flex items-center justify-center px-6 py-2.5 rounded-full font-heading font-bold text-xs sm:text-sm text-[#240046] bg-gradient-to-r from-[#F3E2B8] to-[#D4AF37] hover:from-[#E5C158] hover:to-[#B8860B] shadow-md transition-all"
               >
                 <MapPin className="w-4 h-4 mr-2" />
-                <span>Our Locations</span>
+                <span>Our India Locations</span>
               </Link>
             </div>
           </div>
         </div>
       </section>
 
-      {/* SECTION 9: INQUIRY / CONTACT SECTION */}
-      <section id="contact-form" className="py-4 sm:py-6 container-custom border-t border-slate-100">
-        <div className="max-w-4xl mx-auto space-y-6 sm:space-y-8">
-          <div className="text-center space-y-3">
-            <span className="inline-flex items-center px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider bg-orange-100/80 text-[#D8232A]">
+      {/* SECTION 8: INQUIRY / CONTACT SECTION */}
+      <section id="contact-form" className="py-4 sm:py-6 container-custom">
+        <div className="max-w-4xl mx-auto space-y-5">
+          <div className="text-center space-y-2">
+            <span className="inline-flex items-center px-3.5 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-[#F5E7C6] text-[#3B0764]">
               Connect With Us
             </span>
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-              Partner with NEXAAGEN for Net Zero & Sustainability
+            <h2 className="text-2xl sm:text-3xl font-heading font-bold text-[#3B0764] tracking-tight leading-tight">
+              Partner with NEXAAGEN for Net Zero &amp; Sustainability
             </h2>
-            <p className="text-base text-slate-600 max-w-2xl mx-auto">
-              Learn how our environmental consulting, energy management, and zero-carbon facility solutions can help your organization reach its ESG milestones.
+            <p className="text-xs sm:text-sm text-[#4C2A69] max-w-2xl mx-auto">
+              Learn how our energy management and zero-carbon facility solutions can help your organization reach its ESG milestones.
             </p>
           </div>
 
-          <div className="bg-slate-50 rounded-3xl p-6 sm:p-10 border border-slate-100 shadow-sm">
+          <div className="bg-[#F3EAF3] rounded-3xl p-5 sm:p-8 shadow-sm">
             <ContactForm defaultService="Environmental & Net Zero Solutions" />
           </div>
         </div>

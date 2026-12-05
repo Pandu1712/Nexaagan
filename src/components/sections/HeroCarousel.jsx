@@ -75,7 +75,7 @@ export default function HeroCarousel() {
 
   return (
     <section
-      className="w-full py-1.5 sm:py-2.5 bg-gradient-to-b from-[#F3EAF3]/60 via-[#FDF8EC] to-[#FDF8EC] overflow-hidden"
+      className="w-full py-0 bg-[#FDF8EC] overflow-hidden"
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
       onTouchStart={onTouchStart}
@@ -83,9 +83,8 @@ export default function HeroCarousel() {
       onTouchEnd={onTouchEnd}
       aria-label="Homepage Featured Hero Carousel"
     >
-      <div className="container-custom">
-        {/* Full-width Sharp Square Hero Frame */}
-        <div className="relative w-full rounded-none overflow-hidden min-h-[260px] sm:min-h-[320px] md:min-h-[360px] lg:min-h-[400px] xl:min-h-[420px] flex items-center bg-[#240046] shadow-lg">
+      {/* Full-bleed Edge-to-Edge Hero Frame */}
+      <div className="relative w-full rounded-none overflow-hidden min-h-[300px] sm:min-h-[360px] md:min-h-[400px] lg:min-h-[440px] xl:min-h-[480px] flex items-center bg-[#240046] shadow-lg">
 
           {/* Background Images Layer with Smooth Framer Motion Crossfade */}
           <div className="absolute inset-0 z-0 overflow-hidden">
@@ -110,9 +109,10 @@ export default function HeroCarousel() {
             <div className="absolute inset-0 bg-gradient-to-t from-[#240046]/90 via-[#3B0764]/45 to-transparent lg:bg-gradient-to-r lg:from-[#240046]/90 lg:via-[#3B0764]/40 lg:to-transparent pointer-events-none" />
           </div>
 
-          {/* Content Positioned on the Left (Directly on Image, No White Box) */}
-          <div className="relative z-20 w-full p-4 sm:p-6 md:p-8 lg:p-10 flex items-center">
-            <div className="w-full max-w-[660px] lg:max-w-[700px]">
+          {/* Content Positioned on the Left (Aligned to container-custom grid) */}
+          <div className="relative z-20 w-full py-8 sm:py-10 md:py-12">
+            <div className="container-custom flex items-center">
+              <div className="w-full max-w-[660px] lg:max-w-[700px]">
 
               {/* Framer Motion Animated Slide Content */}
               <AnimatePresence mode="wait">

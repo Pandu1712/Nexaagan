@@ -354,7 +354,7 @@ export default function Foundation() {
       {/* ========================================================================= */}
       <section className="py-4 sm:py-6 container-custom">
         {/* Header */}
-        <div className="text-center space-y-2 mb-6 sm:mb-8">
+        <div className="text-left space-y-1.5 mb-5 sm:mb-6 max-w-2xl">
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
             ESG news, updates and insight
           </h2>

@@ -1151,14 +1151,16 @@ export default function Accreditations() {
       <section className="py-4 sm:py-6 container-custom border-t border-slate-100">
         <div className="space-y-6">
           {/* Header */}
-          <div className="text-center space-y-2.5 max-w-2xl mx-auto">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-              News and media
-            </h2>
-            <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
-              The latest insights and updates from the team at NEXAAGEN.
-            </p>
-            <div className="pt-1">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 text-left">
+            <div className="space-y-1.5 max-w-2xl">
+              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
+                News and media
+              </h2>
+              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
+                The latest insights and updates from the team at NEXAAGEN.
+              </p>
+            </div>
+            <div className="flex-shrink-0">
               <Link
                 to="/news"
                 className="inline-flex items-center px-7 py-2.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300"

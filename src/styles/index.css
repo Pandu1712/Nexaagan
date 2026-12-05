@@ -507,8 +507,27 @@ section.pb-10 {
   color: #3B0764 !important;
 }
 
-.bg-\[\#0B1B3D\] {
+.bg-\[\#0B1B3D\],
+.bg-\[\#0A192F\],
+.bg-\[\#0C192C\] {
   background-color: #3B0764 !important;
+}
+
+/* Ensure headings on dark purple/navy containers are always readable */
+.bg-\[\#0A192F\] .text-brand-navy,
+.bg-\[\#0B1B3D\] .text-brand-navy,
+.bg-\[\#0C192C\] .text-brand-navy,
+.bg-\[\#3B0764\] .text-brand-navy,
+.bg-\[\#240046\] .text-brand-navy {
+  color: #FDF8EC !important;
+}
+
+/* Preserve dark purple headings inside light cards placed on dark backgrounds */
+.bg-white .text-brand-navy,
+.bg-\[\#FDF8EC\] .text-brand-navy,
+.bg-\[\#F3EAF3\] .text-brand-navy,
+.bg-\[\#F5E7C6\] .text-brand-navy {
+  color: #3B0764 !important;
 }
 
 .text-\[\#D8232A\],

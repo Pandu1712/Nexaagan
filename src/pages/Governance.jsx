@@ -442,14 +442,16 @@ export default function Governance() {
       <section className="py-4 sm:py-6 container-custom border-t border-slate-100">
         <div className="space-y-6 sm:space-y-8">
           {/* Header & View All Button */}
-          <div className="text-center space-y-4 max-w-2xl mx-auto">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-              News and media
-            </h2>
-            <p className="text-base sm:text-lg text-slate-600">
-              The latest insights and updates from the team at NEXAAGEN.
-            </p>
-            <div className="pt-2">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 text-left">
+            <div className="space-y-1.5 max-w-2xl">
+              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
+                News and media
+              </h2>
+              <p className="text-base sm:text-lg text-slate-600">
+                The latest insights and updates from the team at NEXAAGEN.
+              </p>
+            </div>
+            <div className="flex-shrink-0">
               <Link
                 to="/news"
                 className="inline-flex items-center px-7 py-3 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300"
@@ -509,29 +511,29 @@ export default function Governance() {
 
       {/* SECTION 10: CONNECT WITH YOUR NEXAAGEN TEAM BANNER (Reference Image 11) */}
       <section className="py-3 sm:py-5 container-custom">
-        <div className="relative rounded-3xl overflow-hidden bg-[#0A192F] text-white p-6 sm:p-10 lg:p-12 text-center shadow-2xl">
+        <div className="relative rounded-3xl overflow-hidden bg-[#3B0764] text-[#FDF8EC] p-6 sm:p-10 lg:p-12 text-center shadow-2xl">
           {/* Subtle Dot Grid Pattern */}
           <div
             className="absolute inset-0 opacity-20 pointer-events-none"
             style={{
-              backgroundImage: 'radial-gradient(#60A5FA 1.2px, transparent 1.2px)',
+              backgroundImage: 'radial-gradient(#D4AF37 1.2px, transparent 1.2px)',
               backgroundSize: '20px 20px'
             }}
           />
 
           <div className="relative z-10 max-w-3xl mx-auto space-y-5">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-[#FDF8EC] tracking-tight leading-tight">
               Connect with your NEXAAGEN team
             </h2>
 
-            <p className="text-slate-300 text-sm sm:text-base lg:text-lg font-normal max-w-2xl mx-auto leading-relaxed text-justify-center">
+            <p className="text-[#F3EAF3] text-sm sm:text-base lg:text-lg font-normal max-w-2xl mx-auto leading-relaxed">
               We’re ready to deliver the best experiences, productivity, practices, resilience and outcomes and we look forward to connecting with you and your team.
             </p>
 
             <div className="pt-4">
               <Link
                 to="/contact"
-                className="inline-flex items-center justify-center px-8 py-3.5 rounded-full font-heading font-bold text-sm text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/30 hover:scale-105 transition-all duration-300"
+                className="inline-flex items-center justify-center px-8 py-3.5 rounded-full font-heading font-bold text-sm text-[#240046] bg-gradient-to-r from-[#F3E2B8] to-[#D4AF37] hover:from-[#E5C158] hover:to-[#B8860B] shadow-lg transition-all duration-300"
               >
                 <span>Contact Us</span>
               </Link>

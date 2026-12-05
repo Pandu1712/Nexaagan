@@ -650,7 +650,7 @@ NEXAAGEN installed building IoT telemetry sensors that automatically regulate ve
       {/* ========================================================================= */}
       <section className="py-4 sm:py-6 container-custom">
         {/* Section Heading */}
-        <div className="text-center space-y-3 mb-4 sm:mb-6">
+        <div className="text-left space-y-2 mb-4 sm:mb-6 max-w-3xl">
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
             The latest insights and updates from the team at NEXAAGEN.
           </h2>

@@ -1,13 +1,13 @@
 import React, { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { 
-  ArrowRight, 
-  ArrowUpRight, 
-  CheckCircle2, 
-  Users, 
-  Award, 
-  ShieldCheck, 
-  ChevronLeft, 
+import {
+  ArrowRight,
+  ArrowUpRight,
+  CheckCircle2,
+  Users,
+  Award,
+  ShieldCheck,
+  ChevronLeft,
   ChevronRight,
   X,
   Globe,
@@ -27,13 +27,13 @@ export default function DiversityInclusion() {
   const isFromAbout = location.pathname.startsWith('/about');
   const breadcrumbItems = isFromAbout
     ? [
-        { label: 'About Us', link: '/about' },
-        { label: 'Diversity, Equity and Inclusion' }
-      ]
+      { label: 'About Us', link: '/about' },
+      { label: 'Diversity, Equity and Inclusion' }
+    ]
     : [
-        { label: 'ESG', link: '/esg' },
-        { label: 'Diversity, Equity and Inclusion' }
-      ];
+      { label: 'ESG', link: '/esg' },
+      { label: 'Diversity, Equity and Inclusion' }
+    ];
 
   const esgCards = [
     {
@@ -112,7 +112,7 @@ export default function DiversityInclusion() {
       <section className="pt-4 pb-3 sm:pt-6 sm:pb-4 container-custom text-center">
         <div className="relative rounded-[28px] sm:rounded-[36px] bg-[#FAF9F6] border border-slate-200/60 p-6 sm:p-8 lg:p-10 overflow-hidden shadow-sm">
           {/* Subtle dot matrix pattern */}
-          <div 
+          <div
             className="absolute inset-0 opacity-20 pointer-events-none -z-0"
             style={{
               backgroundImage: 'radial-gradient(#FF5722 1.3px, transparent 1.3px)',
@@ -413,7 +413,7 @@ export default function DiversityInclusion() {
       <section className="py-3 sm:py-5 container-custom">
         <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden bg-[#0A192F] text-white p-6 sm:p-8 lg:p-10 text-center shadow-xl">
           {/* Subtle dotted matrix globe aesthetic */}
-          <div 
+          <div
             className="absolute inset-0 opacity-15 pointer-events-none"
             style={{
               backgroundImage: 'radial-gradient(#FFFFFF 1.2px, transparent 1.2px)',
@@ -446,14 +446,16 @@ export default function DiversityInclusion() {
       <section className="py-4 sm:py-6 container-custom border-t border-slate-100">
         <div className="space-y-6">
           {/* Header & Button */}
-          <div className="text-center space-y-2.5 max-w-2xl mx-auto">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-              News and media
-            </h2>
-            <p className="text-xs sm:text-sm text-slate-600">
-              The latest insights and updates from the team at NEXAAGEN.
-            </p>
-            <div className="pt-1">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 text-left">
+            <div className="space-y-1.5 max-w-2xl">
+              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
+                News and media
+              </h2>
+              <p className="text-xs sm:text-sm text-slate-600">
+                The latest insights and updates from the team at NEXAAGEN.
+              </p>
+            </div>
+            <div className="flex-shrink-0">
               <Link
                 to="/news"
                 className="inline-flex items-center px-7 py-2.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300"

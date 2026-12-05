@@ -80,13 +80,13 @@ export default function DiversityInclusion() {
 
       {/* SECTION 1: HERO BANNER */}
       <section className="py-2 sm:py-3 container-custom">
-        <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden min-h-[240px] sm:min-h-[280px] flex items-center p-4 sm:p-6 shadow-lg bg-[#3B0764]">
+        <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden min-h-[260px] sm:min-h-[310px] lg:min-h-[330px] flex items-center p-4 sm:p-6 shadow-lg bg-[#3B0764]">
           {/* Background Image */}
           <div className="absolute inset-0 z-0">
             <img
               src={esgSocialImg}
               alt="NEXAAGEN Diversity, Equity and Inclusion Colleagues"
-              className="w-full h-full object-cover object-center"
+              className="w-full h-full object-cover object-top"
             />
             <div className="absolute inset-0 bg-gradient-to-r from-[#240046]/80 via-[#3B0764]/45 to-transparent" />
           </div>

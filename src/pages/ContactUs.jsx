@@ -5,6 +5,7 @@ import Breadcrumbs from '../components/layout/Breadcrumbs';
 import PageHero from '../components/layout/PageHero';
 import SectionTitle from '../components/common/SectionTitle';
 import ContactForm from '../components/sections/ContactForm';
+import contactHeroImg from '../assets/sectors/commercial-receptionist.jpg';
 
 export default function ContactUs() {
   const hubs = [
@@ -28,7 +29,7 @@ export default function ContactUs() {
         badgeLinkUrl="#contact-form"
         title="Connect With Our Enterprise Advisory Team"
         description="Whether you are preparing a multi-site facility management tender, requesting emergency engineering support, or seeking Net Zero consulting, our global team is ready to assist."
-        image="https://images.unsplash.com/photo-1795460193098-20701f6136f9?auto=format&fit=crop&w=2400&q=85"
+        image={contactHeroImg}
         imageAlt="NEXAAGEN Enterprise Reception and Global Client Service Hub"
         stats={[
           { value: "< 2 Hrs", label: "Response SLA" },

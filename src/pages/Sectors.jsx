@@ -8,6 +8,7 @@ import SectionTitle from '../components/common/SectionTitle';
 import ContactForm from '../components/sections/ContactForm';
 import AnimatedCounter from '../components/common/AnimatedCounter';
 import MarketShiftSection from '../components/sections/MarketShiftSection';
+import sectorCommercialImg from '../assets/sectors/sector-commercial.jpg';
 
 export default function Sectors() {
   const [searchQuery, setSearchQuery] = useState('');
@@ -40,7 +41,7 @@ export default function Sectors() {
         badgeLinkUrl="#sectors-grid"
         title="Tailored Facilities Management Across Mission-Critical Sectors"
         description="From international aviation terminals and acute healthcare hospitals to Tier IV data centres and Grade-A commercial towers, NEXAAGEN delivers specialized compliance, vetted engineering, and operational resilience."
-        image="https://images.unsplash.com/photo-1795370705725-338cd22f5965?auto=format&fit=crop&w=1200&q=80"
+        image={sectorCommercialImg}
         imageAlt="International Enterprise Sector Commercial Infrastructure"
         stats={[
           { value: "8+", label: "Specialist Sectors" },

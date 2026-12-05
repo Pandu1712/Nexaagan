@@ -13,7 +13,7 @@ export const heroSlides = [
     number: '01',
     badge: 'Integrated Facility Management',
     title: 'Smarter Spaces. Seamless Operations.',
-    description: 'Delivering comprehensive integrated facility operations, technical maintenance, and premium workplace experiences for leading corporate headquarters, business parks, and commercial complexes.',
+    description: 'Compliance-grade facility management for pharmaceutical, healthcare and industrial sites — delivering integrated operations, technical maintenance, and audit-ready workplace excellence.',
     primaryCta: {
       text: 'Explore Facility Solutions',
       url: '/services/facilities-management',

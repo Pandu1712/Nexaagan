@@ -57,7 +57,7 @@ export default function TrueValues() {
       name: 'Unity',
       subtitle: 'Inclusive, diverse and together.',
       description: 'One team working for the betterment of each other and the environment.',
-      longDescription: `Unity brings together our 7,000 colleagues across 18 countries under a shared identity. We believe diverse backgrounds spark innovation, and that when technical engineers, security guards, cleaners, and caterers work together as one cohesive team, client outcomes exceed expectations.`,
+      longDescription: `Unity brings together our 1,500 colleagues across India under a shared identity. We believe diverse backgrounds spark innovation, and that when technical engineers, security guards, cleaners, and caterers work together as one cohesive team, client outcomes exceed expectations.`,
       image: 'https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=1200&q=80',
       pillars: ['Global Cross-Functional Collaboration', 'Inclusive Hiring & Apprentice Mentorship', 'One Team Spirit Across Borders']
     },

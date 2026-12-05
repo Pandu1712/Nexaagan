@@ -628,7 +628,7 @@ export default function Accreditations() {
       type: 'Certification',
       service: 'Facilities Management',
       sector: 'Manufacturing & Industry',
-      description: 'Certified ISO 45001 Occupational Health and Safety standard protecting over 7,000 global colleagues every shift.',
+      description: 'Certified ISO 45001 Occupational Health and Safety standard protecting over 1,500 global colleagues every shift.',
       accentColor: '#00695C',
       renderLogo: () => (
         <div className="flex flex-col items-center text-center">
@@ -1095,7 +1095,7 @@ export default function Accreditations() {
                   <Building2 className="w-4 h-4" />
                 </div>
                 <div className="text-2xl sm:text-3xl font-heading font-black text-slate-900 tracking-tight">
-                  8,000+
+                  180+
                 </div>
                 <p className="text-xs text-slate-500 leading-snug">
                   Customers spanning multiple sectors

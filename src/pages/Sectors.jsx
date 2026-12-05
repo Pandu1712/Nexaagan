@@ -45,7 +45,7 @@ export default function Sectors() {
         imageAlt="International Enterprise Sector Commercial Infrastructure"
         stats={[
           { value: "8+", label: "Specialist Sectors" },
-          { value: "1,200+", label: "Managed Sites" },
+          { value: "180+", label: "Managed Sites" },
           { value: "99.98%", label: "SLA Adherence" }
         ]}
         primaryCta={{

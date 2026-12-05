@@ -26,11 +26,11 @@ export const companyData = {
   },
   currentLocation: "#411, Flat No:201, Shree Nivasam, Mathrusri Nagar, Near Miyapur Metro Station, Miyapur, Hyderabad, 500 049",
   stats: [
-    { value: "35+", label: "Countries Served", description: "Global operational footprint across 4 continents" },
-    { value: "32,000+", label: "Specialist Colleagues", description: "Engineers, facility directors, and sector technicians" },
-    { value: "1,400+", label: "Enterprise Clients", description: "Fortune 500 leaders, public entities & healthcare groups" },
-    { value: "99.98%", label: "Critical Asset Uptime", description: "Guaranteed by AI-driven predictive maintenance" },
-    { value: "480M+", label: "Sq Ft Managed", description: "Pristine, energy-efficient environments maintained daily" },
+    { value: "12+", label: "Indian Cities Served", description: "Operational footprint across key pharma & industrial clusters" },
+    { value: "1,500+", label: "Specialist Colleagues", description: "Engineers, facility leads, and sector technicians" },
+    { value: "180+", label: "Managed Sites", description: "Pharma plants, hospitals, industrial & commercial campuses" },
+    { value: "99.98%", label: "Critical Asset Uptime", description: "Guaranteed by preventive maintenance & SLA discipline" },
+    { value: "18M+", label: "Sq Ft Managed", description: "Clean, compliant environments maintained daily" },
     { value: "38%", label: "Average Carbon Reduction", description: "Measured across client portfolios over 36 months" }
   ],
   values: [

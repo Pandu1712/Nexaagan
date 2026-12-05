@@ -454,7 +454,7 @@ export const newsData = [
   {
     id: "power-of-listening-colleague-engagement",
     title: "The Power of Listening: Why our colleague engagement survey matters",
-    excerpt: "Group-wide colleague survey launches to gather insights from over 7,000 colleagues across 35 countries, driving continuous workplace improvements.",
+    excerpt: "Group-wide colleague survey launches to gather insights from over 1,500 colleagues across India, driving continuous workplace improvements.",
     sector: "Corporate",
     service: "Facilities Management",
     country: "Global",
@@ -464,7 +464,7 @@ export const newsData = [
     readTime: "4 min read",
     author: "NEXAAGEN Team",
     image: "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=800&q=80",
-    content: "Group-wide colleague survey launches to gather insights from over 7,000 colleagues across 35 countries, driving continuous workplace improvements."
+    content: "Group-wide colleague survey launches to gather insights from over 1,500 colleagues across India, driving continuous workplace improvements."
   }
 ];
 

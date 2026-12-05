@@ -41,7 +41,7 @@ export default function CleaningContent({ service }) {
       icon: Clock
     },
     {
-      value: '7,000+',
+      value: '1,500+',
       label: 'Site cleans completed globally every day',
       icon: Globe
     },

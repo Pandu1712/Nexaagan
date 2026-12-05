@@ -261,7 +261,7 @@ export default function Foundation() {
 
             <div className="space-y-3.5 text-slate-600 text-xs sm:text-sm lg:text-[15px] leading-relaxed font-normal">
               <p>
-                NEXAAGEN India, with over 7,000 dedicated colleagues, established its community foundation initiatives to support local neighbourhoods through volunteer work, skilling programmes, and essential equipment donations.
+                NEXAAGEN India, with over 1,500 dedicated colleagues, established its community foundation initiatives to support local neighbourhoods through volunteer work, skilling programmes, and essential equipment donations.
               </p>
 
               <p>

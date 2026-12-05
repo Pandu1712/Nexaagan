@@ -274,7 +274,7 @@ export default function Governance() {
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/40 via-transparent to-transparent" />
               <div className="absolute bottom-6 left-6 right-6 p-4 rounded-2xl bg-white/95 backdrop-blur-md shadow-lg border border-white/80">
                 <span className="text-xs font-bold text-slate-800">
-                  World-Class Standards across 7,000+ frontline colleagues globally.
+                  World-Class Standards across 1,500+ frontline colleagues globally.
                 </span>
               </div>
             </div>
@@ -539,7 +539,7 @@ export default function Governance() {
 
             <div className="space-y-4 text-sm text-slate-600 leading-relaxed">
               <p>
-                The NEXAAGEN Code of Conduct establishes the foundational expectations for all 7,000+ colleagues, contractors, board members, and business partners worldwide.
+                The NEXAAGEN Code of Conduct establishes the foundational expectations for all 1,500+ colleagues, contractors, board members, and business partners worldwide.
               </p>
               <h4 className="font-bold text-slate-900">Key Pillars of our Code:</h4>
               <ul className="space-y-2 list-disc pl-5">

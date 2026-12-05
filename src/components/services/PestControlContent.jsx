@@ -41,7 +41,7 @@ export default function PestControlContent({ service }) {
       icon: ShieldCheck
     },
     {
-      value: '1,200+',
+      value: '180+',
       label: 'Customers rely on our pest control services',
       icon: Users
     },

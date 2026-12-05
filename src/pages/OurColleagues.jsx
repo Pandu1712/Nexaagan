@@ -96,7 +96,7 @@ export default function OurColleagues() {
             </h1>
 
             <p className="text-xs sm:text-sm text-[#4C2A69] leading-relaxed font-normal">
-              Our 7,000+ colleagues are on a mission to make people and places the best they can be — at the heart of everything we achieve.
+              Our 1,500+ colleagues are on a mission to make people and places the best they can be — at the heart of everything we achieve.
             </p>
           </div>
         </div>

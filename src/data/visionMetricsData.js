@@ -4,20 +4,20 @@ export const visionMetricsData = [
   {
     id: 'heritage',
     icon: Award,
-    value: '25+ yrs',
+    value: '15+ yrs',
     label: 'History and experience in facilities services',
   },
   {
     id: 'colleagues',
     icon: Users,
-    value: '7,000+',
-    label: 'Colleagues across more than 18 countries',
+    value: '1,500+',
+    label: 'Specialist colleagues deployed across India',
   },
   {
     id: 'customers',
     icon: Building2,
-    value: '2,800+',
-    label: 'Customers supported across multiple sectors',
+    value: '180+',
+    label: 'Client sites supported across multiple sectors',
   },
   {
     id: 'vision',

@@ -16,6 +16,7 @@ import {
   Sparkles
 } from 'lucide-react';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
+import locationsHeroImg from '../assets/sectors/sector-commercial.jpg';
 
 export default function GlobalLocations() {
   const location = useLocation();
@@ -81,26 +82,30 @@ export default function GlobalLocations() {
       <Breadcrumbs items={breadcrumbItems} />
 
       {/* ========================================================================= */}
-      {/* SECTION 1: HERO - GLOBAL LOCATIONS (Screenshot 1)                          */}
+      {/* SECTION 1: HERO - LOCATIONS                                               */}
       {/* ========================================================================= */}
-      <section className="relative pt-4 pb-3 sm:pt-6 sm:pb-4 px-4 sm:px-6 lg:px-8 bg-[#FFF7F2] overflow-hidden">
-        {/* Subtle Orange/Coral Dot Matrix Watermark Pattern matching reference */}
-        <div 
-          className="absolute inset-0 opacity-[0.25] pointer-events-none"
-          style={{
-            backgroundImage: 'radial-gradient(#FF5722 1.1px, transparent 1.1px)',
-            backgroundSize: '24px 24px'
-          }}
-        />
+      <section className="py-2 sm:py-3 container-custom">
+        <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden min-h-[240px] sm:min-h-[280px] flex items-center p-4 sm:p-6 shadow-lg bg-[#3B0764]">
+          <div className="absolute inset-0 z-0">
+            <img
+              src={locationsHeroImg}
+              alt="NEXAAGEN Office Locations across India"
+              className="w-full h-full object-cover object-center"
+            />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#240046]/80 via-[#3B0764]/45 to-transparent" />
+          </div>
 
-        <div className="relative max-w-4xl mx-auto text-center space-y-3">
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-heading font-extrabold text-brand-navy tracking-tight leading-tight">
-            Global Locations
-          </h1>
-
-          <p className="text-slate-600 text-xs sm:text-sm lg:text-base leading-relaxed max-w-3xl mx-auto font-normal">
-            We deliver facilities services and management throughout the UK, Europe, Asia Pacific and Middle East. Find your location below for country-specific information and opportunities.
-          </p>
+          <div className="relative z-10 bg-white/95 backdrop-blur-md rounded-2xl p-5 sm:p-6 max-w-lg shadow-xl space-y-2.5 text-left">
+            <span className="inline-flex items-center px-3 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-[#F5E7C6] text-[#3B0764]">
+              India Network
+            </span>
+            <h1 className="text-xl sm:text-2xl lg:text-3xl font-heading font-extrabold text-[#3B0764] tracking-tight leading-tight">
+              India Office Locations
+            </h1>
+            <p className="text-xs sm:text-sm text-[#4C2A69] leading-relaxed font-normal">
+              We deliver integrated facilities management and technical engineering from our Hyderabad headquarters and regional hubs across India.
+            </p>
+          </div>
         </div>
       </section>
 

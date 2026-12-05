@@ -12,6 +12,7 @@ import {
   FileText
 } from 'lucide-react';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
+import policiesHeroImg from '../assets/sectors/esg-governance-architecture.jpg';
 
 export default function Policies() {
   const [selectedPolicy, setSelectedPolicy] = useState(null);
@@ -201,48 +202,52 @@ or by emailing compliance@nexaagen.com.
       />
 
       {/* ========================================================================= */}
-      {/* SECTION 1: HERO - POLICY DOWNLOAD CENTRE (Matching Reference Image 1)     */}
+      {/* SECTION 1: HERO - POLICY DOWNLOAD CENTRE                                  */}
       {/* ========================================================================= */}
-      <section className="relative pt-4 pb-3 sm:pt-6 sm:pb-4 px-4 sm:px-6 lg:px-8 bg-[#FAF8F5] overflow-hidden">
-        {/* Subtle Wave Dot Pattern Background as seen in reference */}
-        <div 
-          className="absolute inset-0 opacity-[0.22] pointer-events-none"
-          style={{
-            backgroundImage: 'radial-gradient(#F97316 1.1px, transparent 1.1px)',
-            backgroundSize: '24px 24px'
-          }}
-        />
+      <section className="py-2 sm:py-3 container-custom">
+        <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden min-h-[260px] sm:min-h-[300px] flex items-center p-4 sm:p-6 shadow-lg bg-[#3B0764]">
+          {/* Background Image */}
+          <div className="absolute inset-0 z-0">
+            <img
+              src={policiesHeroImg}
+              alt="NEXAAGEN Policy Download Centre"
+              className="w-full h-full object-cover object-center"
+            />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#240046]/80 via-[#3B0764]/45 to-transparent" />
+          </div>
 
-        {/* Soft Radial Gradient Overlays */}
-        <div className="absolute top-0 left-0 w-96 h-96 bg-orange-200/20 rounded-full blur-3xl pointer-events-none -translate-x-1/2 -translate-y-1/2" />
-        <div className="absolute bottom-0 right-0 w-96 h-96 bg-red-200/20 rounded-full blur-3xl pointer-events-none translate-x-1/2 translate-y-1/2" />
+          {/* Left-Side Floating Card */}
+          <div className="relative z-10 bg-white/95 backdrop-blur-md rounded-2xl p-5 sm:p-6 max-w-lg shadow-xl space-y-3 text-left">
+            <span className="inline-flex items-center px-3 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-[#F5E7C6] text-[#3B0764]">
+              Governance &amp; Compliance
+            </span>
 
-        <div className="relative max-w-4xl mx-auto text-center space-y-6">
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-heading font-extrabold text-brand-navy tracking-tight leading-tight">
-            Policy Download Centre
-          </h1>
+            <h1 className="text-xl sm:text-2xl lg:text-3xl font-heading font-extrabold text-[#3B0764] tracking-tight leading-tight">
+              Policy Download Centre
+            </h1>
 
-          <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-3xl mx-auto font-normal">
-            Essential governance policies on Quality, Health, Safety, and Environment (QHSE), Environmental, Social, and Governance (ESG) standards, Modern Slavery, Code of Conduct, and more, ensuring our colleagues, customers, partners, and the communities we serve are well-informed about our practices and standards.
-          </p>
+            <p className="text-xs sm:text-sm text-[#4C2A69] leading-relaxed font-normal">
+              Essential governance policies on QHSE, ESG standards, Modern Slavery, and Code of Conduct, ensuring transparency across our operations.
+            </p>
 
-          <div className="pt-2">
-            <Link
-              to="/contact"
-              className="inline-flex items-center justify-center px-9 py-3.5 rounded-full font-heading font-bold text-sm text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 hover:scale-105 transition-all duration-300"
-            >
-              <span>Contact Us</span>
-            </Link>
+            <div className="pt-1">
+              <Link
+                to="/contact"
+                className="inline-flex items-center justify-center px-6 py-2 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#F3E2B8] to-[#D4AF37] hover:from-[#E5C158] hover:to-[#B8860B] shadow-md transition-all"
+              >
+                <span>Contact Us</span>
+              </Link>
+            </div>
           </div>
         </div>
       </section>
 
       {/* ========================================================================= */}
-      {/* SECTION 2: POLICIES GRID (Matching Reference Image 2)                     */}
+      {/* SECTION 2: POLICIES GRID                                                  */}
       {/* ========================================================================= */}
       <section className="py-4 sm:py-6 container-custom">
         {/* Section Header */}
-        <div className="text-center space-y-3 mb-4 sm:mb-6">
+        <div className="text-left space-y-1.5 mb-4 sm:mb-6">
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
             NEXAAGEN Policies
           </h2>

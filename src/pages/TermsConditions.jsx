@@ -2,24 +2,36 @@ import React from 'react';
 import { FileText, Calendar, AlertCircle } from 'lucide-react';
 import { termsConditionsData } from '../data/legalData';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
+import termsHeroImg from '../assets/sectors/esg-governance-architecture.jpg';
 
 export default function TermsConditions() {
   return (
     <div className="w-full flex flex-col flex-1">
       <Breadcrumbs items={[{ label: 'Terms & Conditions' }]} />
 
-      <section className="w-full bg-brand-navy text-white py-6 sm:py-8 relative overflow-hidden">
-        <div className="container-custom space-y-4">
-          <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-white/10 text-brand-orange text-xs font-semibold">
-            <FileText className="w-3.5 h-3.5" />
-            <span>Legal Framework</span>
+      <section className="py-2 sm:py-3 container-custom">
+        <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden min-h-[220px] sm:min-h-[250px] flex items-center p-4 sm:p-6 shadow-lg bg-[#3B0764]">
+          <div className="absolute inset-0 z-0">
+            <img
+              src={termsHeroImg}
+              alt="NEXAAGEN Terms and Conditions"
+              className="w-full h-full object-cover object-center"
+            />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#240046]/80 via-[#3B0764]/45 to-transparent" />
           </div>
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-heading font-extrabold text-white tracking-tight leading-tight">
-            {termsConditionsData.title}
-          </h1>
-          <p className="text-slate-300 text-sm">
-            Last Updated: {termsConditionsData.lastUpdated}
-          </p>
+
+          <div className="relative z-10 bg-white/95 backdrop-blur-md rounded-2xl p-5 sm:p-6 max-w-lg shadow-xl space-y-2 text-left">
+            <div className="inline-flex items-center space-x-1.5 px-3 py-0.5 rounded-full bg-[#F5E7C6] text-[#3B0764] text-[11px] font-bold uppercase tracking-wider">
+              <FileText className="w-3.5 h-3.5" />
+              <span>Legal Framework</span>
+            </div>
+            <h1 className="text-xl sm:text-2xl lg:text-3xl font-heading font-extrabold text-[#3B0764] tracking-tight leading-tight">
+              {termsConditionsData.title}
+            </h1>
+            <p className="text-xs sm:text-sm text-[#4C2A69]">
+              Last Updated: {termsConditionsData.lastUpdated}
+            </p>
+          </div>
         </div>
       </section>
 

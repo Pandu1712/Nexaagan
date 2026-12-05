@@ -14,6 +14,7 @@ import {
   ArrowRight
 } from 'lucide-react';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
+import indiaLocationsHeroImg from '../assets/sectors/sector-commercial.jpg';
 
 export default function IndiaOfficeLocations() {
   const [searchQuery, setSearchQuery] = useState('');
@@ -162,25 +163,28 @@ export default function IndiaOfficeLocations() {
       />
 
       {/* ========================================================================= */}
-      {/* SECTION 1: HERO - INDIA LOCATIONS BANNER (Screenshot 1)                   */}
+      {/* SECTION 1: HERO - INDIA LOCATIONS BANNER                                  */}
       {/* ========================================================================= */}
-      <section className="pt-4 pb-3 sm:pt-6 sm:pb-4 container-custom">
-        <div className="relative rounded-[32px] sm:rounded-[36px] bg-[#0A192F] p-6 sm:p-8 lg:p-10 text-white overflow-hidden shadow-xl">
-          {/* Subtle World / India Map Dot Matrix Graphic */}
-          <div 
-            className="absolute inset-0 opacity-20 pointer-events-none"
-            style={{
-              backgroundImage: 'radial-gradient(#FFFFFF 1.2px, transparent 1.2px)',
-              backgroundSize: '16px 16px'
-            }}
-          />
+      <section className="py-2 sm:py-3 container-custom">
+        <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden min-h-[240px] sm:min-h-[280px] flex items-center p-4 sm:p-6 shadow-lg bg-[#3B0764]">
+          <div className="absolute inset-0 z-0">
+            <img
+              src={indiaLocationsHeroImg}
+              alt="NEXAAGEN India Office Locations"
+              className="w-full h-full object-cover object-center"
+            />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#240046]/80 via-[#3B0764]/45 to-transparent" />
+          </div>
 
-          <div className="relative z-10 max-w-2xl space-y-3">
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-heading font-extrabold text-brand-navy tracking-tight leading-tight">
+          <div className="relative z-10 bg-white/95 backdrop-blur-md rounded-2xl p-5 sm:p-6 max-w-lg shadow-xl space-y-2.5 text-left">
+            <span className="inline-flex items-center px-3 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-[#F5E7C6] text-[#3B0764]">
+              Nationwide Presence
+            </span>
+            <h1 className="text-xl sm:text-2xl lg:text-3xl font-heading font-extrabold text-[#3B0764] tracking-tight leading-tight">
               India Locations
             </h1>
-            <p className="text-slate-300 text-xs sm:text-sm lg:text-base leading-relaxed font-normal">
-              We have 14 branches across the country providing facilities services nationwide.
+            <p className="text-xs sm:text-sm text-[#4C2A69] leading-relaxed font-normal">
+              Anchored by our Hyderabad corporate headquarters and regional branches providing compliant facilities services nationwide.
             </p>
           </div>
         </div>

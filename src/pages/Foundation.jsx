@@ -194,7 +194,7 @@ export default function Foundation() {
       <section className="py-4 sm:py-6 bg-transparent border-y border-slate-100">
         <div className="container-custom">
           {/* Header */}
-          <div className="text-center space-y-2 mb-6 sm:mb-8">
+          <div className="text-left space-y-2 mb-6 sm:mb-8">
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
               NEXAAGEN Foundation’s impact – to date
             </h2>

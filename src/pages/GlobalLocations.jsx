@@ -1,15 +1,15 @@
 import React, { useState, useMemo } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { 
-  MapPin, 
-  Phone, 
-  Globe, 
-  ExternalLink, 
-  Search, 
-  Copy, 
-  Check, 
-  ArrowRight, 
-  Building2, 
+import {
+  MapPin,
+  Phone,
+  Globe,
+  ExternalLink,
+  Search,
+  Copy,
+  Check,
+  ArrowRight,
+  Building2,
   Mail,
   Navigation,
   Globe2,
@@ -28,13 +28,13 @@ export default function GlobalLocations() {
   const isFromAbout = location.pathname.startsWith('/about') || true;
   const breadcrumbItems = isFromAbout
     ? [
-        { label: 'About Us', link: '/about' },
-        { label: 'Global Locations' }
-      ]
+      { label: 'About Us', link: '/about' },
+      { label: 'Global Locations' }
+    ]
     : [
-        { label: 'Home', link: '/' },
-        { label: 'Global Locations' }
-      ];
+      { label: 'Home', link: '/' },
+      { label: 'Global Locations' }
+    ];
 
   const regions = ['All', 'India'];
 
@@ -58,12 +58,12 @@ export default function GlobalLocations() {
   // Filtered locations
   const filteredLocations = useMemo(() => {
     return globalLocations.filter((item) => {
-      const matchesSearch = 
+      const matchesSearch =
         item.country.toLowerCase().includes(searchQuery.toLowerCase()) ||
         item.address.toLowerCase().includes(searchQuery.toLowerCase()) ||
         item.phone.toLowerCase().includes(searchQuery.toLowerCase()) ||
         item.displayUrl.toLowerCase().includes(searchQuery.toLowerCase());
-      
+
       const matchesRegion = selectedRegion === 'All' || item.region === selectedRegion;
 
       return matchesSearch && matchesRegion;
@@ -121,11 +121,10 @@ export default function GlobalLocations() {
                 key={region}
                 type="button"
                 onClick={() => setSelectedRegion(region)}
-                className={`px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition-all duration-200 cursor-pointer ${
-                  selectedRegion === region
+                className={`px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition-all duration-200 cursor-pointer ${selectedRegion === region
                     ? 'bg-[#FF5722] text-white shadow-md shadow-orange-500/20'
                     : 'bg-slate-100 text-slate-600 hover:bg-slate-200/80 hover:text-slate-900'
-                }`}
+                  }`}
               >
                 {region}
                 {region === 'All' && ` (${globalLocations.length})`}

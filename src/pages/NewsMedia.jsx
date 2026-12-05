@@ -1,12 +1,12 @@
 import React, { useState, useMemo, useEffect } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
-import { 
-  Search, 
-  ChevronDown, 
-  ChevronRight, 
-  ArrowRight, 
-  Calendar, 
-  Clock, 
+import {
+  Search,
+  ChevronDown,
+  ChevronRight,
+  ArrowRight,
+  Calendar,
+  Clock,
   Sparkles,
   Building2,
   X,
@@ -128,7 +128,7 @@ export default function NewsMedia() {
       {/* SECTION 1: HERO FEATURED ARTICLE (Screenshot 1)                           */}
       {/* ========================================================================= */}
       <section className="pt-3 pb-2 sm:pt-4 sm:pb-3 container-custom">
-        <div 
+        <div
           onClick={() => setSelectedArticle(featuredArticle)}
           className="bg-[#FAF7F2] rounded-[24px] sm:rounded-[28px] overflow-hidden border border-orange-100/70 shadow-sm hover:shadow-xl transition-all duration-300 grid grid-cols-1 lg:grid-cols-12 items-center cursor-pointer group"
         >
@@ -178,11 +178,10 @@ export default function NewsMedia() {
             type="button"
             onClick={() => setIsMobileFiltersOpen((prev) => !prev)}
             aria-expanded={isMobileFiltersOpen}
-            className={`flex-1 inline-flex items-center justify-between py-2.5 px-4 rounded-xl border text-xs font-bold transition-all shadow-sm ${
-              isMobileFiltersOpen || activeFiltersCount > 0
+            className={`flex-1 inline-flex items-center justify-between py-2.5 px-4 rounded-xl border text-xs font-bold transition-all shadow-sm ${isMobileFiltersOpen || activeFiltersCount > 0
                 ? 'bg-brand-orange text-white border-brand-orange shadow-orange-500/20'
                 : 'bg-white text-slate-700 border-slate-200 hover:border-brand-orange/40'
-            }`}
+              }`}
           >
             <span className="flex items-center space-x-2">
               <SlidersHorizontal className="w-4 h-4" />
@@ -190,9 +189,8 @@ export default function NewsMedia() {
             </span>
             <div className="flex items-center space-x-2">
               {activeFiltersCount > 0 && (
-                <span className={`px-2 py-0.5 rounded-full text-[10px] font-bold ${
-                  isMobileFiltersOpen ? 'bg-white text-brand-orange' : 'bg-brand-orange text-white'
-                }`}>
+                <span className={`px-2 py-0.5 rounded-full text-[10px] font-bold ${isMobileFiltersOpen ? 'bg-white text-brand-orange' : 'bg-brand-orange text-white'
+                  }`}>
                   {activeFiltersCount} active
                 </span>
               )}
@@ -202,9 +200,8 @@ export default function NewsMedia() {
         </div>
 
         {/* Multi-dropdown filters (collapsible on mobile, always visible on lg) */}
-        <div className={`grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4 p-4 sm:p-5 bg-white border border-slate-200/90 rounded-2xl shadow-sm ${
-          isMobileFiltersOpen ? 'grid animate-in fade-in duration-200' : 'hidden lg:grid'
-        }`}>
+        <div className={`grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4 p-4 sm:p-5 bg-white border border-slate-200/90 rounded-2xl shadow-sm ${isMobileFiltersOpen ? 'grid animate-in fade-in duration-200' : 'hidden lg:grid'
+          }`}>
           {/* 1. Type */}
           <div className="space-y-1">
             <label className="text-[11px] font-semibold text-slate-400 uppercase tracking-wider block">
@@ -418,11 +415,10 @@ export default function NewsMedia() {
             <button
               type="button"
               onClick={() => setCurrentPage(1)}
-              className={`w-9 h-9 rounded-full flex items-center justify-center text-xs font-bold transition-all cursor-pointer ${
-                currentPage === 1
+              className={`w-9 h-9 rounded-full flex items-center justify-center text-xs font-bold transition-all cursor-pointer ${currentPage === 1
                   ? 'bg-[#FF5722] text-white shadow-md shadow-orange-500/25'
                   : 'bg-white border border-slate-200 text-slate-700 hover:bg-slate-50'
-              }`}
+                }`}
             >
               1
             </button>
@@ -432,11 +428,10 @@ export default function NewsMedia() {
               <button
                 type="button"
                 onClick={() => setCurrentPage(2)}
-                className={`w-9 h-9 rounded-full flex items-center justify-center text-xs font-bold transition-all cursor-pointer ${
-                  currentPage === 2
+                className={`w-9 h-9 rounded-full flex items-center justify-center text-xs font-bold transition-all cursor-pointer ${currentPage === 2
                     ? 'bg-[#FF5722] text-white shadow-md shadow-orange-500/25'
                     : 'bg-white border border-slate-200 text-slate-700 hover:bg-slate-50'
-                }`}
+                  }`}
               >
                 2
               </button>
@@ -447,11 +442,10 @@ export default function NewsMedia() {
               <button
                 type="button"
                 onClick={() => setCurrentPage(3)}
-                className={`w-9 h-9 rounded-full flex items-center justify-center text-xs font-bold transition-all cursor-pointer ${
-                  currentPage === 3
+                className={`w-9 h-9 rounded-full flex items-center justify-center text-xs font-bold transition-all cursor-pointer ${currentPage === 3
                     ? 'bg-[#FF5722] text-white shadow-md shadow-orange-500/25'
                     : 'bg-white border border-slate-200 text-slate-700 hover:bg-slate-50'
-                }`}
+                  }`}
               >
                 3
               </button>

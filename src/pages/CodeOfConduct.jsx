@@ -20,6 +20,7 @@ import {
   Building2
 } from 'lucide-react';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
+import codeHeroImg from '../assets/sectors/esg-governance-architecture.jpg';
 
 export default function CodeOfConduct() {
   return (
@@ -32,36 +33,38 @@ export default function CodeOfConduct() {
         ]}
       />
 
-      {/* SECTION 1: HERO BANNER (Reference Image 1) */}
-      <section className="pt-4 pb-3 sm:pt-6 sm:pb-4 container-custom text-center">
-        <div className="relative rounded-3xl bg-slate-50/70 border border-slate-100/80 p-6 sm:p-8 lg:p-10 overflow-hidden shadow-sm">
-          {/* Subtle dot matrix pattern */}
-          <div 
-            className="absolute inset-0 opacity-15 pointer-events-none -z-0"
-            style={{
-              backgroundImage: 'radial-gradient(#FF5722 1.2px, transparent 1.2px)',
-              backgroundSize: '24px 24px'
-            }}
-          />
+      {/* SECTION 1: HERO BANNER */}
+      <section className="py-2 sm:py-3 container-custom">
+        <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden min-h-[260px] sm:min-h-[300px] flex items-center p-4 sm:p-6 shadow-lg bg-[#3B0764]">
+          {/* Background Image */}
+          <div className="absolute inset-0 z-0">
+            <img
+              src={codeHeroImg}
+              alt="NEXAAGEN Global Code of Conduct & Governance"
+              className="w-full h-full object-cover object-center"
+            />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#240046]/80 via-[#3B0764]/45 to-transparent" />
+          </div>
 
-          <div className="relative z-10 max-w-4xl mx-auto space-y-6">
-            <span className="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider bg-orange-100/80 text-[#D8232A] border border-orange-200">
+          {/* Left-Side Floating Card */}
+          <div className="relative z-10 bg-white/95 backdrop-blur-md rounded-2xl p-5 sm:p-6 max-w-lg shadow-xl space-y-3 text-left">
+            <span className="inline-flex items-center space-x-1.5 px-3 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-[#F5E7C6] text-[#3B0764]">
               <ShieldCheck className="w-3.5 h-3.5" />
               <span>Universal Ethical Standard</span>
             </span>
 
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-heading font-extrabold text-brand-navy tracking-tight leading-tight">
+            <h1 className="text-xl sm:text-2xl lg:text-3xl font-heading font-extrabold text-[#3B0764] tracking-tight leading-tight">
               Global Code of Conduct
             </h1>
 
-            <p className="text-base sm:text-lg lg:text-xl text-slate-600 leading-relaxed font-normal max-w-3xl mx-auto">
-              Our Code of Conduct stands as a cornerstone alongside our guiding principles, encapsulated in our TRUE Values and Commitments, offering a clear framework to guide our business.
+            <p className="text-xs sm:text-sm text-[#4C2A69] leading-relaxed font-normal">
+              Our Code of Conduct stands as a cornerstone alongside our TRUE Values and Commitments, offering a clear framework to guide our business.
             </p>
 
-            <div className="pt-2">
+            <div className="pt-1">
               <Link
                 to="/policies"
-                className="inline-flex items-center px-8 py-3.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300"
+                className="inline-flex items-center px-5 py-2 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#F3E2B8] to-[#D4AF37] hover:from-[#E5C158] hover:to-[#B8860B] shadow-md transition-all"
               >
                 <span>View All Policies</span>
               </Link>

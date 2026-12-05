@@ -16,6 +16,7 @@ import {
   ExternalLink
 } from 'lucide-react';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
+import qhseAuditImg from '../assets/qhse/qhse-safety-audit.jpg';
 
 export default function Accreditations() {
   const [selectedType, setSelectedType] = useState('Showing All');
@@ -851,25 +852,31 @@ export default function Accreditations() {
         ]}
       />
 
-      {/* SECTION 1: HERO BANNER (Reference Image 1) */}
-      <section className="pt-4 pb-3 sm:pt-6 sm:pb-4 container-custom text-center">
-        <div className="relative rounded-[28px] sm:rounded-[36px] bg-[#FAF9F6] border border-slate-200/60 p-6 sm:p-8 lg:p-10 overflow-hidden shadow-sm">
-          {/* Subtle dot matrix pattern */}
-          <div 
-            className="absolute inset-0 opacity-20 pointer-events-none -z-0"
-            style={{
-              backgroundImage: 'radial-gradient(#FF5722 1.3px, transparent 1.3px)',
-              backgroundSize: '24px 24px'
-            }}
-          />
+      {/* SECTION 1: HERO BANNER */}
+      <section className="py-2 sm:py-3 container-custom">
+        <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden min-h-[260px] sm:min-h-[300px] flex items-center p-4 sm:p-6 shadow-lg bg-[#3B0764]">
+          {/* Background Image */}
+          <div className="absolute inset-0 z-0">
+            <img
+              src={qhseAuditImg}
+              alt="NEXAAGEN Accreditations and Certification Audits"
+              className="w-full h-full object-cover object-center"
+            />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#240046]/80 via-[#3B0764]/45 to-transparent" />
+          </div>
 
-          <div className="relative z-10 max-w-4xl mx-auto space-y-4">
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-heading font-extrabold text-brand-navy tracking-tight leading-tight">
+          {/* Left-Side Floating Card */}
+          <div className="relative z-10 bg-white/95 backdrop-blur-md rounded-2xl p-5 sm:p-6 max-w-lg shadow-xl space-y-2.5 text-left">
+            <span className="inline-flex items-center px-3 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-[#F5E7C6] text-[#3B0764]">
+              Quality &amp; Compliance
+            </span>
+
+            <h1 className="text-xl sm:text-2xl lg:text-3xl font-heading font-extrabold text-[#3B0764] tracking-tight leading-tight">
               Accreditations and Certification
             </h1>
 
-            <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal max-w-3xl mx-auto">
-              As a business, striving to be the best is at the heart of everything we do. Across the world, our services are continually assessed against industry standards, ensuring we're delivering the highest quality possible to our customers.
+            <p className="text-xs sm:text-sm text-[#4C2A69] leading-relaxed font-normal">
+              Striving to be the best is at the heart of everything we do. Our services are continually assessed against industry standards to ensure verified, audit-ready quality.
             </p>
           </div>
         </div>

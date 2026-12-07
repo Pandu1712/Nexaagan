@@ -291,7 +291,7 @@ export default function CleaningContent({ service }) {
 
       {/* SECTION 2: CLEANING OPERATION IN NUMBERS (Screenshot 2) */}
       <section className="py-4 sm:py-6 container-custom border-b border-slate-100">
-        <div className="text-center max-w-3xl mx-auto mb-6 sm:mb-8">
+        <div className="text-left max-w-3xl mb-6 sm:mb-8">
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight mb-3">
             NEXAAGEN Cleaning operation in numbers
           </h2>
@@ -371,7 +371,7 @@ export default function CleaningContent({ service }) {
       {/* ============================================================== */}
       <section className="py-12 sm:py-16 bg-slate-50/80 border-y border-slate-200/60">
         <div className="container-custom">
-          <div className="max-w-3xl mx-auto text-center mb-12">
+          <div className="max-w-3xl text-left mb-12">
             <span className="inline-block px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-widest text-brand-orange bg-orange-500/10 border border-orange-500/20 mb-3">
               Standardized Methodologies
             </span>
@@ -522,7 +522,7 @@ export default function CleaningContent({ service }) {
 
       {/* SECTION 7: CUSTOMER SUCCESS AND OUTCOMES (Screenshot 7) */}
       <section className="py-4 sm:py-6 container-custom bg-transparent rounded-[36px] ">
-        <div className="text-center max-w-3xl mx-auto mb-6 sm:mb-8">
+        <div className="text-left max-w-3xl mb-6 sm:mb-8">
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight mb-3">
             Customer success and outcomes
           </h2>
@@ -674,7 +674,7 @@ export default function CleaningContent({ service }) {
 
       {/* SECTION 10: ACCREDITATIONS & CERTIFICATIONS (Screenshot 10) */}
       <section className="py-4 sm:py-6 container-custom border-t border-slate-100">
-        <div className="text-center max-w-3xl mx-auto mb-6 sm:mb-8">
+        <div className="text-left max-w-3xl mb-6 sm:mb-8">
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight mb-2">
             Accreditations & Certifications
           </h2>
@@ -796,7 +796,7 @@ export default function CleaningContent({ service }) {
 
       {/* SECTION 12: FREQUENTLY ASKED QUESTIONS (Screenshot 13) */}
       <section className="py-4 sm:py-6 container-custom border-t border-slate-100">
-        <div className="text-center max-w-3xl mx-auto mb-6 sm:mb-8">
+        <div className="text-left max-w-3xl mb-6 sm:mb-8">
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight mb-3">
             Frequently asked questions for Cleaning
           </h2>

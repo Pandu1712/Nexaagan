@@ -672,7 +672,7 @@ export default function FacilitiesManagementContent({ service }) {
       {/* ============================================================== */}
       <section className="py-6 sm:py-8 bg-transparent border-t border-slate-100">
         <div className="container-custom">
-          <div className="max-w-3xl mx-auto text-center mb-10">
+          <div className="max-w-3xl text-left mb-10">
             <h3 className="text-xl sm:text-2xl font-heading font-bold text-brand-navy tracking-tight">
               Accreditations & Certifications
             </h3>

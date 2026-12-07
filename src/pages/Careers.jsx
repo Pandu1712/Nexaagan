@@ -316,7 +316,7 @@ Joining our business over two decades ago as an evening site technician, consist
       <section className="py-4 sm:py-6 container-custom">
         <div className="bg-[#FAF8F5] rounded-[32px] sm:rounded-[40px] p-5 sm:p-8 lg:p-10 border border-slate-100/80 shadow-sm space-y-6 sm:space-y-8">
           {/* Section Header */}
-          <div className="text-center space-y-2 max-w-3xl mx-auto">
+          <div className="text-left space-y-2 max-w-3xl">
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
               NEXAAGEN team stories
             </h2>

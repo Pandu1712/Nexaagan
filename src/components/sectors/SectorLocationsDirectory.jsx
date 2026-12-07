@@ -221,7 +221,7 @@ export default function SectorLocationsDirectory() {
     <section id="a-z-locations" className="section-padding bg-transparent">
       <div className="container-custom">
         {/* Header with authentic A-Z Search icon badge */}
-        <div className="max-w-3xl mx-auto text-center mb-10">
+        <div className="max-w-3xl text-left mb-10">
           <div className="inline-flex items-center space-x-2.5 px-4 py-2 rounded-full bg-white shadow-sm border border-slate-200/80 mb-4">
             <svg
               className="w-5 h-5 text-brand-orange"

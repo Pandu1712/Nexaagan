@@ -306,7 +306,7 @@ export default function FrontOfHouseContent({ service }) {
 
       {/* SECTION 2: NUMBERS / STATS (Screenshot 2) */}
       <section className="py-4 sm:py-6 container-custom">
-        <div className="text-center max-w-3xl mx-auto mb-6 sm:mb-8">
+        <div className="text-left max-w-3xl mb-6 sm:mb-8">
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight mb-3">
             Front of house in numbers
           </h2>
@@ -522,7 +522,7 @@ export default function FrontOfHouseContent({ service }) {
 
       {/* SECTION 7: ACCREDITATIONS & CERTIFICATIONS (Screenshot 8) */}
       <section className="py-4 sm:py-6 container-custom border-t border-slate-100">
-        <div className="text-center max-w-3xl mx-auto mb-5 sm:mb-6">
+        <div className="text-left max-w-3xl mb-5 sm:mb-6">
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight mb-2">
             Accreditations & Certifications
           </h2>
@@ -549,7 +549,7 @@ export default function FrontOfHouseContent({ service }) {
 
       {/* SECTION 8: FREQUENTLY ASKED QUESTIONS (Screenshot 9) */}
       <section className="py-4 sm:py-6 container-custom border-t border-slate-100">
-        <div className="text-center max-w-3xl mx-auto mb-6 sm:mb-8">
+        <div className="text-left max-w-3xl mb-6 sm:mb-8">
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight mb-3">
             Frequently Asked Questions
           </h2>

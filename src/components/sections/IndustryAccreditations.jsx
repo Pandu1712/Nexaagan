@@ -1,5 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import { motion } from 'framer-motion';
 
 export default function IndustryAccreditations() {
   const accreditations = [
@@ -97,7 +98,13 @@ export default function IndustryAccreditations() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           
           {/* Left Column: Heading, Description and Learn More Button */}
-          <div className="lg:col-span-5 space-y-4">
+          <motion.div
+            initial={{ opacity: 0, x: -24 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: false, amount: 0.25 }}
+            transition={{ duration: 0.5, ease: 'easeOut' }}
+            className="lg:col-span-5 space-y-4"
+          >
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
               Industry Accreditations: Quality Control and Compliance
             </h2>
@@ -109,23 +116,35 @@ export default function IndustryAccreditations() {
             <div className="pt-2">
               <Link
                 to="/about"
-                className="inline-flex items-center justify-center font-bold text-brand-navy text-xs sm:text-sm px-7 sm:px-8 py-3 sm:py-3.5 rounded-full bg-gradient-to-r from-[#F3E2B8] to-[#E5C988] hover:from-[#ECD59E] hover:to-[#D9B668] border border-[#C9A452]/80 shadow-md hover:shadow-lg transition-all duration-300 active:scale-[0.98]"
+                className="inline-flex items-center justify-center font-bold text-brand-navy text-xs sm:text-sm px-7 sm:px-8 py-3 sm:py-3.5 rounded-full bg-gradient-to-r from-[#F3E2B8] to-[#E5C988] hover:from-[#ECD59E] hover:to-[#D9B668] border border-[#C9A452]/80 shadow-md hover:shadow-lg hover:-translate-y-0.5 transition-all duration-300 active:scale-[0.98]"
               >
                 <span>Learn More</span>
               </Link>
             </div>
-          </div>
+          </motion.div>
 
-          {/* Right Column: 3x2 Grid of Elevated White Accreditation Cards */}
+          {/* Right Column: 3x2 Grid of Elevated Accreditation Cards */}
           <div className="lg:col-span-7">
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-4 sm:gap-6">
-              {accreditations.map((item) => (
-                <div
+              {accreditations.map((item, idx) => (
+                <motion.div
                   key={item.id}
-                  className="bg-[#F3EAF3] rounded-2xl p-4 sm:p-6 shadow-sm hover:shadow-md transition-all duration-300 flex items-center justify-center aspect-[3/2] group"
+                  initial={{ opacity: 0, y: 24, scale: 0.96 }}
+                  whileInView={{ opacity: 1, y: 0, scale: 1 }}
+                  viewport={{ once: false, amount: 0.2 }}
+                  transition={{ duration: 0.4, delay: idx * 0.08, ease: 'easeOut' }}
+                  whileHover={{ y: -7, scale: 1.03 }}
+                  whileTap={{ scale: 0.98 }}
+                  className="card-fx bg-[#F3EAF3] hover:bg-[#FAF5FC] rounded-2xl p-4 sm:p-6 shadow-sm transition-colors duration-300 flex items-center justify-center aspect-[3/2] group cursor-pointer"
                 >
-                  {item.renderBadge()}
-                </div>
+                  <span
+                    aria-hidden="true"
+                    className="pointer-events-none absolute top-0 inset-x-0 h-[3px] bg-gradient-to-r from-[#D4AF37] via-[#F3E2B8] to-[#3B0764] scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-500"
+                  />
+                  <div className="relative z-10 transition-transform duration-300 group-hover:scale-105">
+                    {item.renderBadge()}
+                  </div>
+                </motion.div>
               ))}
             </div>
           </div>

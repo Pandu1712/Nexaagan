@@ -388,7 +388,13 @@ export default function ManufacturingSectorContent() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 items-stretch">
 
             {/* Left Column: Facility Photo with Live Status Badge & Zoom Effect */}
-            <div className="w-full flex flex-col">
+            <motion.div
+              initial={{ opacity: 0, x: -36 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: false, amount: 0.2 }}
+              transition={{ duration: 0.6, ease: 'easeOut' }}
+              className="w-full flex flex-col"
+            >
               <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-md group w-full h-full flex-1 min-h-[260px] sm:min-h-[300px]">
                 <img
                   src="/assets/pharma/pharma-biotech-facility.jpg"
@@ -397,25 +403,25 @@ export default function ManufacturingSectorContent() {
                   loading="lazy"
                 />
                 {/* Subtle Gradient Vignette */}
-                <div className="absolute inset-0 bg-gradient-to-t from-brand-navy/85 via-transparent to-transparent pointer-events-none" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#240046]/85 via-transparent to-transparent pointer-events-none" />
 
                 {/* Compact Live Status Overlay Badge */}
-                <div className="absolute bottom-3 left-3 right-3 p-3 rounded-xl bg-brand-navy/90 backdrop-blur-md text-white shadow-lg flex items-center justify-between">
+                <div className="absolute bottom-3 left-3 right-3 p-3 rounded-xl bg-[#240046]/90 backdrop-blur-md border border-[#D4AF37]/30 text-white shadow-lg flex items-center justify-between">
                   <div>
-                    <span className="text-[11px] sm:text-xs uppercase tracking-wider text-emerald-400 font-bold flex items-center gap-1.5 mb-0.5">
-                      <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+                    <span className="text-[11px] sm:text-xs uppercase tracking-wider text-[#D4AF37] font-bold flex items-center gap-1.5 mb-0.5">
+                      <span className="w-2 h-2 rounded-full bg-[#D4AF37] animate-pulse" />
                       Net-Zero Industrial Operations
                     </span>
-                    <p className="text-[11px] text-slate-300">
+                    <p className="text-[11px] text-[#F5E7C6]/90">
                       RBA, SMETA & ISO 14001 Aligned Compliance
                     </p>
                   </div>
-                  <div className="w-7 h-7 rounded-lg bg-white/10 flex items-center justify-center text-white flex-shrink-0">
-                    <Activity className="w-4 h-4 text-emerald-400 animate-pulse" />
+                  <div className="w-7 h-7 rounded-lg bg-[#3B0764] flex items-center justify-center text-[#D4AF37] flex-shrink-0">
+                    <Activity className="w-4 h-4 text-[#D4AF37] animate-pulse" />
                   </div>
                 </div>
               </div>
-            </div>
+            </motion.div>
 
             {/* Right Column: 3 Interactive Pillars with Hover Effects & Ambient Glow */}
             <div className="w-full flex flex-col justify-between space-y-2.5 sm:space-y-3">
@@ -424,33 +430,18 @@ export default function ManufacturingSectorContent() {
                   id: 'env',
                   title: 'Environmental Responsibility',
                   desc: 'Energy is managed through calibrated HVAC performance, LED upgrades, and load-sensitive scheduling of assets. Waste handling and segregation programmes reduce landfill and support both regulatory requirements and client sustainability targets.',
-                  borderColor: 'border-l-emerald-600',
-                  iconBg: 'bg-emerald-50 text-emerald-600 group-hover:bg-emerald-600 group-hover:text-white',
-                  glowColor: 'bg-emerald-500/10',
-                  hoverText: 'group-hover:text-emerald-700',
-                  badgeBg: 'text-emerald-700 bg-emerald-50',
                   icon: Leaf,
                 },
                 {
                   id: 'social',
                   title: 'Social Impact',
                   desc: 'Safe and ethical workplaces are non-negotiable. Our services are overseen by Safety Officer-certified supervisors and aligned to global codes of conduct such as RBA and SMETA, ensuring labour, health, and safety standards are consistently upheld.',
-                  borderColor: 'border-l-[#FF5722]',
-                  iconBg: 'bg-orange-50 text-[#FF5722] group-hover:bg-gradient-to-r group-hover:from-[#FF5722] group-hover:to-[#D8232A] group-hover:text-white',
-                  glowColor: 'bg-orange-500/10',
-                  hoverText: 'group-hover:text-[#FF5722]',
-                  badgeBg: 'text-[#FF5722] bg-orange-50',
                   icon: Users,
                 },
                 {
                   id: 'gov',
                   title: 'Transparent Governance',
                   desc: 'Transparent documentation supports both compliance audits and ESG disclosures. Our structured reporting provides clients with clear evidence for regulators, internal stakeholders, and sustainability frameworks.',
-                  borderColor: 'border-l-[#0066CC]',
-                  iconBg: 'bg-blue-50 text-[#0066CC] group-hover:bg-[#0066CC] group-hover:text-white',
-                  glowColor: 'bg-blue-500/10',
-                  hoverText: 'group-hover:text-[#0066CC]',
-                  badgeBg: 'text-[#0066CC] bg-blue-50',
                   icon: ShieldCheck,
                 },
               ].map((item, idx) => {
@@ -458,42 +449,52 @@ export default function ManufacturingSectorContent() {
                 return (
                   <motion.div
                     key={item.id}
-                    initial={{ opacity: 0, y: 14 }}
-                    whileInView={{ opacity: 1, y: 0 }}
+                    initial={{ opacity: 0, x: 24, y: 16 }}
+                    whileInView={{ opacity: 1, x: 0, y: 0 }}
                     viewport={{ once: false, amount: 0.2 }}
-                    transition={{ duration: 0.35, delay: idx * 0.08 }}
-                    className={`group relative p-3.5 sm:p-4 rounded-xl sm:rounded-2xl bg-slate-50/85 hover:bg-white border-l-4 ${item.borderColor} shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-0.5 overflow-hidden flex-1 flex flex-col justify-center`}
+                    transition={{ duration: 0.45, delay: idx * 0.12, ease: 'easeOut' }}
+                    whileHover={{ x: 8, y: -3, scale: 1.015 }}
+                    whileTap={{ scale: 0.99 }}
+                    className="card-fx w-full bg-[#F3EAF3] hover:bg-[#FAF5FC] rounded-xl sm:rounded-2xl p-3.5 sm:p-4 shadow-sm hover:shadow-lg transition-colors duration-300 flex-1 flex flex-col justify-center group cursor-pointer"
                   >
-                    {/* Ambient Glow on Hover */}
-                    <div className={`absolute -right-8 -top-8 w-20 h-20 ${item.glowColor} rounded-full blur-xl group-hover:scale-150 transition-transform duration-500 pointer-events-none`} />
+                    {/* Animated Left Gold-to-Purple Accent Bar */}
+                    <span
+                      aria-hidden="true"
+                      className="pointer-events-none absolute inset-y-0 left-0 w-[3px] bg-gradient-to-b from-[#D4AF37] via-[#F3E2B8] to-[#3B0764] scale-y-0 group-hover:scale-y-100 origin-top transition-transform duration-500"
+                    />
+                    {/* Subtle Corner Radial Glow on Hover */}
+                    <span
+                      aria-hidden="true"
+                      className="pointer-events-none absolute -top-10 -right-10 w-28 h-28 rounded-full bg-gradient-to-br from-[#D4AF37]/20 to-[#3B0764]/10 blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+                    />
 
                     {/* Compact Side-by-side Layout */}
                     <div className="flex items-start gap-3 relative z-10">
-                      <div className={`w-8 h-8 sm:w-9 sm:h-9 rounded-lg ${item.iconBg} flex items-center justify-center font-bold shadow-sm transition-all duration-300 group-hover:scale-105 shrink-0 mt-0.5`}>
-                        <IconComp className="w-4 h-4 transition-transform duration-300" />
+                      <div className="shrink-0 mt-0.5 w-9 h-9 rounded-xl bg-gradient-to-br from-[#3B0764] to-[#240046] text-[#F3E2B8] flex items-center justify-center shadow-sm group-hover:scale-110 group-hover:rotate-3 group-hover:shadow-md transition-all duration-300">
+                        <IconComp className="w-4 h-4 text-[#D4AF37]" />
                       </div>
 
                       <div className="flex-1 min-w-0 space-y-1">
                         <div className="flex items-center justify-between gap-2">
-                          <h3 className={`font-heading font-bold text-slate-900 ${item.hoverText} text-sm sm:text-base leading-snug transition-colors`}>
+                          <h3 className="font-heading font-bold text-[#3B0764] group-hover:text-[#240046] text-sm sm:text-base leading-snug transition-colors">
                             {item.title}
                           </h3>
-                          <span className={`text-[10px] font-heading font-extrabold px-2 py-0.5 rounded-full ${item.badgeBg} uppercase tracking-wider shrink-0`}>
+                          <span className="text-[10px] font-heading font-extrabold px-2 py-0.5 rounded-full bg-[#F5E7C6] text-[#3B0764] uppercase tracking-wider shrink-0">
                             0{idx + 1}
                           </span>
                         </div>
 
-                        <p className="text-slate-600 text-xs sm:text-[13px] leading-relaxed">
+                        <p className="text-[#4C2A69] text-xs sm:text-[13px] leading-relaxed">
                           {item.desc}
                         </p>
 
                         <div className="pt-0.5">
                           <a
                             href="#contact-form"
-                            className="inline-flex items-center gap-1 text-[11px] font-bold text-[#E03A00] hover:text-[#D8232A] underline underline-offset-4 group/link"
+                            className="inline-flex items-center gap-1 text-[11px] font-bold text-[#3B0764] hover:text-[#B8860B] underline underline-offset-4 group/link transition-colors"
                           >
                             <span>Find out more</span>
-                            <ArrowRight className="w-3 h-3 transition-transform group-hover/link:translate-x-0.5" />
+                            <ArrowRight className="w-3 h-3 transition-transform duration-300 group-hover/link:translate-x-1" />
                           </a>
                         </div>
                       </div>

@@ -1,5 +1,6 @@
 import React from 'react';
 import { useParams, Link, Navigate } from 'react-router-dom';
+import { motion } from 'framer-motion';
 import { 
   ArrowRight, 
   CheckCircle2, 
@@ -312,7 +313,7 @@ export default function SectorDetail() {
               <div className="flex-shrink-0">
                 <a
                   href="#contact-form"
-                  className="inline-flex items-center justify-center font-bold text-white px-5 py-2 rounded-full text-xs bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:from-[#F4511E] hover:to-[#B71C1C] shadow-sm hover:shadow-orange-500/25 transition-all duration-300"
+                  className="inline-flex items-center justify-center font-bold text-[#240046] px-5 py-2 rounded-full text-xs bg-gradient-to-r from-[#F3E2B8] to-[#D4AF37] hover:from-[#ECD59E] hover:to-[#C59B27] shadow-sm hover:shadow-md transition-all duration-300"
                 >
                   {sector.whyChooseCtaText || "Connect with our Team"}
                 </a>
@@ -322,8 +323,14 @@ export default function SectorDetail() {
             {/* Two-Column Card: Image on Left + 3 Compact Pillars on Right with Equal 50/50 Width */}
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 items-stretch">
               {/* Left Column: Clean Data Centre Server Room Image */}
-              <div className="w-full flex flex-col justify-center">
-                <div className="relative rounded-2xl overflow-hidden shadow-md border border-slate-200/80 group w-full h-full min-h-[260px] sm:min-h-[300px] max-h-[360px]">
+              <motion.div
+                initial={{ opacity: 0, x: -36 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                viewport={{ once: false, amount: 0.2 }}
+                transition={{ duration: 0.6, ease: 'easeOut' }}
+                className="w-full flex flex-col justify-center"
+              >
+                <div className="relative rounded-2xl overflow-hidden shadow-md group w-full h-full min-h-[260px] sm:min-h-[300px] max-h-[360px]">
                   <img
                     src={sector.whyChooseImage || sector.introImage}
                     alt={sector.whyChooseHeading}
@@ -331,92 +338,76 @@ export default function SectorDetail() {
                     loading="lazy"
                   />
                   {/* Subtle Gradient Vignette */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-brand-navy/85 via-transparent to-transparent pointer-events-none" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#240046]/85 via-transparent to-transparent pointer-events-none" />
 
                   {/* Compact High-Tech Live Status Badge Overlay */}
-                  <div className="absolute bottom-3 left-3 right-3 p-3 rounded-xl bg-brand-navy/90 backdrop-blur-md border border-white/20 text-white shadow-lg flex items-center justify-between">
+                  <div className="absolute bottom-3 left-3 right-3 p-3 rounded-xl bg-[#240046]/90 backdrop-blur-md border border-[#D4AF37]/30 text-white shadow-lg flex items-center justify-between">
                     <div>
-                      <span className="text-[11px] sm:text-xs uppercase tracking-wider text-emerald-400 font-bold flex items-center gap-1.5 mb-0.5">
-                        <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+                      <span className="text-[11px] sm:text-xs uppercase tracking-wider text-[#D4AF37] font-bold flex items-center gap-1.5 mb-0.5">
+                        <span className="w-2 h-2 rounded-full bg-[#D4AF37] animate-pulse" />
                         99.999% Critical Uptime
                       </span>
-                      <p className="text-[11px] text-slate-300">
+                      <p className="text-[11px] text-[#F5E7C6]/90">
                         Tier III & Tier IV Standardized Protocols
                       </p>
                     </div>
-                    <div className="w-7 h-7 rounded-lg bg-white/10 flex items-center justify-center text-white flex-shrink-0">
-                      <Activity className="w-4 h-4 text-emerald-400 animate-pulse" />
+                    <div className="w-7 h-7 rounded-lg bg-[#3B0764] flex items-center justify-center text-[#D4AF37] flex-shrink-0">
+                      <Activity className="w-4 h-4 text-[#D4AF37] animate-pulse" />
                     </div>
                   </div>
                 </div>
-              </div>
+              </motion.div>
 
               {/* Right Column: 3 Compact Pillars with Horizontal Icon Layout */}
               <div className="w-full flex flex-col justify-between space-y-2.5 sm:space-y-3">
                 {sector.whyChoosePillars.map((pillar, pIdx) => {
-                  const pillarStyles = [
-                    {
-                      borderColor: 'border-l-emerald-600',
-                      iconBg: 'bg-emerald-50 text-emerald-600 group-hover:bg-emerald-600 group-hover:text-white',
-                      glowColor: 'bg-emerald-500/10',
-                      hoverText: 'group-hover:text-emerald-700',
-                      badgeNum: '01',
-                      badgeBg: 'text-emerald-700 bg-emerald-50 border-emerald-200',
-                      icon: ShieldCheck,
-                    },
-                    {
-                      borderColor: 'border-l-[#FF5722]',
-                      iconBg: 'bg-orange-50 text-[#FF5722] group-hover:bg-gradient-to-r group-hover:from-[#FF5722] group-hover:to-[#D8232A] group-hover:text-white',
-                      glowColor: 'bg-orange-500/10',
-                      hoverText: 'group-hover:text-[#FF5722]',
-                      badgeNum: '02',
-                      badgeBg: 'text-[#FF5722] bg-orange-50 border-orange-200',
-                      icon: Zap,
-                    },
-                    {
-                      borderColor: 'border-l-[#0066CC]',
-                      iconBg: 'bg-blue-50 text-[#0066CC] group-hover:bg-[#0066CC] group-hover:text-white',
-                      glowColor: 'bg-blue-500/10',
-                      hoverText: 'group-hover:text-[#0066CC]',
-                      badgeNum: '03',
-                      badgeBg: 'text-[#0066CC] bg-blue-50 border-blue-200',
-                      icon: Globe,
-                    },
-                  ];
-
-                  const style = pillarStyles[pIdx % pillarStyles.length];
-                  const IconComp = style.icon;
+                  const icons = [ShieldCheck, Zap, Globe];
+                  const IconComp = icons[pIdx % icons.length];
 
                   return (
-                    <div
+                    <motion.div
                       key={pillar.id || pIdx}
-                      className={`group relative p-3.5 sm:p-4 rounded-xl sm:rounded-2xl bg-slate-50/80 hover:bg-white border border-slate-200/80 border-l-4 ${style.borderColor} shadow-sm hover:shadow-md transition-all duration-300 hover:-translate-y-0.5 overflow-hidden`}
+                      initial={{ opacity: 0, x: 24, y: 16 }}
+                      whileInView={{ opacity: 1, x: 0, y: 0 }}
+                      viewport={{ once: false, amount: 0.2 }}
+                      transition={{ duration: 0.45, delay: pIdx * 0.12, ease: 'easeOut' }}
+                      whileHover={{ x: 8, y: -3, scale: 1.015 }}
+                      whileTap={{ scale: 0.99 }}
+                      className="card-fx w-full bg-[#F3EAF3] hover:bg-[#FAF5FC] rounded-xl sm:rounded-2xl p-3.5 sm:p-4 shadow-sm hover:shadow-lg transition-colors duration-300 flex-1 flex flex-col justify-center group cursor-pointer"
                     >
-                      {/* Ambient Glow on Hover */}
-                      <div className={`absolute -right-8 -top-8 w-20 h-20 ${style.glowColor} rounded-full blur-xl group-hover:scale-150 transition-transform duration-500 pointer-events-none`} />
+                      {/* Animated Left Gold-to-Purple Accent Bar */}
+                      <span
+                        aria-hidden="true"
+                        className="pointer-events-none absolute inset-y-0 left-0 w-[3px] bg-gradient-to-b from-[#D4AF37] via-[#F3E2B8] to-[#3B0764] scale-y-0 group-hover:scale-y-100 origin-top transition-transform duration-500"
+                      />
+                      {/* Subtle Corner Radial Glow on Hover */}
+                      <span
+                        aria-hidden="true"
+                        className="pointer-events-none absolute -top-10 -right-10 w-28 h-28 rounded-full bg-gradient-to-br from-[#D4AF37]/20 to-[#3B0764]/10 blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+                      />
 
                       {/* Compact Side-by-side Layout: Icon Left + Content Right */}
                       <div className="flex items-start gap-3 relative z-10">
-                        <div className={`w-8 h-8 sm:w-9 sm:h-9 rounded-lg ${style.iconBg} flex items-center justify-center font-bold shadow-sm transition-all duration-300 group-hover:scale-105 shrink-0 mt-0.5`}>
-                          <IconComp className="w-4 h-4 transition-transform duration-300" />
+                        <div className="shrink-0 mt-0.5 w-9 h-9 rounded-xl bg-gradient-to-br from-[#3B0764] to-[#240046] text-[#F3E2B8] flex items-center justify-center shadow-sm group-hover:scale-110 group-hover:rotate-3 group-hover:shadow-md transition-all duration-300">
+                          <IconComp className="w-4 h-4 text-[#D4AF37]" />
                         </div>
 
                         <div className="flex-1 min-w-0">
                           <div className="flex items-center justify-between gap-2 mb-1">
-                            <h3 className={`font-heading font-bold text-slate-900 ${style.hoverText} text-sm sm:text-base leading-snug transition-colors`}>
+                            <h3 className="font-heading font-bold text-[#3B0764] group-hover:text-[#240046] text-sm sm:text-base leading-snug transition-colors">
                               {pillar.title}
                             </h3>
-                            <span className={`text-[10px] font-heading font-extrabold px-2 py-0.5 rounded-full border ${style.badgeBg} uppercase tracking-wider shrink-0`}>
+                            <span className="text-[10px] font-heading font-extrabold px-2 py-0.5 rounded-full bg-[#F5E7C6] text-[#3B0764] uppercase tracking-wider shrink-0">
                               0{pIdx + 1}
                             </span>
                           </div>
 
-                          <p className="text-slate-600 text-xs sm:text-[13px] leading-relaxed line-clamp-3 sm:line-clamp-none">
+                          <p className="text-[#4C2A69] text-xs sm:text-[13px] leading-relaxed line-clamp-3 sm:line-clamp-none">
                             {pillar.description}
                           </p>
                         </div>
                       </div>
-                    </div>
+                    </motion.div>
                   );
                 })}
               </div>

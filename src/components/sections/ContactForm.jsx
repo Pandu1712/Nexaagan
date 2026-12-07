@@ -74,7 +74,6 @@ export default function ContactForm({
       newErrors.email = 'Please provide a valid corporate email';
     }
     if (!formData.phone.trim()) newErrors.phone = 'Contact telephone is required';
-    if (!formData.postCode.trim()) newErrors.postCode = 'Post code / zip code is required';
     if (!formData.sector) newErrors.sector = 'Please select a primary sector';
     if (!formData.serviceRequired) newErrors.serviceRequired = 'Please specify the service required';
 
@@ -446,8 +445,8 @@ export default function ContactForm({
                       </span>
                     ) : (
                       <span className="flex items-center justify-center">
-                        <span>Submit Consultation Request</span>
-                        <Send className="w-4 h-4 ml-2" />
+                        <MessageCircle className="w-4 h-4 mr-2" />
+                        <span>Submit &amp; Send on WhatsApp</span>
                       </span>
                     )}
                   </button>

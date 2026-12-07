@@ -441,52 +441,58 @@ export default function AboutUs() {
       </section>
 
       {/* SECTION 2: VISION, MISSION & VALUES SHOWCASE */}
-      <section className="py-16 sm:py-24 bg-white">
+      <section className="py-10 sm:py-14 bg-[#FDF8EC]">
         <div className="container-custom">
           
-          <div className="w-full mb-10 sm:mb-12 text-left">
-            <span className="text-xs font-heading font-extrabold tracking-widest text-[#0066CC] uppercase block mb-2">
-              Our Compass
-            </span>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-heading font-black text-[#0B1B3D] tracking-tight">
-              Vision, Mission & Core Values
+          <div className="w-full mb-8 sm:mb-10 text-left">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-[#3B0764] tracking-tight">
+              Vision, mission &amp; values
             </h2>
-            <p className="text-sm sm:text-base text-slate-600 mt-3 leading-relaxed">
-              A clear direction built on reliability, accountability, and continuous operational improvement.
+            <p className="text-sm sm:text-base text-[#4C2A69] mt-2 leading-relaxed">
+              A service culture built on reliability, accountability and continuous improvement.
             </p>
           </div>
 
-          {/* Vision & Mission Side-by-Side Luxury Cards */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-14">
+          {/* Vision, Mission & Core Values 3-Column Grid */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8 mb-12">
             {/* Vision Card */}
-            <div className="relative rounded-3xl p-8 sm:p-10 bg-gradient-to-br from-[#0B1B3D] to-[#1E3A8A] text-white overflow-hidden shadow-xl">
-              <div className="absolute top-0 right-0 w-64 h-64 bg-cyan-500/10 rounded-full blur-2xl" />
-              <div className="relative z-10 space-y-4">
-                <div className="w-12 h-12 rounded-xl bg-cyan-500/20 text-[#00A3E0] flex items-center justify-center font-bold">
-                  <Compass className="w-6 h-6" />
-                </div>
-                <span className="text-xs font-heading font-extrabold tracking-widest text-[#00A3E0] uppercase block">
-                  OUR VISION
-                </span>
-                <h3 className="text-xl sm:text-2xl font-heading font-black leading-snug">
-                  "To become a trusted integrated facility management and engineering services partner across key operating sectors."
-                </h3>
+            <div className="card-fx group rounded-2xl p-6 sm:p-7 bg-[#F3EAF3] hover:bg-[#FAF5FC] shadow-sm hover:shadow-lg transition-all duration-300 space-y-3">
+              <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#3B0764] to-[#240046] text-[#D4AF37] flex items-center justify-center shadow-sm group-hover:scale-110 transition-transform duration-300">
+                <Compass className="w-5 h-5" />
               </div>
+              <h3 className="text-sm sm:text-base font-heading font-extrabold tracking-wider text-[#3B0764] uppercase">
+                VISION
+              </h3>
+              <p className="text-xs sm:text-sm text-[#4C2A69] leading-relaxed">
+                To become a trusted integrated facility management and engineering services partner across key industry sectors.
+              </p>
             </div>
 
             {/* Mission Card */}
-            <div className="relative rounded-3xl p-8 sm:p-10 bg-gradient-to-br from-[#0B1B3D] to-[#047857] text-white overflow-hidden shadow-xl">
-              <div className="absolute top-0 right-0 w-64 h-64 bg-emerald-500/10 rounded-full blur-2xl" />
-              <div className="relative z-10 space-y-4">
-                <div className="w-12 h-12 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center font-bold">
-                  <Target className="w-6 h-6" />
-                </div>
-                <span className="text-xs font-heading font-extrabold tracking-widest text-emerald-400 uppercase block">
-                  OUR MISSION
-                </span>
-                <h3 className="text-xl sm:text-2xl font-heading font-black leading-snug">
-                  "To deliver safe, efficient and dependable facility operations through skilled teams, structured processes and responsive management."
-                </h3>
+            <div className="card-fx group rounded-2xl p-6 sm:p-7 bg-[#F3EAF3] hover:bg-[#FAF5FC] shadow-sm hover:shadow-lg transition-all duration-300 space-y-3">
+              <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#3B0764] to-[#240046] text-[#D4AF37] flex items-center justify-center shadow-sm group-hover:scale-110 transition-transform duration-300">
+                <Target className="w-5 h-5" />
+              </div>
+              <h3 className="text-sm sm:text-base font-heading font-extrabold tracking-wider text-[#3B0764] uppercase">
+                MISSION
+              </h3>
+              <p className="text-xs sm:text-sm text-[#4C2A69] leading-relaxed">
+                To deliver safe, efficient and dependable facility operations through skilled teams, structured processes and responsive management.
+              </p>
+            </div>
+
+            {/* Core Values Card */}
+            <div className="card-fx group rounded-2xl p-6 sm:p-7 bg-[#F3EAF3] hover:bg-[#FAF5FC] shadow-sm hover:shadow-lg transition-all duration-300 space-y-3">
+              <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#3B0764] to-[#240046] text-[#D4AF37] flex items-center justify-center shadow-sm group-hover:scale-110 transition-transform duration-300">
+                <ShieldCheck className="w-5 h-5" />
+              </div>
+              <h3 className="text-sm sm:text-base font-heading font-extrabold tracking-wider text-[#3B0764] uppercase">
+                CORE VALUES
+              </h3>
+              <div className="space-y-1.5 text-xs sm:text-sm text-[#4C2A69] font-medium leading-relaxed">
+                <p>Integrity • Safety • Ownership</p>
+                <p>Customer focus • Accountability</p>
+                <p>Quality • Continuous improvement</p>
               </div>
             </div>
           </div>

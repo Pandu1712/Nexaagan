@@ -50,7 +50,7 @@ export default function GlobalLocations() {
       displayUrl: 'nexaagen.com/in/',
       webLink: '/india-office-locations',
       hasSubBranches: true,
-      subBranchesCount: 14,
+      subBranchesCount: 1,
       subBranchesLink: '/india-office-locations'
     }
   ];
@@ -97,13 +97,13 @@ export default function GlobalLocations() {
 
           <div className="relative z-10 bg-white/95 backdrop-blur-md rounded-2xl p-5 sm:p-6 max-w-lg shadow-xl space-y-2.5 text-left">
             <span className="inline-flex items-center px-3 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-[#F5E7C6] text-[#3B0764]">
-              India Network
+              Hyderabad Network
             </span>
             <h1 className="text-xl sm:text-2xl lg:text-3xl font-heading font-extrabold text-[#3B0764] tracking-tight leading-tight">
-              India Office Locations
+              Hyderabad Office Location
             </h1>
             <p className="text-xs sm:text-sm text-[#4C2A69] leading-relaxed font-normal">
-              We deliver integrated facilities management and technical engineering from our Hyderabad headquarters and regional hubs across India.
+              We deliver integrated facilities management and technical engineering from our Hyderabad headquarters.
             </p>
           </div>
         </div>
@@ -306,13 +306,13 @@ export default function GlobalLocations() {
         <div className="bg-gradient-to-r from-orange-50 to-amber-50 rounded-3xl p-6 sm:p-8 border border-orange-200/70 flex flex-col md:flex-row items-center justify-between gap-4 sm:gap-6 shadow-sm">
           <div className="space-y-1.5 text-center md:text-left">
             <span className="text-xs font-bold uppercase tracking-wider text-[#FF5722]">
-              Nationwide India Presence
+              Hyderabad Headquarters
             </span>
             <h3 className="text-lg sm:text-2xl font-heading font-bold text-slate-900">
-              Looking for our India Office Locations?
+              Looking for our Hyderabad Office Location?
             </h3>
             <p className="text-xs sm:text-sm text-slate-600 max-w-2xl leading-relaxed">
-              We operate across 14 full-service hubs in Maharashtra, Gujarat, Karnataka, Tamil Nadu, Kerala, Goa, Telangana, Madhya Pradesh, West Bengal, Delhi NCR, and Punjab.
+              Our operations are anchored from our corporate headquarters in Miyapur, Hyderabad, Telangana.
             </p>
           </div>
 
@@ -320,7 +320,7 @@ export default function GlobalLocations() {
             to="/india-office-locations"
             className="flex-shrink-0 inline-flex items-center space-x-2 px-6 py-2.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300"
           >
-            <span>View 14 India Locations</span>
+            <span>View Hyderabad Location</span>
             <ArrowRight className="w-4 h-4" />
           </Link>
         </div>

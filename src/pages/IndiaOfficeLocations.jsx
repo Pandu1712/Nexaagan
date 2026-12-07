@@ -20,120 +20,16 @@ export default function IndiaOfficeLocations() {
   const [searchQuery, setSearchQuery] = useState('');
   const [copiedId, setCopiedId] = useState(null);
 
-  // All 14 India Locations exactly from the reference screenshots
+  // Hyderabad Head Office Location
   const locations = [
     {
       id: 'head-office',
-      city: 'Current Location - Head Office (Hyderabad)',
+      city: 'Head Office (Hyderabad)',
       state: 'Telangana',
       address: '#411, Flat No:201, Shree Nivasam, Mathrusri Nagar, Near Miyapur Metro Station, Miyapur, Hyderabad 500 049',
       phone: '+91 99 88 33 1575',
       email: 'nexaagen@gmail.com',
       isHQ: true
-    },
-    {
-      id: 'gujarat',
-      city: 'Gujarat',
-      state: 'Gujarat',
-      address: 'Ratnakar 9 Square, 9th Floor, B- Block, 904, Opp Keshavbaug, Mansi Circle Road, Vastrapur, Ahmedabad, Gujarat 380015',
-      phone: '+91 99 88 33 1575',
-      email: 'nexaagen@gmail.com'
-    },
-    {
-      id: 'bengaluru',
-      city: 'Bengaluru',
-      state: 'Karnataka',
-      address: 'Genesis Building, 41, 10th Main, Sector 11, J.B. Nagar, Bengaluru Urban, Bengaluru 560075',
-      phone: '+91 99 88 33 1575',
-      email: 'nexaagen@gmail.com'
-    },
-    {
-      id: 'chennai',
-      city: 'Chennai',
-      state: 'Tamil Nadu',
-      address: 'No 1, 6th Street, Nandanam Extension, Nandanam, Chennai 600035',
-      phone: '+91 99 88 33 1575',
-      email: 'nexaagen@gmail.com'
-    },
-    {
-      id: 'kochi',
-      city: 'Kochi',
-      state: 'Kerala',
-      address: 'Krishna Complex, 2nd Floor, Door No. 40/9590-C, Pullepady, Chittoor Road, Ernakulam, Kerala 682018',
-      phone: '+91 99 88 33 1575',
-      email: 'nexaagen@gmail.com'
-    },
-    {
-      id: 'goa',
-      city: 'Goa',
-      state: 'Goa',
-      address: 'L&L Correias, Shop No B-SH-31, Landmark: Madgaon KTC, Margao, South Goa, Goa 403601',
-      phone: '+91 99 88 33 1575',
-      email: 'nexaagen@gmail.com'
-    },
-    {
-      id: 'mumbai',
-      city: 'Mumbai',
-      state: 'Maharashtra',
-      address: 'Atlanta Estate, 4th Floor, Office No.420, Goregaon East, Mumbai 400063',
-      phone: '+91 99 88 33 1575',
-      email: 'nexaagen@gmail.com'
-    },
-    {
-      id: 'telangana',
-      city: 'Telangana',
-      state: 'Telangana',
-      address: '#411, Flat No:201, Shree Nivasam, Mathrusri Nagar, Near Miyapur Metro Station, Miyapur, Hyderabad 500 049',
-      phone: '+91 99 88 33 1575',
-      email: 'nexaagen@gmail.com'
-    },
-    {
-      id: 'indore',
-      city: 'Indore',
-      state: 'Madhya Pradesh',
-      address: 'Sterling Tower, 2nd Floor, Office No. 111, M.G. Road, Indore 452007',
-      phone: '+91 99 88 33 1575',
-      email: 'nexaagen@gmail.com'
-    },
-    {
-      id: 'kolkata',
-      city: 'Kolkata',
-      state: 'West Bengal',
-      address: 'DLF Galleria, 13th Floor, DK-1412, New Town, Action Area-1, Kolkata 700156',
-      phone: '+91 99 88 33 1575',
-      email: 'nexaagen@gmail.com'
-    },
-    {
-      id: 'lucknow',
-      city: 'Lucknow',
-      state: 'Uttar Pradesh',
-      address: 'G-125, Kanpur Road, Transport Nagar, Lucknow 226023',
-      phone: '+91 99 88 33 1575',
-      email: 'nexaagen@gmail.com'
-    },
-    {
-      id: 'new-delhi',
-      city: 'New Delhi',
-      state: 'Delhi NCR',
-      address: 'DLF Tower - B, Jasola, South East Delhi, New Delhi 110025',
-      phone: '+91 99 88 33 1575',
-      email: 'nexaagen@gmail.com'
-    },
-    {
-      id: 'pune',
-      city: 'Pune',
-      state: 'Maharashtra',
-      address: 'Tara Icon, 3rd floor, Office no 5, Before Mariai Police Station, Behind SBI Bank, Wakdewadi, Shivajinagar, Pune 411003',
-      phone: '+91 99 88 33 1575',
-      email: 'nexaagen@gmail.com'
-    },
-    {
-      id: 'thiruvananthapuram',
-      city: 'Thiruvananthapuram',
-      state: 'Kerala',
-      address: 'Asiatic Business Centre, Block A, 2nd Floor, T.C.2/2408(4), Near Toyota, Attinkuzhi, Kazhakuttom, Thiruvananthapuram 695582',
-      phone: '+91 99 88 33 1575',
-      email: 'nexaagen@gmail.com'
     }
   ];
 
@@ -178,13 +74,13 @@ export default function IndiaOfficeLocations() {
 
           <div className="relative z-10 bg-white/95 backdrop-blur-md rounded-2xl p-5 sm:p-6 max-w-lg shadow-xl space-y-2.5 text-left">
             <span className="inline-flex items-center px-3 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-[#F5E7C6] text-[#3B0764]">
-              Nationwide Presence
+              Hyderabad Headquarters
             </span>
             <h1 className="text-xl sm:text-2xl lg:text-3xl font-heading font-extrabold text-[#3B0764] tracking-tight leading-tight">
-              India Locations
+              Hyderabad Location
             </h1>
             <p className="text-xs sm:text-sm text-[#4C2A69] leading-relaxed font-normal">
-              Anchored by our Hyderabad corporate headquarters and regional branches providing compliant facilities services nationwide.
+              Anchored by our Hyderabad corporate headquarters delivering compliant integrated facilities services.
             </p>
           </div>
         </div>
@@ -208,7 +104,7 @@ export default function IndiaOfficeLocations() {
           </div>
 
           <div className="text-xs text-slate-500 font-medium">
-            Showing <span className="font-bold text-slate-800">{filteredLocations.length}</span> of {locations.length} regional offices
+            Showing <span className="font-bold text-slate-800">{filteredLocations.length}</span> of {locations.length} Hyderabad office
           </div>
         </div>
 

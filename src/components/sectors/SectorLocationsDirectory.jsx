@@ -3,161 +3,42 @@ import { Link, useLocation } from 'react-router-dom';
 import { Search, MapPin, Building2, ExternalLink, ArrowRight, CheckCircle2, Filter, X } from 'lucide-react';
 
 const SECTOR_LOCATIONS = [
-  // A
   {
-    id: 'ahmedabad-eng-park',
-    letter: 'A',
-    name: 'Ahmedabad Industrial & Engineering Park',
-    city: 'Ahmedabad',
-    state: 'Gujarat',
-    sectorId: 'manufacturing',
-    sectorName: 'Manufacturing',
-    type: 'Heavy Engineering & Automotive Hub',
-    description: 'Robotic assembly maintenance, compressed air systems, ISO 14001 environmental compliance and heavy machinery tooling support.',
-    services: ['Machine Maintenance', 'Zero-Downtime SLAs', 'OSHA Safety Standards']
+    id: 'hyderabad-financial-district',
+    letter: 'F',
+    name: 'Financial District & Gachibowli Grade-A Corporate Towers',
+    city: 'Hyderabad',
+    state: 'Telangana',
+    sectorId: 'commercial',
+    sectorName: 'Commercial',
+    type: 'Fortune 500 Corporate & BFSI Campus',
+    description: 'LEED Platinum building engineering, executive reception services, high-speed lift maintenance, and indoor air quality (IAQ) monitoring.',
+    services: ['IAQ Certification', 'Executive Concierge', 'LEED Maintenance']
   },
   {
-    id: 'amritsar-intl-airport',
-    letter: 'A',
-    name: 'Amritsar Sri Guru Ram Dass Jee International Airport',
-    city: 'Amritsar',
-    state: 'Punjab',
-    sectorId: 'aviation',
-    sectorName: 'Aviation',
-    type: 'International Passenger & Cargo Terminal',
-    description: 'Landside and airside facilities management, baggage sorting conveyor uptime, passenger concourse sanitization and runway lighting support.',
-    services: ['Concourse FM', 'Baggage Systems Support', 'Passenger Flow Cleanliness']
-  },
-  {
-    id: 'apollo-health-city',
-    letter: 'A',
-    name: 'Apollo Multispeciality Health City Campus',
-    city: 'Chennai & Kolkata',
-    state: 'Tamil Nadu / West Bengal',
+    id: 'hyderabad-genome-valley',
+    letter: 'G',
+    name: 'Genome Valley Life Sciences & R&D Cluster',
+    city: 'Hyderabad',
+    state: 'Telangana',
     sectorId: 'healthcare',
     sectorName: 'Healthcare',
-    type: 'NABH-Accredited Super-Speciality Hospital',
-    description: 'Sterile surgical suite protocols, HEPA cleanroom airflow management, bio-hazardous waste segregation and patient ward hygiene.',
-    services: ['Clinical Cleaning', 'Infection Control', 'Medical Waste Logistics']
-  },
-
-  // B
-  {
-    id: 'bengaluru-cyber-park',
-    letter: 'B',
-    name: 'Bengaluru Outer Ring Road Cyber Park',
-    city: 'Bengaluru',
-    state: 'Karnataka',
-    sectorId: 'commercial',
-    sectorName: 'Commercial',
-    type: 'Grade-A Corporate IT Towers & Campus',
-    description: 'Smart BMS building controls, chiller plant optimization, executive boardroom concierge, cafeteria hygiene and turnstile security.',
-    services: ['Smart Workplace FM', 'HVAC Energy Efficiency', '24/7 Helpdesk']
-  },
-  {
-    id: 'bengaluru-airport-hub',
-    letter: 'B',
-    name: 'Bengaluru Kempegowda International Airport Logistics Terminal',
-    city: 'Bengaluru',
-    state: 'Karnataka',
-    sectorId: 'aviation',
-    sectorName: 'Aviation',
-    type: 'Cargo & Aviation Support Facility',
-    description: 'Perishable cold-chain facilities, aerospace cargo handling zones, apron maintenance and international crew transit suites.',
-    services: ['Cold-Chain Logistics FM', 'Apron Care', 'Aerospace Safety']
-  },
-  {
-    id: 'birla-science-campus',
-    letter: 'B',
-    name: 'Birla Science & Higher Education University Campus',
-    city: 'Pilani & Hyderabad',
-    state: 'Rajasthan / Telangana',
-    sectorId: 'education',
-    sectorName: 'Education',
-    type: 'Higher Education & Research University',
-    description: 'Campus grounds maintenance, science laboratory fume-hood compliance, student residential hostels and sports arena facilities.',
-    services: ['Lab Compliance', 'Hostel Facilities', 'Campus Landscaping']
-  },
-
-  // C
-  {
-    id: 'chennai-auto-corridor',
-    letter: 'C',
-    name: 'Chennai Oragadam Automotive & EV Hub',
-    city: 'Chennai',
-    state: 'Tamil Nadu',
-    sectorId: 'manufacturing',
-    sectorName: 'Manufacturing',
-    type: 'Automotive Stamping & EV Battery Facility',
-    description: 'High-voltage safety protocols, industrial wastewater treatment (ETP/STP), production line uptime and audit-ready plant operations.',
-    services: ['Plant Engineering', 'ETP/STP Operations', 'ISO 45001 Compliance']
-  },
-  {
-    id: 'chennai-phoenix-mall',
-    letter: 'C',
-    name: 'Chennai Phoenix Retail & Entertainment Galleria',
-    city: 'Chennai',
-    state: 'Tamil Nadu',
-    sectorId: 'retail',
-    sectorName: 'Retail',
-    type: 'Premium Mega-Mall & Leisure Centre',
-    description: 'High-footfall floor care, atrium glass facade maintenance, multi-tier parking management, food court hygiene and chiller systems.',
-    services: ['High-Footfall Cleaning', 'Vertical Transport', 'Food Hygiene Standards']
-  },
-
-  // D
-  {
-    id: 'delhi-igi-t3',
-    letter: 'D',
-    name: 'Delhi Indira Gandhi International Airport (Terminal 3)',
-    city: 'New Delhi',
-    state: 'Delhi NCR',
-    sectorId: 'aviation',
-    sectorName: 'Aviation',
-    type: 'Flagship International Aviation Hub',
-    description: 'Round-the-clock operations across multi-million sq. ft. terminals, aerobridge maintenance, passenger transit lounges and airfield engineering.',
-    services: ['Terminal Operations', 'Aerobridge Maintenance', 'VIP Lounge FM']
-  },
-  {
-    id: 'delhi-ncr-datacenter',
-    letter: 'D',
-    name: 'Delhi NCR Hyperscale Tier IV Data Campus',
-    city: 'Noida',
-    state: 'Uttar Pradesh',
-    sectorId: 'data-centres',
-    sectorName: 'Data Centres',
-    type: 'Mission-Critical Hyperscale Facility',
-    description: 'Guaranteed 99.999% power and cooling uptime, precision CRAC/CRAH air handling, dual-path power busway audits and VESDA fire monitoring.',
-    services: ['Critical Cooling', 'Power Redundancy (N+1)', '24/7 Mission Support']
-  },
-
-  // G
-  {
-    id: 'gurugram-cyber-city',
-    letter: 'G',
-    name: 'Gurugram Cyber City Commercial Towers',
-    city: 'Gurugram',
-    state: 'Haryana',
-    sectorId: 'commercial',
-    sectorName: 'Commercial',
-    type: 'Fortune 500 Corporate Headquarters',
-    description: 'LEED Platinum building engineering, executive reception services, high-speed lift maintenance, indoor air quality (IAQ) monitoring.',
-    services: ['IAQ Certification', 'Executive Concierge', 'LEED Maintenance']
+    type: 'Biopharma Research & Clinical Laboratories',
+    description: 'ISO 14644 cleanroom maintenance, biosafety HVAC pressure cascading, critical lab waste tracking, and 24/7 MEP engineering.',
+    services: ['Cleanroom HVAC', 'Biosafety Compliance', 'Lab Engineering']
   },
   {
     id: 'gmr-aerospace-park',
     letter: 'G',
-    name: 'GMR Aerospace & Defense Park',
+    name: 'GMR Aerospace & Defense Park (Shamshabad)',
     city: 'Hyderabad',
     state: 'Telangana',
     sectorId: 'manufacturing',
     sectorName: 'Manufacturing',
     type: 'Aerospace MRO & Defense Component Plant',
-    description: 'Aviation maintenance repair and overhaul (MRO) hangar FM, cleanroom electrostatic discharge (ESD) flooring and high-bay lighting.',
+    description: 'Aviation maintenance repair and overhaul (MRO) hangar FM, cleanroom electrostatic discharge (ESD) flooring, and high-bay lighting.',
     services: ['Hangar Maintenance', 'Cleanroom Floors', 'Defense Security Norms']
   },
-
-  // H
   {
     id: 'hyderabad-hitec-datacenter',
     letter: 'H',
@@ -167,7 +48,7 @@ const SECTOR_LOCATIONS = [
     sectorId: 'data-centres',
     sectorName: 'Data Centres',
     type: 'Tier-IV Colocation Facility',
-    description: 'Continuous thermal performance monitoring, UPS battery banks inspection, chilled water loop redundancy and perimeter biometric security.',
+    description: 'Continuous thermal performance monitoring, UPS battery banks inspection, chilled water loop redundancy, and perimeter biometric security.',
     services: ['Thermal Audits', 'Dual-Grid Redundancy', 'Biometric Access FM']
   },
   {
@@ -179,7 +60,7 @@ const SECTOR_LOCATIONS = [
     sectorId: 'healthcare',
     sectorName: 'Healthcare',
     type: 'Multispeciality Medical & Surgical Hospital',
-    description: 'Zero-tolerance infection prevention protocols, ultra-clean operation theatre prep, medical gas pipeline management and emergency power.',
+    description: 'Zero-tolerance infection prevention protocols, ultra-clean operation theatre prep, medical gas pipeline management, and emergency power.',
     services: ['OT Decontamination', 'Medical Gas Systems', 'Patient Room Sanitization']
   },
   {
@@ -191,178 +72,44 @@ const SECTOR_LOCATIONS = [
     sectorId: 'hospitality',
     sectorName: 'Hospitality',
     type: '5-Star Luxury Heritage Hotel & Banquets',
-    description: 'Impeccable hotel guestroom housekeeping, banquet kitchen hygiene, crystal chandelier care, landscaped gardens and VIP guest concierge.',
+    description: 'Impeccable hotel guestroom housekeeping, banquet kitchen hygiene, crystal chandelier care, landscaped gardens, and VIP guest concierge.',
     services: ['Luxury Housekeeping', 'Banquet FM', 'Resort Grounds Care']
   },
-
-  // K
   {
-    id: 'kochi-solar-airport',
-    letter: 'K',
-    name: 'Kochi Cochin International Airport (Green Solar Hub)',
-    city: 'Kochi',
-    state: 'Kerala',
-    sectorId: 'aviation',
-    sectorName: 'Aviation',
-    type: 'Eco-Friendly International Terminal',
-    description: 'Solar farm facility integration, terminal indoor botanical gardens maintenance, passenger lounge cleaning and rainwater recovery systems.',
-    services: ['Eco-Airport Operations', 'Solar Integration FM', 'Terminal Housekeeping']
-  },
-  {
-    id: 'kolkata-newtown-retail',
-    letter: 'K',
-    name: 'Kolkata New Town Retail & Commercial Hub',
-    city: 'Kolkata',
-    state: 'West Bengal',
+    id: 'hyderabad-jubilee-retail',
+    letter: 'J',
+    name: 'Jubilee Hills & Banjara Hills Flagship Retail Galleria',
+    city: 'Hyderabad',
+    state: 'Telangana',
     sectorId: 'retail',
     sectorName: 'Retail',
-    type: 'Multi-Level Departmental & Lifestyle Center',
-    description: 'Anchor tenant facility integration, shopping mall escalators and lifts maintenance, pest elimination and waste recycling programs.',
-    services: ['Retail Space Audits', 'Mall Hygiene', 'Waste Divergence']
-  },
-
-  // M
-  {
-    id: 'mumbai-bkc-tower',
-    letter: 'M',
-    name: 'Mumbai Bandra-Kurla Complex (BKC) Financial Tower',
-    city: 'Mumbai',
-    state: 'Maharashtra',
-    sectorId: 'commercial',
-    sectorName: 'Commercial',
-    type: 'International Banking & Financial Headquarters',
-    description: 'Class-leading corporate FM, mission-critical trading floor power continuity, security screening systems, high-end guest hospitality.',
-    services: ['Financial Floor Continuity', 'High-Security Access', 'Executive Facilities']
+    type: 'Premier Luxury Mall & High-Street Hub',
+    description: 'Heavy weekend footfall sanitization, central air conditioning optimization, atrium glass care, and escalator safety audits.',
+    services: ['HVAC Optimization', 'Luxury Atrium Care', 'Escalator Safety Audits']
   },
   {
-    id: 'mumbai-csmia-t2',
-    letter: 'M',
-    name: 'Mumbai Chhatrapati Shivaji Maharaj International Airport (T2)',
-    city: 'Mumbai',
-    state: 'Maharashtra',
+    id: 'hyderabad-rgia-airport',
+    letter: 'R',
+    name: 'Rajiv Gandhi International Airport (RGIA) Logistics & Terminal',
+    city: 'Hyderabad',
+    state: 'Telangana',
     sectorId: 'aviation',
     sectorName: 'Aviation',
-    type: 'Iconic Multi-Level International Aviation Terminal',
-    description: 'Art wall preservation, high-volume terminal cleanliness, boarding gate logistics, baggage claim management and apron hygiene.',
-    services: ['High-Volume Concourse', 'Apron Safety', 'Art & Aesthetic Preservation']
+    type: 'International Passenger & Air Cargo Terminal',
+    description: 'Landside and airside facilities management, baggage sorting conveyor uptime, passenger concourse sanitization, and terminal engineering.',
+    services: ['Concourse FM', 'Baggage Systems Support', 'Passenger Flow Cleanliness']
   },
   {
-    id: 'mumbai-navi-mumbai-datacenter',
-    letter: 'M',
-    name: 'Mumbai Navi Mumbai Hyperscale Data Campus',
-    city: 'Navi Mumbai',
-    state: 'Maharashtra',
-    sectorId: 'data-centres',
-    sectorName: 'Data Centres',
-    type: 'Tier-IV Colocation Campus',
-    description: '24/7 technical engineering, generator fuel polishing, seismic-certified server rack stability and chilled water plant maintenance.',
-    services: ['Chilled Water Plants', 'Diesel Generator FM', 'ISO 27001 Security']
-  },
-  {
-    id: 'mumbai-luxury-resort',
-    letter: 'M',
-    name: 'Mumbai Seafacing Luxury Hotel & Convention Resort',
-    city: 'Mumbai',
-    state: 'Maharashtra',
-    sectorId: 'hospitality',
-    sectorName: 'Hospitality',
-    type: '5-Star Luxury Sea-Facing Hotel',
-    description: 'Corrosion-resistant marine environment maintenance, luxury suites housekeeping, international chef kitchen sanitation and infinity pool engineering.',
-    services: ['Coastal Facility Protection', '5-Star Guest Services', 'Commercial Kitchen Hygiene']
-  },
-
-  // N
-  {
-    id: 'noida-innovation-campus',
-    letter: 'N',
-    name: 'Noida Expressway Technology & Higher Education Campus',
-    city: 'Noida',
-    state: 'Uttar Pradesh',
+    id: 'hyderabad-university-campus',
+    letter: 'U',
+    name: 'Gachibowli University & Technology Research Campus',
+    city: 'Hyderabad',
+    state: 'Telangana',
     sectorId: 'education',
     sectorName: 'Education',
-    type: 'Higher Education & Tech Innovation Campus',
-    description: 'Smart campus auditorium acoustics, automated classroom climate control, campus solar streetlighting and student dining hygiene.',
-    services: ['Smart Classroom FM', 'Hostel Sanitation', 'Energy Audits']
-  },
-
-  // P
-  {
-    id: 'pune-chakan-auto',
-    letter: 'P',
-    name: 'Pune Chakan Heavy Manufacturing & EV Assembly Plant',
-    city: 'Pune',
-    state: 'Maharashtra',
-    sectorId: 'manufacturing',
-    sectorName: 'Manufacturing',
-    type: 'Heavy Engineering & EV Production Line',
-    description: 'Preventive mechanical maintenance, oil mist extraction, industrial paint shop airflow systems and employee wellness facility upkeep.',
-    services: ['Paint Shop Airflow', 'Preventive Maintenance', 'Workplace Safety']
-  },
-  {
-    id: 'pune-hinjewadi-it-park',
-    letter: 'P',
-    name: 'Pune Hinjewadi Megacity IT Park',
-    city: 'Pune',
-    state: 'Maharashtra',
-    sectorId: 'commercial',
-    sectorName: 'Commercial',
-    type: 'Integrated Multi-Tenant Corporate Technology Park',
-    description: 'Substation maintenance, corporate cafeteria services, landscaped outdoor recreational areas, campus shuttle transit and parking operations.',
-    services: ['Substation Engineering', 'Campus Landscaping', 'Parking Management']
-  },
-
-  // R
-  {
-    id: 'raipur-medical-institute',
-    letter: 'R',
-    name: 'Raipur Medical & Research Institute Campus',
-    city: 'Raipur',
-    state: 'Chhattisgarh',
-    sectorId: 'healthcare',
-    sectorName: 'Healthcare',
-    type: 'Tertiary Care Teaching Hospital & Labs',
-    description: 'Hospital infection prevention and control (IPC), critical ICU power backup, medical gas pipeline systems (MGPS) and laundry services.',
-    services: ['IPC Protocols', 'MGPS Engineering', 'Medical Laundry Logistics']
-  },
-
-  // T
-  {
-    id: 'thane-grand-central-mall',
-    letter: 'T',
-    name: 'Thane Grand Central Retail Mall & Multiplex',
-    city: 'Thane',
-    state: 'Maharashtra',
-    sectorId: 'retail',
-    sectorName: 'Retail',
-    type: 'Regional Shopping & Entertainment Complex',
-    description: 'Heavy weekend footfall sanitization, central air conditioning optimization, multiplex cinema hall hygiene and escalators safety audits.',
-    services: ['HVAC Optimization', 'Cinema Hall Cleaning', 'Escalator Safety Audits']
-  },
-
-  // V
-  {
-    id: 'vadodara-petrochem-park',
-    letter: 'V',
-    name: 'Vadodara Petrochemical & Engineering Zone',
-    city: 'Vadodara',
-    state: 'Gujarat',
-    sectorId: 'manufacturing',
-    sectorName: 'Manufacturing',
-    type: 'Industrial Chemicals & Specialized Manufacturing',
-    description: 'Flameproof electrical installation checks, chemical effluent plant monitoring, hazardous zone safety patrols and boiler maintenance.',
-    services: ['Flameproof Compliance', 'Hazardous Zone Patrols', 'Boiler Engineering']
-  },
-  {
-    id: 'vizag-marine-corridor',
-    letter: 'V',
-    name: 'Visakhapatnam Marine & Port Logistics Hub',
-    city: 'Visakhapatnam',
-    state: 'Andhra Pradesh',
-    sectorId: 'manufacturing',
-    sectorName: 'Manufacturing',
-    type: 'Heavy Industrial Port Logistics Zone',
-    description: 'Anti-corrosion marine structural coatings, crane maintenance, bonded warehouse pest exclusion and industrial cold-chain monitoring.',
-    services: ['Marine Coatings', 'Crane Maintenance', 'Bonded Warehouse FM']
+    type: 'Autonomous Engineering & Research Institute',
+    description: 'Academic campus maintenance, smart lecture theatre HVAC, residential hostel hygiene, and eco-friendly groundskeeping.',
+    services: ['Campus Landscaping', 'Hostel Hygiene', 'Lab MEP Support']
   }
 ];
 
@@ -521,7 +268,7 @@ export default function SectorLocationsDirectory() {
                 type="text"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder="Search by facility name, city (e.g. Bengaluru, Mumbai, Delhi), or keyword..."
+                placeholder="Search by facility name, Hyderabad hub, or keyword..."
                 className="w-full pl-11 pr-10 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-brand-orange/20 focus:border-brand-orange transition-all placeholder:text-slate-400"
               />
               {searchQuery && (

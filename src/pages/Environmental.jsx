@@ -342,7 +342,7 @@ export default function Environmental() {
               Explore our India operations
             </h2>
             <p className="text-[#F3EAF3] text-xs sm:text-sm leading-relaxed">
-              Discover how our Hyderabad headquarters and regional teams deliver sustainable facility operations across India.
+              Discover how our Hyderabad headquarters delivers sustainable facility operations.
             </p>
           </div>
 

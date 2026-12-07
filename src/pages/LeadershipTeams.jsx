@@ -33,7 +33,7 @@ export default function LeadershipTeams() {
       author: 'NEXAAGEN India',
       date: '25 Sep, 2025',
       image: 'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80',
-      content: `NEXAAGEN India is expanding its regulated-site leadership bench across Hyderabad, Bengaluru, and Mumbai to support growing demand for single-contract, audit-ready integrated facility management.
+      content: `NEXAAGEN India is expanding its regulated-site leadership bench across Hyderabad to support growing demand for single-contract, audit-ready integrated facility management.
 
 Bringing decades of experience across cGMP pharma plants, acute care hospitals, and Grade-A industrial parks, our regional leads focus on standardised SOPs, digital telemetry, and measurable ESG compliance.`
     },

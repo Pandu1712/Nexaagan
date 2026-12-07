@@ -63,7 +63,7 @@ The NEXAAGEN Academy fully funds training, study leave, and exam fees for collea
 
 The platform provides bite-sized certifications spanning chemical safety, data centre cleanroom standards, customer hospitality etiquette, and energy decarbonization fundamentals.
 
-By democratizing access to accredited education, the academy ensures that every team member — whether stationed in a pharmaceutical plant in Hyderabad or a corporate tower in Mumbai — has an equal pathway to develop their career.`
+By democratizing access to accredited education, the academy ensures that every team member — whether stationed in a pharmaceutical plant in Genome Valley or a corporate tower in HITEC City, Hyderabad — has an equal pathway to develop their career.`
     },
     {
       id: 'story-frontline-leader',

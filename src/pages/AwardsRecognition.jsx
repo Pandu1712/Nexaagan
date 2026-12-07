@@ -154,7 +154,7 @@ export default function AwardsRecognition() {
                 </p>
 
                 <p>
-                  Accolades include recognition for zero-incident site safety, Best Integrated FM Partner across industrial and life-science clusters, Frontline Excellence honours, and ESG sustainability leadership across Hyderabad, Bengaluru, and Mumbai.
+                  Accolades include recognition for zero-incident site safety, Best Integrated FM Partner across industrial and life-science clusters, Frontline Excellence honours, and ESG sustainability leadership across Hyderabad.
                 </p>
               </div>
 
@@ -278,7 +278,7 @@ export default function AwardsRecognition() {
                   <div className="w-5 h-5 rounded-full bg-gradient-to-br from-[#FF5722] to-[#D8232A] text-white flex items-center justify-center shrink-0 mt-0.5">
                     <CheckCircle2 className="w-3.5 h-3.5" />
                   </div>
-                  <span>2021 Mumbai Cloud & Data Convention – Datacentre Service & Maintenance Award</span>
+                  <span>2021 Hyderabad Cloud & Data Convention – Datacentre Service & Maintenance Award</span>
                 </div>
 
                 <div className="flex items-start space-x-3 text-sm text-slate-800 font-medium">

@@ -54,7 +54,7 @@ export default function ContactUs() {
           <SectionTitle
             badge="India Headquarters"
             title="Registered Corporate Headquarters"
-            subtitle="Our India headquarters in Hyderabad manages nationwide facility operations, engineering coordination, and rapid client support."
+            subtitle="Our headquarters in Hyderabad manages facility operations, engineering coordination, and rapid client support."
             align="left"
           />
 

@@ -35,7 +35,7 @@ const positioningCards = [
     tag: 'Active Foundation',
     title: 'Nexaagen today',
     description:
-      'Regulated-site specialist anchored in Hyderabad & key Indian clusters, expanding outward.',
+      'Regulated-site specialist anchored in Hyderabad, Telangana.',
     icon: Target,
     highlight: true,
   },

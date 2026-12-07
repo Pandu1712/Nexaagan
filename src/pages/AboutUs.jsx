@@ -861,7 +861,7 @@ export default function AboutUs() {
                   </div>
                   <div className="flex items-center space-x-3">
                     <MapPin className="w-4 h-4 text-rose-400 flex-shrink-0" />
-                    <span>Hyderabad / PAN-India Operations</span>
+                    <span>Hyderabad, Telangana</span>
                   </div>
                 </div>
 

@@ -221,7 +221,7 @@ export default function CleaningContent({ service }) {
     },
     {
       q: 'What steps do you take to ensure health and safety standards are met during cleaning?',
-      a: 'Health and safety is ingrained in every procedure. We enforce COSHH (Control of Substances Hazardous to Health) compliance, conduct detailed dynamic risk assessments, supply full ergonomic PPE, and mandate regular IOSH safety refresher drills for all supervisors.'
+      a: 'Health and safety is ingrained in every procedure. We enforce strict Hazardous Material & Chemical Safety compliance, conduct detailed dynamic risk assessments, supply full ergonomic PPE, and mandate regular IOSH safety refresher drills for all supervisors.'
     },
     {
       q: 'How do you handle emergencies or last-minute cleaning needs?',

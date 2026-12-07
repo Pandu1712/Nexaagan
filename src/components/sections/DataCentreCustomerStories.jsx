@@ -25,7 +25,7 @@ export default function DataCentreCustomerStories() {
       category: 'Data Centres',
       image: 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80',
       linkText: 'Read their story',
-      summary: 'Supporting Day-1 commissioning, cleanroom airborne particle decontamination, and 24/7 CDCE engineering presence for a marquee European campus.',
+      summary: 'Supporting Day-1 commissioning, cleanroom airborne particle decontamination, and 24/7 CDCE engineering presence for a marquee Hyderabad campus.',
     },
     {
       id: 'story-3',

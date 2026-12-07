@@ -56,14 +56,14 @@ export default function Foundation() {
     },
     {
       icon: Coins,
-      value: '£100k+',
+      value: '₹1 Cr+',
       subValue: '₹1.1Cr+ equivalent',
       label: 'Donated or raised by NEXAAGEN and colleagues',
       desc: 'Direct fundraising, community matching initiatives, and grant disbursements to frontline partners.'
     },
     {
       icon: TrendingUp,
-      value: '£3m',
+      value: '₹30 Cr',
       subValue: '₹32Cr+ equivalent',
       label: 'Proxy social impact and legacy value',
       desc: 'Quantified social return on investment (SROI) created across communities and local economies.'

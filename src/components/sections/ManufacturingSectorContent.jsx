@@ -96,7 +96,7 @@ export default function ManufacturingSectorContent() {
       intro:
         'Securing multi-acre manufacturing compounds, intellectual property, and high-value cargo requires vigilant, tech-enabled physical security. We safeguard your perimeter, inventory, and personnel 24/7.',
       whyList: [
-        'SIA-certified and background-vetted security officers',
+        'PSARA-licensed and background-vetted security officers',
         'Integrated biometric turnstiles, ANPR cameras, and CCTV monitoring',
         'Strict protocol enforcement for contractor and truck deliveries',
       ],

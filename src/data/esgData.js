@@ -48,7 +48,7 @@ export const esgData = {
           text: "A safety-first culture where every employee has stop-work authority, supported by accredited mental health first aiders."
         },
         {
-          title: "Real Living Wage Commitment",
+          title: "Fair Statutory Wage Commitment",
           text: "Accredited Living Wage employer ensuring fair compensation, healthcare benefits, and transparent career progression pathways."
         },
         {

@@ -153,9 +153,9 @@ export default function RetailSectorContent() {
   const accreditations = [
     { name: 'RAI', label: 'Retailers Association of India Compliance' },
     { name: 'JSARC', label: 'Joint Security and Resilience Centre' },
-    { name: 'bsi.', label: 'British Standards Institution' },
+    { name: 'BIS', label: 'Bureau of Indian Standards' },
     { name: 'wrap', label: 'Waste & Resources Action Programme' },
-    { name: 'BICSc', label: 'The British Institute of Cleaning Science' },
+    { name: 'NSDC', label: 'National Skill Development Corp.' },
     { name: 'Revo', label: 'Retail. Property. Community.' },
   ];
 

@@ -53,13 +53,13 @@ export default function CaseStudies() {
       quoteAuthor: 'Hospital Operations Director'
     },
     {
-      id: 'tertiary-hospital-uae',
-      title: 'Integrated FM for a Leading Tertiary Hospital in the UAE',
+      id: 'tertiary-hospital-hyderabad',
+      title: 'Integrated FM for a Leading Tertiary Hospital in Hyderabad',
       excerpt: 'Comprehensive turnkey biomedical engineering, sterile cleanroom maintenance, and five-star patient dining for a state-of-the-art medical centre in Abu Dhabi.',
       sector: 'Healthcare',
       service: 'Integrated FM',
       image: 'https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=1000&q=80',
-      challenge: 'Managing zero-downtime medical gas lines, operating theatre ventilation, and luxury patient hospitality under UAE Ministry of Health mandates.',
+      challenge: 'Managing zero-downtime medical gas lines, operating theatre ventilation, and luxury patient hospitality under NABH & Telangana Healthcare mandates.',
       solution: 'Integrated FM contract delivering 24/7 dedicated mechanical engineers, ISO 14644 cleanroom monitoring, and bespoke nutritional culinary services.',
       metrics: [
         { value: '99.99%', label: 'Medical Gas & HVAC Uptime' },

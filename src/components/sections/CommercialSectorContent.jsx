@@ -14,7 +14,7 @@ import { Plus, ArrowUpRight } from 'lucide-react';
  * 6. "Protecting and enhancing your brand and buildings" (Content left, Branded NEXAAGEN fleet van right)
  * 7. "Responsibility and opportunity for change" (3 ESG Pillar cards: Environmental, Social, Governance)
  * 8. "Frequently Asked Questions" (10 Commercial FAQs in 2 columns)
- * 9. "Customer stories" (3 Case Studies: NHS Catering, The Royal Parks, Greenham Business Park)
+ * 9. "Customer stories" (3 Case Studies: Hospital Catering, Heritage Parks, Hyderabad Business Park)
  */
 export default function CommercialSectorContent() {
   const [openBestIndex, setOpenBestIndex] = useState(null);
@@ -175,7 +175,7 @@ export default function CommercialSectorContent() {
     {
       id: 'story-1',
       tag: 'Catering',
-      title: "NHS food transformation that's having a positive environmental impact in the community",
+      title: "Healthcare food transformation that's having a positive environmental impact in Hyderabad",
       image: 'https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=1200&q=80',
       link: '/contact',
     },

@@ -97,12 +97,12 @@ export default function PestControlContent({ service }) {
     },
     {
       id: 'bpca',
-      name: 'BPCA British Pest Control Association',
+      name: 'IPCA Indian Pest Control Association',
       badge: (
         <div className="flex flex-col items-center justify-center text-center">
           <div className="w-16 h-16 rounded-full border-2 border-[#006837] flex flex-col items-center justify-center p-1 text-[#006837]">
             <span className="text-[13px] font-black tracking-tight leading-none">BPCA</span>
-            <span className="text-[6.5px] font-semibold uppercase tracking-tight text-slate-600 mt-0.5 text-center px-1">British Pest Control Assoc.</span>
+            <span className="text-[6.5px] font-semibold uppercase tracking-tight text-slate-600 mt-0.5 text-center px-1">Indian Pest Control Assoc.</span>
           </div>
         </div>
       )

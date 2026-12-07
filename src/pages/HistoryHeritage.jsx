@@ -76,7 +76,7 @@ The CEO also outlined upcoming milestones for 2024–2026, focusing on automated
       image: 'https://images.unsplash.com/photo-1795180138375-5f25eef9dd37?auto=format&fit=crop&w=800&q=80',
       content: `The landmark consolidation between premier regional facility management operators has officially concluded, solidifying NEXAAGEN as one of the world's most formidable integrated enterprise service partners.
 
-With combined operational revenues exceeding £1.7 billion and a workforce surpassing 1,500 colleagues, the unified company brings together deep sector specialisms across healthcare hygiene, hyperscale data centres, passenger transit terminals, and corporate headquarter campuses.`
+With strong operational scale across Hyderabad and a workforce surpassing 1,500 colleagues, the unified company brings together deep sector specialisms across healthcare hygiene, hyperscale data centres, passenger transit terminals, and corporate headquarter campuses.`
     }
   ];
 

@@ -41,7 +41,7 @@ export default function LandscapingContent({ service }) {
     {
       id: 'nhs-food',
       tag: 'Catering',
-      title: 'NHS food transformation that\'s having a positive environmental impact in the community',
+      title: 'Hospital food transformation that\'s having a positive environmental impact in Hyderabad',
       image: 'https://images.unsplash.com/photo-1557429287-b2e26467fc2b?auto=format&fit=crop&w=800&q=80',
       summary: 'Sustainable on-site herb gardens, community sensory allotments, and nutrient-rich organic waste recovery.'
     },
@@ -176,7 +176,7 @@ export default function LandscapingContent({ service }) {
                     <Check className="w-3.5 h-3.5 stroke-[3]" />
                   </div>
                   <span className="text-xs sm:text-sm font-semibold text-slate-700">
-                    National & British Association Landscape Industries Approved
+                    National & Indian Landscape Architecture Standards Approved
                   </span>
                 </div>
 

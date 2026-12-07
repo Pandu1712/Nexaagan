@@ -63,7 +63,7 @@ export default function MarketShiftSection() {
           >
             <div className="flex flex-wrap items-center justify-between gap-2 mb-6">
               <h3 className="text-base sm:text-lg font-heading font-bold text-[#3B0764]">
-                India integrated FM market, USD billion
+                India integrated FM market, INR Thousand Crore
               </h3>
               <span className="px-3 py-1 rounded-full text-[11px] font-bold bg-gradient-to-r from-[#F3E2B8] to-[#D4AF37] text-[#240046]">
                 2025 → 2031F

@@ -6,7 +6,7 @@ const glanceItems = [
   {
     id: 'market',
     tag: 'Market Scale',
-    value: 'USD 15.5B',
+    value: '₹1.3L Cr+',
     label: 'India integrated FM market, 2025',
     icon: TrendingUp,
   },

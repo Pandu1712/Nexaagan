@@ -205,7 +205,7 @@ export const sectorsData = [
       },
       social: {
         title: "Social Impact & Community Safety",
-        description: "Supporting local employment corridors around major airport nodes, paying real living wages to all ground operatives, and fostering an inclusive, multi-lingual workforce."
+        description: "Supporting local employment corridors around major airport nodes, ensuring fair statutory wages to all ground operatives, and fostering an inclusive, multi-lingual workforce."
       },
       governance: {
         title: "Transparent & Auditable Governance",
@@ -220,7 +220,7 @@ export const sectorsData = [
         category: "Aviation & Engineering",
         image: "https://images.unsplash.com/photo-1720414087171-d5058f5e1400?auto=format&fit=crop&w=800&q=80",
         description: "Complete integration of mechanical maintenance, baggage line support, and smart sensor hygiene across a 350,000 m² international terminal.",
-        results: ["42% drop in passenger washroom complaints", "99.98% baggage system operational uptime", "£1.8M in annual utility efficiency savings"]
+        results: ["42% drop in passenger washroom complaints", "99.98% baggage system operational uptime", "₹18 Cr in annual utility efficiency savings"]
       },
       {
         id: "cs-aviation-2",
@@ -253,7 +253,7 @@ export const sectorsData = [
     introHeading: "Protecting patient outcomes through uncompromising clinical hygiene and engineering",
     introParagraphs: [
       "Operating theatres, intensive care units, and pharmaceutical laboratories require zero failure tolerance. Even microscopic contamination or an HVAC failure in negative pressure wards can trigger disastrous clinical consequences.",
-      "NEXAAGEN's healthcare division operates under rigorous national health guidelines (e.g., HTM / NHS standards / FDA cleanroom requirements), training our personnel in pathogen containment, micro-fiber sanitization, and sterile air handling systems."
+      "NEXAAGEN's healthcare division operates under rigorous national health guidelines (e.g., NABH / ICMR standards / CDSCO cleanroom requirements), training our personnel in pathogen containment, micro-fiber sanitization, and sterile air handling systems."
     ],
     keyBenefits: [
       { title: "Infection Prevention & Control (IPC) Certified", desc: "Specialist staff trained to eradicate MRSA, C. diff, and viral pathogens." },
@@ -339,7 +339,7 @@ export const sectorsData = [
     caseStudies: [
       {
         id: "cs-health-1",
-        title: "Acute NHS Hospital Trust Modernisation",
+        title: "Multi-Speciality Hospital Trust Modernisation",
         client: "Metropolitan Healthcare Alliance",
         category: "Clinical Engineering",
         image: "https://images.unsplash.com/photo-1736236453022-bd5510827510?auto=format&fit=crop&w=800&q=80",
@@ -648,7 +648,7 @@ export const sectorsData = [
     keyBenefits: [
       { title: "Continuous Concourse & Washroom Hygiene", desc: "Daytime customer hosts keeping high-footfall areas spotless." },
       { title: "Escalator & Lift Critical Availability", desc: "Predictive PPM ensuring seamless multi-level shopper flow." },
-      { title: "Loss Prevention & Discrete Security", desc: "SIA-licensed retail security officers safeguarding stock and patrons." },
+      { title: "Loss Prevention & Discrete Security", desc: "PSARA-licensed retail security officers safeguarding stock and patrons." },
       { title: "Zero-Disruption Maintenance", desc: "Heavy mechanical servicing and deep cleaning conducted out-of-hours." }
     ],
     solutionsHeading: "Targeted Solutions for Retail Environments",

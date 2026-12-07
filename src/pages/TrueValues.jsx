@@ -92,7 +92,7 @@ export default function TrueValues() {
       impact: 'Zero physical security breaches over 36 consecutive months, 100% compliance with ISO 27001.',
       content: `Safeguarding our customer's premier corporate technology campus required a synchronized approach blending manned guarding with next-generation digital sensors.
 
-NEXAAGEN deployed SIA-licensed security personnel trained in de-escalation, rapid crisis response, and cyber-physical surveillance integration. By linking perimeter thermal cameras to our cloud-based incident management platform, our teams slashed alarm response times from 8 minutes to under 90 seconds while delivering seamless visitor hospitality.`
+NEXAAGEN deployed PSARA-licensed security personnel trained in de-escalation, rapid crisis response, and cyber-physical surveillance integration. By linking perimeter thermal cameras to our cloud-based incident management platform, our teams slashed alarm response times from 8 minutes to under 90 seconds while delivering seamless visitor hospitality.`
     },
     {
       id: 'story-2',
@@ -121,7 +121,7 @@ NEXAAGEN introduced fully electric mowing fleets, solar-powered waste compactors
     {
       id: 'story-4',
       category: 'Catering',
-      title: "NHS food transformation that's having a positive environmental impact in the community",
+      title: "Hospital food transformation that's having a positive environmental impact in Hyderabad",
       excerpt: 'Locally sourced nutritional meals, zero single-use plastics, and biodigester technology reducing hospital catering food waste.',
       image: 'https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=800&q=80',
       client: 'National Healthcare Trusts',

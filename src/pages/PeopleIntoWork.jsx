@@ -47,7 +47,7 @@ export default function PeopleIntoWork() {
     },
     {
       q: 'Why is the People into Work programme important?',
-      a: 'Beyond addressing skilled labour shortages in a tight employment market, People into Work generates profound social value—delivering an estimated £20,000 (₹20,00,000) in proxy social return per participant. It fosters higher colleague retention, enriches workplace diversity, enhances client ESG compliance, and restores personal dignity and financial independence to deserving individuals.'
+      a: 'Beyond addressing skilled labour shortages in a tight employment market, People into Work generates profound social value—delivering an estimated ₹20,00,000 in social return value per participant. It fosters higher colleague retention, enriches workplace diversity, enhances client ESG compliance, and restores personal dignity and financial independence to deserving individuals.'
     }
   ];
 
@@ -236,7 +236,7 @@ export default function PeopleIntoWork() {
 
               <div className="space-y-4 text-slate-600 text-sm sm:text-base leading-relaxed font-normal">
                 <p>
-                  The <span className="font-semibold text-slate-800">People into Work</span> business case is compelling, proven and multi-dimensional. In a constrained labour market, the programme offers an innovative approach by tapping into underrepresented talent pools, thus addressing the skilled worker shortage in the facilities management sector. Its social impact is substantial, with the transition of individuals into gainful employment valued at around <span className="font-semibold text-slate-900">£20,000 (₹20 Lakhs) per person</span>. This transition benefits not just the individuals and their families but also contributes significantly to broader community welfare.
+                  The <span className="font-semibold text-slate-800">People into Work</span> business case is compelling, proven and multi-dimensional. In a constrained labour market, the programme offers an innovative approach by tapping into underrepresented talent pools, thus addressing the skilled worker shortage in the facilities management sector. Its social impact is substantial, with the transition of individuals into gainful employment valued at around <span className="font-semibold text-slate-900">₹20 Lakhs per person</span>. This transition benefits not just the individuals and their families but also contributes significantly to broader community welfare.
                 </p>
 
                 <p>

@@ -391,7 +391,7 @@ export default function AwardsRecognition() {
 
             <div className="space-y-4 text-slate-600 text-sm sm:text-base leading-relaxed font-normal">
               <p>
-                In the UAE, our holistic approach to workplace safety, health, and corporate social responsibility has been officially recognised by the Royal Society for the Prevention of Accidents (RoSPA), a leading safety organisation.
+                In India, our holistic approach to workplace safety, health, and corporate social responsibility has been officially recognised by the National Safety Council of India and international safety bodies.
               </p>
 
               <p>
@@ -410,12 +410,12 @@ export default function AwardsRecognition() {
             </div>
           </div>
 
-          {/* Right Column: UAE Modern Cityscape with Supertall Towers at Sunset */}
+          {/* Right Column: Hyderabad HITEC City Modern Skyline at Sunset */}
           <div className="lg:col-span-5">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl h-[260px] sm:h-[300px] lg:h-[340px] w-full border border-slate-100 group">
               <img
                 src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1200&q=80"
-                alt="NEXAAGEN Award-Winning Facilities Services Across UAE and Dubai"
+                alt="NEXAAGEN Award-Winning Facilities Services Across Hyderabad"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/20 via-transparent to-transparent pointer-events-none" />

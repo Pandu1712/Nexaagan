@@ -12,7 +12,7 @@ export const caseStudiesData = [
     metrics: [
       { value: "99.98%", label: "Baggage System Mechanical Uptime" },
       { value: "42%", label: "Drop in Restroom Service Complaints" },
-      { value: "£1.8M", label: "Annual Utility Cost Reductions" },
+      { value: "₹18 Cr", label: "Annual Utility Cost Reductions" },
       { value: "100%", label: "Civil Aviation Security Audit Pass" }
     ],
     quote: "NEXAAGEN transformed our terminal operations from reactive firefighting into a predictive, seamless passenger experience.",
@@ -58,7 +58,7 @@ export const caseStudiesData = [
   },
   {
     id: "cs-metropolitan-health",
-    title: "Acute NHS Hospital Trust Sterile Environment Modernisation",
+    title: "Multi-Speciality Hospital Sterile Environment Modernisation",
     client: "Metropolitan Healthcare Alliance",
     sector: "Healthcare & Life Sciences",
     sectorId: "healthcare",

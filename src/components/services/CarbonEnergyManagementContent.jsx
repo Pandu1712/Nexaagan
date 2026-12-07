@@ -87,7 +87,7 @@ export default function CarbonEnergyManagementContent({ service }) {
     {
       id: 'royal-parks',
       tag: 'Public Sector & Heritage',
-      title: 'Driving sustainability goals to enhance natural heritage with The Royal Parks',
+      title: 'Driving sustainability goals to enhance urban green heritage across Hyderabad Parks',
       image: 'https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?auto=format&fit=crop&w=800&q=80',
       summary: '100% green-waste diversion, organic soil micro-biome restoration, and closed-loop rainwater recycling across urban conservation estates.'
     }
@@ -129,7 +129,7 @@ export default function CarbonEnergyManagementContent({ service }) {
   const faqItems = [
     {
       q: 'What does carbon and energy management entail, and how can it benefit businesses or organisations?',
-      a: 'Carbon and energy management is a structured approach to measuring, controlling, and reducing utility consumption and greenhouse gas (GHG) emissions across buildings. It delivers substantial cost reductions (typically 20% to 35%), ensures statutory compliance (SECR, ESOS, GHG Protocol), future-proofs against carbon taxes, and significantly strengthens corporate ESG ratings.'
+      a: 'Carbon and energy management is a structured approach to measuring, controlling, and reducing utility consumption and greenhouse gas (GHG) emissions across buildings. It delivers substantial cost reductions (typically 20% to 35%), ensures statutory compliance (BEE PAT, ECBC, GHG Protocol), future-proofs against carbon taxes, and significantly strengthens corporate ESG ratings.'
     },
     {
       q: 'How do you assess an organisation\'s carbon footprint and energy usage to initiate effective management strategies?',

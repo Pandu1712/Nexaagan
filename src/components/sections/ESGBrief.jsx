@@ -17,7 +17,7 @@ export default function ESGBrief({
     },
     social: {
       title: "Social Impact & Community Safety",
-      description: "Paying real living wages, funding local apprenticeships, and maintaining a strict zero-harm health and safety culture."
+      description: "Ensuring fair statutory wages, funding local skill apprenticeships, and maintaining a strict zero-harm health and safety culture."
     },
     governance: {
       title: "Transparent & Auditable Governance",

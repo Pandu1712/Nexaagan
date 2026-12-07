@@ -130,7 +130,7 @@ export default function Accreditations() {
       type: 'Accreditation',
       service: 'Facilities Management',
       sector: 'Commercial & Corporate',
-      description: 'British Association of Landscape Industries fully accredited member for commercial grounds maintenance, biodiversity, and exterior estates.',
+      description: 'Indian Association of Landscape Contractors accredited member for commercial grounds maintenance, biodiversity, and exterior estates.',
       accentColor: '#2E7D32',
       renderLogo: () => (
         <div className="flex items-center space-x-2">
@@ -167,7 +167,7 @@ export default function Accreditations() {
       type: 'Accreditation',
       service: 'Cleaning',
       sector: 'Commercial & Corporate',
-      description: 'Corporate accredited member and approved training centre for The British Institute of Cleaning Science (BICSc).',
+      description: 'Corporate accredited member and approved training centre aligned with NSDC & Indian Cleaning Science standards.',
       accentColor: '#0277BD',
       renderLogo: () => (
         <div className="flex items-center space-x-1.5">
@@ -184,7 +184,7 @@ export default function Accreditations() {
       type: 'Membership',
       service: 'Pest Control',
       sector: 'Healthcare',
-      description: 'Full British Pest Control Association accredited company adhering to strict environmental, humane, and biocidal standards.',
+      description: 'Full Indian Pest Control Association (IPCA) accredited company adhering to strict environmental, humane, and biocidal standards.',
       accentColor: '#00695C',
       renderLogo: () => (
         <div className="w-12 h-12 rounded-full border-2 border-emerald-700 flex flex-col items-center justify-center text-center p-1">
@@ -196,12 +196,12 @@ export default function Accreditations() {
     {
       id: 'bsi',
       name: 'bsi.',
-      badgeSubtitle: 'British Standards Institution',
+      badgeSubtitle: 'Bureau of Indian Standards',
       category: 'Quality & Governance',
       type: 'Certification',
       service: 'Facilities Management',
       sector: 'Commercial & Corporate',
-      description: 'British Standards Institution certified partner for international management standards and regular third-party audits.',
+      description: 'Bureau of Indian Standards (BIS) & ISO certified partner for management standards and regular third-party audits.',
       accentColor: '#000000',
       renderLogo: () => (
         <div className="flex items-baseline space-x-0.5">
@@ -218,7 +218,7 @@ export default function Accreditations() {
       type: 'Membership',
       service: 'Security',
       sector: 'Aviation',
-      description: 'British Security Industry Association member for manned guarding, CCTV control, event protection, and cash-in-transit.',
+      description: 'PSARA-licensed & CAPSI member for manned guarding, CCTV control, event protection, and enterprise security.',
       accentColor: '#B71C1C',
       renderLogo: () => (
         <div className="flex items-center space-x-1.5">
@@ -543,7 +543,7 @@ export default function Accreditations() {
       type: 'Certification',
       service: 'Facilities Management',
       sector: 'Manufacturing & Industry',
-      description: 'Rigorous statutory compliance with Health and Safety at Work Act 1974, COSHH, and RIDDOR regulatory reporting.',
+      description: 'Rigorous statutory compliance with the Factories Act 1948, OSHWC Code, and Indian EHS regulatory reporting.',
       accentColor: '#880E4F',
       renderLogo: () => (
         <div className="border border-red-800 p-1 text-center bg-white">
@@ -738,8 +738,8 @@ export default function Accreditations() {
       )
     },
     {
-      id: 'sia-licensed',
-      name: 'SIA Licensed',
+      id: 'psara-licensed',
+      name: 'PSARA Licensed',
       badgeSubtitle: 'Security Industry Authority',
       category: 'Statutory Security',
       type: 'Certification',
@@ -749,7 +749,7 @@ export default function Accreditations() {
       accentColor: '#01579B',
       renderLogo: () => (
         <div className="bg-[#0277BD] text-white px-3 py-1 rounded text-center">
-          <span className="font-heading font-black text-lg block">sia</span>
+          <span className="font-heading font-black text-lg block">PSARA</span>
           <span className="text-[6px] uppercase font-bold tracking-widest">Licensed</span>
         </div>
       )
@@ -1069,7 +1069,7 @@ export default function Accreditations() {
                   <TrendingUp className="w-4 h-4" />
                 </div>
                 <div className="text-2xl sm:text-3xl font-heading font-black text-slate-900 tracking-tight">
-                  £2bn+
+                  ₹2,000 Cr+
                 </div>
                 <p className="text-xs text-slate-500 leading-snug">
                   Organic growth and targeted acquisition

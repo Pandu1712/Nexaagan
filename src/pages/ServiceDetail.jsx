@@ -24,6 +24,70 @@ export default function ServiceDetail() {
   const service = servicesData.find((s) => s.id === normalizedId || s.id === serviceId)
     || servicesData.find((s) => s.slugAliases && s.slugAliases.includes(serviceId));
 
+  // Specialized view for Pest Control matching all 10 reference sections
+  if (serviceId === 'pest-control') {
+    const activeService = service || { id: 'pest-control', title: 'Pest Control' };
+    return (
+      <div className="w-full flex flex-col flex-1">
+        <Breadcrumbs
+          items={[
+            { label: 'Our Services', link: '/services' },
+            { label: activeService.title },
+          ]}
+        />
+        <PestControlContent service={activeService} />
+      </div>
+    );
+  }
+
+  // Specialized view for Carbon & Energy Management matching the 10 reference sections
+  if (serviceId === 'carbon-energy-management') {
+    const activeService = service || { id: 'carbon-energy-management', title: 'Carbon & Energy Management' };
+    return (
+      <div className="w-full flex flex-col flex-1">
+        <Breadcrumbs
+          items={[
+            { label: 'Our Services', link: '/services' },
+            { label: activeService.title },
+          ]}
+        />
+        <CarbonEnergyManagementContent service={activeService} />
+      </div>
+    );
+  }
+
+  // Specialized view for Commercial Landscaping matching the 9 reference sections
+  if (serviceId === 'landscaping') {
+    const activeService = service || { id: 'landscaping', title: 'Landscaping' };
+    return (
+      <div className="w-full flex flex-col flex-1">
+        <Breadcrumbs
+          items={[
+            { label: 'Our Services', link: '/services' },
+            { label: activeService.title },
+          ]}
+        />
+        <LandscapingContent service={activeService} />
+      </div>
+    );
+  }
+
+  // Specialized view for Front of House & Concierge matching all 12 reference sections
+  if (normalizedId === 'front-of-house-concierge') {
+    const activeService = service || { id: 'front-of-house-concierge', title: 'Front of House & Concierge' };
+    return (
+      <div className="w-full flex flex-col flex-1">
+        <Breadcrumbs
+          items={[
+            { label: 'Our Services', link: '/services' },
+            { label: activeService.title },
+          ]}
+        />
+        <FrontOfHouseContent service={activeService} />
+      </div>
+    );
+  }
+
   if (!service) {
     return <Navigate to="/services" replace />;
   }

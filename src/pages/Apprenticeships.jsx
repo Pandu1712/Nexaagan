@@ -34,6 +34,148 @@ export default function Apprenticeships() {
         ]}
       />
 
+      {/* SECTION 1: HERO HEADER */}
+      <section className="py-2 sm:py-3 container-custom">
+        <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden min-h-[260px] sm:min-h-[300px] flex items-center p-4 sm:p-6 shadow-lg bg-[#3B0764]">
+          {/* Background Image */}
+          <div className="absolute inset-0 z-0">
+            <img
+              src={apprenticeshipsHeroImg}
+              alt="NEXAAGEN Apprenticeships & Career Pathways"
+              className="w-full h-full object-cover object-top"
+            />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#240046]/80 via-[#3B0764]/45 to-transparent" />
+          </div>
+
+          {/* Left-Side Floating Card */}
+          <div className="relative z-10 bg-white/95 backdrop-blur-md rounded-2xl p-5 sm:p-6 max-w-lg shadow-xl space-y-3 text-left">
+            <span className="inline-flex items-center space-x-1.5 px-3 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-[#F5E7C6] text-[#3B0764]">
+              <GraduationCap className="w-3.5 h-3.5" />
+              <span>Career Development &amp; Upskilling</span>
+            </span>
+
+            <h1 className="text-xl sm:text-2xl lg:text-3xl font-heading font-extrabold text-[#3B0764] tracking-tight leading-tight">
+              Apprenticeships, funded learning and career pathways
+            </h1>
+
+            <p className="text-xs sm:text-sm text-[#4C2A69] leading-relaxed font-normal">
+              Through our apprenticeships and funded learning pathways, we help talented people build capability and create lasting career opportunities.
+            </p>
+
+            <div className="pt-1 flex flex-wrap items-center gap-2.5">
+              <a
+                href="#apprenticeships"
+                className="inline-flex items-center px-4 sm:px-5 py-2 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#F3E2B8] to-[#D4AF37] hover:from-[#E5C158] hover:to-[#B8860B] shadow-md transition-all group"
+              >
+                <span>Apprenticeships</span>
+                <ArrowRight className="w-3.5 h-3.5 ml-1.5 group-hover:translate-x-1 transition-transform" />
+              </a>
+              <a
+                href="#funded-learning"
+                className="inline-flex items-center px-4 sm:px-5 py-2 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#3B0764] bg-[#F3EAF3] hover:bg-[#E7D8E7] transition-all"
+              >
+                <span>Funded Learning</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION 2: APPRENTICESHIPS AT NEXAAGEN (Reference Image 2) */}
+      <section id="apprenticeships" className="py-4 sm:py-6 container-custom border-t border-slate-100">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+          {/* Left Column: Colleague Photo */}
+          <div className="lg:col-span-5">
+            <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100 group">
+              <img
+                src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1200&q=80"
+                alt="NEXAAGEN Colleague thriving through apprenticeship and career growth"
+                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-slate-950/40 via-transparent to-transparent" />
+              <div className="absolute bottom-6 left-6 right-6 p-4 rounded-2xl bg-white/95 backdrop-blur-md shadow-lg border border-white/80">
+                <span className="text-xs font-bold text-slate-800">
+                  NEXAAGEN Apprenticeship Programme • Unlocking long-term career progression.
+                </span>
+              </div>
+            </div>
+          </div>
+
+          {/* Right Column: Apprenticeship Details */}
+          <div className="lg:col-span-7 space-y-5">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
+              Apprenticeships at NEXAAGEN
+            </h2>
+
+            <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
+              We specialise in cleaning, catering, hard services, pest control, security, and facilities management. To continue to drive best experiences, practices and outcomes, we must actively invest in the growth and development of our workforce through apprenticeships and funded learning programmes.
+            </p>
+
+            <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
+              Apprenticeships enable individuals to learn and develop new skills, leading to meaningful employment opportunities. These programmes are designed to provide hands-on experience and in-depth knowledge, equipping apprentices with the necessary tools to succeed in their chosen fields. Whether in cleaning, catering, hard services, pest control, security, or facilities management, our apprenticeships offer a foundational step for individuals to embark on rewarding careers within the NEXAAGEN framework.
+            </p>
+
+            <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
+              We offer a variety of pathways, including cleaning, technical services, hospitality, catering, security and customer service, which provide crucial opportunities for people who want to establish, develop and progress their careers.
+            </p>
+
+            <div className="pt-2">
+              <button
+                onClick={() => setShowPathwaysModal(true)}
+                className="inline-flex items-center px-7 py-3.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300 group"
+              >
+                <span>Explore Available Pathways</span>
+                <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION 3: FUNDED LEARNING FOR OPPORTUNITY AT NEXAAGEN (Reference Image 3) */}
+      <section id="funded-learning" className="py-4 sm:py-6 container-custom bg-transparent rounded-3xl my-3 sm:">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+          {/* Left Column: Funded Learning Description */}
+          <div className="lg:col-span-7 space-y-5">
+            <h2 className="text-xl sm:text-2xl lg:text-3xl xl:text-[34px] font-heading font-bold text-brand-navy tracking-tight leading-snug">
+              <span className="block sm:inline sm:whitespace-nowrap">Funded learning for opportunity</span>{' '}
+              <br className="hidden sm:inline" />
+              <span className="block sm:inline sm:whitespace-nowrap">at NEXAAGEN</span>
+            </h2>
+
+            <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
+              Funded learning enables our colleagues to develop new skills and knowledge to progress their careers. This is incredibly important – after all, we want to create environments in which people can realise their best.
+            </p>
+
+            <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
+              Our funded learning opportunities span right across the business, including management and leadership, and future leadership qualifications, as well as maths and English functional skills, which ensure we’re supporting continual learning from apprentice to director level.
+            </p>
+
+            <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
+              Funded learning and development is an essential part of our approach at NEXAAGEN. We aim to change the ‘accidental manager’ scenario – where someone’s promoted into a managerial role because they’re excellent in their current position, regardless of their lack of managerial training, instead, planning a structured approach for promotion and career development that supports the growth plans and strategy of the business.
+            </p>
+          </div>
+
+          {/* Right Column: Trainee / Engineer with Hi-Vis Vest Photo */}
+          <div className="lg:col-span-5 flex justify-center lg:justify-end">
+            <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
+              <img
+                src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80"
+                alt="NEXAAGEN Colleague in technical high-vis vest participating in funded engineering training"
+                className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-slate-950/40 via-transparent to-transparent" />
+              <div className="absolute bottom-6 left-6 right-6 p-4 rounded-2xl bg-white/95 backdrop-blur-md shadow-lg border border-white/80">
+                <span className="text-xs font-bold text-slate-800">
+                  Continuous Professional Development • From frontline apprentices to senior directors.
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
       {/* APPRENTICESHIP PATHWAYS MODAL */}
       {showPathwaysModal && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm animate-in fade-in duration-200">

@@ -135,6 +135,343 @@ export default function PeopleIntoWork() {
 
   return (
     <div className="w-full flex flex-col flex-1 bg-transparent text-slate-900 font-sans overflow-hidden">
+      {/* Breadcrumbs */}
+      <Breadcrumbs
+        items={[
+          { label: 'ESG', link: '/esg' },
+          { label: 'NEXAAGEN Foundation', link: '/foundation' },
+          { label: 'People into Work' }
+        ]}
+      />
+
+      {/* ========================================================================= */}
+      {/* SECTION 1: HERO - PIONEERING 'PEOPLE INTO WORK'                           */}
+      {/* ========================================================================= */}
+      <section className="py-2 sm:py-3 container-custom">
+        <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden min-h-[260px] sm:min-h-[300px] flex items-center p-4 sm:p-6 shadow-lg bg-[#3B0764]">
+          <div className="absolute inset-0 z-0">
+            <img
+              src={peopleWorkHeroImg}
+              alt="NEXAAGEN Pioneering People into Work"
+              className="w-full h-full object-cover object-top"
+            />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#240046]/80 via-[#3B0764]/45 to-transparent" />
+          </div>
+
+          <div className="relative z-10 bg-white/95 backdrop-blur-md rounded-2xl p-5 sm:p-6 max-w-lg shadow-xl space-y-2.5 text-left">
+            <span className="inline-flex items-center px-3 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-[#F5E7C6] text-[#3B0764]">
+              Workforce Empowerment
+            </span>
+
+            <h1 className="text-xl sm:text-2xl lg:text-3xl font-heading font-extrabold text-[#3B0764] tracking-tight leading-tight">
+              Pioneering ‘People into Work’
+            </h1>
+
+            <p className="text-xs sm:text-sm text-[#4C2A69] leading-relaxed font-normal">
+              Launched by the NEXAAGEN Foundation, People into Work is a mentoring programme created to build skills and deliver lasting social value.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* ========================================================================= */}
+      {/* SECTION 2: PEOPLE AND PURPOSE DELIVERING ON ALL FRONTS (Screenshot 2)     */}
+      {/* ========================================================================= */}
+      <section className="py-4 sm:py-6 container-custom">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+          {/* Left Column: Narrative Copy */}
+          <div className="lg:col-span-7 space-y-6">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
+              People and purpose delivering on all fronts
+            </h2>
+
+            <div className="space-y-4 text-slate-600 text-sm sm:text-base leading-relaxed font-normal">
+              <p>
+                The ‘People into Work’ programme, developed by the NEXAAGEN Foundation, stands as a landmark effort within the facilities management industry, adeptly tackling recruitment challenges whilst advancing Environmental, Social, and Governance (ESG) goals. This initiative opens doors to employment for those traditionally overlooked and often marginalised, including veterans, individuals with disabilities, neurodivergent and the long-term unemployed.
+              </p>
+
+              <p>
+                Through strategic partnerships with charities and social enterprises, we’re proud that ‘People into Work’ has transcended mere job placements; it’s about nurturing community enrichment and individual growth. The programme has proven effective in diversifying our workforce, reducing colleague turnover, meeting customer ESG requirements and enhancing operational efficiency.
+              </p>
+            </div>
+          </div>
+
+          {/* Right Column: Colleague Photo in Orange Top */}
+          <div className="lg:col-span-5 flex justify-center lg:justify-end">
+            <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
+              <img
+                src="https://images.unsplash.com/photo-1794217961171-cbfb1cff6008?auto=format&fit=crop&w=1200&q=80"
+                alt="NEXAAGEN Colleague thriving through People into Work programme"
+                className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-slate-950/20 via-transparent to-transparent pointer-events-none" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ========================================================================= */}
+      {/* SECTION 3: DEMONSTRATING THE BUSINESS CASE (Screenshot 3)                  */}
+      {/* ========================================================================= */}
+      <section className="py-4 sm:py-6 bg-transparent border-y border-slate-100">
+        <div className="container-custom">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+            {/* Left Column: Colleagues Mentoring Photo */}
+            <div className="lg:col-span-5 order-2 lg:order-1 flex justify-center lg:justify-start">
+              <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
+                <img
+                  src="https://images.unsplash.com/photo-1794905522307-a6a3f6222730?auto=format&fit=crop&w=1200&q=80"
+                  alt="NEXAAGEN Mentorship and group coaching session"
+                  className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/25 via-transparent to-transparent pointer-events-none" />
+              </div>
+            </div>
+
+            {/* Right Column: Narrative Copy */}
+            <div className="lg:col-span-7 order-1 lg:order-2 space-y-6">
+              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
+                Demonstrating the business case for People into Work
+              </h2>
+
+              <div className="space-y-4 text-slate-600 text-sm sm:text-base leading-relaxed font-normal">
+                <p>
+                  The <span className="font-semibold text-slate-800">People into Work</span> business case is compelling, proven and multi-dimensional. In a constrained labour market, the programme offers an innovative approach by tapping into underrepresented talent pools, thus addressing the skilled worker shortage in the facilities management sector. Its social impact is substantial, with the transition of individuals into gainful employment valued at around <span className="font-semibold text-slate-900">£20,000 (₹20 Lakhs) per person</span>. This transition benefits not just the individuals and their families but also contributes significantly to broader community welfare.
+                </p>
+
+                <p>
+                  People into Work encourages loyalty and a more stable and committed team, as indicated by lower colleague turnover rates than industry averages. People into Work aligns with the increasing demand from customers for service providers who can demonstrate community impact and legacy.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ========================================================================= */}
+      {/* SECTION 4: MEANINGFUL SOCIAL IMPACT (Screenshot 4)                         */}
+      {/* ========================================================================= */}
+      <section className="py-4 sm:py-6 container-custom">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+          {/* Left Column: Narrative Copy */}
+          <div className="lg:col-span-7 space-y-6">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
+              Meaningful social impact delivering transformation
+            </h2>
+
+            <div className="space-y-4 text-slate-600 text-sm sm:text-base leading-relaxed font-normal">
+              <p>
+                People into Work’s success in integrating marginalised individuals into the workforce demonstrates its potential for significantly altering lives, offering pathways to independence, dignity and community integration.
+              </p>
+
+              <p>
+                The NEXAAGEN Foundation invites other organisations to adopt this model of social change. If your organisation is inspired by the prospect of positively impacting lives while addressing recruitment needs and enhancing your social responsibility footprint, consider embracing the People into Work programme.
+              </p>
+
+              <p>
+                This initiative extends beyond recruitment; it’s an opportunity to join a sustainable movement that helps to reshape lives and strengthens communities.
+              </p>
+            </div>
+          </div>
+
+          {/* Right Column: Outdoor smiling worker */}
+          <div className="lg:col-span-5 flex justify-center lg:justify-end">
+            <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
+              <img
+                src="https://images.unsplash.com/photo-1794763537897-a0028dd38e51?auto=format&fit=crop&w=1200&q=80"
+                alt="Empowered colleague thriving in career"
+                className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-slate-950/20 via-transparent to-transparent pointer-events-none" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ========================================================================= */}
+      {/* SECTION 5: FREQUENTLY ASKED QUESTIONS (Screenshot 5)                      */}
+      {/* ========================================================================= */}
+      <section className="py-4 sm:py-6 container-custom">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-start">
+          {/* Left Column: Contact Card */}
+          <div className="lg:col-span-4 bg-[#FAF8F5] rounded-3xl p-6 sm:p-8 border border-slate-200/80 space-y-4">
+            <h3 className="text-2xl sm:text-3xl font-heading font-bold text-brand-navy">
+              Frequently Asked Questions
+            </h3>
+
+            <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
+              If you would like further information on People into Work or are interested in implementing the programme, please contact our team.
+            </p>
+
+            <div className="pt-2">
+              <Link
+                to="/contact"
+                className="inline-flex items-center justify-center px-8 py-3.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300"
+              >
+                <span>Contact Us</span>
+              </Link>
+            </div>
+          </div>
+
+          {/* Right Column: Accordion */}
+          <div className="lg:col-span-8 divide-y divide-slate-200">
+            {faqs.map((faq, idx) => (
+              <div key={idx} className="py-5 sm:py-6 first:pt-0">
+                <button
+                  type="button"
+                  onClick={() => toggleFaq(idx)}
+                  className="w-full flex items-center justify-between text-left group gap-4 focus:outline-none"
+                >
+                  <span className="text-base sm:text-lg font-heading font-medium text-slate-800 group-hover:text-[#FF5722] transition-colors">
+                    {faq.q}
+                  </span>
+                  <div className="w-8 h-8 rounded-full border border-orange-200 text-[#FF5722] flex items-center justify-center flex-shrink-0 group-hover:border-[#FF5722] transition-colors">
+                    {openFaq === idx ? (
+                      <span className="text-lg leading-none font-light">−</span>
+                    ) : (
+                      <span className="text-lg leading-none font-light">+</span>
+                    )}
+                  </div>
+                </button>
+
+                {openFaq === idx && (
+                  <div className="mt-4 text-slate-600 text-sm sm:text-base leading-relaxed pr-8 animate-fade-in font-normal">
+                    {faq.a}
+                  </div>
+                )}
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ========================================================================= */}
+      {/* SECTION 6: ACCREDITATIONS & CERTIFICATIONS (Screenshot 6)                 */}
+      {/* ========================================================================= */}
+      <section className="py-4 sm:py-6 bg-transparent border-y border-slate-100">
+        <div className="container-custom text-center space-y-3 mb-4 sm:mb-6">
+          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
+            Accreditations & Certifications
+          </h2>
+          <p className="text-slate-500 text-sm sm:text-base font-normal max-w-2xl mx-auto">
+            Strategic partnerships and alliances that help enable the best outcomes for colleagues, customers and communities.
+          </p>
+        </div>
+
+        {/* Badges Strip */}
+        <div className="max-w-6xl mx-auto grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+          {accreditations.map((badge, idx) => (
+            <div
+              key={idx}
+              className={`rounded-2xl p-4 border ${badge.color} flex flex-col items-center justify-center text-center shadow-sm hover:shadow-md transition-all duration-300 min-h-[110px]`}
+            >
+              <span className="text-xs font-bold tracking-tight block">
+                {badge.badge}
+              </span>
+              <span className="text-[10px] opacity-75 mt-1 block leading-tight">
+                {badge.sub}
+              </span>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* ========================================================================= */}
+      {/* SECTION 7: CONNECT WITH YOUR LOCAL TEAM BANNER (Screenshot 7)             */}
+      {/* ========================================================================= */}
+      <section className="py-3 sm:py-5 container-custom">
+        <div className="relative rounded-3xl overflow-hidden bg-[#0A192F] text-white p-6 sm:p-10 lg:p-12 text-center shadow-2xl">
+          {/* Subtle Dot Grid Watermark */}
+          <div
+            className="absolute inset-0 opacity-20 pointer-events-none"
+            style={{
+              backgroundImage: 'radial-gradient(#60A5FA 1.2px, transparent 1.2px)',
+              backgroundSize: '22px 22px'
+            }}
+          />
+
+          <div className="relative z-10 max-w-3xl mx-auto space-y-5">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
+              Connect with your local team
+            </h2>
+
+            <p className="text-slate-300 text-sm sm:text-base lg:text-lg font-normal leading-relaxed">
+              Joining the NEXAAGEN team means becoming part of a global organisation committed to making a difference. NEXAAGEN careers offer more than just job opportunities; they provide a chance to be part of a purpose-driven journey where your efforts contribute to transforming environments and enriching lives.
+            </p>
+
+            <p className="text-slate-400 text-xs sm:text-sm font-medium">
+              Explore your potential and become a part of our impactful story.
+            </p>
+
+            <div className="pt-4">
+              <Link
+                to="/a-z-of-spaces-and-places"
+                className="inline-flex items-center justify-center px-8 py-3.5 rounded-full font-heading font-bold text-sm text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/30 hover:scale-105 transition-all duration-300"
+              >
+                <span>Global Locations</span>
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ========================================================================= */}
+      {/* SECTION 8: NEXAAGEN NEWS & UPDATES (Screenshots 8 & 9)                    */}
+      {/* ========================================================================= */}
+      <section className="py-4 sm:py-6 container-custom">
+        {/* Header */}
+        <div className="text-center space-y-3 mb-4 sm:mb-6">
+          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
+            NEXAAGEN News & Updates
+          </h2>
+          <p className="text-slate-500 text-sm sm:text-base font-normal">
+            Stay connected with our social value progress and outcomes.
+          </p>
+        </div>
+
+        {/* 4 Cards Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
+          {newsItems.map((item) => (
+            <div
+              key={item.id}
+              onClick={() => setSelectedArticle(item)}
+              className="bg-white rounded-3xl border border-slate-100 hover:border-orange-200 overflow-hidden shadow-[0_2px_12px_rgba(0,0,0,0.04)] hover:shadow-xl transition-all duration-300 flex flex-col cursor-pointer group"
+            >
+              <div className="relative aspect-[16/9] w-full overflow-hidden bg-slate-100">
+                <img
+                  src={item.image}
+                  alt={item.title}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <div className="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-[11px] font-bold text-[#EA580C] uppercase tracking-wider shadow-sm">
+                  {item.tag}
+                </div>
+              </div>
+
+              <div className="p-6 sm:p-7 flex-1 flex flex-col justify-between space-y-4">
+                <div className="space-y-2.5">
+                  <h3 className="text-base sm:text-lg font-heading font-bold text-slate-900 group-hover:text-[#FF5722] transition-colors line-clamp-2">
+                    {item.title}
+                  </h3>
+                  <p className="text-xs sm:text-sm text-slate-500 line-clamp-2 leading-relaxed">
+                    {item.excerpt}
+                  </p>
+                </div>
+
+                <div className="pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-400">
+                  <div className="flex items-center space-x-2">
+                    <div className="w-6 h-6 rounded-full bg-slate-100 text-[#0A192F] font-bold text-[10px] flex items-center justify-center">
+                      N
+                    </div>
+                    <span className="font-medium text-slate-600">{item.author}</span>
+                  </div>
+                  <span>{item.date}</span>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
 
       {/* ARTICLE MODAL */}
       {selectedArticle && (

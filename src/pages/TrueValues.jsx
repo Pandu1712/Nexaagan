@@ -24,54 +24,9 @@ import trueValuesHeroImg from '../assets/hero/hero-slide-2.jpg';
 // Values photo
 
 export default function TrueValues() {
-  const [activeValueIndex, setActiveValueIndex] = useState(0);
   const [activeCommitmentIndex, setActiveCommitmentIndex] = useState(0);
   const [selectedStory, setSelectedStory] = useState(null);
   const [selectedNews, setSelectedNews] = useState(null);
-
-  // TRUE Values Data (Screenshot 3)
-  const trueValues = [
-    {
-      id: 'trust',
-      letter: 'T',
-      name: 'Trust',
-      subtitle: 'Honesty, consistency and excellence.',
-      description: 'Built and maintained through transparency and communication.',
-      longDescription: `Trust is the bedrock of every customer partnership and colleague relationship at NEXAAGEN. We earn and preserve trust by honouring our commitments, operating with unflinching transparency, and delivering world-class service consistency day in, day out across thousands of sites worldwide.`,
-      image: 'https://images.unsplash.com/photo-1794821872973-7a49f562f2ed?auto=format&fit=crop&w=1200&q=80',
-      pillars: ['Absolute Transparency in Billing & SLAs', 'Open Whistleblower & Governance Channels', 'Reliable Delivery Under Pressure']
-    },
-    {
-      id: 'respect',
-      letter: 'R',
-      name: 'Respect',
-      subtitle: 'People, planet and purpose.',
-      description: 'The starting point and ongoing position for all our interaction and impact.',
-      longDescription: `Respect shapes how we treat every single colleague, customer, and local community. It guides our environmental stewardship, our human rights safeguards, and our non-negotiable health & safety protocols across healthcare, aviation, and corporate environments.`,
-      image: 'https://images.unsplash.com/photo-1795532444425-0bdb57c19be5?auto=format&fit=crop&w=1200&q=80',
-      pillars: ['Zero Tolerance for Discrimination', 'Dignity at Work for Frontline Staff', 'Environmental Stewardship & Decarbonization']
-    },
-    {
-      id: 'unity',
-      letter: 'U',
-      name: 'Unity',
-      subtitle: 'Inclusive, diverse and together.',
-      description: 'One team working for the betterment of each other and the environment.',
-      longDescription: `Unity brings together our 1,500 colleagues across India under a shared identity. We believe diverse backgrounds spark innovation, and that when technical engineers, security guards, cleaners, and caterers work together as one cohesive team, client outcomes exceed expectations.`,
-      image: 'https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=1200&q=80',
-      pillars: ['Global Cross-Functional Collaboration', 'Inclusive Hiring & Apprentice Mentorship', 'One Team Spirit Across Borders']
-    },
-    {
-      id: 'empowerment',
-      letter: 'E',
-      name: 'Empowerment',
-      subtitle: 'Dynamic, driven and agile.',
-      description: 'Providing the tools and skills to do more and achieve great things.',
-      longDescription: `Empowerment means equipping frontline colleagues with the training, technology, and autonomy to take ownership of site problems and resolve them swiftly. Through accredited apprenticeships and leadership pathways, we turn entry-level jobs into lifelong careers.`,
-      image: 'https://images.unsplash.com/photo-1793932897968-2101248a898f?auto=format&fit=crop&w=1200&q=80',
-      pillars: ['Smart Mobile Tech & IoT Field Tools', 'Funded Qualifications & Apprenticeships', 'Recognition via NEXAAGEN TRUE Stars']
-    }
-  ];
 
   // NEXAAGEN Commitments Carousel Data (Screenshot 4)
   const commitments = [
@@ -313,94 +268,6 @@ NEXAAGEN installed building IoT telemetry sensors that automatically regulate ve
                 className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/20 via-transparent to-transparent pointer-events-none" />
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ========================================================================= */}
-      {/* SECTION 3: TRUE VALUES LIST (Screenshot 3)                                */}
-      {/* ========================================================================= */}
-      <section className="py-4 sm:py-6 bg-transparent border-y border-slate-100">
-        <div className="container-custom">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
-            {/* Left Column: Portrait of Dedicated Colleague with Arms Folded */}
-            <div className="lg:col-span-5">
-              <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/3] lg:aspect-auto lg:h-[420px] w-full border border-slate-100 group">
-                <img
-                  src={trueValues[activeValueIndex].image}
-                  alt={`NEXAAGEN TRUE Value: ${trueValues[activeValueIndex].name}`}
-                  className="w-full h-full object-cover transition-all duration-700"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/30 via-transparent to-transparent pointer-events-none" />
-                
-                {/* Active Value Badge */}
-                <div className="absolute bottom-6 left-6 right-6 p-4 rounded-2xl bg-white/95 backdrop-blur shadow-lg border border-white/50">
-                  <div className="flex items-center space-x-3">
-                    <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#FF5722] to-[#D8232A] text-white font-heading font-extrabold text-lg flex items-center justify-center shadow-sm">
-                      {trueValues[activeValueIndex].letter}
-                    </div>
-                    <div>
-                      <h4 className="text-base font-heading font-bold text-slate-900">
-                        {trueValues[activeValueIndex].name}
-                      </h4>
-                      <p className="text-xs text-slate-500">
-                        {trueValues[activeValueIndex].subtitle}
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* Right Column: Interactive TRUE Values List */}
-            <div className="lg:col-span-7 space-y-6">
-              {trueValues.map((val, idx) => {
-                const isActive = activeValueIndex === idx;
-                return (
-                  <div
-                    key={val.id}
-                    onClick={() => setActiveValueIndex(idx)}
-                    className={`p-5 sm:p-6 rounded-2xl sm:rounded-3xl cursor-pointer transition-all duration-300 border ${
-                      isActive 
-                        ? 'bg-white shadow-md border-orange-200' 
-                        : 'bg-transparent border-transparent hover:bg-white/60 hover:border-slate-200'
-                    }`}
-                  >
-                    <div className="flex items-start space-x-4">
-                      {/* Left vertical red/orange highlight line */}
-                      <div 
-                        className={`w-1 rounded-full self-stretch shrink-0 transition-colors duration-300 ${
-                          isActive ? 'bg-[#FF5722]' : 'bg-slate-200'
-                        }`}
-                      />
-
-                      <div className="flex-1 space-y-1">
-                        <div className="flex items-center justify-between">
-                          <h3 className={`text-xl sm:text-2xl font-heading font-medium sm:font-semibold transition-colors ${
-                            isActive ? 'text-[#222222]' : 'text-slate-600'
-                          }`}>
-                            {val.name}
-                          </h3>
-                          {isActive && (
-                            <span className="text-xs font-bold text-[#EA580C] uppercase tracking-wider hidden sm:inline-block">
-                              Active Value
-                            </span>
-                          )}
-                        </div>
-
-                        <p className="text-xs sm:text-sm font-semibold text-[#EA580C]">
-                          {val.subtitle}
-                        </p>
-
-                        <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal pt-1">
-                          {val.description}
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                );
-              })}
             </div>
           </div>
         </div>

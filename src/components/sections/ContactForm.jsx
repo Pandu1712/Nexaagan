@@ -169,7 +169,7 @@ export default function ContactForm({
                 <div className="w-12 h-12 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto">
                   <CheckCircle2 className="w-7 h-7" />
                 </div>
-                <h3 className="text-xl font-heading font-bold text-brand-navy">
+                <h3 className="text-xl font-heading font-bold text-brand-navy text-center">
                   Inquiry Received Successfully
                 </h3>
                 <p className="text-slate-600 text-xs sm:text-sm max-w-md mx-auto leading-relaxed">

@@ -550,15 +550,6 @@ export default function SectorDetail() {
         />
       )}
 
-      {/* SECTION 7: CASE STUDIES (Rendered for other sectors) */}
-      {!isDataCentres && !isEducation && !isCommercial && !isHealthcare && !isAviation && !isManufacturing && !isRetail && !isHospitality && (
-        <CaseStudiesCarousel
-          title={`Case Studies in ${sector.shortTitle || sector.title}`}
-          subtitle="Real-world results delivered for international enterprise estates."
-          caseStudies={displayCaseStudies}
-        />
-      )}
-
       {/* SECTION 8: NEWS & INSIGHTS */}
       <NewsCarousel
         title={`Latest News & Insights: ${sector.shortTitle || sector.title}`}

@@ -252,11 +252,6 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link to="/news" className="hover:text-brand-orange transition-colors">
-                  News, Insights & Reports
-                </Link>
-              </li>
-              <li>
                 <Link to="/contact" className="hover:text-brand-orange transition-colors">
                   Contact & Offices
                 </Link>

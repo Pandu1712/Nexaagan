@@ -550,13 +550,6 @@ export default function SectorDetail() {
         />
       )}
 
-      {/* SECTION 8: NEWS & INSIGHTS */}
-      <NewsCarousel
-        title={`Latest News & Insights: ${sector.shortTitle || sector.title}`}
-        subtitle="Thought leadership and operational case breakthroughs from our sector specialists."
-        news={sectorNews}
-      />
-
       {/* SECTION 8B: FREQUENTLY ASKED QUESTIONS (Data Centres) */}
       {isDataCentres && <DataCentreFAQ />}
 

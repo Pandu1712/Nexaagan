@@ -778,60 +778,6 @@ export default function Navbar({ showTopBar = true }) {
                   )}
                 </div>
 
-                {/* News & Media Dropdown (Matching Screenshot media_1794641935367_f743a08b.png) */}
-                <div
-                  className="relative"
-                  onMouseEnter={() => setActiveDropdown('news')}
-                  onMouseLeave={() => setActiveDropdown(null)}
-                >
-                  <button
-                    onClick={() => setActiveDropdown(activeDropdown === 'news' ? null : 'news')}
-                    className={`flex items-center whitespace-nowrap text-[13px] xl:text-sm font-semibold py-1.5 px-3 rounded-xl transition-all duration-200 ${activeDropdown === 'news'
-                        ? 'bg-orange-50/90 text-brand-orange'
-                        : location.pathname.startsWith('/news') || location.pathname.startsWith('/case-studies') || location.pathname.startsWith('/customer-stories')
-                          ? 'text-brand-orange'
-                          : 'text-slate-800 hover:text-brand-orange'
-                      }`}
-                  >
-                    <span>News & Media</span>
-                    <ChevronDown
-                      className={`ml-1.5 w-4 h-4 transition-transform duration-200 ${activeDropdown === 'news' ? 'rotate-180 text-brand-orange' : 'text-slate-400'
-                        }`}
-                    />
-                  </button>
-
-                  {activeDropdown === 'news' && (
-                    <div className="absolute top-full -right-2 sm:right-0 w-56 pt-2 z-50 animate-in fade-in slide-in-from-top-2 duration-150">
-                      <div className="bg-white rounded-2xl shadow-[0_12px_36px_rgba(0,0,0,0.12)] border border-slate-100 p-2.5 space-y-1">
-                        {/* 1. News */}
-                        <Link
-                          to="/news"
-                          onClick={() => setActiveDropdown(null)}
-                          className={`flex items-center space-x-3 px-3.5 py-2.5 rounded-xl transition-all duration-150 group ${location.pathname === '/news' || (location.pathname.startsWith('/news') && !location.pathname.includes('case-studies'))
-                              ? 'bg-orange-50/70 text-brand-orange font-semibold'
-                              : 'text-slate-800 hover:bg-slate-50 hover:text-brand-orange font-medium'
-                            }`}
-                        >
-                          <ArrowRight className="w-4 h-4 text-slate-500 group-hover:text-brand-orange group-hover:translate-x-0.5 transition-all flex-shrink-0" />
-                          <span className="text-sm">News</span>
-                        </Link>
-
-                        {/* 2. Case Studies */}
-                        <Link
-                          to="/case-studies"
-                          onClick={() => setActiveDropdown(null)}
-                          className={`flex items-center space-x-3 px-3.5 py-2.5 rounded-xl transition-all duration-150 group ${location.pathname.startsWith('/case-studies') || location.pathname.startsWith('/customer-stories')
-                              ? 'bg-orange-50/70 text-brand-orange font-semibold'
-                              : 'text-slate-800 hover:bg-slate-50 hover:text-brand-orange font-medium'
-                            }`}
-                        >
-                          <Contact className="w-4 h-4 text-slate-500 group-hover:text-brand-orange transition-colors flex-shrink-0" />
-                          <span className="text-sm">Case Studies</span>
-                        </Link>
-                      </div>
-                    </div>
-                  )}
-                </div>
               </nav>
 
               {/* Desktop Right Actions: Search & Contact CTA */}
@@ -1154,40 +1100,6 @@ export default function Navbar({ showTopBar = true }) {
                     )}
                   </div>
 
-                  {/* Mobile News & Media Submenu */}
-                  <div>
-                    <button
-                      onClick={() => setMobileSubmenu(mobileSubmenu === 'news' ? null : 'news')}
-                      className="flex items-center justify-between w-full px-3 py-2.5 text-base font-semibold text-brand-navy hover:text-brand-orange rounded-xl hover:bg-slate-50"
-                    >
-                      <span>News & Media</span>
-                      <ChevronDown
-                        className={`w-4 h-4 transition-transform duration-200 ${mobileSubmenu === 'news' ? 'rotate-180 text-brand-orange' : 'text-slate-400'
-                          }`}
-                      />
-                    </button>
-
-                    {mobileSubmenu === 'news' && (
-                      <div className="pl-4 pr-2 py-2 space-y-1 bg-slate-50/50 rounded-xl mt-1 text-sm">
-                        <Link
-                          to="/news"
-                          onClick={() => setMobileMenuOpen(false)}
-                          className="flex items-center space-x-2.5 px-3 py-2 text-slate-700 hover:text-brand-orange font-medium"
-                        >
-                          <ArrowRight className="w-4 h-4 text-slate-400" />
-                          <span>News</span>
-                        </Link>
-                        <Link
-                          to="/case-studies"
-                          onClick={() => setMobileMenuOpen(false)}
-                          className="flex items-center space-x-2.5 px-3 py-2 text-slate-700 hover:text-brand-orange font-medium"
-                        >
-                          <Contact className="w-4 h-4 text-slate-400" />
-                          <span>Case Studies</span>
-                        </Link>
-                      </div>
-                    )}
-                  </div>
                 </div>
 
                 {/* Mobile CTA */}

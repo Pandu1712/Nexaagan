@@ -198,12 +198,6 @@ export default function App() {
             <Route path="/about/accreditations" element={<Accreditations />} />
             <Route path="/accreditations-and-certification" element={<Accreditations />} />
             <Route path="/about/accreditations-and-certification" element={<Accreditations />} />
-            <Route path="/news" element={<NewsMedia />} />
-            <Route path="/news-media" element={<NewsMedia />} />
-            <Route path="/in/news-media" element={<NewsMedia />} />
-            <Route path="/about/news" element={<NewsMedia />} />
-            <Route path="/about/news-media" element={<NewsMedia />} />
-            <Route path="/news/:newsId" element={<NewsDetail />} />
             <Route path="/case-studies" element={<CaseStudies />} />
             <Route path="/customer-stories" element={<CaseStudies />} />
             <Route path="/in/customer-stories" element={<CaseStudies />} />

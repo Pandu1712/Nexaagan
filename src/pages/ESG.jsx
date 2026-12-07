@@ -403,64 +403,6 @@ export default function ESG() {
         </div>
       </section>
 
-      {/* SECTION 6: ESG ACTIONS AND OUTCOMES (Reference Image 6) */}
-      <section className="py-4 sm:py-6 container-custom border-t border-slate-100">
-        <div className="space-y-6">
-          {/* Header */}
-          <div className="text-center space-y-2.5 max-w-2xl mx-auto">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-              ESG actions and outcomes
-            </h2>
-            <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
-              Our policies and commitments are important, but only our actions positively impact for our colleagues, customers and communities.
-            </p>
-          </div>
-
-          {/* 4 Cards 2x2 Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 lg:gap-6 pt-1">
-            {esgActions.map((item) => (
-              <Link
-                key={item.id}
-                to={item.link}
-                className="card-fx group flex flex-col sm:flex-row bg-white rounded-2xl overflow-hidden shadow-sm hover:-translate-y-1 sm:h-44"
-              >
-                {/* Thumbnail Image */}
-                <div className="h-40 sm:h-full sm:w-44 overflow-hidden relative flex-shrink-0">
-                  <img
-                    src={item.image}
-                    alt={item.title}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  />
-                </div>
-
-                {/* Content */}
-                <div className="p-4 sm:p-5 flex-1 flex flex-col justify-between space-y-2">
-                  <div className="space-y-1.5">
-                    {item.category && (
-                      <span className="text-[11px] font-bold uppercase tracking-wider text-[#FF5722]">
-                        {item.category}
-                      </span>
-                    )}
-                    <h3 className="text-sm sm:text-base font-heading font-bold text-slate-900 group-hover:text-brand-orange transition-colors leading-snug line-clamp-2">
-                      {item.title}
-                    </h3>
-                  </div>
-
-                  <div className="flex items-center space-x-2 text-xs text-slate-400 pt-2 border-t border-slate-100">
-                    <div className="w-5 h-5 rounded-full bg-orange-100 text-[#FF5722] font-black text-[9px] flex items-center justify-center flex-shrink-0">
-                      N
-                    </div>
-                    <span className="font-semibold text-slate-700">{item.author}</span>
-                    <span>•</span>
-                    <span>{item.date}</span>
-                  </div>
-                </div>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* SECTION 7: CONNECT WITH OUR ESG TEAM (Reference Image 7) */}
       <section className="py-3 sm:py-5 container-custom">
         <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden bg-[#0A192F] text-white p-6 sm:p-8 lg:p-10 text-center shadow-xl">

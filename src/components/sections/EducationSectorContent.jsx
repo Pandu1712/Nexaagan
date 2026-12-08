@@ -205,24 +205,24 @@ export default function EducationSectorContent() {
             </div>
 
             {/* Right Accordion Rows (5 BEST items) */}
-            <div className="lg:col-span-7 space-y-3 sm:space-y-4">
+            <div className="lg:col-span-7 space-y-1 sm:space-y-1.5">
               {bestAccordions.map((item, idx) => {
                 const isOpen = openBestIndex === idx;
                 return (
                   <div
                     key={idx}
-                    className="border-b border-slate-200/80 pb-4 pt-2 transition-colors"
+                    className="border-b border-slate-200/80 pb-2 pt-1 transition-colors"
                   >
                     <button
                       onClick={() => toggleBest(idx)}
-                      className="w-full flex items-center justify-between text-left group focus:outline-none py-2"
+                      className="w-full flex items-center justify-between text-left group focus:outline-none py-1"
                       aria-expanded={isOpen}
                     >
                       <span className="text-sm sm:text-base font-heading font-medium text-slate-800 group-hover:text-brand-orange transition-colors pr-4">
                         {item.title}
                       </span>
                       <span
-                        className={`w-7 h-7 sm:w-8 sm:h-8 rounded-full border flex items-center justify-center flex-shrink-0 transition-all duration-300 ${
+                        className={`w-6 h-6 sm:w-7 sm:h-7 rounded-full border flex items-center justify-center flex-shrink-0 transition-all duration-300 ${
                           isOpen
                             ? 'border-brand-orange bg-brand-orange text-white rotate-45'
                             : 'border-orange-200/90 text-brand-orange bg-orange-50/40 group-hover:border-brand-orange'
@@ -262,24 +262,24 @@ export default function EducationSectorContent() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             
             {/* Left Accordion Rows (4 Service items) */}
-            <div className="lg:col-span-7 order-2 lg:order-1 space-y-3 sm:space-y-4">
+            <div className="lg:col-span-7 order-2 lg:order-1 space-y-1 sm:space-y-1.5">
               {serviceAccordions.map((item, idx) => {
                 const isOpen = openServiceIndex === idx;
                 return (
                   <div
                     key={idx}
-                    className="border-b border-slate-200/80 pb-4 pt-2 transition-colors"
+                    className="border-b border-slate-200/80 pb-2 pt-1 transition-colors"
                   >
                     <button
                       onClick={() => toggleService(idx)}
-                      className="w-full flex items-center justify-between text-left group focus:outline-none py-2"
+                      className="w-full flex items-center justify-between text-left group focus:outline-none py-1"
                       aria-expanded={isOpen}
                     >
                       <span className="text-sm sm:text-base font-heading font-medium text-slate-800 group-hover:text-brand-orange transition-colors pr-4">
                         {item.title}
                       </span>
                       <span
-                        className={`w-7 h-7 sm:w-8 sm:h-8 rounded-full border flex items-center justify-center flex-shrink-0 transition-all duration-300 ${
+                        className={`w-6 h-6 sm:w-7 sm:h-7 rounded-full border flex items-center justify-center flex-shrink-0 transition-all duration-300 ${
                           isOpen
                             ? 'border-brand-orange bg-brand-orange text-white rotate-45'
                             : 'border-orange-200/90 text-brand-orange bg-orange-50/40 group-hover:border-brand-orange'

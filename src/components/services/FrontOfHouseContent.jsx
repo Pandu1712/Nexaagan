@@ -688,15 +688,11 @@ export default function FrontOfHouseContent({ service }) {
       </section>
 
       {/* SECTION 12: SIGNATURE CONTACT FORM */}
-      <section id="contact-form" className="py-3 sm:py-5 container-custom">
-        <div className="bg-slate-50/70 rounded-[32px] p-5 sm:p-8 lg:p-10 border border-slate-200/80">
-          <ContactForm
+      <ContactForm
             title="Connect With Our Front of House & Concierge Specialists"
             subtitle="Elevate your workplace experience with 5-star corporate concierge, hospitality hosting, and smart guest check-in."
             defaultService="front-of-house-concierge"
           />
-        </div>
-      </section>
 
     </div>
   );

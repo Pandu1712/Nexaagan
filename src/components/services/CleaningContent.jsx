@@ -866,11 +866,7 @@ export default function CleaningContent({ service }) {
       </section>
 
       {/* SECTION 14: SIGNATURE CONTACT FORM */}
-      <section id="contact-form" className="py-3 sm:py-5 container-custom">
-        <div className="bg-slate-50/70 rounded-[32px] p-5 sm:p-8 lg:p-10 border border-slate-200/80">
-          <ContactForm defaultService="cleaning" />
-        </div>
-      </section>
+      <ContactForm defaultService="cleaning" />
 
     </div>
   );

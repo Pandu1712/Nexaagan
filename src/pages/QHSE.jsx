@@ -220,15 +220,11 @@ export default function QHSE() {
 
 
       {/* SIGNATURE CONTACT FORM */}
-      <section id="contact-form" className="py-3 sm:py-5 container-custom">
-        <div className="bg-slate-50/70 rounded-3xl p-5 sm:p-8 border border-slate-200/80">
-          <ContactForm 
+      <ContactForm 
             title="Connect With Our QHSE & Compliance Leaders"
             subtitle="Learn more about our ISO-accredited quality assurance, zero-harm safety protocols, and environmental impact audits."
             defaultService="QHSE & Compliance" 
           />
-        </div>
-      </section>
 
     </div>
   );

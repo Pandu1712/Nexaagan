@@ -78,14 +78,10 @@ export default function SpacesAndPlaces() {
       <PlacesWeServiceDirectory />
 
       {/* CONTACT FORM */}
-      <section id="contact-form" className="py-3 sm:py-5 container-custom">
-        <div className="bg-slate-50/70 rounded-3xl p-5 sm:p-8 border border-slate-200/80">
-          <ContactForm
+      <ContactForm
             title="Inquire About Your Facility or Sector Location"
             subtitle="Connect with our facility specialists to discuss tailored engineering, hygiene, carbon reduction, and concierge services."
           />
-        </div>
-      </section>
     </div>
   );
 }

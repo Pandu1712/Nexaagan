@@ -284,7 +284,7 @@ export default function ContactForm({
                       name="email"
                       value={formData.email}
                       onChange={handleChange}
-                      placeholder="alexander@company.com"
+                      placeholder="name@company.in"
                       className={`${inputBaseClass} ${
                         errors.email
                           ? 'border-red-500 bg-red-50/30 focus:border-red-500'
@@ -308,7 +308,7 @@ export default function ContactForm({
                       name="phone"
                       value={formData.phone}
                       onChange={handleChange}
-                      placeholder="+44 20 7000 0000"
+                      placeholder="+91 98765 43210"
                       className={`${inputBaseClass} ${
                         errors.phone
                           ? 'border-red-500 bg-red-50/30 focus:border-red-500'
@@ -325,14 +325,14 @@ export default function ContactForm({
 
                   <div>
                     <label className="block text-[11px] font-bold uppercase tracking-wider text-brand-navy mb-1">
-                      Post Code <span className="text-red-500">*</span>
+                      PIN Code
                     </label>
                     <input
                       type="text"
                       name="postCode"
                       value={formData.postCode}
                       onChange={handleChange}
-                      placeholder="EC2A 4NE"
+                      placeholder="500049"
                       className={`${inputBaseClass} ${
                         errors.postCode
                           ? 'border-red-500 bg-red-50/30 focus:border-red-500'

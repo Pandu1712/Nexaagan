@@ -446,15 +446,11 @@ export default function Technology() {
       </section>
 
       {/* SIGNATURE CONTACT FORM */}
-      <section id="contact-form" className="py-3 sm:py-5 container-custom">
-        <div className="bg-slate-50/70 rounded-3xl p-5 sm:p-8 border border-slate-200/80">
-          <ContactForm 
+      <ContactForm 
             title="Connect With Our Technology & Innovation Specialists"
             subtitle="Discover how NEXAAGEN Advance, AI building intelligence, and real-time telemetry can empower your facility operations."
             defaultService="Smart Buildings, IoT & Telemetry" 
           />
-        </div>
-      </section>
 
     </div>
   );

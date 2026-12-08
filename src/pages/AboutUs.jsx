@@ -453,14 +453,11 @@ export default function AboutUs() {
             </p>
           </div>
 
-          {/* Vision, Mission & Core Values 3-Column Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8 mb-12">
-            {/* Vision Card */}
-            <div className="card-fx group rounded-2xl p-6 sm:p-7 bg-[#F3EAF3] hover:bg-[#FAF5FC] shadow-sm hover:shadow-lg transition-all duration-300 space-y-3">
-              <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#3B0764] to-[#240046] text-[#D4AF37] flex items-center justify-center shadow-sm group-hover:scale-110 transition-transform duration-300">
-                <Compass className="w-5 h-5" />
-              </div>
-              <h3 className="text-sm sm:text-base font-heading font-extrabold tracking-wider text-[#3B0764] uppercase">
+          {/* Vision, Mission & Core Values 3-Column Layout */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-12 mb-12 pt-2">
+            {/* Vision */}
+            <div className="space-y-2.5 text-left">
+              <h3 className="text-sm sm:text-base font-heading font-extrabold tracking-wide text-[#3B0764] uppercase">
                 VISION
               </h3>
               <p className="text-xs sm:text-sm text-[#4C2A69] leading-relaxed">
@@ -468,12 +465,9 @@ export default function AboutUs() {
               </p>
             </div>
 
-            {/* Mission Card */}
-            <div className="card-fx group rounded-2xl p-6 sm:p-7 bg-[#F3EAF3] hover:bg-[#FAF5FC] shadow-sm hover:shadow-lg transition-all duration-300 space-y-3">
-              <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#3B0764] to-[#240046] text-[#D4AF37] flex items-center justify-center shadow-sm group-hover:scale-110 transition-transform duration-300">
-                <Target className="w-5 h-5" />
-              </div>
-              <h3 className="text-sm sm:text-base font-heading font-extrabold tracking-wider text-[#3B0764] uppercase">
+            {/* Mission */}
+            <div className="space-y-2.5 text-left">
+              <h3 className="text-sm sm:text-base font-heading font-extrabold tracking-wide text-[#3B0764] uppercase">
                 MISSION
               </h3>
               <p className="text-xs sm:text-sm text-[#4C2A69] leading-relaxed">
@@ -481,15 +475,12 @@ export default function AboutUs() {
               </p>
             </div>
 
-            {/* Core Values Card */}
-            <div className="card-fx group rounded-2xl p-6 sm:p-7 bg-[#F3EAF3] hover:bg-[#FAF5FC] shadow-sm hover:shadow-lg transition-all duration-300 space-y-3">
-              <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#3B0764] to-[#240046] text-[#D4AF37] flex items-center justify-center shadow-sm group-hover:scale-110 transition-transform duration-300">
-                <ShieldCheck className="w-5 h-5" />
-              </div>
-              <h3 className="text-sm sm:text-base font-heading font-extrabold tracking-wider text-[#3B0764] uppercase">
+            {/* Core Values */}
+            <div className="space-y-2.5 text-left">
+              <h3 className="text-sm sm:text-base font-heading font-extrabold tracking-wide text-[#3B0764] uppercase">
                 CORE VALUES
               </h3>
-              <div className="space-y-1.5 text-xs sm:text-sm text-[#4C2A69] font-medium leading-relaxed">
+              <div className="space-y-1.5 text-xs sm:text-sm text-[#4C2A69] leading-relaxed">
                 <p>Integrity • Safety • Ownership</p>
                 <p>Customer focus • Accountability</p>
                 <p>Quality • Continuous improvement</p>

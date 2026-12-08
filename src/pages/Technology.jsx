@@ -416,35 +416,6 @@ export default function Technology() {
         </div>
       </section>
 
-      {/* SECTION 9: JOIN OUR GLOBAL TECHNOLOGY TEAMS BANNER */}
-      <section className="py-3 sm:py-5 container-custom">
-        <div className="relative rounded-[28px] sm:rounded-[36px] bg-[#0A192F] text-white p-6 sm:p-10 lg:p-12 overflow-hidden text-center shadow-2xl">
-          {/* Subtle radial dot matrix pattern */}
-          <div 
-            className="absolute inset-0 opacity-15 pointer-events-none" 
-            style={{
-              backgroundImage: 'radial-gradient(#ffffff 1.2px, transparent 1.2px)',
-              backgroundSize: '22px 22px'
-            }}
-          />
-
-          <div className="relative z-10 max-w-3xl mx-auto">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight mb-3">
-              Join our global technology teams
-            </h2>
-            <p className="text-sm sm:text-base text-slate-300 leading-relaxed mb-6">
-              Visit our global locations page for your region and search careers today.
-            </p>
-            <Link
-              to="/sectors"
-              className="inline-flex items-center justify-center px-8 py-3.5 rounded-full font-heading font-bold text-base text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-xl hover:shadow-orange-500/30 transition-all duration-300"
-            >
-              <span>Search our Global Locations</span>
-            </Link>
-          </div>
-        </div>
-      </section>
-
       {/* SIGNATURE CONTACT FORM */}
       <ContactForm 
             title="Connect With Our Technology & Innovation Specialists"

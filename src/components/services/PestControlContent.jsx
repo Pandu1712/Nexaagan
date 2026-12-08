@@ -290,23 +290,23 @@ export default function PestControlContent({ service }) {
           </p>
         </div>
 
-        {/* 4 Stat Cards */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        {/* 4 Compact Stat Cards */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           {stats.map((stat, idx) => {
             const Icon = stat.icon;
             return (
               <div
                 key={idx}
-                className="bg-slate-50/70 hover:bg-slate-50 border border-slate-200/70 rounded-3xl p-6 transition-all duration-300 hover:shadow-lg flex flex-col justify-between"
+                className="card-fx bg-[#F3EAF3] hover:bg-[#FAF5FC] rounded-2xl p-4 sm:p-5 transition-all duration-300 shadow-sm hover:shadow-lg flex flex-col justify-between group"
               >
                 <div>
-                  <div className="w-12 h-12 rounded-full bg-orange-100/80 flex items-center justify-center text-[#FF5722] mb-5">
-                    <Icon className="w-6 h-6" />
+                  <div className="w-9 h-9 rounded-xl bg-[#3B0764] flex items-center justify-center text-[#D4AF37] mb-3 group-hover:scale-110 transition-transform shadow-sm">
+                    <Icon className="w-4 h-4" />
                   </div>
-                  <div className="text-4xl sm:text-5xl font-heading font-black text-[#D8232A] tracking-tight mb-2">
+                  <div className="text-2xl sm:text-3xl font-heading font-extrabold text-[#3B0764] tracking-tight mb-1">
                     {stat.value}
                   </div>
-                  <p className="text-sm text-slate-600 font-medium leading-relaxed">
+                  <p className="text-xs text-[#4C2A69] font-medium leading-relaxed">
                     {stat.label}
                   </p>
                 </div>

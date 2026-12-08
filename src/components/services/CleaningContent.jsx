@@ -300,22 +300,22 @@ export default function CleaningContent({ service }) {
           </p>
         </div>
 
-        {/* 4 Stat Cards */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        {/* 4 Compact Stat Cards */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           {stats.map((stat, idx) => {
             const Icon = stat.icon;
             return (
               <div
                 key={idx}
-                className="bg-slate-50/70 hover:bg-white rounded-2xl p-6 sm:p-8 text-center transition-all duration-300 hover:shadow-xl hover:shadow-slate-200/50 border border-slate-100 group"
+                className="card-fx bg-[#F3EAF3] hover:bg-[#FAF5FC] rounded-2xl p-4 sm:p-5 text-center transition-all duration-300 shadow-sm hover:shadow-lg group"
               >
-                <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-[#FF5722]/10 to-[#D8232A]/10 text-brand-orange flex items-center justify-center mx-auto mb-5 group-hover:scale-110 transition-transform">
-                  <Icon className="w-6 h-6 text-[#FF5722]" />
+                <div className="w-9 h-9 rounded-xl bg-[#3B0764] text-[#D4AF37] flex items-center justify-center mx-auto mb-3 group-hover:scale-110 transition-transform shadow-sm">
+                  <Icon className="w-4 h-4 text-[#D4AF37]" />
                 </div>
-                <div className="text-3xl sm:text-4xl font-heading font-black text-slate-900 tracking-tight mb-2">
+                <div className="text-2xl sm:text-3xl font-heading font-extrabold text-[#3B0764] tracking-tight mb-1">
                   {stat.value}
                 </div>
-                <p className="text-sm text-slate-600 font-medium leading-snug">
+                <p className="text-xs text-[#4C2A69] font-medium leading-snug">
                   {stat.label}
                 </p>
               </div>

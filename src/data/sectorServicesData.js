@@ -35,7 +35,7 @@ export const sectorServicesData = [
     title: 'Manufacturing',
     description: 'Maintaining efficient plants and production lines for the manufacturing industry.',
     image: sectorManufacturingImg,
-    link: '/sectors/manufacturing-industry',
+    link: '/sectors/manufacturing',
   },
   {
     id: 'commercial',
@@ -49,14 +49,14 @@ export const sectorServicesData = [
     title: 'Retail',
     description: 'Inspiring your retail environment so your customers and consumers expect to find it.',
     image: sectorRetailImg,
-    link: '/sectors/commercial-real-estate',
+    link: '/sectors/retail',
   },
   {
     id: 'hospitality',
     title: 'Hospitality',
     description: 'Creating the right first impression for welcome and memorable experiences.',
     image: hotelLuxuryLobbyImg,
-    link: '/services/workplace-experience',
+    link: '/sectors/hospitality',
   },
   {
     id: 'healthcare',

@@ -50,7 +50,7 @@ export const heroSlides = [
     description: 'Specialised facility operations for pharmaceutical manufacturing plants, biotech formulation labs, and ISO-classified cleanrooms with continuous environmental monitoring.',
     primaryCta: {
       text: 'Explore Pharma Solutions',
-      url: '/sectors/manufacturing',
+      url: '/services/pharmaceutical-facility-management',
     },
     secondaryLink: {
       text: 'Quality & QHSE compliance',
@@ -71,7 +71,7 @@ export const heroSlides = [
     },
     secondaryLink: {
       text: 'Front of house services',
-      url: '/services/front-of-house',
+      url: '/services/front-of-house-concierge',
     },
     image: slide4Image,
     imageAlt: 'NEXAAGEN Luxury Hotel Facility Operations & Hospitality Services',
@@ -84,11 +84,11 @@ export const heroSlides = [
     description: 'Round-the-clock MEP engineering, central chiller plant operations, electrical switchgear maintenance, and predictive diagnostics ensuring 99.98% statutory equipment uptime.',
     primaryCta: {
       text: 'Explore Engineering Services',
-      url: '/services/hard-fm-engineering',
+      url: '/services/hvac-electrical-mechanical-maintenance',
     },
     secondaryLink: {
       text: 'Energy & sustainability roadmap',
-      url: '/services/carbon-and-energy-management',
+      url: '/services/carbon-energy-management',
     },
     image: slide5Image,
     imageAlt: 'NEXAAGEN HVAC Engineering & Central Chiller Plant Operations',

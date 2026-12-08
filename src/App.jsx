@@ -201,6 +201,9 @@ export default function App() {
             <Route path="/case-studies" element={<CaseStudies />} />
             <Route path="/customer-stories" element={<CaseStudies />} />
             <Route path="/in/customer-stories" element={<CaseStudies />} />
+            <Route path="/news" element={<NewsMedia />} />
+            <Route path="/news-media" element={<NewsMedia />} />
+            <Route path="/news/:newsId" element={<NewsDetail />} />
             <Route path="/news/case-studies" element={<CaseStudies />} />
             <Route path="/news/customer-stories" element={<CaseStudies />} />
             <Route path="/news-media/case-studies" element={<CaseStudies />} />

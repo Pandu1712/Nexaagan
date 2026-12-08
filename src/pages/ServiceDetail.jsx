@@ -1,5 +1,5 @@
 import React from 'react';
-import { useParams, Link, Navigate } from 'react-router-dom';
+import { useParams, useLocation, Link, Navigate } from 'react-router-dom';
 import { ArrowRight, CheckCircle2, ShieldCheck, Wrench, Building2 } from 'lucide-react';
 import { servicesData } from '../data/servicesData';
 import { sectorsData } from '../data/sectorsData';
@@ -16,13 +16,23 @@ import PestControlContent from '../components/services/PestControlContent';
 import FrontOfHouseContent from '../components/services/FrontOfHouseContent';
 
 export default function ServiceDetail() {
-  const { serviceId } = useParams();
+  const { serviceId: paramServiceId } = useParams();
+  const location = useLocation();
+  const rawServiceId = paramServiceId || location.pathname.replace(/^\/+|\/+$/g, '');
 
-  // Support both slug conventions (with or without 'and')
-  const normalizedId = serviceId === 'front-of-house-and-concierge' ? 'front-of-house-concierge' : serviceId;
+  // Support all slug conventions (with or without 'and', short aliases, and legacy slugs)
+  const aliasMap = {
+    'front-of-house': 'front-of-house-concierge',
+    'front-of-house-and-concierge': 'front-of-house-concierge',
+    'workplace-experience': 'front-of-house-concierge',
+    'carbon-and-energy-management': 'carbon-energy-management',
+    'hard-fm-engineering': 'hvac-electrical-mechanical-maintenance',
+  };
+  const serviceId = aliasMap[rawServiceId] || rawServiceId;
+  const normalizedId = serviceId;
 
-  const service = servicesData.find((s) => s.id === normalizedId || s.id === serviceId)
-    || servicesData.find((s) => s.slugAliases && s.slugAliases.includes(serviceId));
+  const service = servicesData.find((s) => s.id === normalizedId || s.id === rawServiceId)
+    || servicesData.find((s) => s.slugAliases && (s.slugAliases.includes(normalizedId) || s.slugAliases.includes(rawServiceId)));
 
   // Specialized view for Pest Control matching all 10 reference sections
   if (serviceId === 'pest-control') {

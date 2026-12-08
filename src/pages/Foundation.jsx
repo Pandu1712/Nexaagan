@@ -255,7 +255,7 @@ export default function Foundation() {
               <span>Regional Foundation Spotlight</span>
             </div>
 
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
+            <h2 className="text-xl sm:text-2xl lg:text-[28px] xl:text-3xl font-heading font-bold text-brand-navy tracking-tight leading-tight whitespace-normal xl:whitespace-nowrap">
               NEXAAGEN Community Foundation (India)
             </h2>
 

@@ -403,39 +403,6 @@ export default function ESG() {
         </div>
       </section>
 
-      {/* SECTION 7: CONNECT WITH OUR ESG TEAM (Reference Image 7) */}
-      <section className="py-3 sm:py-5 container-custom">
-        <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden bg-[#0A192F] text-white p-6 sm:p-8 lg:p-10 text-center shadow-xl">
-          {/* Subtle dotted matrix globe aesthetic */}
-          <div
-            className="absolute inset-0 opacity-15 pointer-events-none"
-            style={{
-              backgroundImage: 'radial-gradient(#FFFFFF 1.2px, transparent 1.2px)',
-              backgroundSize: '24px 24px'
-            }}
-          />
-
-          <div className="relative z-10 max-w-3xl mx-auto space-y-5">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-white tracking-tight leading-tight">
-              Connect with our ESG team
-            </h2>
-
-            <p className="text-sm sm:text-base lg:text-lg text-slate-200 leading-relaxed font-normal max-w-2xl mx-auto text-justify-center">
-              We're ready to deliver the best experiences, productivity, practices, resilience and outcomes and we look forward to connecting with you and your team.
-            </p>
-
-            <div className="pt-2">
-              <Link
-                to="/contact"
-                className="inline-flex items-center px-8 py-3 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300 group"
-              >
-                <span>Contact Our ESG Team</span>
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* ESG POLICY MODAL */}
       {showPolicyModal && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm animate-in fade-in duration-200">

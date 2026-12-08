@@ -308,18 +308,18 @@ NEXAAGEN installed building IoT telemetry sensors that automatically regulate ve
         </div>
 
         {/* Commitment Cards Strip / Horizontal Gallery */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-4 sm:gap-5">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-3 sm:gap-4">
           {commitments.map((item, idx) => {
             const isSelected = activeCommitmentIndex === idx;
             return (
               <div
                 key={item.id}
                 onClick={() => setActiveCommitmentIndex(idx)}
-                className={`relative rounded-3xl overflow-hidden cursor-pointer transition-all duration-500 group ${
+                className={`relative rounded-2xl overflow-hidden cursor-pointer transition-all duration-500 group h-[210px] sm:h-[230px] lg:h-[250px] ${
                   isSelected 
-                    ? 'lg:col-span-2 shadow-2xl ring-2 ring-[#FF5722]' 
+                    ? 'lg:col-span-2 shadow-xl ring-2 ring-[#D4AF37]' 
                     : 'lg:col-span-1 opacity-85 hover:opacity-100 shadow-md hover:shadow-lg'
-                } aspect-[3/5] sm:aspect-[3/4] lg:aspect-[2/3]`}
+                }`}
               >
                 <img
                   src={item.image}
@@ -327,25 +327,25 @@ NEXAAGEN installed building IoT telemetry sensors that automatically regulate ve
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 />
 
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/40 to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#240046]/90 via-[#240046]/35 to-transparent" />
 
                 {/* Number Badge */}
-                <div className="absolute top-4 left-4">
-                  <div className={`w-8 h-8 rounded-full text-xs font-bold flex items-center justify-center shadow-md transition-colors ${
+                <div className="absolute top-3 left-3">
+                  <div className={`w-7 h-7 rounded-full text-[11px] font-bold flex items-center justify-center shadow-md transition-colors ${
                     isSelected 
-                      ? 'bg-[#FF5722] text-white' 
-                      : 'bg-white/80 backdrop-blur text-slate-800'
+                      ? 'bg-[#D4AF37] text-[#240046]' 
+                      : 'bg-white/85 backdrop-blur text-[#3B0764]'
                   }`}>
                     {item.number}
                   </div>
                 </div>
 
                 {/* Bottom Content */}
-                <div className="absolute bottom-4 left-4 right-4 text-white space-y-1">
-                  <h3 className="text-base sm:text-lg font-heading font-bold leading-tight drop-shadow-sm">
+                <div className="absolute bottom-3 left-3 right-3 text-white space-y-0.5">
+                  <h3 className="text-sm sm:text-base font-heading font-bold leading-tight drop-shadow-sm">
                     {item.title}
                   </h3>
-                  <p className="text-xs text-slate-200 line-clamp-2 leading-snug font-normal drop-shadow">
+                  <p className="text-[11px] text-slate-200 line-clamp-2 leading-snug font-normal drop-shadow">
                     {item.subtitle}
                   </p>
                 </div>

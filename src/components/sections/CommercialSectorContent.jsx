@@ -153,21 +153,21 @@ export default function CommercialSectorContent() {
       image: '/assets/sectors/esg-environmental-forest.jpg',
       description:
         'We are committed to environmental stewardship, focusing on sustainable practices and reducing our ecological footprint across commercial properties.',
-      link: '/esg',
+      link: '/esg/environmental',
     },
     {
       title: 'Social',
       image: '/assets/sectors/esg-social-colleague.jpg',
       description:
         'Fostering a socially responsible environment, prioritising community engagement, employee well-being, and ethical practices in commercial workplaces.',
-      link: '/esg',
+      link: '/esg/social',
     },
     {
       title: 'Governance',
       image: '/assets/sectors/esg-governance-architecture.jpg',
       description:
-        'Upholds robust governance, ensuring transparency, accountability, and ethical integrity across all global business operations.',
-      link: '/esg',
+        'Upholds robust governance, ensuring transparency, accountability, and ethical integrity across all operations.',
+      link: '/esg/governance',
     },
   ];
 

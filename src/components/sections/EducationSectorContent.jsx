@@ -111,19 +111,19 @@ export default function EducationSectorContent() {
       title: 'Environmental',
       image: 'https://images.unsplash.com/photo-1598838909554-7ed3ccba096d?auto=format&fit=crop&w=1200&q=80',
       description: 'We are committed to environmental stewardship, focusing on sustainable practices and reducing our ecological footprint across educational estates.',
-      link: '/esg',
+      link: '/esg/environmental',
     },
     {
       title: 'Social',
       image: 'https://images.unsplash.com/photo-1598836202461-9794ed188e80?auto=format&fit=crop&w=1200&q=80',
       description: 'Fostering a socially responsible environment, prioritising community engagement, employee well-being, and ethical practices in education.',
-      link: '/esg',
+      link: '/esg/social',
     },
     {
       title: 'Governance',
       image: 'https://images.unsplash.com/photo-1598838138135-4b1686d442e3?auto=format&fit=crop&w=1200&q=80',
-      description: 'Upholds robust governance, ensuring transparency, accountability, and ethical integrity across all global operations and statutory audits.',
-      link: '/esg',
+      description: 'Upholds robust governance, ensuring transparency, accountability, and ethical integrity across all operations and statutory audits.',
+      link: '/esg/governance',
     },
   ];
 

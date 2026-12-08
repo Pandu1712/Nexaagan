@@ -460,9 +460,10 @@ export default function EducationSectorContent() {
           {/* 3 Elevated Pillar Cards */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
             {esgCards.map((card, idx) => (
-              <div
+              <Link
                 key={idx}
-                className="bg-white rounded-3xl sm:rounded-[32px] overflow-hidden border border-slate-200/70 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group"
+                to={card.link}
+                className="card-fx bg-white rounded-3xl sm:rounded-[32px] overflow-hidden border border-slate-200/70 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group cursor-pointer"
               >
                 {/* Image */}
                 <div className="relative aspect-[16/11] overflow-hidden bg-slate-100">
@@ -481,14 +482,13 @@ export default function EducationSectorContent() {
                       <h3 className="text-xl sm:text-2xl font-heading font-bold text-brand-navy tracking-tight">
                         {card.title}
                       </h3>
-                      {/* Red-Orange Circular Arrow Button */}
-                      <Link
-                        to={card.link}
-                        className="w-9 h-9 rounded-full bg-gradient-to-r from-[#FF5722] to-[#D8232A] text-white flex items-center justify-center shadow-md hover:scale-105 transition-transform"
-                        aria-label={`Learn more about ${card.title}`}
+                      {/* Circular Arrow Button */}
+                      <span
+                        className="w-9 h-9 rounded-full bg-gradient-to-r from-[#3B0764] to-[#240046] text-[#D4AF37] flex items-center justify-center shadow-md group-hover:scale-105 transition-transform"
+                        aria-hidden="true"
                       >
                         <ArrowUpRight className="w-4 h-4" />
-                      </Link>
+                      </span>
                     </div>
 
                     <p className="text-slate-600 text-xs sm:text-sm leading-relaxed line-clamp-3">
@@ -496,7 +496,7 @@ export default function EducationSectorContent() {
                     </p>
                   </div>
                 </div>
-              </div>
+              </Link>
             ))}
           </div>
 

@@ -514,36 +514,34 @@ export default function CommercialSectorContent() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
             {esgCards.map((card, idx) => (
-              <div
+              <Link
                 key={idx}
-                className="bg-white rounded-3xl overflow-hidden shadow-sm border border-[#EAEAEA] flex flex-col hover:shadow-md transition-shadow duration-300"
+                to={card.link}
+                className="card-fx bg-white rounded-3xl overflow-hidden shadow-sm border border-[#EAEAEA] flex flex-col hover:shadow-md transition-all duration-300 group cursor-pointer"
               >
                 <div className="h-60 overflow-hidden">
                   <img
                     src={card.image}
                     alt={card.title}
-                    className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                 </div>
                 <div className="p-7 flex-1 flex flex-col justify-between">
                   <div>
                     <div className="flex items-center justify-between mb-3">
-                      <h4 className="text-2xl font-bold text-[#1E293B]">
+                      <h4 className="text-2xl font-bold text-[#1E293B] group-hover:text-brand-navy transition-colors">
                         {card.title}
                       </h4>
-                      <Link
-                        to={card.link}
-                        className="w-9 h-9 rounded-full bg-gradient-to-r from-[#E03A00] to-[#FF5E00] flex items-center justify-center text-white hover:brightness-110 transition-all shadow-sm"
-                      >
+                      <span className="w-9 h-9 rounded-full bg-gradient-to-r from-[#3B0764] to-[#240046] flex items-center justify-center text-[#D4AF37] group-hover:scale-110 transition-all shadow-sm">
                         <ArrowUpRight className="w-5 h-5" />
-                      </Link>
+                      </span>
                     </div>
                     <p className="text-sm text-slate-600 leading-relaxed">
                       {card.description}
                     </p>
                   </div>
                 </div>
-              </div>
+              </Link>
             ))}
           </div>
         </div>

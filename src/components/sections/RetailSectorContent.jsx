@@ -571,7 +571,7 @@ export default function RetailSectorContent() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
             
             {/* Environmental */}
-            <div className="bg-[#F8F9FA] rounded-3xl overflow-hidden border border-slate-200/60 shadow-sm flex flex-col group hover:shadow-xl transition-all duration-300">
+            <Link to="/esg/environmental" className="card-fx bg-[#F8F9FA] rounded-3xl overflow-hidden border border-slate-200/60 shadow-sm flex flex-col group hover:shadow-xl transition-all duration-300 cursor-pointer">
               <div className="relative aspect-[16/10] overflow-hidden">
                 <img
                   src="/assets/sectors/retail-plaza-exterior.jpg"
@@ -590,15 +590,15 @@ export default function RetailSectorContent() {
                   </p>
                 </div>
                 <div className="pt-2 flex justify-end">
-                  <span className="w-9 h-9 rounded-full bg-gradient-to-r from-[#FF5722] to-[#D8232A] text-white flex items-center justify-center shadow-md group-hover:scale-110 transition-transform">
+                  <span className="w-9 h-9 rounded-full bg-gradient-to-r from-[#3B0764] to-[#240046] text-[#D4AF37] flex items-center justify-center shadow-md group-hover:scale-110 transition-transform">
                     <ArrowUpRight className="w-4 h-4" />
                   </span>
                 </div>
               </div>
-            </div>
+            </Link>
 
             {/* Social */}
-            <div className="bg-[#F8F9FA] rounded-3xl overflow-hidden border border-slate-200/60 shadow-sm flex flex-col group hover:shadow-xl transition-all duration-300">
+            <Link to="/esg/social" className="card-fx bg-[#F8F9FA] rounded-3xl overflow-hidden border border-slate-200/60 shadow-sm flex flex-col group hover:shadow-xl transition-all duration-300 cursor-pointer">
               <div className="relative aspect-[16/10] overflow-hidden">
                 <img
                   src="/assets/sectors/retail-operations-team.jpg"
@@ -617,15 +617,15 @@ export default function RetailSectorContent() {
                   </p>
                 </div>
                 <div className="pt-2 flex justify-end">
-                  <span className="w-9 h-9 rounded-full bg-gradient-to-r from-[#FF5722] to-[#D8232A] text-white flex items-center justify-center shadow-md group-hover:scale-110 transition-transform">
+                  <span className="w-9 h-9 rounded-full bg-gradient-to-r from-[#3B0764] to-[#240046] text-[#D4AF37] flex items-center justify-center shadow-md group-hover:scale-110 transition-transform">
                     <ArrowUpRight className="w-4 h-4" />
                   </span>
                 </div>
               </div>
-            </div>
+            </Link>
 
             {/* Governance */}
-            <div className="bg-[#F8F9FA] rounded-3xl overflow-hidden border border-slate-200/60 shadow-sm flex flex-col group hover:shadow-xl transition-all duration-300">
+            <Link to="/esg/governance" className="card-fx bg-[#F8F9FA] rounded-3xl overflow-hidden border border-slate-200/60 shadow-sm flex flex-col group hover:shadow-xl transition-all duration-300 cursor-pointer">
               <div className="relative aspect-[16/10] overflow-hidden">
                 <img
                   src="/assets/sectors/sector-retail.jpg"
@@ -644,12 +644,12 @@ export default function RetailSectorContent() {
                   </p>
                 </div>
                 <div className="pt-2 flex justify-end">
-                  <span className="w-9 h-9 rounded-full bg-gradient-to-r from-[#FF5722] to-[#D8232A] text-white flex items-center justify-center shadow-md group-hover:scale-110 transition-transform">
+                  <span className="w-9 h-9 rounded-full bg-gradient-to-r from-[#3B0764] to-[#240046] text-[#D4AF37] flex items-center justify-center shadow-md group-hover:scale-110 transition-transform">
                     <ArrowUpRight className="w-4 h-4" />
                   </span>
                 </div>
               </div>
-            </div>
+            </Link>
 
           </div>
 

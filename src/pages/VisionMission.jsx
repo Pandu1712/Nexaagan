@@ -131,10 +131,10 @@ export default function VisionMission() {
       {/* SECTION 2: VISION - BECOMING THE BEST (Screenshot 2)                      */}
       {/* ========================================================================= */}
       <section className="py-4 sm:py-6 container-custom">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
-          {/* Left Column: Group CEO Portrait */}
-          <div className="lg:col-span-5 flex justify-center lg:justify-start">
-            <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+          {/* Left Column: Image */}
+          <div className="lg:col-span-5">
+            <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/4] sm:aspect-[5/4] lg:aspect-[4/4] max-h-[440px] w-full border border-slate-100 group">
               <img
                 src="https://images.unsplash.com/photo-1598301797794-c83c76aab687?auto=format&fit=crop&w=1200&q=80"
                 alt="NEXAAGEN Group CEO"
@@ -188,7 +188,7 @@ export default function VisionMission() {
       {/* ========================================================================= */}
       <section className="py-4 sm:py-6 bg-transparent border-y border-slate-100">
         <div className="container-custom">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             {/* Left Column: Narrative Copy */}
             <div className="lg:col-span-7 space-y-6">
               <h2 className="text-xl sm:text-2xl lg:text-3xl xl:text-[34px] font-heading font-bold text-brand-navy tracking-tight leading-snug">
@@ -209,8 +209,8 @@ export default function VisionMission() {
             </div>
 
             {/* Right Column: Frontline Colleague Photo */}
-            <div className="lg:col-span-5 flex justify-center lg:justify-end">
-              <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
+            <div className="lg:col-span-5">
+              <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/4] sm:aspect-[5/4] lg:aspect-[4/4] max-h-[440px] w-full border border-slate-100 group">
                 <img
                   src="https://images.unsplash.com/photo-1593787637014-f2cfe8f6f2fa?auto=format&fit=crop&w=1200&q=80"
                   alt="NEXAAGEN Frontline Colleague delivering excellence"
@@ -300,7 +300,7 @@ export default function VisionMission() {
       {/* ========================================================================= */}
       <section className="py-4 sm:py-6 bg-transparent border-y border-slate-100">
         <div className="container-custom">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             {/* Left Column: Best Productivity Copy */}
             <div className="lg:col-span-7 space-y-5">
               <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
@@ -380,7 +380,7 @@ export default function VisionMission() {
       {/* ========================================================================= */}
       <section className="py-4 sm:py-6 bg-transparent border-y border-slate-100">
         <div className="container-custom">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             {/* Left Column: Best Resilience Copy */}
             <div className="lg:col-span-7 space-y-5">
               <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">

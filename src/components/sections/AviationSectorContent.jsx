@@ -381,7 +381,7 @@ export default function AviationSectorContent() {
                 Through rigorous Planned Preventative Maintenance (PPM) and predictive asset monitoring, we prevent critical failure before it happens—ensuring that runway lighting, baggage x-ray belts, escalators, and automated boarding gates function flawlessly.
               </p>
               <p>
-                We align with ISO 55001 asset management frameworks to extend the operational lifecycle of multi-million dollar terminal assets while reducing energy waste and carbon emissions.
+                We align with ISO 55001 asset management frameworks to extend the operational lifecycle of high-value multi-crore rupee terminal assets while reducing energy waste and carbon emissions.
               </p>
             </div>
           </div>

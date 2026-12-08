@@ -38,7 +38,7 @@ export const sectorsData = [
         description: "Global operating frameworks set clear requirements for audit control, critical supplier governance, and compliance across all locations. Local trained teams execute consistently to international standards."
       }
     ],
-    overview: "In hyperscale and colocation data centres, downtime is measured in hundreds of thousands of dollars per minute. NEXAAGEN provides Tier III and Tier IV certified critical engineering teams managing UPS systems, generators, chilled water loops, and clean-agent fire suppression.",
+    overview: "In hyperscale and colocation data centres, downtime is measured in lakhs of rupees per minute. NEXAAGEN provides Tier III and Tier IV certified critical engineering teams managing UPS systems, generators, chilled water loops, and clean-agent fire suppression.",
     introHeading: "Mission critical resilience where failure is not an option",
     introParagraphs: [
       "The explosion of cloud computing and artificial intelligence has pushed data centre power densities to historic highs. Managing this requires deep thermal engineering, rigorous change-management protocols, and meticulous preventive maintenance.",

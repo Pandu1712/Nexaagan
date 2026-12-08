@@ -279,31 +279,31 @@ export default function HardServicesContent({ service }) {
       {/* ============================================================== */}
       <section className="section-padding bg-transparent">
         <div className="container-custom">
-          <div className="w-full max-w-4xl text-left mb-8">
+          <div className="w-full max-w-4xl text-left mb-5">
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
               Powered by people, Enabled by tech.
             </h2>
-            <p className="mt-3 text-slate-500 text-sm sm:text-base font-medium">
+            <p className="mt-2 text-slate-500 text-sm sm:text-base font-medium">
               Proven technical capability at scale
             </p>
           </div>
 
-          {/* 4 Stat Cards */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          {/* 4 Compact Stat Cards */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {statCards.map((card, idx) => (
               <div
                 key={idx}
-                className="bg-slate-50/70 rounded-3xl p-8 border border-slate-100 hover:border-slate-200 hover:bg-white hover:shadow-lg transition-all duration-300 flex flex-col justify-between group"
+                className="card-fx bg-[#F3EAF3] hover:bg-[#FAF5FC] rounded-2xl p-5 shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between group"
               >
                 <div>
-                  <div className="w-10 h-10 rounded-full bg-orange-100/80 text-brand-orange flex items-center justify-center mb-8 group-hover:bg-brand-orange group-hover:text-white transition-all shadow-sm">
-                    <ArrowRight className="w-4 h-4" />
+                  <div className="w-8 h-8 rounded-full bg-[#3B0764] text-[#D4AF37] flex items-center justify-center mb-4 group-hover:scale-110 transition-all shadow-sm">
+                    <ArrowRight className="w-3.5 h-3.5" />
                   </div>
-                  <div className="text-3xl sm:text-4xl font-heading font-extrabold text-[#D8232A] tracking-tight">
+                  <div className="text-2xl sm:text-3xl font-heading font-extrabold text-[#3B0764] tracking-tight">
                     {card.value}
                   </div>
                 </div>
-                <p className="text-xs sm:text-sm text-slate-600 font-medium leading-relaxed mt-4">
+                <p className="text-xs text-[#4C2A69] font-medium leading-relaxed mt-2">
                   {card.label}
                 </p>
               </div>

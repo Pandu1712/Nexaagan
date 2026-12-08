@@ -17,7 +17,7 @@ export default function ESGCommitmentCard() {
       id: 'communities',
       icon: Users,
       title: 'Supporting best communities',
-      description: 'With 1,500+ colleagues across India, we have a responsibility to the communities in which we operate and society as a whole. Learn more about our community outreach, DE&I and People into Work scheme.',
+      description: 'With 150+ colleagues across Hyderabad, we have a responsibility to the communities in which we operate and society as a whole. Learn more about our community outreach, DE&I and People into Work scheme.',
       link: '/esg#social',
     },
     {

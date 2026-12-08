@@ -123,7 +123,7 @@ export default function QHSE() {
             </h2>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-              Globally, we have more than 1,500 colleagues across the NEXAAGEN business, and it's essential we take a proactive approach to health. After all, part of our mission is to help make people the best they can be, and this applies as much to our own colleagues as our customers, employees, visitors and clients!
+              Globally, we have more than 150 colleagues across the NEXAAGEN business, and it's essential we take a proactive approach to health. After all, part of our mission is to help make people the best they can be, and this applies as much to our own colleagues as our customers, employees, visitors and clients!
             </p>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
@@ -193,7 +193,7 @@ export default function QHSE() {
             </h2>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-              As a global organisation responsible for 1,500 colleagues and over 180 customers, we understand the opportunity we have to impact the world around us positively, from changing approaches to supply chains to using environmentally friendly cleaning products.
+              As a global organisation responsible for 150+ colleagues and over 25 customers, we understand the opportunity we have to impact the world around us positively, from changing approaches to supply chains to using environmentally friendly cleaning products.
             </p>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">

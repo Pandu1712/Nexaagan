@@ -393,7 +393,7 @@ export default function Technology() {
           <div className="relative z-10 p-5 sm:p-8 lg:p-10 max-w-2xl ml-4 sm:ml-8 lg:ml-12 my-4">
             <div className="bg-white/95 backdrop-blur-md rounded-2xl sm:rounded-3xl p-5 sm:p-7 shadow-2xl border border-white/40">
               <p className="text-base sm:text-lg text-slate-800 leading-relaxed font-medium mb-6 italic">
-                “Technology has an pivotal role to play within facilities services and helping shape the future for NEXAAGEN customers and colleagues. Our unique proposition of 125 years experience combined with innovation and technology, gives our customers a competitive advantage.”
+                “Technology has an pivotal role to play within facilities services and helping shape the future for NEXAAGEN customers and colleagues. Our unique proposition of 10+ years experience combined with innovation and technology, gives our customers a competitive advantage.”
               </p>
 
               <div className="flex items-center space-x-4 border-t border-slate-100 pt-4">

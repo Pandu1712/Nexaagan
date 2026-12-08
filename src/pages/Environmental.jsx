@@ -105,7 +105,7 @@ export default function Environmental() {
             </h1>
 
             <p className="text-xs sm:text-sm text-[#4C2A69] leading-relaxed font-normal">
-              With 1,500+ colleagues across India, we embed energy efficiency, waste reduction, and safer chemistry into every facility we manage.
+              With 150+ colleagues across Hyderabad, we embed energy efficiency, waste reduction, and safer chemistry into every facility we manage.
             </p>
 
             <div className="pt-1 flex flex-wrap gap-2.5">

@@ -33,12 +33,12 @@ export default function FrontOfHouseContent({ service }) {
   // Section 2: Numbers/Stats (Screenshot 2)
   const stats = [
     {
-      value: '124yrs',
+      value: '10+ Yrs',
       label: 'Experience in front of house guest services',
       icon: ShieldCheck
     },
     {
-      value: '10m+',
+      value: '50,000+',
       label: 'Guests greeted and guided every year',
       icon: Users
     },
@@ -48,7 +48,7 @@ export default function FrontOfHouseContent({ service }) {
       icon: UserCheck
     },
     {
-      value: '2,500+',
+      value: '150+',
       label: 'Hospitality trained professionals on board',
       icon: Award
     }

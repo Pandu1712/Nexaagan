@@ -159,7 +159,7 @@ export default function FacilitiesManagementContent({ service }) {
     },
     {
       q: 'Can you share case studies showcasing successful facilities management projects you\'ve undertaken?',
-      a: 'Certainly. We manage over 1,200 facilities across India, including 99.999% uptime delivery for hyperscale data centres, 40% energy reduction for commercial towers in Hyderabad, and sterile infection control across multi-city hospital networks. Detailed case studies are available upon request.'
+      a: 'Certainly. We manage over 25 facilities across Hyderabad, including 99.999% uptime delivery for hyperscale data centres, 40% energy reduction for commercial towers in Hyderabad, and sterile infection control across multi-city hospital networks. Detailed case studies are available upon request.'
     }
   ];
 

@@ -36,22 +36,22 @@ export default function CleaningContent({ service }) {
   // Section 2: Numbers/Stats (Screenshot 2)
   const stats = [
     {
-      value: '25+ Yrs',
+      value: '10+ Yrs',
       label: 'Cleaning history and market leadership',
       icon: Clock
     },
     {
-      value: '1,500+',
+      value: '150+',
       label: 'Site cleans completed globally every day',
       icon: Globe
     },
     {
-      value: '65,000+',
+      value: '2,500+',
       label: 'In-house colleagues in our cleaning team',
       icon: Users
     },
     {
-      value: '2,700+',
+      value: '25+',
       label: 'Tonnes of refuse collected for recycling',
       icon: Recycle
     }
@@ -124,7 +124,7 @@ export default function CleaningContent({ service }) {
       tag: 'Venues and events',
       title: 'Creating custom solutions for the NEC Spring Fair – delivering best experience and outcomes',
       image: 'https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=80',
-      summary: 'Mobilising 180+ event sanitization operatives, handling over 60,000 daily visitors, and diverting 94% of exhibition waste from landfill through smart recycling.'
+      summary: 'Mobilising 35+ event sanitization operatives, handling over 5,000 daily visitors, and diverting 94% of exhibition waste from landfill through smart recycling.'
     },
     {
       id: 'multi-site-logistics',
@@ -209,7 +209,7 @@ export default function CleaningContent({ service }) {
     },
     {
       q: 'Can you provide examples or case studies of your cleaning work in similar businesses or industries?',
-      a: 'Certainly. We manage enterprise cleaning contracts across pharmaceutical manufacturing cleanrooms adhering to ISO Grade B standards, national event venues handling 60,000+ daily attendees, and pan-India logistics campuses. Case studies and references can be shared upon request.'
+      a: 'Certainly. We manage enterprise cleaning contracts across pharmaceutical manufacturing cleanrooms adhering to ISO Grade B standards, national event venues handling 5,000+ daily attendees, and pan-India logistics campuses. Case studies and references can be shared upon request.'
     },
     {
       q: 'Do you use environmentally friendly cleaning products?',
@@ -345,7 +345,7 @@ export default function CleaningContent({ service }) {
               Our cleaning services
             </h2>
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed mb-3">
-              Our global cleaning teams are responsible for making people and places the best they can be across thousands of locations, multiple times a day, every day of the year. We have 25+ years of history in cleaning innovation and we're looking forward to connecting with you to learn more about how we can help.
+              Our global cleaning teams are responsible for making people and places the best they can be across thousands of locations, multiple times a day, every day of the year. We have 10+ years of history in cleaning innovation and we're looking forward to connecting with you to learn more about how we can help.
             </p>
             <p className="text-sm sm:text-base font-semibold text-[#0066CC] hover:text-brand-orange transition-colors mb-5 cursor-pointer">
               <a href="#contact-form">Contact our team to find out more detail on any of the service areas below.</a>

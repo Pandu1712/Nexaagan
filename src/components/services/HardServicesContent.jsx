@@ -90,19 +90,19 @@ export default function HardServicesContent({ service }) {
   // Section 2: Stat Cards Data (Screenshot 2)
   const statCards = [
     {
-      value: '125 years',
+      value: '10+ years',
       label: 'Experience in technical services and innovation'
     },
     {
-      value: '850,000+',
+      value: '2,500+',
       label: 'Technical inspections globally each year'
     },
     {
-      value: '10,000+',
+      value: '150+',
       label: 'Technical experts'
     },
     {
-      value: '1,500+',
+      value: '80+',
       label: 'Trained engineers'
     }
   ];

@@ -13,7 +13,7 @@ export const sectorsData = [
     stats: [
       { value: "100+", label: "Data Centres Managed Globally" },
       { value: "3 Million", label: "Sq. ft. of Technical Space Maintained" },
-      { value: "1,000+", label: "Hours of Live Data Centre Cleaning" },
+      { value: "250+", label: "Hours of Live Data Centre Cleaning" },
       { value: "Class 8", label: "Cleaning - BS EN 14644 Cleanroom Environment" }
     ],
     whyChooseHeading: "Why Leading Data Centres Choose NEXAAGEN",
@@ -559,7 +559,7 @@ export const sectorsData = [
       "NEXAAGEN’s higher education team balances student-friendly hospitality with scheduled lecture hall deep-cleaning, student residence turnarounds during summer breaks, and grounds keeping for heritage architecture."
     ],
     keyBenefits: [
-      { title: "Summer Turnaround Rapid Mobilization", desc: "Fast-track refurbishment and cleaning of 10,000+ student rooms in 6 weeks." },
+      { title: "Summer Turnaround Rapid Mobilization", desc: "Fast-track refurbishment and cleaning of 500+ student rooms in 6 weeks." },
       { title: "Campus-Wide Net Zero Roadmaps", desc: "Solar panel maintenance, district heating tuning, and biodiversity groundskeeping." },
       { title: "Safeguarding & Student Welfare Trained", desc: "Friendly security and concierge teams trained in student mental wellness." },
       { title: "Smart Locker & Parcel Logistics", desc: "Automated student parcel delivery hubs reducing front-desk congestion." }

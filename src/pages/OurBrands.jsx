@@ -33,10 +33,10 @@ export default function OurBrands() {
       service: 'Facilities Management',
       logoText: 'NEXAAGEN',
       logoSubtext: 'integrated fm',
-      description: 'NEXAAGEN IFM is our core integrated facilities management division across India with 1,500+ deployed colleagues.',
+      description: 'NEXAAGEN IFM is our core integrated facilities management division across India with 150+ deployed colleagues.',
       image: 'https://images.unsplash.com/photo-1572021335469-31706a17aaef?auto=format&fit=crop&w=1200&q=80',
       longBio: 'NEXAAGEN delivers end-to-end integrated facilities services across India, providing cleanroom housekeeping, technical MEP engineering, and audit-ready compliance to pharmaceutical plants, hospitals, and commercial campuses.',
-      keyMetrics: ['1,500+ Colleagues', 'Pan-India Coverage', 'Audit-Ready FM']
+      keyMetrics: ['150+ Colleagues', 'Pan-India Coverage', 'Audit-Ready FM']
     },
     {
       id: '1m',

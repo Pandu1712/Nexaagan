@@ -29,7 +29,7 @@ export default function HistoryHeritage() {
       author: 'Valerie Dale',
       date: '05 Jan, 2024',
       image: 'https://images.unsplash.com/photo-1544016768-982d1554f0b9?auto=format&fit=crop&w=1200&q=80',
-      content: `Listening to our 1,500 frontline colleagues is central to NEXAAGEN's culture of mutual respect, equality, and operational excellence.
+      content: `Listening to our 150+ frontline colleagues is central to NEXAAGEN's culture of mutual respect, equality, and operational excellence.
 
 Our annual group-wide colleague survey provides every team member with a direct, confidential channel to share feedback, propose improvements, and help shape working conditions.
 
@@ -76,7 +76,7 @@ The CEO also outlined upcoming milestones for 2024–2026, focusing on automated
       image: 'https://images.unsplash.com/photo-1795180138375-5f25eef9dd37?auto=format&fit=crop&w=800&q=80',
       content: `The landmark consolidation between premier regional facility management operators has officially concluded, solidifying NEXAAGEN as one of the world's most formidable integrated enterprise service partners.
 
-With strong operational scale across Hyderabad and a workforce surpassing 1,500 colleagues, the unified company brings together deep sector specialisms across healthcare hygiene, hyperscale data centres, passenger transit terminals, and corporate headquarter campuses.`
+With strong operational scale across Hyderabad and a workforce surpassing 150 colleagues, the unified company brings together deep sector specialisms across healthcare hygiene, hyperscale data centres, passenger transit terminals, and corporate headquarter campuses.`
     }
   ];
 
@@ -116,7 +116,7 @@ With strong operational scale across Hyderabad and a workforce surpassing 1,500 
               </h1>
 
               <p className="text-slate-600 text-xs sm:text-sm leading-relaxed font-normal">
-                Beginning as a modest one-person cleaning operation in 1900, we've expanded globally, now encompassing a diverse team of over 1,500 colleagues in facilities management worldwide.
+                Beginning as a modest one-person cleaning operation in 1900, we've expanded globally, now encompassing a diverse team of over 150 colleagues in facilities management worldwide.
               </p>
             </div>
           </div>
@@ -212,7 +212,7 @@ With strong operational scale across Hyderabad and a workforce surpassing 1,500 
                 {
                   num: '02',
                   title: 'One person and a vision',
-                  text: 'A vision of a customer-focused business set the stage for over a century of extraordinary growth and evolution. A founder ahead of their time likely never imagined that this small venture would transform into the global business it is today. Today, NEXAAGEN is a testament to that vision, with a team of over 1,500 serving over 180 customers.',
+                  text: 'A vision of a customer-focused business set the stage for over a century of extraordinary growth and evolution. A founder ahead of their time likely never imagined that this small venture would transform into the global business it is today. Today, NEXAAGEN is a testament to that vision, with a team of over 150 serving over 25 customers.',
                 },
                 {
                   num: '03',
@@ -404,7 +404,7 @@ With strong operational scale across Hyderabad and a workforce surpassing 1,500 
                   Service is a science
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
-                  Company archives document dedicated supervisors with 25+ years of tenure declaring that facility service is a science. Meticulously calibrated chemical dilution, ergonomic tools, and contamination prevention protocols were far ahead of their time.
+                  Company archives document dedicated supervisors with 10+ years of tenure declaring that facility service is a science. Meticulously calibrated chemical dilution, ergonomic tools, and contamination prevention protocols were far ahead of their time.
                 </p>
               </div>
 

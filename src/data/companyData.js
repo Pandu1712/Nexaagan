@@ -27,10 +27,10 @@ export const companyData = {
   currentLocation: "#411, Flat No:201, Shree Nivasam, Mathrusri Nagar, Near Miyapur Metro Station, Miyapur, Hyderabad, 500 049",
   stats: [
     { value: "12+", label: "Indian Cities Served", description: "Operational footprint across key pharma & industrial clusters" },
-    { value: "1,500+", label: "Specialist Colleagues", description: "Engineers, facility leads, and sector technicians" },
-    { value: "180+", label: "Managed Sites", description: "Pharma plants, hospitals, industrial & commercial campuses" },
+    { value: "150+", label: "Specialist Colleagues", description: "Engineers, facility leads, and sector technicians" },
+    { value: "25+", label: "Managed Sites", description: "Pharma plants, hospitals, industrial & commercial campuses" },
     { value: "99.98%", label: "Critical Asset Uptime", description: "Guaranteed by preventive maintenance & SLA discipline" },
-    { value: "18M+", label: "Sq Ft Managed", description: "Clean, compliant environments maintained daily" },
+    { value: "1.2M+", label: "Sq Ft Managed", description: "Clean, compliant environments maintained daily" },
     { value: "38%", label: "Average Carbon Reduction", description: "Measured across client portfolios over 36 months" }
   ],
   values: [

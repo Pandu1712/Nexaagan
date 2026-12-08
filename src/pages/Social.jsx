@@ -89,7 +89,7 @@ export default function Social() {
             </h1>
 
             <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
-              With our team of 1,500 colleagues we have the opportunity to bring about positive and lasting change within the communities that we operate.
+              With our team of 150+ colleagues we have the opportunity to bring about positive and lasting change within the communities that we operate.
             </p>
 
             <div className="pt-1 flex flex-wrap gap-2.5">

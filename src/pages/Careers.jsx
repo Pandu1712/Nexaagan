@@ -115,7 +115,7 @@ Joining our business over two decades ago as an evening site technician, consist
             </h1>
 
             <p className="text-xs sm:text-sm text-[#4C2A69] leading-relaxed font-normal">
-              Ready to join our 1,500+ colleagues and support our mission to make people and places the best they can be?
+              Ready to join our 150+ colleagues and support our mission to make people and places the best they can be?
             </p>
 
             <div className="pt-1">
@@ -295,7 +295,7 @@ Joining our business over two decades ago as an evening site technician, consist
             </h2>
 
             <p className="text-slate-200 text-xs sm:text-sm lg:text-base leading-relaxed font-normal">
-              Find your career and join 1,500 worldwide colleagues on a mission to make people and places the best they can be.
+              Find your career and join 150+ Hyderabad colleagues on a mission to make people and places the best they can be.
             </p>
 
             <div className="pt-2">

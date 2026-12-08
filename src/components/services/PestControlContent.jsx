@@ -36,12 +36,12 @@ export default function PestControlContent({ service }) {
   // Section 2: Numbers/Stats (Screenshot 2)
   const stats = [
     {
-      value: '124yrs',
+      value: '10+ Yrs',
       label: 'Experience in technical services and innovation',
       icon: ShieldCheck
     },
     {
-      value: '180+',
+      value: '25+',
       label: 'Customers rely on our pest control services',
       icon: Users
     },

@@ -44,27 +44,27 @@ export default function Foundation() {
   const stats = [
     {
       icon: Target,
-      value: '180+',
+      value: '25+',
       label: 'People placed into sustainable work',
       desc: 'Overcoming significant social and economic barriers to gain long-term, meaningful employment.'
     },
     {
       icon: Clock,
-      value: '5,000hrs',
+      value: '500hrs',
       label: 'Coaching, mentoring and support given',
       desc: 'One-on-one mentorship, career readiness, and vocational guidance delivered by NEXAAGEN colleagues.'
     },
     {
       icon: Coins,
-      value: '₹1 Cr+',
-      subValue: '₹1.1Cr+ equivalent',
+      value: '₹10 Lakhs+',
+      subValue: '₹12 Lakhs+ equivalent',
       label: 'Donated or raised by NEXAAGEN and colleagues',
       desc: 'Direct fundraising, community matching initiatives, and grant disbursements to frontline partners.'
     },
     {
       icon: TrendingUp,
-      value: '₹30 Cr',
-      subValue: '₹32Cr+ equivalent',
+      value: '₹2 Cr',
+      subValue: '₹2.2 Cr+ equivalent',
       label: 'Proxy social impact and legacy value',
       desc: 'Quantified social return on investment (SROI) created across communities and local economies.'
     }
@@ -261,7 +261,7 @@ export default function Foundation() {
 
             <div className="space-y-3.5 text-slate-600 text-xs sm:text-sm lg:text-[15px] leading-relaxed font-normal">
               <p>
-                NEXAAGEN India, with over 1,500 dedicated colleagues, established its community foundation initiatives to support local neighbourhoods through volunteer work, skilling programmes, and essential equipment donations.
+                NEXAAGEN India, with over 150 dedicated colleagues, established its community foundation initiatives to support local neighbourhoods through volunteer work, skilling programmes, and essential equipment donations.
               </p>
 
               <p>

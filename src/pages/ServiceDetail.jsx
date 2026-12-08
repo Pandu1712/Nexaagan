@@ -221,8 +221,6 @@ export default function ServiceDetail() {
       {/* Hero Header (Enterprise Hero with Photography & Floating Card) */}
       <PageHero
         badge={service.category || "Enterprise Service"}
-        badgeLinkText="Explore deliverables"
-        badgeLinkUrl="#overview"
         title={service.title}
         description={service.tagline}
         image={service.heroImage}

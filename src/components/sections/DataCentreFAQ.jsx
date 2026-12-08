@@ -74,17 +74,17 @@ export default function DataCentreFAQ() {
         </div>
 
         {/* 2-Column FAQ Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-x-10 lg:gap-x-16 gap-y-6 sm:gap-y-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-x-10 lg:gap-x-16 gap-y-0">
 
           {/* Left Column (Items 1-4) */}
-          <div className="space-y-4 sm:space-y-6">
+          <div className="space-y-0">
             {leftColumnFAQs.map((faq, idx) => {
               const globalIndex = idx;
               const isOpen = openIndex === globalIndex;
               return (
                 <div
                   key={faq.id}
-                  className="border-b border-slate-200/80 pb-5 sm:pb-6 transition-colors"
+                  className="border-b border-[#3B0764]/15 hover:border-[#D4AF37] py-2.5 sm:py-3 transition-colors"
                 >
                   <button
                     onClick={() => toggleFAQ(globalIndex)}
@@ -125,14 +125,14 @@ export default function DataCentreFAQ() {
           </div>
 
           {/* Right Column (Items 5-8) */}
-          <div className="space-y-4 sm:space-y-6">
+          <div className="space-y-0">
             {rightColumnFAQs.map((faq, idx) => {
               const globalIndex = idx + 4;
               const isOpen = openIndex === globalIndex;
               return (
                 <div
                   key={faq.id}
-                  className="border-b border-slate-200/80 pb-5 sm:pb-6 transition-colors"
+                  className="border-b border-[#3B0764]/15 hover:border-[#D4AF37] py-2.5 sm:py-3 transition-colors"
                 >
                   <button
                     onClick={() => toggleFAQ(globalIndex)}

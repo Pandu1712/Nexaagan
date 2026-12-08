@@ -514,17 +514,17 @@ export default function EducationSectorContent() {
           </div>
 
           {/* 2-Column Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 lg:gap-x-16 gap-y-6 sm:gap-y-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 lg:gap-x-16 gap-y-0">
             
             {/* Left Column (Items 1, 3, 5) */}
-            <div className="space-y-4 sm:space-y-6">
+            <div className="space-y-0">
               {[educationFaqs[0], educationFaqs[2], educationFaqs[4]].map((faq, idx) => {
                 const globalIdx = idx * 2;
                 const isOpen = openFaqIndex === globalIdx;
                 return (
                   <div
                     key={faq.id}
-                    className="border-b border-slate-200/80 pb-5 sm:pb-6 transition-colors"
+                    className="border-b border-[#3B0764]/15 hover:border-[#D4AF37] py-2.5 sm:py-3 transition-colors"
                   >
                     <button
                       onClick={() => toggleFaq(globalIdx)}
@@ -566,14 +566,14 @@ export default function EducationSectorContent() {
             </div>
 
             {/* Right Column (Items 2, 4, 6) */}
-            <div className="space-y-4 sm:space-y-6">
+            <div className="space-y-0">
               {[educationFaqs[1], educationFaqs[3], educationFaqs[5]].map((faq, idx) => {
                 const globalIdx = idx * 2 + 1;
                 const isOpen = openFaqIndex === globalIdx;
                 return (
                   <div
                     key={faq.id}
-                    className="border-b border-slate-200/80 pb-5 sm:pb-6 transition-colors"
+                    className="border-b border-[#3B0764]/15 hover:border-[#D4AF37] py-2.5 sm:py-3 transition-colors"
                   >
                     <button
                       onClick={() => toggleFaq(globalIdx)}

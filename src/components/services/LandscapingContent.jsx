@@ -541,7 +541,7 @@ export default function LandscapingContent({ service }) {
               return (
                 <div
                   key={index}
-                  className="bg-white rounded-2xl border border-slate-200/80 p-5 shadow-sm hover:border-slate-300 transition-all self-start"
+                  className="border-b border-[#3B0764]/15 hover:border-[#D4AF37] py-2.5 sm:py-3 transition-colors duration-200 self-start"
                 >
                   <button
                     onClick={() => toggleFaq(index)}

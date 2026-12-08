@@ -389,7 +389,7 @@ export default function HospitalitySectorContent() {
               return (
                 <div
                   key={faq.id}
-                  className="border-b border-slate-200/80 pb-5 pt-2 transition-all duration-200"
+                  className="border-b border-[#3B0764]/15 hover:border-[#D4AF37] py-2.5 sm:py-3 transition-colors duration-200"
                 >
                   <button
                     onClick={() => toggleFaq(idx)}

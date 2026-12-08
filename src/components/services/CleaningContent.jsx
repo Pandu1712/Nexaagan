@@ -601,12 +601,14 @@ export default function CleaningContent({ service }) {
               ))}
             </div>
 
-            <a
-              href="#contact-form"
-              className="inline-flex items-center justify-center px-6 sm:px-8 py-3 rounded-xl font-heading font-bold text-sm text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300"
-            >
-              <span>Connect with our ESG team to learn more</span>
-            </a>
+            <div className="flex justify-center">
+              <a
+                href="#contact-form"
+                className="inline-flex items-center justify-center px-6 sm:px-8 py-3 rounded-xl font-heading font-bold text-sm text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300"
+              >
+                <span>Connect with our ESG team to learn more</span>
+              </a>
+            </div>
           </div>
 
           {/* Right Column: Ocean Seafoam Image */}

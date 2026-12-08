@@ -148,14 +148,14 @@ export default function ContactForm({
     <section id="contact-form" className="w-full py-6 sm:py-8 bg-[#FDF8EC] overflow-hidden">
       <div className="container-custom">
         {/* Compact Section Heading */}
-        <div className="w-full max-w-3xl mb-4 sm:mb-6">
+        <div className="w-full mb-4 sm:mb-6">
           <span className="inline-flex items-center px-3 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider mb-1.5 bg-brand-orange/10 text-brand-orange">
             Consultation Request
           </span>
           <h2 className="text-2xl sm:text-3xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
             {title}
           </h2>
-          <p className="mt-1 text-slate-600 text-xs sm:text-sm leading-relaxed">
+          <p className="mt-1 text-slate-600 text-xs sm:text-sm leading-relaxed lg:whitespace-nowrap">
             {subtitle}
           </p>
         </div>

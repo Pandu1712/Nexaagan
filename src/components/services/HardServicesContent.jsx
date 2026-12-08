@@ -400,14 +400,14 @@ export default function HardServicesContent({ service }) {
         <div className="absolute bottom-0 left-10 w-96 h-96 bg-[#9333EA]/20 rounded-full blur-3xl pointer-events-none" />
 
         <div className="container-custom relative z-10">
-          <div className="max-w-3xl mb-8 sm:mb-10 text-left">
+          <div className="w-full mb-8 sm:mb-10 text-left">
             <span className="inline-block px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-widest text-[#F5E7C6] bg-[#D4AF37]/15 border border-[#D4AF37]/35 mb-3">
               Specialized MEP Infrastructure
             </span>
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-black tracking-tight leading-tight text-white">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-black tracking-tight leading-tight text-white whitespace-normal xl:whitespace-nowrap">
               Core Engineering Disciplines &amp; Plant Operations
             </h2>
-            <p className="mt-3 text-[#F5E7C6]/80 text-sm sm:text-base leading-relaxed">
+            <p className="mt-3 max-w-3xl text-[#F5E7C6]/80 text-sm sm:text-base leading-relaxed">
               Industrial-grade precision, certified technicians, and planned preventative maintenance protocols ensuring maximum uptime across central plant equipment, electrical switchgear, and environmental systems.
             </p>
           </div>

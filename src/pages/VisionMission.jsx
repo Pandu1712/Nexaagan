@@ -146,10 +146,8 @@ export default function VisionMission() {
 
           {/* Right Column: Vision Copy & Sign-off */}
           <div className="lg:col-span-7 space-y-6">
-            <h2 className="text-xl sm:text-2xl lg:text-3xl xl:text-[34px] font-heading font-bold text-brand-navy tracking-tight leading-snug">
-              <span className="block sm:inline sm:whitespace-nowrap">Vision: To become a trusted integrated partner</span>{' '}
-              <br className="hidden sm:inline" />
-              <span className="block sm:inline sm:whitespace-nowrap">across key industry sectors</span>
+            <h2 className="text-xl sm:text-2xl lg:text-3xl font-heading font-bold text-brand-navy tracking-tight leading-snug">
+              Vision: To become a trusted integrated partner across key industry sectors
             </h2>
 
             <div className="space-y-4 text-slate-600 text-sm sm:text-base leading-relaxed font-normal">
@@ -191,10 +189,8 @@ export default function VisionMission() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             {/* Left Column: Narrative Copy */}
             <div className="lg:col-span-7 space-y-6">
-              <h2 className="text-xl sm:text-2xl lg:text-3xl xl:text-[34px] font-heading font-bold text-brand-navy tracking-tight leading-snug">
-                <span className="block sm:inline sm:whitespace-nowrap">Mission: Delivering safe, efficient and dependable</span>{' '}
-                <br className="hidden sm:inline" />
-                <span className="block sm:inline sm:whitespace-nowrap">facility operations across sectors</span>
+              <h2 className="text-xl sm:text-2xl lg:text-3xl font-heading font-bold text-brand-navy tracking-tight leading-snug">
+                Mission: Delivering safe, efficient and dependable facility operations across sectors
               </h2>
 
               <div className="space-y-4 text-slate-600 text-sm sm:text-base leading-relaxed font-normal">

@@ -87,7 +87,7 @@ export default function Governance() {
       </section>
 
       {/* SECTION 2: TRANSPARENCY, ACCOUNTABILITY AND ETHICAL BEHAVIOUR (Reference Image 2) */}
-      <section id="transparency" className="py-4 sm:py-6 container-custom border-t border-slate-100">
+      <section id="transparency" className="py-4 sm:py-6 container-custom">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           {/* Left Column: Text & 4 Checklist Items */}
           <div className="lg:col-span-7 space-y-6">
@@ -236,7 +236,7 @@ export default function Governance() {
       </section>
 
       {/* SECTION 4: GUIDING PRINCIPLES - QHSE POLICY STATEMENT (Reference Image 4) */}
-      <section className="py-4 sm:py-6 container-custom border-t border-slate-100">
+      <section className="py-4 sm:py-6 container-custom">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           {/* Left Column: QHSE Policy Statement Details */}
           <div className="lg:col-span-7 space-y-6">
@@ -381,7 +381,7 @@ export default function Governance() {
       </section>
 
       {/* SECTION 7: DOING THE RIGHT THINGS IN THE RIGHT WAY (Reference Image 7) */}
-      <section className="py-4 sm:py-6 container-custom border-t border-slate-100">
+      <section className="py-4 sm:py-6 container-custom">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           {/* Left Column: Community Planting Garden Photo */}
           <div className="lg:col-span-5">

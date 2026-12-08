@@ -122,7 +122,7 @@ export default function NewsDetail() {
 
       {/* Related News Carousel */}
       {related.length > 0 && (
-        <section className="section-padding bg-transparent border-t border-slate-100">
+        <section className="section-padding bg-transparent">
           <div className="container-custom">
             <h3 className="text-2xl font-heading font-bold text-brand-navy mb-8">
               Related Articles & Press

@@ -313,7 +313,7 @@ export default function ServiceDetail() {
 
       {/* Service Pillar Deep-Dive */}
       {service.features && (
-        <section className="section-padding bg-transparent border-y border-slate-100">
+        <section className="section-padding bg-transparent">
           <div className="container-custom">
             <SectionTitle
               badge="Methodology & Delivery"

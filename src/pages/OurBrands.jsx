@@ -389,7 +389,7 @@ export default function OurBrands() {
       </section>
 
       {/* SECTION 4: NEXAAGEN BRAND NEWS (Reference Image 6) */}
-      <section className="py-4 sm:py-6 container-custom border-t border-slate-100">
+      <section className="py-4 sm:py-6 container-custom">
         <div className="space-y-6">
           {/* Header */}
           <div className="text-left space-y-1.5 max-w-2xl">

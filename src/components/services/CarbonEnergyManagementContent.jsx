@@ -256,7 +256,7 @@ export default function CarbonEnergyManagementContent({ service }) {
       {/* ============================================================== */}
       {/* SECTION 3: PROACTIVE APPROACH TOWARDS NET ZERO (Screenshot 3)   */}
       {/* ============================================================== */}
-      <section className="section-padding bg-transparent border-y border-slate-200/60">
+      <section className="section-padding bg-transparent">
         <div className="container-custom">
           <div className="max-w-3xl mb-12">
             <span className="text-xs font-bold uppercase tracking-wider text-brand-orange block mb-2">
@@ -350,7 +350,7 @@ export default function CarbonEnergyManagementContent({ service }) {
       {/* ============================================================== */}
       {/* SECTION 5: ENERGY + ESG (Screenshot 5)                          */}
       {/* ============================================================== */}
-      <section className="section-padding bg-transparent border-t border-slate-200/60">
+      <section className="section-padding bg-transparent">
         <div className="container-custom">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             {/* Left Content Column */}
@@ -420,7 +420,7 @@ export default function CarbonEnergyManagementContent({ service }) {
       {/* ============================================================== */}
       {/* SECTION 6: ENERGY + TECHNOLOGY (Screenshot 6)                   */}
       {/* ============================================================== */}
-      <section className="section-padding bg-transparent border-t border-slate-200/60">
+      <section className="section-padding bg-transparent">
         <div className="container-custom">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             {/* Left Photo: High-Tech Glowing Server Room (Screenshot 6) */}
@@ -494,7 +494,7 @@ export default function CarbonEnergyManagementContent({ service }) {
       {/* ============================================================== */}
       {/* SECTION 7: ACCREDITATIONS & CERTIFICATIONS (Screenshot 7)      */}
       {/* ============================================================== */}
-      <section className="py-4 sm:py-6 bg-transparent border-t border-slate-100">
+      <section className="py-4 sm:py-6 bg-transparent">
         <div className="container-custom">
           <div className="max-w-3xl text-left mb-5 sm:mb-6">
             <h3 className="text-xl sm:text-2xl font-heading font-bold text-brand-navy tracking-tight">
@@ -547,7 +547,7 @@ export default function CarbonEnergyManagementContent({ service }) {
       {/* ============================================================== */}
       {/* SECTION 8: FACILITIES SERVICES DESIGNED (Screenshots 8 & 9)    */}
       {/* ============================================================== */}
-      <section className="section-padding bg-transparent border-t border-slate-200/60 overflow-hidden">
+      <section className="section-padding bg-transparent overflow-hidden">
         <div className="container-custom">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
             {/* Left Callout Card */}
@@ -632,7 +632,7 @@ export default function CarbonEnergyManagementContent({ service }) {
       {/* ============================================================== */}
       {/* SECTION 9: FREQUENTLY ASKED QUESTIONS (Screenshot 10)           */}
       {/* ============================================================== */}
-      <section className="section-padding bg-transparent border-t border-slate-200/60">
+      <section className="section-padding bg-transparent">
         <div className="container-custom">
           <h3 className="text-3xl sm:text-4xl font-heading font-extrabold text-brand-navy mb-8">
             Frequently Asked Questions

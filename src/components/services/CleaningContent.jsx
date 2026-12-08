@@ -290,7 +290,7 @@ export default function CleaningContent({ service }) {
       </section>
 
       {/* SECTION 2: CLEANING OPERATION IN NUMBERS (Screenshot 2) */}
-      <section className="py-4 sm:py-6 container-custom border-b border-slate-100">
+      <section className="py-4 sm:py-6 container-custom">
         <div className="text-left max-w-3xl mb-6 sm:mb-8">
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight mb-3">
             NEXAAGEN Cleaning operation in numbers
@@ -369,7 +369,7 @@ export default function CleaningContent({ service }) {
       {/* ============================================================== */}
       {/* SECTION 3B: STRUCTURED CLEANING PROGRAMMES                     */}
       {/* ============================================================== */}
-      <section className="py-12 sm:py-16 bg-slate-50/80 border-y border-slate-200/60">
+      <section className="py-12 sm:py-16 bg-slate-50/80">
         <div className="container-custom">
           <div className="max-w-3xl text-left mb-12">
             <span className="inline-block px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-widest text-brand-orange bg-orange-500/10 border border-orange-500/20 mb-3">
@@ -492,7 +492,7 @@ export default function CleaningContent({ service }) {
       </section>
 
       {/* SECTION 6: INVESTING IN PEOPLE FOR BEST EXPERIENCE AND OUTCOMES (Screenshot 6) */}
-      <section className="py-4 sm:py-6 container-custom border-t border-slate-100">
+      <section className="py-4 sm:py-6 container-custom">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           {/* Left Column: Heading and copy */}
           <div className="lg:col-span-7">
@@ -623,7 +623,7 @@ export default function CleaningContent({ service }) {
       </section>
 
       {/* SECTION 9: CLEANING + TECHNOLOGY (Screenshot 9) */}
-      <section className="py-4 sm:py-6 container-custom border-t border-slate-100">
+      <section className="py-4 sm:py-6 container-custom">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           {/* Left Column: Business woman on tablet */}
           <div className="lg:col-span-5 order-2 lg:order-1">
@@ -673,7 +673,7 @@ export default function CleaningContent({ service }) {
       </section>
 
       {/* SECTION 10: ACCREDITATIONS & CERTIFICATIONS (Screenshot 10) */}
-      <section className="py-4 sm:py-6 container-custom border-t border-slate-100">
+      <section className="py-4 sm:py-6 container-custom">
         <div className="text-left max-w-3xl mb-6 sm:mb-8">
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight mb-2">
             Accreditations & Certifications
@@ -730,7 +730,7 @@ export default function CleaningContent({ service }) {
       </section>
 
       {/* SECTION 11: FACILITIES SERVICES DESIGNED FOR YOUR ORGANISATION (Screenshots 11 & 12) */}
-      <section className="py-4 sm:py-6 container-custom border-t border-slate-100">
+      <section className="py-4 sm:py-6 container-custom">
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-6 sm:mb-8">
           <div>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight mb-2">
@@ -795,7 +795,7 @@ export default function CleaningContent({ service }) {
       </section>
 
       {/* SECTION 12: FREQUENTLY ASKED QUESTIONS (Screenshot 13) */}
-      <section className="py-4 sm:py-6 container-custom border-t border-slate-100">
+      <section className="py-4 sm:py-6 container-custom">
         <div className="text-left max-w-3xl mb-6 sm:mb-8">
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight mb-3">
             Frequently asked questions for Cleaning

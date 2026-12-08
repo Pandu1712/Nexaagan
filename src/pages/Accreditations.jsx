@@ -1058,7 +1058,7 @@ export default function Accreditations() {
       </section>
 
       {/* SECTION 4: NEXAAGEN GROUP IN NUMBERS (Reference Images 6 & 7) */}
-      <section className="py-4 sm:py-6 container-custom border-t border-slate-100">
+      <section className="py-4 sm:py-6 container-custom">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           {/* Left Column: 2x2 Grid of 4 Stat Cards */}
           <div className="lg:col-span-5">

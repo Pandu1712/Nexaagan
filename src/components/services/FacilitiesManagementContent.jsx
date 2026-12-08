@@ -302,7 +302,7 @@ export default function FacilitiesManagementContent({ service }) {
       {/* ============================================================== */}
       {/* SECTION 3: COLLEAGUES THAT MAKE THE DIFFERENCE (Screenshot 4)   */}
       {/* ============================================================== */}
-      <section className="section-padding bg-transparent border-y border-slate-200/60">
+      <section className="section-padding bg-transparent">
         <div className="container-custom">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             {/* Left Content */}
@@ -436,7 +436,7 @@ export default function FacilitiesManagementContent({ service }) {
       {/* ============================================================== */}
       {/* SECTION 5: PUBLIC SECTOR FM CAROUSEL (Screenshot 7)             */}
       {/* ============================================================== */}
-      <section className="section-padding bg-transparent border-y border-slate-100 overflow-hidden">
+      <section className="section-padding bg-transparent overflow-hidden">
         <div className="container-custom">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
             {/* Left Callout Card */}
@@ -599,7 +599,7 @@ export default function FacilitiesManagementContent({ service }) {
       {/* ============================================================== */}
       {/* SECTION 7: FACILITIES MANAGEMENT + TECHNOLOGY (Screenshot 9)    */}
       {/* ============================================================== */}
-      <section className="section-padding bg-transparent border-t border-slate-200/60">
+      <section className="section-padding bg-transparent">
         <div className="container-custom">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             {/* Left Photo: Modern Expansive Atrium (Screenshot 9) */}
@@ -670,7 +670,7 @@ export default function FacilitiesManagementContent({ service }) {
       {/* ============================================================== */}
       {/* SECTION 8: ACCREDITATIONS & CERTIFICATIONS (Screenshot 10)      */}
       {/* ============================================================== */}
-      <section className="py-6 sm:py-8 bg-transparent border-t border-slate-100">
+      <section className="py-6 sm:py-8 bg-transparent">
         <div className="container-custom">
           <div className="max-w-3xl text-left mb-10">
             <h3 className="text-xl sm:text-2xl font-heading font-bold text-brand-navy tracking-tight">
@@ -737,7 +737,7 @@ export default function FacilitiesManagementContent({ service }) {
       {/* ============================================================== */}
       {/* SECTION 9: FREQUENTLY ASKED QUESTIONS (Screenshot 11)           */}
       {/* ============================================================== */}
-      <section className="section-padding bg-transparent border-t border-slate-200/60">
+      <section className="section-padding bg-transparent">
         <div className="container-custom">
           <h3 className="text-3xl sm:text-4xl font-heading font-extrabold text-brand-navy mb-8">
             Frequently asked questions for FM
@@ -781,7 +781,7 @@ export default function FacilitiesManagementContent({ service }) {
       {/* ============================================================== */}
       {/* SECTION 10: SINGLE-LINE SOLUTIONS (Screenshots 12, 13, 14)      */}
       {/* ============================================================== */}
-      <section className="section-padding bg-transparent border-t border-slate-200/60 overflow-hidden">
+      <section className="section-padding bg-transparent overflow-hidden">
         <div className="container-custom">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
             {/* Left Callout Card */}

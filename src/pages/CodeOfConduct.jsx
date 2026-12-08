@@ -77,7 +77,7 @@ export default function CodeOfConduct() {
       <div className="py-6 sm:py-8 container-custom space-y-8 sm:space-y-10">
 
         {/* SECTION 2: INTRODUCTION FROM ROB LEGGE, GROUP CEO (Reference Image 2) */}
-        <section id="introduction" className="space-y-6 border-b border-slate-100 pb-14">
+        <section id="introduction" className="space-y-6 pb-14">
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
             Introduction from Rob Legge, Group CEO
           </h2>
@@ -106,7 +106,7 @@ export default function CodeOfConduct() {
         </section>
 
         {/* SECTION 3: NEXAAGEN CODE OF CONDUCT (Reference Images 3 & 4) */}
-        <section className="space-y-8 border-b border-slate-100 pb-14">
+        <section className="space-y-8 pb-14">
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
             NEXAAGEN Code of Conduct
           </h2>
@@ -184,7 +184,7 @@ export default function CodeOfConduct() {
         </section>
 
         {/* SECTION 4: OUR VISION, MISSION AND VALUES (Reference Images 4, 5 & 6) */}
-        <section className="space-y-8 border-b border-slate-100 pb-14">
+        <section className="space-y-8 pb-14">
           <div className="space-y-4">
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
               Our vision, mission and values
@@ -272,7 +272,7 @@ export default function CodeOfConduct() {
         </section>
 
         {/* SECTION 5: RESPECT, DIGNITY AND FAIR TREATMENT (Reference Images 6, 7 & 8) */}
-        <section className="space-y-8 border-b border-slate-100 pb-14">
+        <section className="space-y-8 pb-14">
           <div className="space-y-4">
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
               Respect, dignity and fair treatment
@@ -384,7 +384,7 @@ export default function CodeOfConduct() {
         </section>
 
         {/* SECTION 6: HEALTH AND SAFETY (Reference Images 9, 10 & 11) */}
-        <section className="space-y-8 border-b border-slate-100 pb-14">
+        <section className="space-y-8 pb-14">
           <div className="space-y-3">
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
               Health and safety
@@ -486,7 +486,7 @@ export default function CodeOfConduct() {
         </section>
 
         {/* SECTION 7: ENVIRONMENT AND SUSTAINABILITY (Reference Images 11 & 12) */}
-        <section className="space-y-8 border-b border-slate-100 pb-14">
+        <section className="space-y-8 pb-14">
           <div className="space-y-3">
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
               Environment and sustainability
@@ -540,7 +540,7 @@ export default function CodeOfConduct() {
         </section>
 
         {/* SECTION 8: COMPLIANCE WITH LAWS (Reference Image 13) */}
-        <section className="space-y-6 border-b border-slate-100 pb-14">
+        <section className="space-y-6 pb-14">
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
             Compliance with laws
           </h2>

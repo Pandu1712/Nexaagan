@@ -315,7 +315,7 @@ export default function HardServicesContent({ service }) {
       {/* ============================================================== */}
       {/* SECTION 3: TRUSTED PARTNER FOR COMPLEX ENVIRONMENTS (Screen 3)  */}
       {/* ============================================================== */}
-      <section className="section-padding bg-transparent border-y border-slate-200/60">
+      <section className="section-padding bg-transparent">
         <div className="container-custom">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             {/* Left Content Column */}
@@ -519,7 +519,7 @@ export default function HardServicesContent({ service }) {
       {/* ============================================================== */}
       {/* SECTION 5: OUR APPROACH TO HARD SERVICES DELIVERY (Screen 6)   */}
       {/* ============================================================== */}
-      <section className="section-padding bg-transparent border-t border-slate-200/60">
+      <section className="section-padding bg-transparent">
         <div className="container-custom">
           <div className="max-w-3xl mx-auto text-center mb-14">
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
@@ -578,7 +578,7 @@ export default function HardServicesContent({ service }) {
       {/* ============================================================== */}
       {/* SECTION 6: PROVEN, TRUSTED, ACCREDITED (Screenshot 7)           */}
       {/* ============================================================== */}
-      <section className="section-padding bg-transparent border-t border-slate-200/60">
+      <section className="section-padding bg-transparent">
         <div className="container-custom">
           {/* Header Row: Left-aligned Heading + Subtitle, Right-aligned QHSE Button */}
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8 sm:mb-10">

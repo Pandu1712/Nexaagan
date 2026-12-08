@@ -342,7 +342,7 @@ export default function FrontOfHouseContent({ service }) {
       </section>
 
       {/* SECTION 3: FIRST AND LASTING IMPRESSIONS (Screenshot 3) */}
-      <section className="py-4 sm:py-6 container-custom border-t border-slate-100">
+      <section className="py-4 sm:py-6 container-custom">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           {/* Left Column: Reception / Concierge desk greeting guest */}
           <div className="lg:col-span-6">
@@ -371,7 +371,7 @@ export default function FrontOfHouseContent({ service }) {
       </section>
 
       {/* SECTION 4: FRONT OF HOUSE SERVICES (Screenshots 4 & 5) */}
-      <section className="py-4 sm:py-6 container-custom border-t border-slate-100">
+      <section className="py-4 sm:py-6 container-custom">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           {/* Left Column: Content */}
           <div className="lg:col-span-6 space-y-5">
@@ -421,7 +421,7 @@ export default function FrontOfHouseContent({ service }) {
       </section>
 
       {/* SECTION 5: FRONT OF HOUSE + ESG (Screenshot 6) */}
-      <section className="py-4 sm:py-6 container-custom border-t border-slate-100">
+      <section className="py-4 sm:py-6 container-custom">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           {/* Left Column: Content */}
           <div className="lg:col-span-6 space-y-5 order-2 lg:order-1">
@@ -471,7 +471,7 @@ export default function FrontOfHouseContent({ service }) {
       </section>
 
       {/* SECTION 6: FRONT OF HOUSE + TECHNOLOGY (Screenshot 7) */}
-      <section className="py-4 sm:py-6 container-custom border-t border-slate-100">
+      <section className="py-4 sm:py-6 container-custom">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           {/* Left Column: Glass facade lobby with pedestrians */}
           <div className="lg:col-span-6">
@@ -521,7 +521,7 @@ export default function FrontOfHouseContent({ service }) {
       </section>
 
       {/* SECTION 7: ACCREDITATIONS & CERTIFICATIONS (Screenshot 8) */}
-      <section className="py-4 sm:py-6 container-custom border-t border-slate-100">
+      <section className="py-4 sm:py-6 container-custom">
         <div className="text-left max-w-3xl mb-5 sm:mb-6">
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight mb-2">
             Accreditations & Certifications
@@ -548,7 +548,7 @@ export default function FrontOfHouseContent({ service }) {
       </section>
 
       {/* SECTION 8: FREQUENTLY ASKED QUESTIONS (Screenshot 9) */}
-      <section className="py-4 sm:py-6 container-custom border-t border-slate-100">
+      <section className="py-4 sm:py-6 container-custom">
         <div className="text-left max-w-3xl mb-6 sm:mb-8">
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight mb-3">
             Frequently Asked Questions
@@ -590,7 +590,7 @@ export default function FrontOfHouseContent({ service }) {
       </section>
 
       {/* SECTION 9 & 10: COMPLEMENTARY CORE SERVICES CAROUSEL (Screenshots 10 & 11) */}
-      <section className="py-4 sm:py-6 container-custom border-t border-slate-100">
+      <section className="py-4 sm:py-6 container-custom">
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-6 sm:mb-8 gap-4">
           <div className="max-w-2xl">
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight mb-2">

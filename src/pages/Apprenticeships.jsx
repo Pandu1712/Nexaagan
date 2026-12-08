@@ -82,7 +82,7 @@ export default function Apprenticeships() {
       </section>
 
       {/* SECTION 2: APPRENTICESHIPS AT NEXAAGEN (Reference Image 2) */}
-      <section id="apprenticeships" className="py-4 sm:py-6 container-custom border-t border-slate-100">
+      <section id="apprenticeships" className="py-4 sm:py-6 container-custom">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           {/* Left Column: Colleague Photo */}
           <div className="lg:col-span-5">

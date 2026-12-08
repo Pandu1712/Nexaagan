@@ -136,7 +136,7 @@ export default function VisionMission() {
           <div className="lg:col-span-5">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/4] sm:aspect-[5/4] lg:aspect-[4/4] max-h-[440px] w-full border border-slate-100 group">
               <img
-                src="https://images.unsplash.com/photo-1598301797794-c83c76aab687?auto=format&fit=crop&w=1200&q=80"
+                src="/assets/sectors/esg-governance-architecture.jpg"
                 alt="NEXAAGEN Group CEO"
                 className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
               />
@@ -212,7 +212,7 @@ export default function VisionMission() {
             <div className="lg:col-span-5">
               <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/4] sm:aspect-[5/4] lg:aspect-[4/4] max-h-[440px] w-full border border-slate-100 group">
                 <img
-                  src="https://images.unsplash.com/photo-1593787637014-f2cfe8f6f2fa?auto=format&fit=crop&w=1200&q=80"
+                  src="/assets/sectors/commercial-receptionist.jpg"
                   alt="NEXAAGEN Frontline Colleague delivering excellence"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
                 />
@@ -230,11 +230,11 @@ export default function VisionMission() {
         <div className="relative rounded-3xl overflow-hidden shadow-2xl min-h-[280px] sm:min-h-[320px] flex items-center p-6 sm:p-8 lg:p-10">
           {/* Background: Wind Turbines and Solar Farm at sunset */}
           <img
-            src="https://images.unsplash.com/photo-1591466383750-8d03b43d1578?auto=format&fit=crop&w=1800&q=85"
-            alt="Wind turbines and solar farm at sunset"
+            src="/assets/sectors/sector-commercial.jpg"
+            alt="NEXAAGEN BEST Strategy and Facility Operations"
             className="absolute inset-0 w-full h-full object-cover"
           />
-          <div className="absolute inset-0 bg-slate-950/65 backdrop-brightness-90" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#240046]/85 via-[#3B0764]/70 to-[#240046]/55" />
 
           {/* Dot Matrix Graphic on the Left */}
           <div
@@ -265,7 +265,7 @@ export default function VisionMission() {
           <div className="lg:col-span-5 flex justify-center lg:justify-start">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
               <img
-                src="https://images.unsplash.com/photo-1598541359019-5fae47ba48a4?auto=format&fit=crop&w=1200&q=80"
+                src="/assets/hotel/hotel-grand-luxury-lobby.jpg"
                 alt="Positive workplace dining and hospitality experience"
                 className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
               />
@@ -325,7 +325,7 @@ export default function VisionMission() {
             <div className="lg:col-span-5">
               <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl h-[260px] sm:h-[300px] lg:h-[340px] w-full border border-slate-100 group">
                 <img
-                  src="https://images.unsplash.com/photo-1598541359204-48e98d413a9f?auto=format&fit=crop&w=1200&q=80"
+                  src="/assets/sectors/retail-operations-team.jpg"
                   alt="Advanced productivity and engineering innovation"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 />
@@ -345,7 +345,7 @@ export default function VisionMission() {
           <div className="lg:col-span-5">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl h-[260px] sm:h-[300px] lg:h-[340px] w-full border border-slate-100 group">
               <img
-                src="https://images.unsplash.com/photo-1598513587073-9ee2c38008f2?auto=format&fit=crop&w=1200&q=80"
+                src="/assets/sectors/sector-healthcare.jpg"
                 alt="Rope access specialist demonstrating rigorous safety best practices"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
               />
@@ -408,7 +408,7 @@ export default function VisionMission() {
             <div className="lg:col-span-5 flex justify-center lg:justify-end">
               <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
                 <img
-                  src="https://images.unsplash.com/photo-1598845994158-d13bc71a5e37?auto=format&fit=crop&w=1200&q=80"
+                  src="/assets/sectors/sector-manufacturing.jpg"
                   alt="Operational resilience and foresight in action"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
                 />
@@ -428,7 +428,7 @@ export default function VisionMission() {
           <div className="lg:col-span-5 flex justify-center lg:justify-start">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
               <img
-                src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1200&q=80"
+                src="/assets/sectors/education-team-highfive.jpg"
                 alt="Positive community outcomes and thriving learning environments"
                 className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
               />
@@ -477,7 +477,7 @@ export default function VisionMission() {
         <div className="relative rounded-3xl overflow-hidden shadow-2xl min-h-[320px] sm:min-h-[360px] flex items-center p-5 sm:p-8 lg:p-10">
           {/* Background: Healthcare Hand Hygiene Photo */}
           <img
-            src="https://images.unsplash.com/photo-1598845993851-0781f81ed1cb?auto=format&fit=crop&w=1800&q=85"
+            src="/assets/sectors/retail-plaza-exterior.jpg"
             alt="Healthcare clinical handwashing and clinical outcomes"
             className="absolute inset-0 w-full h-full object-cover"
           />
@@ -493,7 +493,7 @@ export default function VisionMission() {
 
             <div className="flex items-center space-x-3.5 pt-2 border-t border-slate-100">
               <img
-                src="https://images.unsplash.com/photo-1598839263453-84b9904a7d64?auto=format&fit=crop&w=200&h=200&q=80"
+                src="/assets/sectors/esg-social-colleague.jpg"
                 alt="Rob Legge"
                 className="w-12 h-12 rounded-full object-cover border-2 border-[#FF5722]"
               />

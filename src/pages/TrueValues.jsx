@@ -307,18 +307,18 @@ NEXAAGEN installed building IoT telemetry sensors that automatically regulate ve
           </div>
         </div>
 
-        {/* Commitment Cards Strip / Horizontal Gallery */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-3 sm:gap-4">
+        {/* Commitment Cards Strip / Single-Row Horizontal Gallery */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:flex lg:flex-row gap-3 sm:gap-3.5">
           {commitments.map((item, idx) => {
             const isSelected = activeCommitmentIndex === idx;
             return (
               <div
                 key={item.id}
                 onClick={() => setActiveCommitmentIndex(idx)}
-                className={`relative rounded-2xl overflow-hidden cursor-pointer transition-all duration-500 group h-[210px] sm:h-[230px] lg:h-[250px] ${
+                className={`relative rounded-2xl overflow-hidden cursor-pointer transition-all duration-500 group h-[210px] sm:h-[230px] lg:h-[250px] min-w-0 ${
                   isSelected 
-                    ? 'lg:col-span-2 shadow-xl ring-2 ring-[#D4AF37]' 
-                    : 'lg:col-span-1 opacity-85 hover:opacity-100 shadow-md hover:shadow-lg'
+                    ? 'lg:flex-[2] shadow-xl ring-2 ring-[#D4AF37]' 
+                    : 'lg:flex-1 opacity-85 hover:opacity-100 shadow-md hover:shadow-lg'
                 }`}
               >
                 <img

@@ -198,28 +198,28 @@ export default function Technology() {
           </p>
         </div>
 
-        {/* 2-Column Accordion Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
+        {/* 2-Column Compact Divider Accordion Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 lg:gap-x-12 gap-y-0">
           {solutions.map((item, index) => {
             const isOpen = openSolution === index;
             return (
               <div 
                 key={index}
-                className="bg-slate-50/70 hover:bg-slate-50 rounded-2xl border border-slate-200/70 p-5 sm:p-6 transition-all duration-200 self-start"
+                className="border-b border-[#3B0764]/15 hover:border-[#D4AF37] py-2.5 sm:py-3 transition-colors duration-200 self-start"
               >
                 <button
                   onClick={() => toggleSolution(index)}
                   className="w-full flex items-center justify-between text-left group"
                 >
-                  <span className="text-sm sm:text-base font-heading font-bold text-slate-900 group-hover:text-brand-orange transition-colors pr-4">
+                  <span className="text-[13px] sm:text-sm font-heading font-semibold text-[#3B0764] group-hover:text-[#B8860B] transition-colors pr-3 leading-snug">
                     {item.q}
                   </span>
-                  <div className="w-8 h-8 rounded-full bg-white border border-slate-200 flex items-center justify-center flex-shrink-0 text-[#FF5722] group-hover:border-[#FF5722] transition-colors">
-                    {isOpen ? <Minus className="w-4 h-4" /> : <Plus className="w-4 h-4" />}
+                  <div className="w-6 h-6 rounded-full bg-[#F3EAF3] text-[#3B0764] group-hover:bg-[#3B0764] group-hover:text-[#D4AF37] flex items-center justify-center flex-shrink-0 transition-colors">
+                    {isOpen ? <Minus className="w-3.5 h-3.5" /> : <Plus className="w-3.5 h-3.5" />}
                   </div>
                 </button>
                 {isOpen && (
-                  <div className="mt-4 pt-4 border-t border-slate-200 text-sm text-slate-600 leading-relaxed animate-in fade-in duration-200">
+                  <div className="mt-2 pl-3 border-l-2 border-[#D4AF37] text-xs sm:text-[13px] text-[#4C2A69] leading-relaxed animate-in fade-in duration-200">
                     {item.a}
                   </div>
                 )}

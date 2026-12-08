@@ -394,64 +394,70 @@ export default function HardServicesContent({ service }) {
       {/* ============================================================== */}
       {/* SECTION 3B: CORE ENGINEERING DISCIPLINES & HVAC OPERATIONS     */}
       {/* ============================================================== */}
-      <section className="section-padding bg-slate-900 text-white relative overflow-hidden">
-        {/* Subtle decorative glow */}
-        <div className="absolute top-0 right-1/4 w-96 h-96 bg-brand-orange/10 rounded-full blur-3xl pointer-events-none" />
-        <div className="absolute bottom-0 left-10 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl pointer-events-none" />
+      <section className="section-padding bg-gradient-to-br from-[#240046] via-[#3B0764] to-[#1A0033] text-white relative overflow-hidden">
+        {/* Subtle Logo-Matched Ambient Glows */}
+        <div className="absolute top-0 right-1/4 w-96 h-96 bg-[#D4AF37]/15 rounded-full blur-3xl pointer-events-none" />
+        <div className="absolute bottom-0 left-10 w-96 h-96 bg-[#9333EA]/20 rounded-full blur-3xl pointer-events-none" />
 
         <div className="container-custom relative z-10">
-          <div className="max-w-3xl mb-12">
-            <span className="inline-block px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-widest text-brand-orange bg-orange-500/10 border border-orange-500/20 mb-3">
+          <div className="max-w-3xl mb-8 sm:mb-10 text-left">
+            <span className="inline-block px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-widest text-[#F5E7C6] bg-[#D4AF37]/15 border border-[#D4AF37]/35 mb-3">
               Specialized MEP Infrastructure
             </span>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-black tracking-tight leading-tight text-white">
-              Core Engineering Disciplines & Plant Operations
+              Core Engineering Disciplines &amp; Plant Operations
             </h2>
-            <p className="mt-3 text-slate-300 text-sm sm:text-base leading-relaxed">
+            <p className="mt-3 text-[#F5E7C6]/80 text-sm sm:text-base leading-relaxed">
               Industrial-grade precision, certified technicians, and planned preventative maintenance protocols ensuring maximum uptime across central plant equipment, electrical switchgear, and environmental systems.
             </p>
           </div>
+        </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {hvacDisciplines.map((item) => {
+        {/* Continuous Horizontal Scrolling Marquee */}
+        <div className="relative w-full overflow-hidden py-2 z-10">
+          <div className="pointer-events-none absolute inset-y-0 left-0 w-10 sm:w-20 bg-gradient-to-r from-[#240046] to-transparent z-10" />
+          <div className="pointer-events-none absolute inset-y-0 right-0 w-10 sm:w-20 bg-gradient-to-l from-[#1A0033] to-transparent z-10" />
+
+          <div className="animate-marquee hover:[animation-play-state:paused] flex items-stretch gap-5 sm:gap-6 px-4">
+            {[...hvacDisciplines, ...hvacDisciplines].map((item, mIdx) => {
               const IconComp = item.icon;
               return (
                 <div
-                  key={item.step}
-                  className="rounded-3xl bg-white/5 border border-white/10 p-6 sm:p-7 backdrop-blur-sm hover:bg-white/10 hover:border-white/20 transition-all duration-300 flex flex-col justify-between group"
+                  key={`${item.step}-${mIdx}`}
+                  className="w-[300px] sm:w-[340px] flex-shrink-0 rounded-3xl bg-white/10 border border-[#D4AF37]/25 p-5 sm:p-6 backdrop-blur-md hover:bg-white/15 hover:border-[#D4AF37]/60 transition-all duration-300 flex flex-col justify-between group"
                 >
-                  <div className="space-y-4">
+                  <div className="space-y-3.5">
                     <div className="flex items-center justify-between">
-                      <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-brand-orange to-red-600 text-white flex items-center justify-center font-bold shadow-lg">
-                        <IconComp className="w-6 h-6" />
+                      <div className="w-10 h-10 rounded-2xl bg-gradient-to-br from-[#F3E2B8] to-[#D4AF37] text-[#240046] flex items-center justify-center font-bold shadow-lg group-hover:scale-110 transition-transform duration-300">
+                        <IconComp className="w-5 h-5" />
                       </div>
-                      <span className="text-xs font-bold text-slate-400 tracking-wider">
+                      <span className="text-[11px] font-bold text-[#F5E7C6]/75 tracking-wider">
                         DISCIPLINE {item.step}
                       </span>
                     </div>
 
                     <div>
-                      <h3 className="text-lg font-bold font-heading text-white group-hover:text-brand-orange transition-colors">
+                      <h3 className="text-base sm:text-lg font-bold font-heading text-white group-hover:text-[#F3E2B8] transition-colors">
                         {item.title}
                       </h3>
-                      <p className="text-xs sm:text-sm text-slate-300 mt-2 leading-relaxed">
+                      <p className="text-xs sm:text-[13px] text-[#F5E7C6]/80 mt-1.5 leading-relaxed">
                         {item.tagline}
                       </p>
                     </div>
 
-                    <div className="pt-2 space-y-2 border-t border-white/10">
+                    <div className="pt-2 space-y-1.5 border-t border-white/10">
                       {item.deliverables.map((del, dIdx) => (
-                        <div key={dIdx} className="flex items-start space-x-2 text-xs text-slate-300">
-                          <CheckCircle2 className="w-3.5 h-3.5 text-cyan-400 flex-shrink-0 mt-0.5" />
+                        <div key={dIdx} className="flex items-start space-x-2 text-xs text-white/85">
+                          <CheckCircle2 className="w-3.5 h-3.5 text-[#D4AF37] flex-shrink-0 mt-0.5" />
                           <span>{del}</span>
                         </div>
                       ))}
                     </div>
                   </div>
 
-                  <div className="mt-6 pt-3 border-t border-white/10 flex items-center justify-between">
-                    <span className="text-xs font-semibold text-slate-400">Target SLA:</span>
-                    <span className="text-xs font-bold text-cyan-400">{item.stats}</span>
+                  <div className="mt-4 pt-3 border-t border-white/10 flex items-center justify-between">
+                    <span className="text-xs font-semibold text-[#F5E7C6]/70">Target SLA:</span>
+                    <span className="text-xs font-bold text-[#D4AF37]">{item.stats}</span>
                   </div>
                 </div>
               );

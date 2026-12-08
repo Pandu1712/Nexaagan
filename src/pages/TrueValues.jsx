@@ -396,63 +396,6 @@ NEXAAGEN installed building IoT telemetry sensors that automatically regulate ve
       </section>
 
       {/* ========================================================================= */}
-      {/* SECTION 6: VALUES: CUSTOMER ALIGNMENT (Screenshots 6 & 7)                 */}
-      {/* ========================================================================= */}
-      <section className="py-4 sm:py-6 container-custom">
-        {/* Section Heading */}
-        <div className="text-center space-y-3 mb-4 sm:mb-6">
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-            Values: Customer alignment
-          </h2>
-          <p className="text-slate-500 text-sm sm:text-base font-normal">
-            Find out how we've aligned with our customers' values
-          </p>
-        </div>
-
-        {/* 5 Cards Grid: 3 in first row, 2 in second row */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
-          {stories.map((story) => (
-            <div
-              key={story.id}
-              className="bg-white rounded-3xl border border-slate-100 hover:border-orange-200 overflow-hidden shadow-[0_2px_12px_rgba(0,0,0,0.04)] hover:shadow-xl transition-all duration-300 flex flex-col group"
-            >
-              {/* Image */}
-              <div className="relative aspect-[16/10] w-full overflow-hidden bg-slate-100">
-                <img
-                  src={story.image}
-                  alt={story.title}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                />
-              </div>
-
-              {/* Text & Link */}
-              <div className="p-6 sm:p-7 flex-1 flex flex-col justify-between space-y-4">
-                <div className="space-y-2">
-                  <span className="text-[11px] font-bold text-slate-400 uppercase tracking-wider block">
-                    {story.category}
-                  </span>
-
-                  <h3 className="text-sm sm:text-base font-heading font-bold text-slate-900 group-hover:text-[#FF5722] transition-colors leading-snug line-clamp-3">
-                    {story.title}
-                  </h3>
-                </div>
-
-                <div className="pt-2">
-                  <button
-                    onClick={() => setSelectedStory(story)}
-                    className="text-xs sm:text-[13px] font-semibold text-[#FF5722] hover:underline inline-flex items-center gap-1 group/btn"
-                  >
-                    <span>Read their story</span>
-                    <ArrowRight className="w-3.5 h-3.5 group-hover/btn:translate-x-0.5 transition-transform" />
-                  </button>
-                </div>
-              </div>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      {/* ========================================================================= */}
       {/* SECTION 7: DUAL NAVY CTA CARDS (Screenshot 8)                             */}
       {/* ========================================================================= */}
       <section className="py-3 sm:py-5 container-custom">
@@ -516,64 +459,6 @@ NEXAAGEN installed building IoT telemetry sensors that automatically regulate ve
               </Link>
             </div>
           </div>
-        </div>
-      </section>
-
-      {/* ========================================================================= */}
-      {/* SECTION 8: NEWS SECTION (Screenshot 9)                                    */}
-      {/* ========================================================================= */}
-      <section className="py-4 sm:py-6 container-custom">
-        {/* Section Heading */}
-        <div className="text-left space-y-2 mb-4 sm:mb-6 max-w-3xl">
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-            The latest insights and updates from the team at NEXAAGEN.
-          </h2>
-          <p className="text-slate-500 text-xs sm:text-sm sm:text-base font-normal">
-            Stay informed on our innovations, customer case studies, and sustainable operations.
-          </p>
-        </div>
-
-        {/* 4 News Cards in 2x2 Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
-          {newsItems.map((item) => (
-            <div
-              key={item.id}
-              onClick={() => setSelectedNews(item)}
-              className="bg-white rounded-3xl border border-slate-100 hover:border-orange-200 overflow-hidden shadow-[0_2px_12px_rgba(0,0,0,0.04)] hover:shadow-xl transition-all duration-300 flex flex-col cursor-pointer group"
-            >
-              <div className="relative aspect-[16/9] w-full overflow-hidden bg-slate-100">
-                <img
-                  src={item.image}
-                  alt={item.title}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                />
-                <div className="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-[11px] font-bold text-[#EA580C] uppercase tracking-wider shadow-sm">
-                  {item.tag}
-                </div>
-              </div>
-
-              <div className="p-6 sm:p-7 flex-1 flex flex-col justify-between space-y-4">
-                <div className="space-y-2.5">
-                  <h3 className="text-base sm:text-lg font-heading font-bold text-slate-900 group-hover:text-[#FF5722] transition-colors line-clamp-2">
-                    {item.title}
-                  </h3>
-                  <p className="text-xs sm:text-sm text-slate-500 line-clamp-2 leading-relaxed">
-                    {item.excerpt}
-                  </p>
-                </div>
-
-                <div className="pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-400">
-                  <div className="flex items-center space-x-2">
-                    <div className="w-6 h-6 rounded-full bg-slate-100 text-[#0A192F] font-bold text-[10px] flex items-center justify-center">
-                      N
-                    </div>
-                    <span className="font-medium text-slate-600">{item.author}</span>
-                  </div>
-                  <span>{item.date}</span>
-                </div>
-              </div>
-            </div>
-          ))}
         </div>
       </section>
 

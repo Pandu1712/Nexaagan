@@ -326,14 +326,14 @@ export default function CleaningContent({ service }) {
 
       {/* SECTION 3: OUR CLEANING SERVICES (Screenshot 3) */}
       <section className="py-4 sm:py-6 container-custom">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
           {/* Left Column: Portrait */}
-          <div className="lg:col-span-5">
-            <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100 max-h-[580px]">
+          <div className="lg:col-span-5 flex">
+            <div className="relative w-full h-full min-h-[300px] rounded-3xl overflow-hidden shadow-2xl border border-slate-100">
               <img
                 src="https://images.unsplash.com/photo-1583947215259-38e31be8751f?auto=format&fit=crop&w=800&q=80"
                 alt="NEXAAGEN Cleaning Professional"
-                className="w-full h-full object-cover object-center"
+                className="lg:absolute lg:inset-0 w-full h-full object-cover object-center"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
             </div>

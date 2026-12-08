@@ -65,42 +65,6 @@ export default function Sectors() {
             align="left"
           />
 
-          {/* Real-time Sectors Filter Bar */}
-          <div className="mb-8 max-w-xl">
-            <div className="relative">
-              <Search className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400" />
-              <input
-                type="text"
-                placeholder="Filter sectors (e.g. Aviation, Data Centres, Healthcare, Commercial)..."
-                value={searchQuery}
-                onChange={(e) => setSearchQuery(e.target.value)}
-                className="w-full pl-11 pr-10 py-3 rounded-2xl bg-slate-50 border border-slate-200 text-sm text-brand-navy placeholder:text-slate-400 focus:outline-none focus:border-brand-orange focus:bg-white transition-all shadow-xs"
-              />
-              {searchQuery && (
-                <button
-                  onClick={() => setSearchQuery('')}
-                  className="absolute right-3.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 p-1"
-                  title="Clear filter"
-                >
-                  <X className="w-4 h-4" />
-                </button>
-              )}
-            </div>
-            {searchQuery && (
-              <div className="mt-2 text-xs text-slate-500 flex items-center justify-between px-1">
-                <span>
-                  Showing <strong className="text-brand-navy">{filteredSectors.length}</strong> of {sectorsData.length} sectors
-                </span>
-                <button
-                  onClick={() => setSearchQuery('')}
-                  className="text-brand-orange font-semibold hover:underline"
-                >
-                  Clear filter
-                </button>
-              </div>
-            )}
-          </div>
-
           {filteredSectors.length === 0 ? (
             <div className="text-center py-12 px-4 bg-slate-50 rounded-3xl border border-slate-100 mb-8">
               <p className="text-brand-navy font-semibold text-base mb-1">

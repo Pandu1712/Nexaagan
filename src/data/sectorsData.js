@@ -631,8 +631,8 @@ export const sectorsData = [
     hiringLinkText: "NEXAAGEN Careers →",
     hiringLinkUrl: "/careers",
     tagline: "From flagship shopping malls across Hyderabad's premier retail corridors, we help create calm, safe, and premium retail spaces that customers enjoy spending time in.",
-    heroImage: "https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=1200&q=80",
-    introImage: "https://images.unsplash.com/photo-1735200896762-740a563715e0?auto=format&fit=crop&w=1200&q=80",
+    heroImage: "/assets/sectors/sector-retail.jpg",
+    introImage: "/assets/sectors/retail-operations-team.jpg",
     stats: [
       { value: "450+", label: "Shopping Centres & Outlet Villages" },
       { value: "120M+", label: "Annual Shoppers Welcomed" },
@@ -659,7 +659,7 @@ export const sectorsData = [
         tabName: "Concourse & Storefront Cleaning",
         title: "Daytime Janitorial Hosts & Nightly Concourse Scrubbing",
         description: "Autonomous scrubbers and dedicated cleaning hosts delivering sensory hygiene and slip-free floors.",
-        image: "https://images.unsplash.com/photo-1726667798194-31a8aba1d186?auto=format&fit=crop&w=1000&q=80",
+        image: "/assets/sectors/retail-plaza-exterior.jpg",
         deliverables: [
           "High-frequency washroom sensory checks & restocking",
           "Automated robotic floor scrubbing in open mall corridors",
@@ -670,7 +670,7 @@ export const sectorsData = [
       }
     ],
     esg: {
-      image: "https://images.unsplash.com/photo-1734441562090-5c6a20365d19?auto=format&fit=crop&w=1000&q=80",
+      image: "/assets/sectors/retail-operations-team.jpg",
       environmental: {
         title: "Retail Carbon & Waste Reduction",
         description: "Minimising packaging waste, implementing comprehensive recycling programmes, and cutting carbon through smart HVAC and LED retrofits."
@@ -690,7 +690,7 @@ export const sectorsData = [
         title: "Canary Wharf Retail Concourse Modernisation",
         client: "Canary Wharf Retail Estates",
         category: "Retail & Leisure",
-        image: "https://images.unsplash.com/photo-1580281657527-47f249e8f4df?auto=format&fit=crop&w=1200&q=80",
+        image: "/assets/sectors/sector-retail.jpg",
         description: "Turnkey facilities management, customer concierge, and sustainable waste segregation across 300+ stores.",
         results: ["96% waste diversion from landfill", "100% escalator uptime during Christmas peak", "RoSPA Gold Safety Commendation"]
       }

@@ -138,7 +138,7 @@ export default function RetailSectorContent() {
       title: 'Improving sustainability at Greenham Business Park by focusing on CO2 reduction',
       description:
         'Installing smart IoT LED lighting networks and centralized chiller staging across a 150-acre mixed-use commercial and retail business park.',
-      image: 'https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&fit=crop&w=1200&q=80',
+      image: '/assets/sectors/retail-operations-team.jpg',
     },
     {
       id: 'ret-story-3',
@@ -146,7 +146,7 @@ export default function RetailSectorContent() {
       title: 'Creating custom solutions for the NEC Spring Fair – delivering best experience and outcomes',
       description:
         'Providing rapid overnight deep cleaning, continuous crowd hygiene, and event waste segregation for over 65,000 retail exhibitors and trade visitors.',
-      image: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1200&q=80',
+      image: '/assets/sectors/retail-plaza-exterior.jpg',
     },
   ];
 
@@ -199,7 +199,7 @@ export default function RetailSectorContent() {
           <div className="w-full flex flex-col">
             <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg w-full h-full flex-1 min-h-[260px] sm:min-h-[300px] group">
               <img
-                src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1200&q=80"
+                src="/assets/sectors/sector-retail.jpg"
                 alt="Retail Facilities Experience Ambassador"
                 className="absolute inset-0 w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
                 loading="lazy"
@@ -350,7 +350,7 @@ export default function RetailSectorContent() {
           <div className="lg:col-span-6">
             <div className="relative rounded-3xl sm:rounded-[36px] overflow-hidden shadow-xl border border-slate-100 aspect-[4/3] sm:aspect-[4/3.4] group">
               <img
-                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=1200&q=80"
+                src="/assets/sectors/retail-operations-team.jpg"
                 alt="Retail Security & Concierge Ambassador"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                 loading="lazy"
@@ -574,7 +574,7 @@ export default function RetailSectorContent() {
             <div className="bg-[#F8F9FA] rounded-3xl overflow-hidden border border-slate-200/60 shadow-sm flex flex-col group hover:shadow-xl transition-all duration-300">
               <div className="relative aspect-[16/10] overflow-hidden">
                 <img
-                  src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80"
+                  src="/assets/sectors/retail-plaza-exterior.jpg"
                   alt="Environmental Stewardship"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                   loading="lazy"
@@ -601,7 +601,7 @@ export default function RetailSectorContent() {
             <div className="bg-[#F8F9FA] rounded-3xl overflow-hidden border border-slate-200/60 shadow-sm flex flex-col group hover:shadow-xl transition-all duration-300">
               <div className="relative aspect-[16/10] overflow-hidden">
                 <img
-                  src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=1200&q=80"
+                  src="/assets/sectors/retail-operations-team.jpg"
                   alt="Social Responsibility"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                   loading="lazy"
@@ -628,7 +628,7 @@ export default function RetailSectorContent() {
             <div className="bg-[#F8F9FA] rounded-3xl overflow-hidden border border-slate-200/60 shadow-sm flex flex-col group hover:shadow-xl transition-all duration-300">
               <div className="relative aspect-[16/10] overflow-hidden">
                 <img
-                  src="https://images.unsplash.com/photo-1567449303183-ae0d6ed1498e?auto=format&fit=crop&w=1200&q=80"
+                  src="/assets/sectors/sector-retail.jpg"
                   alt="Governance & Transparency"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                   loading="lazy"

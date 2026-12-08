@@ -6,7 +6,7 @@ export const servicesData = [
     shortTitle: "Integrated FM",
     category: "Turnkey Enterprise Operations",
     tagline: "Single-source operational governance, streamlined multi-site delivery, and optimized lifecycle asset performance.",
-    heroImage: "https://images.unsplash.com/photo-1657524433787-a30cefc92661?auto=format&fit=crop&w=1920&q=80",
+    heroImage: "/assets/sectors/sector-commercial.jpg",
     overview: "Consolidate hard engineering, specialist hygiene, statutory compliance, and workplace experience under one unified operational governance framework. NEXAAGEN Integrated Facility Management Services delivers transparent SLAs, real-time CAFM telemetry, and substantial economies of scale across enterprise estates.",
     benefits: [
       "Single point of contact and unified contract governance across nationwide portfolios",
@@ -86,7 +86,7 @@ export const servicesData = [
     shortTitle: "Hospital FM",
     category: "Healthcare & Clinical Infrastructure",
     tagline: "Uncompromising clinical infection control, medical gas management, and 99.99% emergency power reliability.",
-    heroImage: "https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?auto=format&fit=crop&w=1200&q=80",
+    heroImage: "/assets/sectors/sector-healthcare.jpg",
     overview: "Delivering mission-critical support services across acute care hospitals, trauma centers, and clinical hubs. NEXAAGEN integrates clinical-grade bio-cleaning, NABH/JCI compliance, emergency power redundancy, and biomedical gas plant maintenance to support exceptional patient care.",
     benefits: [
       "Stringent healthcare-associated infection (HAI) prevention protocols with verified ATP assays",
@@ -126,7 +126,7 @@ export const servicesData = [
     shortTitle: "Hotel FM",
     category: "Hospitality & Guest Experience",
     tagline: "Flawless guest environments, acoustic luxury, premium culinary kitchen maintenance, and rapid 24/7 guestroom engineering.",
-    heroImage: "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=1200&q=80",
+    heroImage: "/assets/hotel/hotel-grand-luxury-lobby.jpg",
     overview: "Elevating luxury hospitality portfolios with discreet, white-glove engineering, housekeeping, and energy optimization. NEXAAGEN ensures silent MEP operations, pristine guest public zones, preventative kitchen machinery uptime, and intelligent guestroom climate controls.",
     benefits: [
       "Quiet-hours predictive engineering preventing disruptive guestroom interventions",
@@ -166,7 +166,7 @@ export const servicesData = [
     shortTitle: "Industrial & Commercial FM",
     category: "Enterprise & Production Facilities",
     tagline: "Resilient plant operations, commercial Grade-A office upkeep, heavy MEP reliability, and occupational safety excellence.",
-    heroImage: "https://images.unsplash.com/photo-1697530152990-2c47d3cf7d7a?auto=format&fit=crop&w=1920&q=80",
+    heroImage: "/assets/sectors/sector-manufacturing.jpg",
     overview: "Integrated facility solutions designed for heavy manufacturing plants, logistics hubs, and landmark Grade-A commercial complexes. NEXAAGEN combines industrial-grade safety standards (ISO 45001) with smart building efficiency to keep production lines moving and corporate towers running at peak performance.",
     benefits: [
       "Maximized industrial asset uptime through vibration analysis and thermal imaging",
@@ -206,7 +206,7 @@ export const servicesData = [
     shortTitle: "Housekeeping & Maintenance",
     category: "Workplace & Asset Upkeep",
     tagline: "Meticulous daily cleanliness coupled with proactive electrical, plumbing, and structural maintenance.",
-    heroImage: "https://images.unsplash.com/photo-1584467735871-8e85353a8413?auto=format&fit=crop&w=1200&q=80",
+    heroImage: "/assets/housekeeping/housekeeping-hotel-room.jpg",
     overview: "Bridging high-standard hygienic housekeeping with preventative technical maintenance. NEXAAGEN provides unified multi-skilled teams that keep your premises immaculate while proactively resolving plumbing, lighting, carpentry, and aesthetic building wear-and-tear before issues arise.",
     benefits: [
       "Hybrid frontline teams addressing both hygiene and minor technical repairs simultaneously",
@@ -332,7 +332,7 @@ export const servicesData = [
     shortTitle: "Cleaning & Sanitisation",
     category: "Specialist Hygiene",
     tagline: "Clinical-grade sanitisation, robotic surface treatment, deep periodic disinfection, and infection prevention.",
-    heroImage: "https://images.unsplash.com/photo-1733758036781-91f32a366982?auto=format&fit=crop&w=1920&q=80",
+    heroImage: "/assets/housekeeping/housekeeping-commercial-cleaner.jpg",
     overview: "We create ultra-clean, safe, and hygienic work environments that instill total confidence in occupants and visitors. Utilizing autonomous scrubbing robotics, stabilized aqueous ozone (SAO), and certified antimicrobial barrier treatments, NEXAAGEN sets the benchmark for modern hygiene.",
     benefits: [
       "Hospital-grade surface sanitisation verified through scientific ATP luminescence tests",

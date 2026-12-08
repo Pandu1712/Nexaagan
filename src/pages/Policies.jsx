@@ -21,92 +21,92 @@ export default function Policies() {
   const policies = [
     {
       id: 'qhse-policy',
-      title: 'NEXAAGEN Group QHSE Policy',
+      title: 'NEXAAGEN India QHSE Policy',
       category: 'Quality, Health, Safety & Environment',
       fileSize: '1.8 MB',
       updatedDate: 'January 2026',
       relatedPage: '/qhse',
-      description: 'Defines our unified standards for Quality, Health, Safety, and Environmental management across all international operations, conforming to ISO 9001, ISO 14001, and ISO 45001 benchmarks.',
+      description: 'Defines our unified standards for Quality, Health, Safety, and Environmental management across all Hyderabad operations, conforming to ISO 9001, ISO 14001, ISO 45001, and Indian statutory safety norms.',
       keyPoints: [
         'Zero-harm workplace philosophy with proactive hazard identification',
         'ISO 9001:2015, ISO 14001:2015, and ISO 45001:2018 certification compliance',
-        'Mandatory quarterly audits across all client and corporate facilities',
-        'Continuous colleague training through the NEXAAGEN Academy'
+        'Adherence to the Factories Act, 1948 & Occupational Safety, Health and Working Conditions (OSHWC) Code',
+        'Continuous colleague training through the NEXAAGEN Training Academy in Hyderabad'
       ]
     },
     {
       id: 'esg-policy',
-      title: 'NEXAAGEN Group ESG Policy',
+      title: 'NEXAAGEN India ESG Policy',
       category: 'Environmental, Social & Governance',
       fileSize: '2.4 MB',
       updatedDate: 'February 2026',
       relatedPage: '/esg',
-      description: 'Our foundational roadmap for Environmental, Social, and Governance excellence, outlining Net Zero carbon pathways, biodiversity safeguards, social mobility programmes, and transparent corporate governance.',
+      description: 'Our foundational roadmap for Environmental, Social, and Governance excellence across India, outlining Net Zero 2035 carbon pathways, BEE & CPCB compliance, local skilling, and transparent corporate governance.',
       keyPoints: [
-        'Science Based Targets initiative (SBTi) aligned Net Zero timeline',
-        '100% eco-friendly chemicals and circular waste diversion protocols',
-        'Diversity, equity, and inclusion benchmarks across all job tiers',
+        'Bureau of Energy Efficiency (BEE) & Net Zero 2035 aligned sustainability roadmap',
+        '100% eco-friendly cleaning chemicals and CPCB-compliant circular waste diversion',
+        'Diversity, equity, and inclusive local employment across Hyderabad',
         'Independent ESG committee oversight and audited sustainability disclosures'
       ]
     },
     {
       id: 'code-of-conduct',
-      title: 'NEXAAGEN Group Code of Conduct',
+      title: 'NEXAAGEN India Code of Conduct',
       category: 'Ethics & Compliance',
       fileSize: '3.1 MB',
       updatedDate: 'March 2026',
       relatedPage: '/code-of-conduct',
-      description: 'The definitive ethical standard for all NEXAAGEN colleagues, directors, contractors, and partners worldwide, rooted in our core TRUE Values: Trust, Respect, Unity, and Empowerment.',
+      description: 'The definitive ethical standard for all NEXAAGEN colleagues, directors, contractors, and partners in India, rooted in our core values of Integrity, Safety, Ownership, and Accountability.',
       keyPoints: [
         'Strict zero-tolerance policy towards bribery, corruption, and fraud',
-        'Safe and respectful workplace rules protecting human rights',
-        'Fair competition, conflict of interest avoidance, and antitrust rules',
-        'Colleague responsibilities and whistleblower protections'
+        'Safe and respectful workplace rules protecting colleague dignity and rights',
+        'Fair competition, conflict of interest avoidance, and Companies Act compliance',
+        'Colleague responsibilities and statutory vigil mechanism protections'
       ]
     },
     {
       id: 'modern-slavery-policy',
-      title: 'NEXAAGEN Group Modern Slavery Policy',
-      category: 'Human Rights',
+      title: 'NEXAAGEN India Fair Labour & Human Rights Policy',
+      category: 'Human Rights & Labour Compliance',
       fileSize: '1.5 MB',
       updatedDate: 'January 2026',
       relatedPage: '/modern-slavery-act',
-      description: 'Comprehensive protocols detailing our zero-tolerance approach to modern slavery, human trafficking, servitude, and forced or child labour across all operations and our extended global supply chains.',
+      description: 'Comprehensive protocols detailing our zero-tolerance approach to bonded labour, human trafficking, and child labour across all operations and supply chains in accordance with Indian labour statutes.',
       keyPoints: [
-        'Mandatory supply chain due diligence and pre-qualification audits',
-        'Direct colleague recruitment without illegal recruitment fees',
-        'Independent third-party audits of high-risk subcontractor categories',
-        'Direct Safecall whistleblowing reporting mechanism for forced labour suspicions'
+        'Strict compliance with Bonded Labour System (Abolition) Act, 1976 & Child Labour (Prohibition) Act',
+        'Full adherence to the Contract Labour (Regulation and Abolition) Act, 1970 & Minimum Wages Act',
+        'Direct colleague recruitment in Hyderabad without illegal placement fees',
+        'Confidential vigil reporting mechanism for any labour rights concerns'
       ]
     },
     {
       id: 'anti-bribery-statement',
-      title: 'NEXAAGEN Group Anti-Bribery Statement',
+      title: 'NEXAAGEN India Anti-Bribery Statement',
       category: 'Corporate Governance',
       fileSize: '1.2 MB',
       updatedDate: 'January 2026',
       relatedPage: '/governance',
-      description: 'Clear corporate guidelines prohibiting any form of active or passive bribery, improper gifts, hospitality, facilitation payments, political contributions, or corrupt commercial inducements.',
+      description: 'Clear corporate guidelines prohibiting any form of active or passive bribery, improper gifts, hospitality, facilitation payments, or corrupt commercial inducements under Indian law.',
       keyPoints: [
         'Compliance with the Prevention of Corruption Act, 1988 (India) & Companies Act, 2013',
         'Strict financial limits and mandatory logging for gifts and hospitality',
-        'Prohibition of facilitation payments to public officials anywhere in the world',
-        'Disciplinary consequences up to immediate contract termination and criminal referral'
+        'Absolute prohibition of facilitation payments to any public or private official',
+        'Disciplinary consequences up to immediate contract termination and legal referral'
       ]
     },
     {
       id: 'whistleblowing-statement',
-      title: 'NEXAAGEN Group Whistleblowing Statement',
-      category: 'Accountability & Whistleblowing',
+      title: 'NEXAAGEN India Whistleblowing & Vigil Mechanism Policy',
+      category: 'Accountability & Vigil Mechanism',
       fileSize: '1.4 MB',
       updatedDate: 'February 2026',
       relatedPage: '/governance',
-      description: 'Guarantees confidential, secure, and retaliation-free channels for colleagues, contractors, clients, and partners to report suspected illegal, fraudulent, or unethical activities.',
+      description: 'Guarantees confidential, secure, and retaliation-free channels for colleagues, contractors, clients, and partners in India to report suspected illegal, fraudulent, or unethical activities.',
       keyPoints: [
-        'Operated 24/7/365 by independent third-party provider (Safecall)',
-        'Option for complete anonymity with dedicated multi-lingual hotlines',
-        'Legal and corporate protections against retaliation or victimization',
-        'Direct reporting pathway to the NEXAAGEN Board Audit Committee'
+        'Established under Section 177(9) of the Companies Act, 2013 & Whistle Blowers Protection Act, 2014',
+        'Option for complete anonymity with dedicated Telugu, Hindi, and English reporting channels',
+        'Strict legal and corporate protections against retaliation or victimization',
+        'Direct escalation pathway to the NEXAAGEN India Audit & Ethics Committee'
       ]
     },
     {
@@ -143,8 +143,8 @@ DOCUMENT TITLE: ${policy.title}
 CATEGORY:       ${policy.category}
 VERSION:        2026.1
 EFFECTIVE DATE: ${policy.updatedDate}
-STATUS:         Active & Enforced Globally
-BOARD OVERSIGHT: NEXAAGEN Group Governance & Ethics Committee
+STATUS:         Active & Enforced in India (Hyderabad HQ)
+BOARD OVERSIGHT: NEXAAGEN Integrated Facility Management Services Private Limited
 
 --------------------------------------------------------------------------------
 1. POLICY STATEMENT & OBJECTIVES
@@ -160,14 +160,14 @@ ${policy.keyPoints.map((pt, i) => `[${i + 1}] ${pt}`).join('\n')}
 3. ASSURANCE, AUDITING & COMPLIANCE
 --------------------------------------------------------------------------------
 Compliance with this policy is mandatory for all NEXAAGEN employees, contractors,
-and supply chain partners across all territories. Regular audits are conducted
-by internal quality assurance teams and accredited independent auditors.
+and supply chain partners in India. Regular audits are conducted by internal
+quality assurance teams and accredited Indian auditors.
 
-Violations of this policy may be reported confidentially 24/7/365 via Safecall
-or by emailing compliance@nexaagen.com.
+Violations of this policy may be reported confidentially 24/7/365 via our
+Vigil Mechanism desk (+91 99 88 33 1575) or by emailing nexaagen@gmail.com.
 
 ================================================================================
-(c) 2026 NEXAAGEN Enterprise Solutions. All rights reserved.
+(c) 2026 Nexaagen Integrated Facility Management Services Private Limited.
 ================================================================================
 `;
     const file = new Blob([content], { type: 'text/plain;charset=utf-8' });

@@ -276,41 +276,6 @@ Joining our business over two decades ago as an evening site technician, consist
       </section>
 
       {/* ========================================================================= */}
-      {/* SECTION 5: JOIN THE NEXAAGEN MISSION BANNER (Screenshot 5)                */}
-      {/* ========================================================================= */}
-      <section className="py-3 sm:py-5 container-custom">
-        <div className="relative rounded-[32px] sm:rounded-[40px] overflow-hidden shadow-2xl min-h-[280px] sm:min-h-[320px] flex items-center justify-center text-center p-6 sm:p-10 lg:p-14">
-          {/* Background: Frontline Team with High-Vis Vests and Hard Hats */}
-          <img
-            src="https://images.unsplash.com/photo-1795422112217-0a1844f9d6be?auto=format&fit=crop&w=1800&q=85"
-            alt="Join the NEXAAGEN Global Workforce"
-            className="absolute inset-0 w-full h-full object-cover object-center"
-          />
-          <div className="absolute inset-0 bg-slate-950/70 backdrop-brightness-90" />
-
-          {/* Centered Overlay Copy */}
-          <div className="relative z-10 max-w-2xl text-white space-y-3">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-              Join the NEXAAGEN Mission
-            </h2>
-
-            <p className="text-slate-200 text-xs sm:text-sm lg:text-base leading-relaxed font-normal">
-              Find your career and join 150+ Hyderabad colleagues on a mission to make people and places the best they can be.
-            </p>
-
-            <div className="pt-2">
-              <Link
-                to="/a-z-of-spaces-and-places"
-                className="inline-flex items-center justify-center px-7 py-2.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/30 hover:scale-105 transition-all duration-300"
-              >
-                <span>Find Your Career Location</span>
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ========================================================================= */}
       {/* SECTION 6: NEXAAGEN TEAM STORIES (Screenshot 6)                           */}
       {/* ========================================================================= */}
       <section className="py-4 sm:py-6 container-custom">

@@ -32,6 +32,7 @@ import ManufacturingSectorContent from '../components/sections/ManufacturingSect
 import RetailSectorContent from '../components/sections/RetailSectorContent';
 import HospitalitySectorContent from '../components/sections/HospitalitySectorContent';
 import ESGBrief from '../components/sections/ESGBrief';
+import SectorManpowerRoles from '../components/sections/SectorManpowerRoles';
 import CaseStudiesCarousel from '../components/sections/CaseStudiesCarousel';
 import NewsCarousel from '../components/sections/NewsCarousel';
 import ContactForm from '../components/sections/ContactForm';
@@ -509,6 +510,9 @@ export default function SectorDetail() {
           </div>
         </section>
       )}
+
+      {/* SECTION 4B: MANPOWER & FIELDS SUPPLIED FOR THIS SECTOR */}
+      <SectorManpowerRoles sectorId={sector.id} sectorTitle={sector.title} />
 
       {/* SECTION 5: SOLUTIONS TABS, ACCREDITATIONS & CUSTOMER STORIES */}
       {isDataCentres ? (

@@ -1,70 +1,25 @@
 // NEXAAGEN Corporate Hero Carousel Data
-// 5 Realistic slides reflecting NEXAAGEN's core Integrated Facility Management activities
+// 9 Realistic slides scrolling across all core sectors & facility services:
+// Hospitality, Data Centres, Healthcare, Aviation, Pharma, Hotel, Manufacturing, Retail & Commercial
 
-import slide1Image from '../assets/hero/hero-slide-1.jpg';
-import slide2Image from '../assets/hero/hero-slide-2.jpg';
-import slide3Image from '../assets/hero/hero-slide-3.jpg';
-import slide4Image from '../assets/hero/hero-slide-4.jpg';
-import slide5Image from '../assets/hero/hero-slide-5.jpg';
+import hospitalityImg from '../assets/hotel/hotel-reception-lounge.jpg';
+import dataCentresImg from '../assets/sectors/sector-data-centres.jpg';
+import healthcareImg from '../assets/nurses/nurses-hospital-station.jpg';
+import aviationImg from '../assets/news/aviation-global-services.jpg';
+import pharmaImg from '../assets/pharma/pharma-cleanroom-technician.jpg';
+import hotelImg from '../assets/hotel/hotel-grand-luxury-lobby.jpg';
+import manufacturingImg from '../assets/sectors/sector-manufacturing.jpg';
+import retailImg from '../assets/sectors/sector-retail.jpg';
+import commercialImg from '../assets/sectors/sector-commercial.jpg';
 
 export const heroSlides = [
   {
-    id: 'integrated-facility-management',
+    id: 'hospitality',
     number: '01',
-    badge: 'Trained Workforce & Facility Operations',
-    title: 'Institute-Trained Teams. Ready for Your Organization.',
-    description: 'We source talent from reputed institutes, train every professional from basic to advanced levels, and deploy verified housekeeping, hospitality, clinical support, and engineering teams to your site.',
-    primaryCta: {
-      text: 'Request Trained Workforce',
-      url: '/contact',
-    },
-    secondaryLink: {
-      text: 'Explore Services & Roles',
-      url: '/services/facilities-management',
-    },
-    image: slide1Image,
-    imageAlt: 'NEXAAGEN Integrated Facility Management & Modern Corporate Workplace Spaces',
-  },
-  {
-    id: 'hospital-facility-management',
-    number: '02',
-    badge: 'Healthcare & Hospital Staffing',
-    title: 'Hospital-Ready Nurses, Ward Support & Clinical Hygiene',
-    description: 'Sourced from accredited healthcare institutes and trained in clinical protocols, infection control, and patient care — delivering dependable 24/7 support for hospitals and medical centres.',
-    primaryCta: {
-      text: 'Explore Hospital Solutions',
-      url: '/sectors/healthcare',
-    },
-    secondaryLink: {
-      text: 'View Hospital FM Services',
-      url: '/services/hospital-facility-management',
-    },
-    image: slide2Image,
-    imageAlt: 'NEXAAGEN Hospital Facility Management & Sterile Medical Center Operations',
-  },
-  {
-    id: 'pharma-facility-management',
-    number: '03',
-    badge: 'Pharmaceutical Facility Management',
-    title: 'cGMP-Trained Cleanroom Staff & Validated Operations',
-    description: 'Specialised personnel sourced from technical institutes and trained from basic to advanced cGMP standards for pharmaceutical plants, biotech labs, and ISO-classified cleanrooms.',
-    primaryCta: {
-      text: 'Explore Pharma Solutions',
-      url: '/services/pharmaceutical-facility-management',
-    },
-    secondaryLink: {
-      text: 'Quality & QHSE compliance',
-      url: '/qhse',
-    },
-    image: slide3Image,
-    imageAlt: 'NEXAAGEN Pharmaceutical Cleanroom Facility Operations & Sterile Laboratories',
-  },
-  {
-    id: 'hotel-facility-management',
-    number: '04',
-    badge: 'Hospitality & Guest Services',
-    title: 'Trained Bellboys, Concierge & Luxury Housekeeping',
-    description: 'Poised, hospitality-institute trained bellboys, front-desk executives, room attendants, and MEP teams elevating guest experiences across 5-star hotels, resorts, and premium clubs.',
+    badge: 'Hospitality Services',
+    title: 'Trained Bellboys, Concierge & Guest Experience Teams',
+    description:
+      'Sourced from reputed hospitality institutes and trained from basic to advanced service etiquette — delivering attentive guest care, front-of-house, and housekeeping teams for premier venues.',
     primaryCta: {
       text: 'Explore Hospitality Solutions',
       url: '/sectors/hospitality',
@@ -73,25 +28,152 @@ export const heroSlides = [
       text: 'Front of house & concierge',
       url: '/services/front-of-house-concierge',
     },
-    image: slide4Image,
-    imageAlt: 'NEXAAGEN Luxury Hotel Facility Operations & Hospitality Services',
+    image: hospitalityImg,
+    imageAlt: 'NEXAAGEN Hospitality Front-of-House & Guest Reception Operations',
   },
   {
-    id: 'hvac-mechanical-engineering',
-    number: '05',
-    badge: 'HVAC & Technical Engineering',
-    title: 'Certified MEP Technicians & Central Plant Operations',
-    description: 'ITI & diploma-certified engineers trained on advanced chillers, electrical switchgear, and predictive diagnostics — ensuring 99.98% uptime for your organization.',
+    id: 'data-centres',
+    number: '02',
+    badge: 'Data Centres',
+    title: 'Mission-Critical Uptime & Certified Technical Staff',
+    description:
+      'Institute-certified MEP engineers, UPS/chiller operators, and contamination-control teams deployed 24/7 to protect Tier III and Tier IV data centre availability.',
     primaryCta: {
-      text: 'Explore Engineering Services',
-      url: '/services/hvac-electrical-mechanical-maintenance',
+      text: 'Explore Data Centre Solutions',
+      url: '/sectors/data-centres',
     },
     secondaryLink: {
-      text: 'Energy & sustainability roadmap',
-      url: '/services/carbon-energy-management',
+      text: 'HVAC & MEP Engineering',
+      url: '/services/hvac-electrical-mechanical-maintenance',
     },
-    image: slide5Image,
-    imageAlt: 'NEXAAGEN HVAC Engineering & Central Chiller Plant Operations',
+    image: dataCentresImg,
+    imageAlt: 'NEXAAGEN Critical Data Centre Infrastructure & Server Hall Operations',
+  },
+  {
+    id: 'healthcare',
+    number: '03',
+    badge: 'Healthcare & Hospitals',
+    title: 'Institute-Trained Nurses, Ward Support & Clinical Hygiene',
+    description:
+      'Recruited from accredited healthcare institutes and trained in clinical protocols, infection prevention, and patient care — delivering dependable 24/7 support for hospitals and clinics.',
+    primaryCta: {
+      text: 'Explore Healthcare Solutions',
+      url: '/sectors/healthcare',
+    },
+    secondaryLink: {
+      text: 'Hospital Facility Management',
+      url: '/services/hospital-facility-management',
+    },
+    image: healthcareImg,
+    imageAlt: 'NEXAAGEN Healthcare Nursing Support & Hospital Station Operations',
+  },
+  {
+    id: 'aviation',
+    number: '04',
+    badge: 'Aviation & Terminals',
+    title: 'High-Footfall Terminal Operations & Passenger Hygiene',
+    description:
+      'Background-verified terminal housekeeping, lounge hospitality, airside facility support, and MEP technicians keeping airport terminals spotless, safe, and running on schedule.',
+    primaryCta: {
+      text: 'Explore Aviation Solutions',
+      url: '/sectors/aviation',
+    },
+    secondaryLink: {
+      text: 'Cleaning & Sanitisation',
+      url: '/services/cleaning-sanitisation-hygiene',
+    },
+    image: aviationImg,
+    imageAlt: 'NEXAAGEN Aviation Terminal Facility Operations & Passenger Services',
+  },
+  {
+    id: 'pharma',
+    number: '05',
+    badge: 'Pharmaceutical Facilities',
+    title: 'cGMP-Trained Cleanroom Staff & Validated Operations',
+    description:
+      'Specialised personnel sourced from technical institutes and trained from basic to advanced cGMP standards for pharmaceutical plants, biotech labs, and ISO-classified cleanrooms.',
+    primaryCta: {
+      text: 'Explore Pharma Solutions',
+      url: '/services/pharmaceutical-facility-management',
+    },
+    secondaryLink: {
+      text: 'Quality & QHSE Compliance',
+      url: '/qhse',
+    },
+    image: pharmaImg,
+    imageAlt: 'NEXAAGEN Pharmaceutical Cleanroom Technician & Sterile Operations',
+  },
+  {
+    id: 'hotel',
+    number: '06',
+    badge: 'Hotel Facility Management',
+    title: 'Immaculate Room Care, Bell Desk & 5-Star Engineering',
+    description:
+      'Dedicated hotel housekeeping brigades, uniformed bellboys, banquet support, and 24/7 MEP technicians tailored for luxury hotels, resorts, and executive clubs.',
+    primaryCta: {
+      text: 'Explore Hotel Solutions',
+      url: '/services/hotel-facility-management',
+    },
+    secondaryLink: {
+      text: 'Request Staff Deployment',
+      url: '/contact',
+    },
+    image: hotelImg,
+    imageAlt: 'NEXAAGEN Luxury Hotel Lobby & Hospitality Facility Management',
+  },
+  {
+    id: 'manufacturing',
+    number: '07',
+    badge: 'Manufacturing & Industrial',
+    title: 'Plant Maintenance, Industrial Safety & Skilled Workforce',
+    description:
+      'ITI-certified technicians, production-floor housekeeping, and utility maintenance teams trained in industrial safety and audit readiness for factories and industrial parks.',
+    primaryCta: {
+      text: 'Explore Manufacturing Solutions',
+      url: '/sectors/manufacturing',
+    },
+    secondaryLink: {
+      text: 'Industrial & Commercial FM',
+      url: '/services/industrial-commercial-facility-management',
+    },
+    image: manufacturingImg,
+    imageAlt: 'NEXAAGEN Manufacturing Plant Operations & Industrial Facility Services',
+  },
+  {
+    id: 'retail',
+    number: '08',
+    badge: 'Retail & Shopping Malls',
+    title: 'Spotless Mall Environments & High-Traffic Support Teams',
+    description:
+      'Trained atrium housekeeping, washroom hygiene teams, concierge desks, and technical maintenance crews creating welcoming retail experiences for shoppers and brands.',
+    primaryCta: {
+      text: 'Explore Retail Solutions',
+      url: '/sectors/retail',
+    },
+    secondaryLink: {
+      text: 'Pest Control & Hygiene',
+      url: '/services/pest-control',
+    },
+    image: retailImg,
+    imageAlt: 'NEXAAGEN Retail & Shopping Mall Facility Operations',
+  },
+  {
+    id: 'commercial',
+    number: '09',
+    badge: 'Commercial & Corporate Campuses',
+    title: 'Integrated Workplace Teams for Modern Enterprises',
+    description:
+      'From corporate receptionists and housekeeping teams to HVAC engineers and groundskeeping, we supply trained, compliance-ready manpower under one accountable contract.',
+    primaryCta: {
+      text: 'Explore Commercial Solutions',
+      url: '/sectors/commercial',
+    },
+    secondaryLink: {
+      text: 'Integrated Facility Management',
+      url: '/services/integrated-facility-management',
+    },
+    image: commercialImg,
+    imageAlt: 'NEXAAGEN Commercial Corporate Campus & Workplace Facility Management',
   },
 ];
 

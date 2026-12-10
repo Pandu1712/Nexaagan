@@ -2,14 +2,14 @@
 // 9 Realistic slides scrolling across all core sectors & facility services:
 // Hospitality, Data Centres, Healthcare, Aviation, Pharma, Hotel, Manufacturing, Retail & Commercial
 
-import hospitalityImg from '../assets/hotel/hotel-reception-lounge.jpg';
+import hospitalityImg from '../assets/hero/hero-hospitality-active.jpg';
 import dataCentresImg from '../assets/sectors/sector-data-centres.jpg';
-import healthcareImg from '../assets/nurses/nurses-hospital-station.jpg';
+import healthcareImg from '../assets/hero/hero-healthcare-active.jpg';
 import aviationImg from '../assets/news/aviation-global-services.jpg';
-import pharmaImg from '../assets/pharma/pharma-cleanroom-technician.jpg';
-import hotelImg from '../assets/hotel/hotel-grand-luxury-lobby.jpg';
+import pharmaImg from '../assets/hero/hero-pharma-active.jpg';
+import hotelImg from '../assets/hero/hero-hotel-active.jpg';
 import manufacturingImg from '../assets/sectors/sector-manufacturing.jpg';
-import retailImg from '../assets/sectors/sector-retail.jpg';
+import retailImg from '../assets/hero/hero-retail-active.jpg';
 import commercialImg from '../assets/sectors/sector-commercial.jpg';
 
 export const heroSlides = [

@@ -48,10 +48,10 @@ export default function SectorServicesGrid() {
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
             <div className="max-w-3xl">
               <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-[#3B0764] tracking-tight leading-tight">
-                Sector specific services – where your mission becomes our mission
+                Industries we serve – trained teams tailored to your organization
               </h2>
               <p className="text-[#4C2A69] text-xs sm:text-sm lg:text-base mt-2 font-normal leading-relaxed">
-                Find out more about our people, technology and ESG initiatives for your sector.
+                Explore the sector-specific personnel, housekeeping, clinical support, hospitality, and technical operations we deploy for your facility.
               </p>
             </div>
 

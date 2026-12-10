@@ -52,7 +52,7 @@ export default function NexaagenAtAGlance() {
               Nexaagen at a glance
             </h2>
             <p className="text-[#4C2A69] text-sm sm:text-base leading-relaxed font-normal">
-              One accountable contract for the facility operations of regulated sites, run with the documentation discipline those sites are audited on.
+              One accountable partner supplying institute-sourced, basic-to-advanced trained workforce and audit-ready facility operations for organizations across India.
             </p>
           </div>
         </motion.div>

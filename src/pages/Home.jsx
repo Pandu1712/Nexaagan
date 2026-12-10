@@ -2,6 +2,7 @@ import React from 'react';
 import { newsData } from '../data/newsData';
 import HeroCarousel from '../components/sections/HeroCarousel';
 import NexaagenAtAGlance from '../components/sections/NexaagenAtAGlance';
+import WorkforcePipelineSection from '../components/sections/WorkforcePipelineSection';
 import SectorServicesGrid from '../components/sections/SectorServicesGrid';
 import HistoryVisionMetrics from '../components/sections/HistoryVisionMetrics';
 import ESGCommitmentCard from '../components/sections/ESGCommitmentCard';
@@ -17,6 +18,9 @@ export default function Home() {
 
       {/* 2. NEXAAGEN AT A GLANCE */}
       <NexaagenAtAGlance />
+
+      {/* 3. WORKFORCE SOURCING, TRAINING & DEPLOYMENT PIPELINE */}
+      <WorkforcePipelineSection />
 
       {/* 3. SECTOR SPECIFIC SERVICES */}
       <SectorServicesGrid />

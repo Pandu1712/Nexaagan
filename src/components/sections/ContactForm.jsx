@@ -19,8 +19,8 @@ import { companyData } from '../../data/companyData';
 import hqOperationsImg from '../../assets/sectors/sector-commercial.jpg';
 
 export default function ContactForm({
-  title = "Connect With Our Sector Specialists",
-  subtitle = "Discuss your facility management, critical engineering, or decarbonisation requirements with NEXAAGEN's advisory team.",
+  title = "Request Trained Workforce & Facility Teams",
+  subtitle = "Tell us your organization type, required roles (housekeeping, bellboys, clinical support, MEP), and headcount needs.",
   defaultSector = "",
   defaultService = "",
 }) {
@@ -394,7 +394,11 @@ export default function ContactForm({
                           : 'border-slate-200 focus:border-brand-navy'
                       }`}
                     >
-                      <option value="">Select service required</option>
+                      <option value="">Select staff role or service</option>
+                      <option value="Housekeeping & Sanitisation Staff">Housekeeping &amp; Sanitisation Staff</option>
+                      <option value="Bellboys, Concierge & Front-of-House Staff">Bellboys, Concierge &amp; Front-of-House Staff</option>
+                      <option value="Nurses & Clinical Support Staff">Nurses &amp; Clinical Support Staff</option>
+                      <option value="HVAC, Electrical & MEP Technicians">HVAC, Electrical &amp; MEP Technicians</option>
                       {servicesData.map((svc) => (
                         <option key={svc.id} value={svc.title}>
                           {svc.title}
@@ -426,7 +430,7 @@ export default function ContactForm({
                     name="furtherDetails"
                     value={formData.furtherDetails}
                     onChange={handleChange}
-                    placeholder="Tell us about your estate footprint, square footage, current operational challenges, or tender timeline..."
+                    placeholder="Specify required staff roles, approximate headcount, shift pattern (day / 24x7), and site location..."
                     className={`${inputBaseClass} resize-none border-slate-200 focus:border-brand-navy`}
                   />
                 </div>

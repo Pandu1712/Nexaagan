@@ -96,6 +96,35 @@ export default function Navbar({ showTopBar = true }) {
     setMobileSubmenu(null);
   }, [location.pathname]);
 
+  // Close desktop dropdown when clicking outside or pressing Escape
+  useEffect(() => {
+    const handleOutsideClick = (e) => {
+      if (navRef.current && !navRef.current.contains(e.target)) {
+        setActiveDropdown(null);
+      }
+    };
+    const handleEsc = (e) => {
+      if (e.key === 'Escape') setActiveDropdown(null);
+    };
+    document.addEventListener('mousedown', handleOutsideClick);
+    window.addEventListener('keydown', handleEsc);
+    return () => {
+      document.removeEventListener('mousedown', handleOutsideClick);
+      window.removeEventListener('keydown', handleEsc);
+    };
+  }, []);
+
+  const sectorDropdownDescriptions = {
+    'data-centres': 'Supporting mission-critical server halls with 24/7 technical and hygiene teams.',
+    aviation: 'Supporting airport and aviation environments.',
+    healthcare: 'Supporting healthcare environments with reliable workforce and operational solutions.',
+    commercial: 'Supporting corporate offices and business parks with workplace and facility teams.',
+    manufacturing: 'Supporting factories and industrial operations with skilled workforce and facility services.',
+    education: 'Supporting schools, colleges and educational institutions.',
+    retail: 'Supporting shopping malls and retail spaces with high-traffic facility care.',
+    hospitality: 'Supporting hotels, resorts and guest venues with hospitality and housekeeping staff.',
+  };
+
   const navItemClass = ({ isActive }) =>
     `inline-flex items-center text-sm font-semibold transition-colors duration-200 py-2 px-1 relative ${isActive
       ? 'text-brand-orange'
@@ -160,38 +189,48 @@ export default function Navbar({ showTopBar = true }) {
 
                   {/* Dropdown Menu */}
                   {activeDropdown === 'sectors' && (
-                    <div className="absolute top-full -left-20 w-[540px] pt-3 z-50 animate-in fade-in slide-in-from-top-2 duration-200">
-                      <div className="bg-white rounded-2xl shadow-dropdown border border-slate-100 p-5 overflow-hidden">
-                        <div className="flex items-center justify-between pb-3 border-b border-slate-100 mb-3">
-                          <div className="flex items-center space-x-2">
-                            <Building2 className="w-4 h-4 text-brand-orange" />
-                            <span className="text-xs font-bold uppercase tracking-wider text-brand-navy">
-                              Industry & Sector Solutions
-                            </span>
+                    <div className="absolute top-full -left-16 w-[600px] pt-3 z-50 animate-in fade-in slide-in-from-top-2 duration-200">
+                      <div className="bg-white rounded-2xl shadow-dropdown border border-slate-200/80 p-5 overflow-hidden">
+                        <div className="flex items-start justify-between gap-4 pb-3.5 border-b border-slate-100 mb-3.5">
+                          <div className="space-y-1">
+                            <div className="flex items-center gap-2 flex-wrap">
+                              <Building2 className="w-4 h-4 text-brand-orange flex-shrink-0" />
+                              <span className="text-xs font-extrabold uppercase tracking-wider text-brand-navy">
+                                INDUSTRIES &amp; SECTOR SOLUTIONS
+                              </span>
+                              <span className="px-2 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-brand-navy/5 text-brand-navy border border-brand-navy/10">
+                                WHERE WE WORK
+                              </span>
+                            </div>
+                            <p className="text-xs text-slate-600 leading-relaxed text-left">
+                              Explore the industries and business sectors where Nexaagen delivers specialized workforce and operational solutions.
+                            </p>
                           </div>
                           <Link
                             to="/sectors"
-                            className="text-xs font-semibold text-brand-orange hover:text-red-700 flex items-center group/all"
+                            onClick={() => setActiveDropdown(null)}
+                            className="text-xs font-semibold text-brand-orange hover:text-brand-orange-hover flex items-center group/all whitespace-nowrap flex-shrink-0 mt-0.5"
                           >
                             <span>View All Sectors</span>
                             <ArrowRight className="w-3 h-3 ml-1 group-hover/all:translate-x-0.5 transition-transform" />
                           </Link>
                         </div>
 
-                        <div className="grid grid-cols-2 gap-2">
+                        <div className="grid grid-cols-2 gap-2.5">
                           {sectorsData.map((sector) => (
                             <Link
                               key={sector.id}
                               to={`/sectors/${sector.id}`}
-                              className="p-2.5 rounded-xl hover:bg-slate-50 transition-colors flex items-start space-x-2.5 group"
+                              onClick={() => setActiveDropdown(null)}
+                              className="p-2.5 rounded-xl hover:bg-slate-50 border border-transparent hover:border-slate-200/70 transition-all flex items-start space-x-2.5 group"
                             >
                               <div className="w-2 h-2 rounded-full bg-brand-orange mt-1.5 flex-shrink-0 group-hover:scale-125 transition-transform" />
-                              <div>
-                                <div className="text-sm font-semibold text-brand-navy group-hover:text-brand-orange transition-colors">
+                              <div className="min-w-0">
+                                <div className="text-sm font-semibold text-brand-navy group-hover:text-brand-orange transition-colors leading-snug">
                                   {sector.shortTitle || sector.title}
                                 </div>
-                                <p className="text-xs text-slate-500 line-clamp-1 mt-0.5">
-                                  {sector.tagline}
+                                <p className="text-[11px] text-slate-500 leading-snug mt-0.5 line-clamp-2 text-left">
+                                  {sectorDropdownDescriptions[sector.id] || sector.tagline}
                                 </p>
                               </div>
                             </Link>
@@ -256,113 +295,148 @@ export default function Navbar({ showTopBar = true }) {
 
                           {/* Right Area (Header + 2 Columns of Services) */}
                           <div className="flex-1 flex flex-col justify-center">
-                            {/* Highlighted Top Heading (Soft Champagne Gold) */}
-                            <div className="p-3 rounded-2xl bg-gradient-to-r from-[#F5E7C6] via-[#F8EED6] to-[#F4F2EE] border border-[#E2C98A] border-l-4 border-l-[#C9A452] mb-2">
-                              <h4 className="text-base sm:text-lg font-heading font-extrabold text-brand-navy">
-                                Best Practice Services for Best Customer Outcomes
-                              </h4>
-                              <p className="text-xs text-slate-700 mt-0.5">
-                                We're on a mission to make your people and places the best they can be.
+                            {/* Highlighted Top Heading (Clear WHAT WE DO distinction) */}
+                            <div className="p-3.5 rounded-2xl bg-gradient-to-r from-[#F4F7FB] via-[#F8FAFC] to-[#FFFFFF] border border-slate-200/80 border-l-4 border-l-brand-orange mb-2.5">
+                              <div className="flex items-center justify-between gap-2 flex-wrap">
+                                <h4 className="text-sm sm:text-base font-heading font-extrabold uppercase tracking-wide text-brand-navy">
+                                  OUR SERVICES &amp; EXPERTISE
+                                </h4>
+                                <span className="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-brand-navy text-white">
+                                  WHAT WE DO
+                                </span>
+                              </div>
+                              <p className="text-xs text-slate-600 mt-1 leading-relaxed text-left">
+                                Discover the professional services Nexaagen provides to support facilities, people and day-to-day business operations.
                               </p>
                             </div>
 
                             <div className="h-px bg-slate-100 my-1.5" />
 
                             {/* 2-Column Services Grid (5 services in Column 1, 5 in Column 2) */}
-                            <div className="grid grid-cols-2 gap-x-3 gap-y-1 pt-1">
+                            <div className="grid grid-cols-2 gap-x-4 gap-y-1 pt-1">
                               {/* Column 1 */}
-                              <div className="space-y-0.5">
+                              <div className="space-y-1">
                                 <Link
                                   to="/services/integrated-facility-management"
                                   onClick={() => setActiveDropdown(null)}
-                                  className="flex items-center space-x-2 p-1.5 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-brand-orange font-medium transition-all group"
+                                  className="flex items-start space-x-2.5 p-2 rounded-xl hover:bg-slate-50 border border-transparent hover:border-slate-200/70 text-slate-700 hover:text-brand-orange transition-all group"
                                 >
-                                  <Building2 className="w-4 h-4 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
-                                  <span className="text-xs font-semibold leading-tight">Integrated Facility Management Services</span>
+                                  <Building2 className="w-4 h-4 mt-0.5 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
+                                  <div>
+                                    <span className="block text-xs font-semibold text-brand-navy group-hover:text-brand-orange leading-tight">Integrated Facility Management Services</span>
+                                    <span className="block text-[11px] text-slate-500 leading-snug mt-0.5">Single-contract workforce, maintenance, and daily site operations.</span>
+                                  </div>
                                 </Link>
 
                                 <Link
                                   to="/services/pharmaceutical-facility-management"
                                   onClick={() => setActiveDropdown(null)}
-                                  className="flex items-center space-x-2 p-1.5 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-brand-orange font-medium transition-all group"
+                                  className="flex items-start space-x-2.5 p-2 rounded-xl hover:bg-slate-50 border border-transparent hover:border-slate-200/70 text-slate-700 hover:text-brand-orange transition-all group"
                                 >
-                                  <ShieldCheck className="w-4 h-4 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
-                                  <span className="text-xs font-semibold leading-tight">Pharmaceutical Facility Management</span>
+                                  <ShieldCheck className="w-4 h-4 mt-0.5 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
+                                  <div>
+                                    <span className="block text-xs font-semibold text-brand-navy group-hover:text-brand-orange leading-tight">Pharmaceutical Facility Management</span>
+                                    <span className="block text-[11px] text-slate-500 leading-snug mt-0.5">cGMP cleanroom teams and validated pharma plant support.</span>
+                                  </div>
                                 </Link>
 
                                 <Link
                                   to="/services/hospital-facility-management"
                                   onClick={() => setActiveDropdown(null)}
-                                  className="flex items-center space-x-2 p-1.5 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-brand-orange font-medium transition-all group"
+                                  className="flex items-start space-x-2.5 p-2 rounded-xl hover:bg-slate-50 border border-transparent hover:border-slate-200/70 text-slate-700 hover:text-brand-orange transition-all group"
                                 >
-                                  <HeartHandshake className="w-4 h-4 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
-                                  <span className="text-xs font-semibold leading-tight">Hospital Facility Management</span>
+                                  <HeartHandshake className="w-4 h-4 mt-0.5 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
+                                  <div>
+                                    <span className="block text-xs font-semibold text-brand-navy group-hover:text-brand-orange leading-tight">Hospital Facility Management</span>
+                                    <span className="block text-[11px] text-slate-500 leading-snug mt-0.5">Clinical housekeeping, ward support, and 24/7 utility care.</span>
+                                  </div>
                                 </Link>
 
                                 <Link
                                   to="/services/hotel-facility-management"
                                   onClick={() => setActiveDropdown(null)}
-                                  className="flex items-center space-x-2 p-1.5 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-brand-orange font-medium transition-all group"
+                                  className="flex items-start space-x-2.5 p-2 rounded-xl hover:bg-slate-50 border border-transparent hover:border-slate-200/70 text-slate-700 hover:text-brand-orange transition-all group"
                                 >
-                                  <Bell className="w-4 h-4 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
-                                  <span className="text-xs font-semibold leading-tight">Hotel Facility Management</span>
+                                  <Bell className="w-4 h-4 mt-0.5 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
+                                  <div>
+                                    <span className="block text-xs font-semibold text-brand-navy group-hover:text-brand-orange leading-tight">Hotel Facility Management</span>
+                                    <span className="block text-[11px] text-slate-500 leading-snug mt-0.5">Trained bellboys, room attendants, and 5-star engineering teams.</span>
+                                  </div>
                                 </Link>
 
                                 <Link
                                   to="/services/industrial-commercial-facility-management"
                                   onClick={() => setActiveDropdown(null)}
-                                  className="flex items-center space-x-2 p-1.5 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-brand-orange font-medium transition-all group"
+                                  className="flex items-start space-x-2.5 p-2 rounded-xl hover:bg-slate-50 border border-transparent hover:border-slate-200/70 text-slate-700 hover:text-brand-orange transition-all group"
                                 >
-                                  <Layers className="w-4 h-4 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
-                                  <span className="text-xs font-semibold leading-tight">Industrial and Commercial Facility Management</span>
+                                  <Layers className="w-4 h-4 mt-0.5 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
+                                  <div>
+                                    <span className="block text-xs font-semibold text-brand-navy group-hover:text-brand-orange leading-tight">Industrial and Commercial Facility Management</span>
+                                    <span className="block text-[11px] text-slate-500 leading-snug mt-0.5">Reliable technical, hygiene, and site teams for factories and offices.</span>
+                                  </div>
                                 </Link>
                               </div>
 
                               {/* Column 2 */}
-                              <div className="space-y-0.5">
+                              <div className="space-y-1">
                                 <Link
                                   to="/services/housekeeping-technical-maintenance"
                                   onClick={() => setActiveDropdown(null)}
-                                  className="flex items-center space-x-2 p-1.5 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-brand-orange font-medium transition-all group"
+                                  className="flex items-start space-x-2.5 p-2 rounded-xl hover:bg-slate-50 border border-transparent hover:border-slate-200/70 text-slate-700 hover:text-brand-orange transition-all group"
                                 >
-                                  <Sparkles className="w-4 h-4 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
-                                  <span className="text-xs font-semibold leading-tight">Housekeeping and Technical Maintenance</span>
+                                  <Sparkles className="w-4 h-4 mt-0.5 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
+                                  <div>
+                                    <span className="block text-xs font-semibold text-brand-navy group-hover:text-brand-orange leading-tight">Housekeeping and Technical Maintenance</span>
+                                    <span className="block text-[11px] text-slate-500 leading-snug mt-0.5">Daily facility upkeep paired with preventive MEP maintenance.</span>
+                                  </div>
                                 </Link>
 
                                 <Link
                                   to="/services/hvac-electrical-mechanical-maintenance"
                                   onClick={() => setActiveDropdown(null)}
-                                  className="flex items-center space-x-2 p-1.5 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-brand-orange font-medium transition-all group"
+                                  className="flex items-start space-x-2.5 p-2 rounded-xl hover:bg-slate-50 border border-transparent hover:border-slate-200/70 text-slate-700 hover:text-brand-orange transition-all group"
                                 >
-                                  <Wrench className="w-4 h-4 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
-                                  <span className="text-xs font-semibold leading-tight">HVAC, Electrical and Mechanical Maintenance</span>
+                                  <Wrench className="w-4 h-4 mt-0.5 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
+                                  <div>
+                                    <span className="block text-xs font-semibold text-brand-navy group-hover:text-brand-orange leading-tight">HVAC, Electrical and Mechanical Maintenance</span>
+                                    <span className="block text-[11px] text-slate-500 leading-snug mt-0.5">Certified technicians keeping chillers, power, and plants running.</span>
+                                  </div>
                                 </Link>
 
                                 <Link
                                   to="/services/engineering-services-project-management"
                                   onClick={() => setActiveDropdown(null)}
-                                  className="flex items-center space-x-2 p-1.5 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-brand-orange font-medium transition-all group"
+                                  className="flex items-start space-x-2.5 p-2 rounded-xl hover:bg-slate-50 border border-transparent hover:border-slate-200/70 text-slate-700 hover:text-brand-orange transition-all group"
                                 >
-                                  <ClipboardCheck className="w-4 h-4 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
-                                  <span className="text-xs font-semibold leading-tight">Engineering Services and Project Management</span>
+                                  <ClipboardCheck className="w-4 h-4 mt-0.5 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
+                                  <div>
+                                    <span className="block text-xs font-semibold text-brand-navy group-hover:text-brand-orange leading-tight">Engineering Services and Project Management</span>
+                                    <span className="block text-[11px] text-slate-500 leading-snug mt-0.5">Turnkey MEP upgrades, retrofits, and facility project delivery.</span>
+                                  </div>
                                 </Link>
 
                                 <Link
                                   to="/services/cleaning-sanitisation-hygiene"
                                   onClick={() => setActiveDropdown(null)}
-                                  className="flex items-center space-x-2 p-1.5 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-brand-orange font-medium transition-all group"
+                                  className="flex items-start space-x-2.5 p-2 rounded-xl hover:bg-slate-50 border border-transparent hover:border-slate-200/70 text-slate-700 hover:text-brand-orange transition-all group"
                                 >
-                                  <Droplets className="w-4 h-4 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
-                                  <span className="text-xs font-semibold leading-tight">Cleaning, Sanitisation and Hygiene Services</span>
+                                  <Droplets className="w-4 h-4 mt-0.5 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
+                                  <div>
+                                    <span className="block text-xs font-semibold text-brand-navy group-hover:text-brand-orange leading-tight">Cleaning, Sanitisation and Hygiene Services</span>
+                                    <span className="block text-[11px] text-slate-500 leading-snug mt-0.5">Deep disinfection, specialist sanitisation, and janitorial care.</span>
+                                  </div>
                                 </Link>
 
                                 <Link
                                   to="/services/consultancy-facility-operations"
                                   onClick={() => setActiveDropdown(null)}
-                                  className="flex items-center space-x-2 p-1.5 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-brand-orange font-medium transition-all group"
+                                  className="flex items-start space-x-2.5 p-2 rounded-xl hover:bg-slate-50 border border-transparent hover:border-slate-200/70 text-slate-700 hover:text-brand-orange transition-all group"
                                 >
-                                  <FileText className="w-4 h-4 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
-                                  <span className="text-xs font-semibold leading-tight">Consultancy and Facility Operations Management</span>
+                                  <FileText className="w-4 h-4 mt-0.5 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
+                                  <div>
+                                    <span className="block text-xs font-semibold text-brand-navy group-hover:text-brand-orange leading-tight">Consultancy and Facility Operations Management</span>
+                                    <span className="block text-[11px] text-slate-500 leading-snug mt-0.5">Operational audits, SOP design, and compliance advisory.</span>
+                                  </div>
                                 </Link>
                               </div>
                             </div>
@@ -864,6 +938,9 @@ export default function Navbar({ showTopBar = true }) {
                     </button>
                     {mobileSubmenu === 'sectors' && (
                       <div className="pl-4 pr-2 py-2 space-y-1 bg-slate-50 rounded-xl my-1">
+                        <div className="px-3 pt-1 pb-1.5 text-[11px] font-bold uppercase tracking-wider text-brand-navy/70">
+                          WHERE WE WORK — Industries &amp; Sectors
+                        </div>
                         <div className="flex items-center justify-between px-3 py-1.5 border-b border-slate-200/60 pb-2 mb-1">
                           <Link
                             to="/sectors"
@@ -901,6 +978,9 @@ export default function Navbar({ showTopBar = true }) {
                     </button>
                     {mobileSubmenu === 'services' && (
                       <div className="pl-4 pr-2 py-2 space-y-1 bg-slate-50 rounded-xl my-1">
+                        <div className="px-3 pt-1 pb-1.5 text-[11px] font-bold uppercase tracking-wider text-brand-navy/70">
+                          WHAT WE DO — Services &amp; Expertise
+                        </div>
                         <div className="flex items-center justify-between px-3 py-1.5 border-b border-slate-200/60 pb-2 mb-1">
                           <Link
                             to="/services"

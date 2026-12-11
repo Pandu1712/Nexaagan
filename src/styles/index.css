@@ -3,26 +3,28 @@
 @tailwind utilities;
 
 /* ========================================================
-   GLOBAL APP BACKGROUND: LOGO 2-COLOR PALETTE (PURPLE & GOLD)
-   Main Background: Soft Light Gold (#FDF8EC)
+   GLOBAL APP THEME: INTERNATIONAL B2B CORPORATE SYSTEM
+   Primary: Corporate Navy (#0A224E) | Canvas: Pure White (#FFFFFF)
+   Accent: Orange-Red (#E84A27 / #FF5722 -> #D8232A)
    ======================================================== */
 :root {
-  --app-bg: #FDF8EC;
-  --app-bg-blue: #FDF8EC;
-  --app-bg-yellow: #FDF8EC;
-  --app-bg-white: #FDF8EC;
-  --logo-purple: #3B0764;
-  --logo-purple-dark: #240046;
-  --logo-purple-soft: #F3EAF3;
-  --logo-gold: #D4AF37;
-  --logo-gold-soft: #F5E7C6;
+  --app-bg: #FFFFFF;
+  --app-bg-blue: #F4F7FB;
+  --app-bg-yellow: #FFFFFF;
+  --app-bg-white: #FFFFFF;
+  --brand-navy: #0A224E;
+  --brand-navy-dark: #061533;
+  --brand-navy-soft: #F4F7FB;
+  --brand-orange: #E84A27;
+  --brand-orange-start: #FF5722;
+  --brand-orange-end: #D8232A;
 }
 
 html,
 body,
 [data-theme] {
-  --app-bg: #FDF8EC !important;
-  background-color: #FDF8EC !important;
+  --app-bg: #FFFFFF !important;
+  background-color: #FFFFFF !important;
 }
 
 @layer base {
@@ -93,7 +95,7 @@ body,
 
   body {
     background-color: var(--app-bg) !important;
-    color: #2E1047;
+    color: #1E293B;
     transition: background-color 0.25s ease-in-out;
     font-feature-settings: "cv02", "cv03", "cv04", "cv11";
   }
@@ -212,29 +214,43 @@ body,
 
 @layer components {
 
-  /* Brand Button: Logo Metallic Gold with Deep Purple Text */
+  /* Primary CTA Button: Orange-Red Accent Gradient with White Text */
   .btn-gradient {
-    @apply inline-flex items-center justify-center font-bold text-[#240046] px-6 py-3.5 rounded-xl bg-gradient-to-r from-[#F3E2B8] to-[#D4AF37] hover:from-[#E5C158] hover:to-[#B8860B] shadow-md hover:shadow-lg transition-all duration-300 ease-out active:scale-[0.98];
+    @apply inline-flex items-center justify-center font-bold text-white px-6 py-3.5 rounded-xl bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:from-[#F4511E] hover:to-[#B71C1C] shadow-cta hover:shadow-lg transition-all duration-300 ease-out active:scale-[0.98];
   }
 
-  /* Secondary Button: Deep Logo Purple with Gold Text */
+  /* Secondary Button: Corporate Navy Blue with White Text */
   .btn-navy {
-    @apply inline-flex items-center justify-center font-bold text-[#F5E7C6] px-6 py-3.5 rounded-xl bg-[#3B0764] hover:bg-[#240046] shadow-md hover:shadow-lg transition-all duration-300 ease-out active:scale-[0.98];
+    @apply inline-flex items-center justify-center font-bold text-white px-6 py-3.5 rounded-xl bg-[#0A224E] hover:bg-[#061533] shadow-md hover:shadow-lg transition-all duration-300 ease-out active:scale-[0.98];
   }
 
   /* Outline Button */
   .btn-outline {
-    @apply inline-flex items-center justify-center font-semibold text-[#3B0764] px-6 py-3.5 rounded-xl border-2 border-[#3B0764]/40 hover:border-[#3B0764] hover:bg-[#F3EAF3] transition-all duration-300 ease-out active:scale-[0.98];
+    @apply inline-flex items-center justify-center font-semibold text-[#0A224E] px-6 py-3.5 rounded-xl border-2 border-[#0A224E]/25 hover:border-[#0A224E] hover:bg-[#F4F7FB] transition-all duration-300 ease-out active:scale-[0.98];
   }
 
   /* White Button */
   .btn-white {
-    @apply inline-flex items-center justify-center font-semibold text-[#3B0764] px-6 py-3.5 rounded-xl bg-[#FDF8EC] hover:bg-[#F5E7C6] shadow-md hover:shadow-lg transition-all duration-300 ease-out active:scale-[0.98];
+    @apply inline-flex items-center justify-center font-semibold text-[#0A224E] px-6 py-3.5 rounded-xl bg-white hover:bg-[#F4F7FB] shadow-md hover:shadow-lg transition-all duration-300 ease-out active:scale-[0.98];
+  }
+
+  /* Corporate Card & Badge Primitives */
+  .corporate-card {
+    @apply bg-white rounded-2xl border border-slate-200/80 shadow-card-subtle hover:shadow-card-hover transition-all duration-300;
+  }
+
+  .corporate-badge {
+    @apply inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-[11px] font-bold uppercase tracking-widest bg-[#F4F7FB] text-[#0A224E] border border-[#0A224E]/10;
   }
 
   /* Container wrapper - Enterprise Wide Layout (Up to 1680px) */
   .container-custom {
     @apply w-full max-w-[1680px] mx-auto px-4 sm:px-8 lg:px-12;
+  }
+
+  /* Section wrapper with consistent corporate vertical rhythm */
+  .section-container {
+    @apply w-full py-10 sm:py-14 lg:py-16;
   }
 
   /* Section padding standard - Ultra-compact & seamless layout without gaps or white spaces */

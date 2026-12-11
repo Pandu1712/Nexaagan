@@ -28,7 +28,6 @@ import {
 } from 'lucide-react';
 import { servicesData } from '../data/servicesData';
 import ContactForm from '../components/sections/ContactForm';
-import HeroSweepOverlay from '../components/common/HeroSweepOverlay';
 
 import servicesHeroImg from '../assets/hero/hero-retail-active.jpg';
 import ifmImg from '../assets/housekeeping/housekeeping-commercial-cleaner.jpg';
@@ -112,11 +111,42 @@ export default function Services() {
     <div className="w-full flex flex-col flex-1 bg-white">
       {/* 1. SPLIT CURVED HERO + OVERLAPPING 4-PILLAR TRUST BAR */}
       <section className="w-full bg-white pb-6 sm:pb-8 overflow-visible">
-        <div className="relative w-full bg-[#430D68] overflow-hidden min-h-[320px] sm:min-h-[360px] flex items-center">
-          <HeroSweepOverlay
-            image={servicesHeroImg}
-            imageAlt="NEXAAGEN Workforce and Facility Management Teams"
-          />
+        <div className="relative w-full bg-gradient-to-br from-[#2B0548] via-[#3B0764] to-[#531285] overflow-hidden min-h-[320px] sm:min-h-[360px] flex items-center">
+          {/* Right-Side Active Team Photo with Curved Gold Edge */}
+          <div className="hidden lg:block absolute top-0 right-0 bottom-0 w-[56%] z-0">
+            <img
+              src={servicesHeroImg}
+              alt="NEXAAGEN Workforce and Facility Management Teams"
+              className="w-full h-full object-cover object-[center_22%]"
+            />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#3B0764]/45 via-transparent to-transparent" />
+            <svg
+              viewBox="0 0 180 500"
+              preserveAspectRatio="none"
+              className="absolute inset-y-0 -left-1 h-full w-32 xl:w-44 z-10 pointer-events-none"
+            >
+              <path
+                d="M0,0 L110,0 C35,165 35,335 160,500 L0,500 Z"
+                fill="#3B0764"
+              />
+              <path
+                d="M110,0 C35,165 35,335 160,500"
+                fill="none"
+                stroke="#D4AF37"
+                strokeWidth="6"
+              />
+            </svg>
+          </div>
+
+          {/* Mobile/Tablet Subtle Background */}
+          <div className="lg:hidden absolute inset-0 z-0 opacity-25">
+            <img
+              src={servicesHeroImg}
+              alt="NEXAAGEN Services"
+              className="w-full h-full object-cover object-center"
+            />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#240046] via-[#3B0764]/90 to-[#3B0764]/75" />
+          </div>
 
           {/* Foreground Content */}
           <div className="container-custom relative z-20 py-8 sm:py-10 pb-14 sm:pb-16">

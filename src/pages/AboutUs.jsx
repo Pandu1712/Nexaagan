@@ -25,7 +25,6 @@ import {
 } from 'lucide-react';
 import { companyData } from '../data/companyData';
 import ContactForm from '../components/sections/ContactForm';
-import HeroSweepOverlay from '../components/common/HeroSweepOverlay';
 
 import heroImg from '../assets/sectors/sector-commercial.jpg';
 import whoWeAreImg from '../assets/sectors/commercial-receptionist.jpg';
@@ -195,11 +194,40 @@ export default function AboutUs() {
     <div className="w-full flex flex-col flex-1 bg-white">
       {/* SECTION 1 – ABOUT US HERO */}
       <section className="w-full bg-white pb-6 sm:pb-8 overflow-hidden">
-        <div className="relative w-full bg-[#430D68] overflow-hidden min-h-[340px] sm:min-h-[400px] flex items-center">
-          <HeroSweepOverlay
-            image={heroImg}
-            imageAlt="NEXAAGEN Corporate Workforce and Facility Operations"
-          />
+        <div className="relative w-full bg-gradient-to-br from-[#2B0548] via-[#3B0764] to-[#531285] overflow-hidden min-h-[340px] sm:min-h-[400px] flex items-center">
+          <div className="hidden lg:block absolute top-0 right-0 bottom-0 w-[55%] z-0">
+            <img
+              src={heroImg}
+              alt="NEXAAGEN Corporate Workforce and Facility Operations"
+              className="w-full h-full object-cover object-center"
+            />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#3B0764]/45 via-transparent to-transparent" />
+            <svg
+              viewBox="0 0 180 500"
+              preserveAspectRatio="none"
+              className="absolute inset-y-0 -left-1 h-full w-32 xl:w-44 z-10 pointer-events-none"
+            >
+              <path
+                d="M0,0 L110,0 C35,165 35,335 160,500 L0,500 Z"
+                fill="#3B0764"
+              />
+              <path
+                d="M110,0 C35,165 35,335 160,500"
+                fill="none"
+                stroke="#D4AF37"
+                strokeWidth="6"
+              />
+            </svg>
+          </div>
+
+          <div className="lg:hidden absolute inset-0 z-0 opacity-25">
+            <img
+              src={heroImg}
+              alt="About NEXAAGEN"
+              className="w-full h-full object-cover object-center"
+            />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#240046] via-[#3B0764]/90 to-[#3B0764]/75" />
+          </div>
 
           <div className="container-custom relative z-20 py-10 sm:py-12">
             <motion.div

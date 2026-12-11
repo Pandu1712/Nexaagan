@@ -115,22 +115,21 @@ export default function TalentSourcingSection() {
       aria-label="Talent Sourcing and Training"
     >
       <div className="container-custom space-y-7 sm:space-y-9">
-        {/* Centered Header */}
-        <div className="text-center max-w-3xl mx-auto space-y-2.5">
-          <div className="flex items-center justify-center gap-3">
-            <span className="h-px w-8 bg-[#D4AF37]" />
+        {/* Left-Aligned Header */}
+        <div className="text-left max-w-3xl space-y-2.5">
+          <div className="flex items-center gap-2.5">
+            <span className="h-px w-6 bg-[#D4AF37]" />
             <span className="text-[11px] font-bold uppercase tracking-widest text-[#3B0764] inline-flex items-center gap-1.5">
               <GraduationCap className="w-3.5 h-3.5 text-[#C99B3B]" />
               <span>TALENT SOURCING &amp; TRAINING</span>
             </span>
-            <span className="h-px w-8 bg-[#D4AF37]" />
           </div>
 
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-[#1E1B4B] tracking-tight text-center">
+          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-[#1E1B4B] tracking-tight text-left">
             Our Institution Network &amp; Training Ecosystem
           </h2>
 
-          <p className="text-slate-600 text-xs sm:text-sm lg:text-base leading-relaxed text-center">
+          <p className="text-slate-600 text-xs sm:text-sm lg:text-base leading-relaxed text-left">
             Through Our Institution Network, we identify eligible candidates across academic, technical, and skill centres — recruiting with full candidate consent and training every professional from basic to advanced levels before deployment.
           </p>
         </div>

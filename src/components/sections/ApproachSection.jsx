@@ -54,21 +54,20 @@ export default function ApproachSection() {
       aria-label="Our Approach"
     >
       <div className="container-custom">
-        {/* Centered Header */}
-        <div className="text-center max-w-3xl mx-auto mb-9 sm:mb-11 space-y-2.5">
-          <div className="flex items-center justify-center gap-3">
-            <span className="h-px w-8 bg-[#D4AF37]" />
+        {/* Left-Aligned Header */}
+        <div className="text-left max-w-3xl mb-9 sm:mb-11 space-y-2.5">
+          <div className="flex items-center gap-2.5">
+            <span className="h-px w-6 bg-[#D4AF37]" />
             <span className="text-[11px] font-bold uppercase tracking-widest text-[#3B0764]">
               OUR APPROACH
             </span>
-            <span className="h-px w-8 bg-[#D4AF37]" />
           </div>
 
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-[#1E1B4B] tracking-tight text-center">
+          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-[#1E1B4B] tracking-tight text-left">
             Bridging the Gap Between Talent and Industry.
           </h2>
 
-          <p className="text-slate-600 text-xs sm:text-sm lg:text-base leading-relaxed text-center">
+          <p className="text-slate-600 text-xs sm:text-sm lg:text-base leading-relaxed text-left">
             From identifying eligible talent across Our Institution Network with candidate consent to preparing professionals for industry requirements, Nexaagen helps organizations build a capable workforce.
           </p>
         </div>

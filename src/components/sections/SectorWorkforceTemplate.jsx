@@ -1,0 +1,449 @@
+import React from 'react';
+import { Link } from 'react-router-dom';
+import {
+  ArrowRight,
+  Download,
+  GraduationCap,
+  Presentation,
+  Users,
+  ShieldCheck,
+  Building2,
+  UserCheck,
+  ClipboardCheck,
+  Briefcase,
+} from 'lucide-react';
+import {
+  SECTOR_PAGE_MODELS,
+  OTHER_SECTOR_CARDS,
+} from '../../data/sectorPageModelData';
+import ContactForm from './ContactForm';
+
+const PILLAR_ICONS = [GraduationCap, Presentation, Users, ShieldCheck];
+
+const SIX_STEP_FLOW = [
+  {
+    step: '1.',
+    title: 'Requirement from Organization',
+    desc: 'Understand roles, count, skills and deployment needs.',
+    icon: Building2,
+  },
+  {
+    step: '2.',
+    title: 'Sourcing from Colleges',
+    desc: 'Identify eligible candidates from reputed domain colleges and institutes.',
+    icon: GraduationCap,
+  },
+  {
+    step: '3.',
+    title: 'Screening & Selection',
+    desc: 'Verify qualifications, skills and suitability for the roles.',
+    icon: UserCheck,
+  },
+  {
+    step: '4.',
+    title: 'Training & Skill Development',
+    desc: 'Role-specific practical, operational and soft skills training.',
+    icon: Presentation,
+  },
+  {
+    step: '5.',
+    title: 'Client Approval & PO',
+    desc: 'Share profiles, commercials and deploy after Purchase Order.',
+    icon: ClipboardCheck,
+  },
+  {
+    step: '6.',
+    title: 'Deployment & Support',
+    desc: 'Onboard at client location and provide ongoing coordination.',
+    icon: Users,
+  },
+];
+
+const AT_A_GLANCE_STEPS = [
+  {
+    title: 'Organizations',
+    subtitle: '(Workforce Need)',
+    icon: Building2,
+  },
+  {
+    title: 'Colleges',
+    subtitle: '(Talent Source)',
+    icon: GraduationCap,
+  },
+  {
+    title: 'Nexaagen',
+    subtitle: '(Training & Preparation)',
+    icon: Presentation,
+  },
+  {
+    title: 'Deployed Workforce',
+    subtitle: '(at Client Site)',
+    icon: Briefcase,
+  },
+];
+
+export default function SectorWorkforceTemplate({ sector }) {
+  const normalizedKey =
+    sector.id === 'commercial-real-estate'
+      ? 'commercial'
+      : sector.id === 'manufacturing-industry'
+      ? 'manufacturing'
+      : sector.id;
+
+  const model =
+    SECTOR_PAGE_MODELS[normalizedKey] || SECTOR_PAGE_MODELS.commercial;
+
+  const otherSectors = OTHER_SECTOR_CARDS.filter(
+    (s) => s.id !== normalizedKey
+  ).slice(0, 6);
+
+  return (
+    <div className="w-full flex flex-col flex-1 bg-white">
+      {/* 1. SPLIT CURVED HERO + OVERLAPPING 4-PILLAR TRUST BAR */}
+      <section className="w-full bg-white pb-6 sm:pb-8 overflow-visible">
+        <div className="relative w-full bg-gradient-to-br from-[#2B0548] via-[#3B0764] to-[#531285] overflow-hidden min-h-[320px] sm:min-h-[360px] flex items-center">
+          {/* Right-Side Sector Photo with Curved Gold Edge */}
+          <div className="hidden lg:block absolute top-0 right-0 bottom-0 w-[56%] z-0">
+            <img
+              src={model.heroImage}
+              alt={model.heroTitle}
+              className="w-full h-full object-cover object-[center_22%]"
+            />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#3B0764]/45 via-transparent to-transparent" />
+            <svg
+              viewBox="0 0 180 500"
+              preserveAspectRatio="none"
+              className="absolute inset-y-0 -left-1 h-full w-32 xl:w-44 z-10 pointer-events-none"
+            >
+              <path
+                d="M0,0 L110,0 C35,165 35,335 160,500 L0,500 Z"
+                fill="#3B0764"
+              />
+              <path
+                d="M110,0 C35,165 35,335 160,500"
+                fill="none"
+                stroke="#D4AF37"
+                strokeWidth="6"
+              />
+            </svg>
+          </div>
+
+          {/* Mobile/Tablet Subtle Background */}
+          <div className="lg:hidden absolute inset-0 z-0 opacity-25">
+            <img
+              src={model.heroImage}
+              alt={model.heroTitle}
+              className="w-full h-full object-cover object-center"
+            />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#240046] via-[#3B0764]/90 to-[#3B0764]/75" />
+          </div>
+
+          {/* Foreground Content */}
+          <div className="container-custom relative z-20 py-8 sm:py-10 pb-14 sm:pb-16">
+            <div className="max-w-[580px] space-y-3.5 sm:space-y-4">
+              <div className="text-xs text-slate-300 font-medium flex items-center gap-1.5">
+                <Link to="/" className="hover:text-white transition-colors">
+                  Home
+                </Link>
+                <span>&gt;</span>
+                <Link to="/sectors" className="hover:text-white transition-colors">
+                  Our Sectors
+                </Link>
+                <span>&gt;</span>
+                <span className="text-[#E5C158] font-semibold">
+                  {sector.shortTitle || sector.title}
+                </span>
+              </div>
+
+              <h1 className="text-3xl sm:text-4xl lg:text-[42px] font-heading font-extrabold text-white tracking-tight leading-tight">
+                {model.heroTitle}
+              </h1>
+
+              <p className="text-slate-100/90 text-xs sm:text-sm lg:text-base leading-relaxed text-left">
+                {model.heroSubtitle}
+              </p>
+
+              <div className="pt-1 flex flex-wrap items-center gap-3">
+                <a
+                  href="#contact-form"
+                  className="inline-flex items-center justify-center px-5 sm:px-6 py-2.5 sm:py-3 rounded-full bg-gradient-to-r from-[#F3E2B8] to-[#D4AF37] hover:from-[#E5C158] hover:to-[#C59B27] text-[#240046] font-bold text-xs sm:text-sm shadow-lg transition-all duration-200"
+                >
+                  <span>Request Workforce</span>
+                  <ArrowRight className="w-4 h-4 ml-1.5" />
+                </a>
+
+                <Link
+                  to="/policies"
+                  className="inline-flex items-center justify-center px-5 sm:px-6 py-2.5 sm:py-3 rounded-full border border-white/40 bg-white/10 hover:bg-white/20 text-white font-semibold text-xs sm:text-sm backdrop-blur-sm transition-all duration-200"
+                >
+                  <Download className="w-4 h-4 mr-1.5" />
+                  <span>Policies &amp; Credentials</span>
+                </Link>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Overlapping 4-Pillar Trust Bar */}
+        <div className="container-custom relative z-30 -mt-8 sm:-mt-9">
+          <div className="bg-white rounded-2xl shadow-[0_12px_36px_-8px_rgba(36,0,70,0.14)] border border-slate-100 px-4 sm:px-6 py-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-0 lg:divide-x lg:divide-slate-200/80">
+              {model.trustPillars.map((label, idx) => {
+                const Icon = PILLAR_ICONS[idx % PILLAR_ICONS.length];
+                return (
+                  <div
+                    key={label}
+                    className="flex items-center gap-3 lg:px-5 first:lg:pl-1 last:lg:pr-1"
+                  >
+                    <div className="w-10 h-10 rounded-xl bg-[#F3EAF3] text-[#3B0764] flex items-center justify-center flex-shrink-0">
+                      <Icon className="w-5 h-5" />
+                    </div>
+                    <div className="text-xs sm:text-sm font-bold text-[#1E1B4B] leading-snug">
+                      {label}
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 2. OUR SERVICES IN <SECTOR> (4 VISUAL PHOTO CARDS) */}
+      <section className="w-full py-8 sm:py-10 bg-white">
+        <div className="container-custom space-y-6">
+          <div className="space-y-1">
+            <h2 className="text-2xl sm:text-3xl font-heading font-extrabold text-[#1E1B4B] tracking-tight">
+              {model.servicesHeading}
+            </h2>
+            <p className="text-xs sm:text-sm text-slate-600 text-left">
+              {model.servicesSubheading}
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            {model.servicesCards.map((card) => (
+              <Link
+                key={card.title}
+                to={card.to}
+                className="group bg-white rounded-2xl border border-slate-200/80 shadow-[0_6px_22px_-8px_rgba(30,27,75,0.1)] hover:shadow-[0_14px_30px_-8px_rgba(59,7,100,0.16)] overflow-hidden flex flex-col justify-between transition-all duration-300 hover:-translate-y-1"
+              >
+                <div>
+                  <div className="aspect-[16/10] w-full overflow-hidden bg-slate-100">
+                    <img
+                      src={card.image}
+                      alt={card.title}
+                      loading="lazy"
+                      className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                    />
+                  </div>
+                  <div className="p-4 sm:p-5 space-y-1.5">
+                    <h3 className="text-base font-heading font-bold text-[#1E1B4B] group-hover:text-[#3B0764]">
+                      {card.title}
+                    </h3>
+                    <p className="text-xs text-slate-600 leading-relaxed text-left">
+                      {card.desc}
+                    </p>
+                  </div>
+                </div>
+                <div className="px-4 sm:px-5 pb-4 flex justify-end">
+                  <span className="w-7 h-7 rounded-full bg-[#F5E7C6] group-hover:bg-[#3B0764] text-[#3B0764] group-hover:text-white flex items-center justify-center transition-colors">
+                    <ArrowRight className="w-3.5 h-3.5" />
+                  </span>
+                </div>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 3. HOW WE SOURCE & DEPLOY <SECTOR> STAFF (6-STEP PO FLOW) */}
+      <section className="w-full py-8 sm:py-10 bg-[#FAF8FC]">
+        <div className="container-custom space-y-6">
+          <div className="space-y-1">
+            <h2 className="text-2xl sm:text-3xl font-heading font-extrabold text-[#1E1B4B] tracking-tight">
+              {model.howHeading}
+            </h2>
+            <p className="text-xs sm:text-sm text-slate-600 text-left">
+              From campus to workplace &mdash; a structured and quality-driven approach.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-4 lg:gap-2.5 items-stretch">
+            {SIX_STEP_FLOW.map((item, idx) => {
+              const Icon = item.icon;
+              return (
+                <div key={item.step} className="flex items-stretch">
+                  <div className="flex-1 bg-white rounded-2xl border border-slate-200/80 shadow-sm p-4 flex flex-col gap-2">
+                    <div className="w-9 h-9 rounded-xl bg-[#F3EAF3] text-[#3B0764] flex items-center justify-center">
+                      <Icon className="w-4 h-4" />
+                    </div>
+                    <h3 className="text-xs sm:text-[13px] font-heading font-bold text-[#1E1B4B] leading-snug">
+                      {item.step} {item.title}
+                    </h3>
+                    <p className="text-[11px] text-slate-600 leading-relaxed text-left">
+                      {item.desc}
+                    </p>
+                  </div>
+                  {idx < SIX_STEP_FLOW.length - 1 && (
+                    <div className="hidden lg:flex items-center justify-center pl-1.5 -mr-1 text-[#D4AF37] flex-shrink-0">
+                      <ArrowRight className="w-3.5 h-3.5" />
+                    </div>
+                  )}
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* 4. STAFF SOURCING CHANNELS (WHERE WE SOURCE TALENT) */}
+      <section className="w-full py-8 sm:py-10 bg-white">
+        <div className="container-custom space-y-5">
+          <div>
+            <h2 className="text-xl sm:text-2xl font-heading font-extrabold text-[#1E1B4B] tracking-tight">
+              Staff Sourcing Channels
+            </h2>
+            <p className="text-xs sm:text-sm font-semibold text-slate-500 text-left">
+              (Where We Source Talent)
+            </p>
+          </div>
+
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+            {model.sourcingChannels.map((ch) => (
+              <div
+                key={ch.title}
+                className="bg-white rounded-2xl border border-slate-200/80 shadow-sm overflow-hidden"
+              >
+                <div className="aspect-[16/10] w-full overflow-hidden bg-slate-100">
+                  <img
+                    src={ch.image}
+                    alt={ch.title}
+                    loading="lazy"
+                    className="w-full h-full object-cover object-center"
+                  />
+                </div>
+                <div className="p-3.5 text-center text-xs sm:text-sm font-bold text-[#1E1B4B]">
+                  {ch.title}
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 5. TRAINING & SKILL DEVELOPMENT (3 CARDS) */}
+      <section className="w-full py-8 sm:py-10 bg-[#F6F2FA]">
+        <div className="container-custom space-y-5">
+          <h2 className="text-xl sm:text-2xl font-heading font-extrabold text-[#1E1B4B] tracking-tight">
+            Training &amp; Skill Development
+          </h2>
+
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
+            {model.trainingCards.map((tr) => (
+              <div
+                key={tr.title}
+                className="bg-white rounded-2xl border border-slate-200/80 shadow-sm overflow-hidden"
+              >
+                <div className="aspect-[16/9] w-full overflow-hidden bg-slate-100">
+                  <img
+                    src={tr.image}
+                    alt={tr.title}
+                    loading="lazy"
+                    className="w-full h-full object-cover object-center"
+                  />
+                </div>
+                <div className="p-4 text-center text-xs sm:text-sm font-bold text-[#1E1B4B]">
+                  {tr.title}
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 6. END-TO-END FLOW AT A GLANCE */}
+      <section className="w-full py-6 sm:py-8 bg-white">
+        <div className="container-custom">
+          <div className="bg-[#FAF5EB] rounded-3xl border border-[#E8DCC4]/80 p-6 sm:p-8">
+            <h2 className="text-lg sm:text-xl font-heading font-extrabold text-[#1E1B4B] mb-6">
+              End-to-End Flow &ndash; At a Glance
+            </h2>
+
+            <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 items-center">
+              {AT_A_GLANCE_STEPS.map((st, idx) => {
+                const Icon = st.icon;
+                return (
+                  <div key={st.title} className="flex items-center gap-3">
+                    <div className="flex-1 flex flex-col items-center text-center space-y-1.5">
+                      <div className="w-12 h-12 rounded-2xl bg-white border border-[#E8DCC4] text-[#3B0764] flex items-center justify-center shadow-sm">
+                        <Icon className="w-5 h-5" />
+                      </div>
+                      <div className="text-xs sm:text-sm font-bold text-[#1E1B4B]">
+                        {st.title}
+                      </div>
+                      <div className="text-[11px] text-slate-600">
+                        {st.subtitle}
+                      </div>
+                    </div>
+                    {idx < AT_A_GLANCE_STEPS.length - 1 && (
+                      <ArrowRight className="hidden lg:block w-5 h-5 text-[#D4AF37] flex-shrink-0" />
+                    )}
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 7. OTHER SECTORS WE SERVE */}
+      <section className="w-full py-8 sm:py-10 bg-white">
+        <div className="container-custom space-y-5">
+          <div className="flex items-center justify-between gap-4">
+            <h2 className="text-xl sm:text-2xl font-heading font-extrabold text-[#1E1B4B] tracking-tight">
+              Other Sectors We Serve
+            </h2>
+            <Link
+              to="/sectors"
+              className="text-xs sm:text-sm font-bold text-[#3B0764] hover:text-brand-orange inline-flex items-center"
+            >
+              <span>View All Sectors</span>
+              <ArrowRight className="w-4 h-4 ml-1" />
+            </Link>
+          </div>
+
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3.5">
+            {otherSectors.map((os) => (
+              <Link
+                key={os.id}
+                to={`/sectors/${os.id}`}
+                className="group relative rounded-2xl overflow-hidden aspect-[4/4.5] shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1 bg-[#1E1B4B]"
+              >
+                <img
+                  src={os.image}
+                  alt={os.title}
+                  loading="lazy"
+                  className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0A1633]/90 via-[#0A1633]/20 to-transparent" />
+                <div className="absolute inset-x-0 bottom-0 p-3 text-center">
+                  <span className="text-xs font-bold text-white">
+                    {os.title}
+                  </span>
+                </div>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 8. REQUEST WORKFORCE / CONTACT FORM */}
+      <ContactForm
+        title={`Request ${sector.shortTitle || sector.title} Workforce`}
+        subtitle={`Share your ${sector.title.toLowerCase()} staffing requirements, headcount, and location to receive a commercial proposal.`}
+        defaultSector={sector.title}
+      />
+    </div>
+  );
+}

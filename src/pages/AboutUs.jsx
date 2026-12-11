@@ -194,7 +194,7 @@ export default function AboutUs() {
     <div className="w-full flex flex-col flex-1 bg-white">
       {/* SECTION 1 – ABOUT US HERO */}
       <section className="w-full bg-white pb-6 sm:pb-8 overflow-hidden">
-        <div className="relative w-full bg-gradient-to-br from-[#2B0548] via-[#3B0764] to-[#531285] overflow-hidden min-h-[340px] sm:min-h-[400px] flex items-center">
+        <div className="relative w-full bg-[#3B0764] overflow-hidden min-h-[340px] sm:min-h-[400px] flex items-center">
           <div className="hidden lg:block absolute top-0 right-0 bottom-0 w-[55%] z-0">
             <img
               src={heroImg}

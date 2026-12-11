@@ -111,7 +111,7 @@ export default function Services() {
     <div className="w-full flex flex-col flex-1 bg-white">
       {/* 1. SPLIT CURVED HERO + OVERLAPPING 4-PILLAR TRUST BAR */}
       <section className="w-full bg-white pb-6 sm:pb-8 overflow-visible">
-        <div className="relative w-full bg-gradient-to-br from-[#2B0548] via-[#3B0764] to-[#531285] overflow-hidden min-h-[320px] sm:min-h-[360px] flex items-center">
+        <div className="relative w-full bg-[#3B0764] overflow-hidden min-h-[320px] sm:min-h-[360px] flex items-center">
           {/* Right-Side Active Team Photo with Curved Gold Edge */}
           <div className="hidden lg:block absolute top-0 right-0 bottom-0 w-[56%] z-0">
             <img

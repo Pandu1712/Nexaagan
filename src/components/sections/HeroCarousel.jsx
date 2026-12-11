@@ -73,7 +73,7 @@ export default function HeroCarousel() {
       aria-label="NEXAAGEN Hero Section"
     >
       {/* Main Split Hero Banner */}
-      <div className="relative w-full bg-gradient-to-br from-[#2B0548] via-[#3B0764] to-[#531285] overflow-hidden min-h-[380px] sm:min-h-[420px] lg:min-h-[460px] flex items-center">
+      <div className="relative w-full bg-[#3B0764] overflow-hidden min-h-[380px] sm:min-h-[420px] lg:min-h-[460px] flex items-center">
         {/* Right-Side Realistic Active-Work Image with Curved Gold Edge */}
         <div className="hidden lg:block absolute top-0 right-0 bottom-0 w-[56%] z-0">
           <AnimatePresence mode="wait">

@@ -15,8 +15,8 @@ import { heroSlides } from '../../data/heroSlides';
 const trustHighlights = [
   {
     icon: GraduationCap,
-    title: 'Institution Network',
-    subtitle: 'Reputed Colleges & Universities',
+    title: 'Our Institution Network',
+    subtitle: 'Academic, Technical & Skill Sources',
   },
   {
     icon: Users,

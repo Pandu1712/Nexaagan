@@ -65,9 +65,9 @@ const sourcingChannels = [
 ];
 
 const trainingModules = [
+  'Consent-Based Candidate Recruitment',
   'Basic-to-Advanced Role Training',
   'Safety, Hygiene & SOP Compliance',
-  'Workplace Etiquette & Communication',
   'Practical Assessment & Certification',
 ];
 
@@ -91,11 +91,11 @@ export default function TalentSourcingSection() {
           </div>
 
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-[#1E1B4B] tracking-tight text-center">
-            Where We Source &amp; Train Your Workforce
+            Our Institution Network &amp; Training Ecosystem
           </h2>
 
           <p className="text-slate-600 text-xs sm:text-sm lg:text-base leading-relaxed text-center">
-            We recruit directly from accredited colleges, technical institutes, and skill centres — training every candidate from basic to advanced levels before client-site deployment.
+            Through Our Institution Network, we identify eligible candidates across academic, technical, and skill centres — recruiting with full candidate consent and training every professional from basic to advanced levels before deployment.
           </p>
         </div>
 

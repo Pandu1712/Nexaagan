@@ -29,8 +29,8 @@ const SIX_STEP_FLOW = [
   },
   {
     step: '2.',
-    title: 'Sourcing from Colleges',
-    desc: 'Identify eligible candidates from reputed domain colleges and institutes.',
+    title: 'Our Institution Network',
+    desc: 'Identify eligible candidates across our network and recruit with candidate consent.',
     icon: GraduationCap,
   },
   {
@@ -66,7 +66,7 @@ const AT_A_GLANCE_STEPS = [
     icon: Building2,
   },
   {
-    title: 'Colleges',
+    title: 'Our Institution Network',
     subtitle: '(Talent Source)',
     icon: GraduationCap,
   },
@@ -306,10 +306,10 @@ export default function SectorWorkforceTemplate({ sector }) {
         <div className="container-custom space-y-5">
           <div>
             <h2 className="text-xl sm:text-2xl font-heading font-extrabold text-[#1E1B4B] tracking-tight">
-              Staff Sourcing Channels
+              Our Institution Network
             </h2>
             <p className="text-xs sm:text-sm font-semibold text-slate-500 text-left">
-              (Where We Source Talent)
+              (Where We Identify &amp; Recruit Eligible Talent with Candidate Consent)
             </p>
           </div>
 

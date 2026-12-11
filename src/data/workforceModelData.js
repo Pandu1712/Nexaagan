@@ -5,13 +5,13 @@ export const workforcePillars = [
   {
     id: 'talent-sourcing',
     step: '01',
-    tag: 'Institute & Trade Sourcing',
+    tag: 'Our Institution Network',
     title: 'Targeted Talent Sourcing',
     summary:
-      'Partnering with accredited nursing colleges, hospitality academies, ITIs, and technical institutes to recruit verified, career-ready candidates.',
+      'Identifying eligible candidates across Our Institution Network (nursing, pharmacy, hospitality, ITI, and technical institutes) and recruiting with full candidate consent.',
     highlights: [
-      'Direct tie-ups with reputed domain institutes',
-      'Identity, police & credential verification',
+      'Our Institution Network sourcing model',
+      'Consent-based recruitment & credential checks',
       'Aptitude & role-fit screening',
     ],
   },

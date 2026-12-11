@@ -102,7 +102,7 @@ export const SECTOR_PAGE_MODELS = {
       { title: 'Colleges & Universities', image: educationHeroImg },
       { title: 'Nursing & Allied Health Institutions', image: nurseClinicalImg },
       { title: 'Pharmacy Colleges', image: pharmaBiotechImg },
-      { title: 'Partner Training Centers', image: eduTeacherImg },
+      { title: 'Skill & Training Centers', image: eduTeacherImg },
     ],
     trainingCards: SHARED_TRAINING_CARDS,
   },
@@ -163,7 +163,7 @@ export const SECTOR_PAGE_MODELS = {
       { title: 'Hotel Management Institutes', image: hotelReceptionImg },
       { title: 'Hospitality Academies', image: hospitalityLoungeImg },
       { title: 'ITI Technical Institutes', image: qhseAuditImg },
-      { title: 'Partner Training Centers', image: eduTeacherImg },
+      { title: 'Skill & Training Centers', image: eduTeacherImg },
     ],
     trainingCards: [
       { title: 'Guest Etiquette & Grooming', image: hospitalityLoungeImg },
@@ -228,7 +228,7 @@ export const SECTOR_PAGE_MODELS = {
       { title: 'Engineering & Polytechnic Colleges', image: educationHeroImg },
       { title: 'ITI & Trade Skill Centers', image: manufacturingHeroImg },
       { title: 'Pharmacy & Science Institutes', image: pharmaBiotechImg },
-      { title: 'Partner Training Centers', image: eduTeacherImg },
+      { title: 'Skill & Training Centers', image: eduTeacherImg },
     ],
     trainingCards: [
       { title: 'cGMP & Plant Safety Training', image: pharmaHeroImg },
@@ -287,7 +287,7 @@ export const SECTOR_PAGE_MODELS = {
       { title: 'Engineering & Diploma Colleges', image: educationHeroImg },
       { title: 'Electrical & HVAC Institutes', image: dataCentresHeroImg },
       { title: 'Cleanroom Safety Academies', image: pharmaBiotechImg },
-      { title: 'Partner Training Centers', image: eduTeacherImg },
+      { title: 'Skill & Training Centers', image: eduTeacherImg },
     ],
     trainingCards: [
       { title: 'Tier III/IV Uptime Protocols', image: dataCentresHeroImg },
@@ -346,7 +346,7 @@ export const SECTOR_PAGE_MODELS = {
       { title: 'Aviation & Hospitality Colleges', image: hospitalityLoungeImg },
       { title: 'Colleges & Universities', image: educationHeroImg },
       { title: 'ITI Technical Institutes', image: qhseAuditImg },
-      { title: 'Partner Training Centers', image: eduTeacherImg },
+      { title: 'Skill & Training Centers', image: eduTeacherImg },
     ],
     trainingCards: [
       { title: 'Airport Security & Safety Induction', image: aviationHeroImg },
@@ -411,7 +411,7 @@ export const SECTOR_PAGE_MODELS = {
       { title: 'Colleges & Universities', image: educationHeroImg },
       { title: 'Hospitality & Front-Desk Academies', image: commercialReceptionistImg },
       { title: 'ITI Technical Institutes', image: qhseAuditImg },
-      { title: 'Partner Training Centers', image: eduTeacherImg },
+      { title: 'Skill & Training Centers', image: eduTeacherImg },
     ],
     trainingCards: [
       { title: 'Workplace & SOP Training', image: eduTeacherImg },
@@ -476,7 +476,7 @@ export const SECTOR_PAGE_MODELS = {
       { title: 'Colleges & Universities', image: educationHeroImg },
       { title: 'Vocational Skill Centers', image: eduTeacherImg },
       { title: 'ITI Technical Institutes', image: qhseAuditImg },
-      { title: 'Partner Training Centers', image: eduTeamImg },
+      { title: 'Skill & Training Centers', image: eduTeamImg },
     ],
     trainingCards: [
       { title: 'Campus Safety & Hygiene Training', image: eduTeacherImg },
@@ -541,7 +541,7 @@ export const SECTOR_PAGE_MODELS = {
       { title: 'Colleges & Universities', image: educationHeroImg },
       { title: 'Retail & Hospitality Institutes', image: commercialReceptionistImg },
       { title: 'ITI Technical Institutes', image: qhseAuditImg },
-      { title: 'Partner Training Centers', image: eduTeacherImg },
+      { title: 'Skill & Training Centers', image: eduTeacherImg },
     ],
     trainingCards: [
       { title: 'Shopper Experience & SOP Training', image: eduTeacherImg },

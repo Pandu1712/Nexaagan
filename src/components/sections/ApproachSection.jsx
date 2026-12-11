@@ -12,7 +12,7 @@ const approachSteps = [
     step: '01',
     title: 'Talent Identification',
     description:
-      'Identify potential candidates through colleges, universities and educational institutions.',
+      'Identify eligible candidates through Our Institution Network and recruit with full candidate consent.',
     icon: Building2,
     badgeBg: 'bg-[#C07A5B]',
     iconBg: 'bg-[#F3EAF3] text-[#3B0764]',
@@ -69,7 +69,7 @@ export default function ApproachSection() {
           </h2>
 
           <p className="text-slate-600 text-xs sm:text-sm lg:text-base leading-relaxed text-center">
-            From identifying potential talent in reputed educational institutions to preparing candidates for industry requirements, Nexaagen helps organizations build a capable workforce.
+            From identifying eligible talent across Our Institution Network with candidate consent to preparing professionals for industry requirements, Nexaagen helps organizations build a capable workforce.
           </p>
         </div>
 

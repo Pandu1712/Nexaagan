@@ -223,7 +223,7 @@ export default function SectorWorkforceTemplate({ sector }) {
 
           <div
             className={`grid grid-cols-1 sm:grid-cols-2 ${
-              model.servicesCards.length >= 6 ? 'lg:grid-cols-3' : 'lg:grid-cols-4'
+              model.servicesCards.length >= 5 ? 'lg:grid-cols-3' : 'lg:grid-cols-4'
             } gap-5`}
           >
             {model.servicesCards.map((card) => (

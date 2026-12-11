@@ -14,7 +14,7 @@ export default function ContactUs() {
       role: "Corporate Headquarters — India",
       address: "#411, Flat No:201, Shree Nivasam, Mathrusri Nagar, Near Miyapur Metro Station, Miyapur, Hyderabad, 500 049, India",
       phone: "+91 99 88 33 1575",
-      email: "nexaagen@gmail.com"
+      email: "info@nexaagen.com"
     }
   ];
 

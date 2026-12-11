@@ -164,7 +164,7 @@ and supply chain partners in India. Regular audits are conducted by internal
 quality assurance teams and accredited Indian auditors.
 
 Violations of this policy may be reported confidentially 24/7/365 via our
-Vigil Mechanism desk (+91 99 88 33 1575) or by emailing nexaagen@gmail.com.
+Vigil Mechanism desk (+91 99 88 33 1575) or by emailing info@nexaagen.com.
 
 ================================================================================
 (c) 2026 Nexaagen Integrated Facility Management Services Private Limited.

@@ -28,7 +28,7 @@ export default function IndiaOfficeLocations() {
       state: 'Telangana',
       address: '#411, Flat No:201, Shree Nivasam, Mathrusri Nagar, Near Miyapur Metro Station, Miyapur, Hyderabad 500 049',
       phone: '+91 99 88 33 1575',
-      email: 'nexaagen@gmail.com',
+      email: 'info@nexaagen.com',
       isHQ: true
     }
   ];

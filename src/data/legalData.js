@@ -24,7 +24,7 @@ export const privacyPolicyData = {
     },
     {
       heading: "6. Your Rights & Contact",
-      text: "You have the right to request access to, correction of, or erasure of your personal data, and to withdraw consent for non-essential communications at any time. To exercise these rights, please write to our Grievance & Data Protection Desk at nexaagen@gmail.com or call +91 99 88 33 1575."
+      text: "You have the right to request access to, correction of, or erasure of your personal data, and to withdraw consent for non-essential communications at any time. To exercise these rights, please write to our Grievance & Data Protection Desk at info@nexaagen.com or call +91 99 88 33 1575."
     }
   ]
 };

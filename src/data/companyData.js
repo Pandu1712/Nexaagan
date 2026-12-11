@@ -20,9 +20,9 @@ export const companyData = {
     phone: "+91 99 88 33 1575",
     whatsapp: "+91 99 88 33 1575",
     whatsappLink: "https://wa.me/919988331575",
-    email: "nexaagen@gmail.com",
-    pressEmail: "nexaagen@gmail.com",
-    careersEmail: "nexaagen@gmail.com"
+    email: "info@nexaagen.com",
+    pressEmail: "info@nexaagen.com",
+    careersEmail: "info@nexaagen.com"
   },
   currentLocation: "#411, Flat No:201, Shree Nivasam, Mathrusri Nagar, Near Miyapur Metro Station, Miyapur, Hyderabad, 500 049",
   stats: [

@@ -11,6 +11,7 @@ import {
   ShieldCheck,
 } from 'lucide-react';
 import { heroSlides } from '../../data/heroSlides';
+import HeroSweepOverlay from '../common/HeroSweepOverlay';
 
 const trustHighlights = [
   {
@@ -73,56 +74,19 @@ export default function HeroCarousel() {
       aria-label="NEXAAGEN Hero Section"
     >
       {/* Main Split Hero Banner */}
-      <div className="relative w-full bg-gradient-to-br from-[#2B0548] via-[#3B0764] to-[#531285] overflow-hidden min-h-[380px] sm:min-h-[420px] lg:min-h-[460px] flex items-center">
-        {/* Right-Side Realistic Active-Work Image with Curved Gold Edge */}
-        <div className="hidden lg:block absolute top-0 right-0 bottom-0 w-[56%] z-0">
-          <AnimatePresence mode="wait">
-            <motion.div
-              key={currentSlide}
-              initial={{ opacity: 0, scale: 1.03 }}
-              animate={{ opacity: 1, scale: 1 }}
-              exit={{ opacity: 0 }}
-              transition={{ duration: 0.7, ease: 'easeInOut' }}
-              className="w-full h-full relative"
-            >
-              <img
-                src={current.image}
-                alt={current.imageAlt}
-                className="w-full h-full object-cover object-[center_20%]"
-              />
-              {/* Soft subtle edge fade into left purple */}
-              <div className="absolute inset-0 bg-gradient-to-r from-[#3B0764]/45 via-transparent to-transparent" />
-            </motion.div>
-          </AnimatePresence>
-
-          {/* Curved Purple + Gold Separator SVG */}
-          <svg
-            viewBox="0 0 180 500"
-            preserveAspectRatio="none"
-            className="absolute inset-y-0 -left-1 h-full w-32 xl:w-44 z-10 pointer-events-none"
+      <div className="relative w-full bg-[#430D68] overflow-hidden min-h-[380px] sm:min-h-[420px] lg:min-h-[460px] flex items-center">
+        <AnimatePresence mode="wait">
+          <motion.div
+            key={currentSlide}
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.6, ease: 'easeInOut' }}
+            className="absolute inset-0 z-0"
           >
-            <path
-              d="M0,0 L110,0 C35,165 35,335 160,500 L0,500 Z"
-              fill="#3B0764"
-            />
-            <path
-              d="M110,0 C35,165 35,335 160,500"
-              fill="none"
-              stroke="#D4AF37"
-              strokeWidth="6"
-            />
-          </svg>
-        </div>
-
-        {/* Mobile/Tablet Subtle Background Image */}
-        <div className="lg:hidden absolute inset-0 z-0 opacity-25">
-          <img
-            src={current.image}
-            alt={current.imageAlt}
-            className="w-full h-full object-cover object-center"
-          />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#240046] via-[#3B0764]/90 to-[#3B0764]/75" />
-        </div>
+            <HeroSweepOverlay image={current.image} imageAlt={current.imageAlt} />
+          </motion.div>
+        </AnimatePresence>
 
         {/* Foreground Content */}
         <div className="container-custom relative z-20 py-10 sm:py-12 lg:py-14 pb-16 sm:pb-20">

@@ -85,7 +85,7 @@ export default function Footer() {
               <img
                 src="/assets/logo/nexaagen-logo-banner.jpg"
                 alt="Nexaagen Integrated Facility Management"
-                className="h-12 sm:h-14 lg:h-16 w-auto aspect-[3/1] object-cover rounded-xl shadow-md group-hover:scale-[1.03] transition-transform duration-200"
+                className="h-14 sm:h-16 lg:h-20 w-auto aspect-[3/1] object-cover rounded-xl shadow-md group-hover:scale-[1.03] transition-transform duration-200"
               />
             </Link>
             <p className="text-[11px] sm:text-xs text-slate-700 leading-snug max-w-md">

@@ -196,13 +196,16 @@ export default function Navbar({ showTopBar = true }) {
                             <div className="flex items-center gap-2 flex-wrap">
                               <Building2 className="w-4 h-4 text-brand-orange flex-shrink-0" />
                               <span className="text-xs font-extrabold uppercase tracking-wider text-brand-navy">
-                                INDUSTRIES &amp; SECTOR SOLUTIONS
+                                OUR SECTORS &mdash; WHERE WE WORK
                               </span>
-                              <span className="px-2 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-brand-navy/5 text-brand-navy border border-brand-navy/10">
-                                WHERE WE WORK
+                              <span className="px-2 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-brand-orange/10 text-brand-orange border border-brand-orange/20">
+                                Industries
                               </span>
                             </div>
-                            <p className="text-xs text-slate-600 leading-relaxed text-left">
+                            <p className="text-xs font-semibold text-brand-navy/80 text-left">
+                              Healthcare, Manufacturing, Aviation, Education, Retail, Hospitality &amp; more.
+                            </p>
+                            <p className="text-[11px] text-slate-500 leading-relaxed text-left">
                               Explore the industries and business sectors where Nexaagen delivers specialized workforce and operational solutions.
                             </p>
                           </div>
@@ -299,13 +302,16 @@ export default function Navbar({ showTopBar = true }) {
                             <div className="p-3.5 rounded-2xl bg-gradient-to-r from-[#F4F7FB] via-[#F8FAFC] to-[#FFFFFF] border border-slate-200/80 border-l-4 border-l-brand-orange mb-2.5">
                               <div className="flex items-center justify-between gap-2 flex-wrap">
                                 <h4 className="text-sm sm:text-base font-heading font-extrabold uppercase tracking-wide text-brand-navy">
-                                  OUR SERVICES &amp; EXPERTISE
+                                  OUR SERVICES &mdash; WHAT WE DO
                                 </h4>
                                 <span className="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-brand-navy text-white">
-                                  WHAT WE DO
+                                  Solutions
                                 </span>
                               </div>
-                              <p className="text-xs text-slate-600 mt-1 leading-relaxed text-left">
+                              <p className="text-xs font-semibold text-brand-navy/80 mt-0.5 text-left">
+                                Facility Management, Housekeeping, HVAC, Engineering, Cleaning &amp; more.
+                              </p>
+                              <p className="text-[11px] text-slate-600 mt-0.5 leading-relaxed text-left">
                                 Discover the professional services Nexaagen provides to support facilities, people and day-to-day business operations.
                               </p>
                             </div>
@@ -938,8 +944,8 @@ export default function Navbar({ showTopBar = true }) {
                     </button>
                     {mobileSubmenu === 'sectors' && (
                       <div className="pl-4 pr-2 py-2 space-y-1 bg-slate-50 rounded-xl my-1">
-                        <div className="px-3 pt-1 pb-1.5 text-[11px] font-bold uppercase tracking-wider text-brand-navy/70">
-                          WHERE WE WORK — Industries &amp; Sectors
+                        <div className="px-3 pt-1 pb-1.5 text-[11px] font-bold uppercase tracking-wider text-brand-navy/80">
+                          WHERE WE WORK — Healthcare, Manufacturing, Aviation, Education, Retail etc.
                         </div>
                         <div className="flex items-center justify-between px-3 py-1.5 border-b border-slate-200/60 pb-2 mb-1">
                           <Link
@@ -978,8 +984,8 @@ export default function Navbar({ showTopBar = true }) {
                     </button>
                     {mobileSubmenu === 'services' && (
                       <div className="pl-4 pr-2 py-2 space-y-1 bg-slate-50 rounded-xl my-1">
-                        <div className="px-3 pt-1 pb-1.5 text-[11px] font-bold uppercase tracking-wider text-brand-navy/70">
-                          WHAT WE DO — Services &amp; Expertise
+                        <div className="px-3 pt-1 pb-1.5 text-[11px] font-bold uppercase tracking-wider text-brand-navy/80">
+                          WHAT WE DO — Facility Management, Housekeeping, HVAC, Engineering, Cleaning etc.
                         </div>
                         <div className="flex items-center justify-between px-3 py-1.5 border-b border-slate-200/60 pb-2 mb-1">
                           <Link

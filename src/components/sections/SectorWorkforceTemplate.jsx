@@ -363,6 +363,16 @@ export default function SectorWorkforceTemplate({ sector }) {
               </div>
             ))}
           </div>
+
+          {normalizedKey === 'healthcare' && (
+            <div className="rounded-2xl bg-white border border-[#D4AF37]/60 px-5 py-3.5 flex items-start gap-3 shadow-sm">
+              <ShieldCheck className="w-5 h-5 text-[#3B0764] flex-shrink-0 mt-0.5" />
+              <p className="text-xs sm:text-sm text-slate-700 leading-relaxed text-left">
+                <span className="font-bold text-[#3B0764]">Mandatory Nursing &amp; Clinical Licensing Compliance:</span>{' '}
+                For healthcare nurses and clinical personnel, recognized qualifications, applicable registration, and clinical competency verification are strictly mandatory. Training alone cannot replace professional licensing.
+              </p>
+            </div>
+          )}
         </div>
       </section>
 

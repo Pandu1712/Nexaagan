@@ -9,8 +9,12 @@ import {
   Bell,
   UserCheck,
   GraduationCap,
-  CheckCircle2,
+  ShieldCheck,
   ArrowRight,
+  ClipboardCheck,
+  Presentation,
+  Award,
+  Briefcase,
 } from 'lucide-react';
 
 const sourcingChannels = [
@@ -64,11 +68,43 @@ const sourcingChannels = [
   },
 ];
 
-const trainingModules = [
-  'Consent-Based Candidate Recruitment',
-  'Basic-to-Advanced Role Training',
-  'Safety, Hygiene & SOP Compliance',
-  'Practical Assessment & Certification',
+const trainingProcessSteps = [
+  {
+    step: '01',
+    title: 'Candidate Selection',
+    desc: 'Qualification, experience & eligibility verification.',
+    icon: UserCheck,
+  },
+  {
+    step: '02',
+    title: 'Skill Assessment',
+    desc: 'Technical knowledge & practical skills evaluation.',
+    icon: ClipboardCheck,
+  },
+  {
+    step: '03',
+    title: 'Industry Training',
+    desc: 'Role-based practical & operational training.',
+    icon: Presentation,
+  },
+  {
+    step: '04',
+    title: 'Safety Training',
+    desc: 'Workplace safety & compliance awareness.',
+    icon: ShieldCheck,
+  },
+  {
+    step: '05',
+    title: 'Final Assessment',
+    desc: 'Role competency & readiness evaluation.',
+    icon: Award,
+  },
+  {
+    step: '06',
+    title: 'Deployment',
+    desc: 'Deployment after client approval & Purchase Order confirmation.',
+    icon: Briefcase,
+  },
 ];
 
 export default function TalentSourcingSection() {
@@ -136,32 +172,62 @@ export default function TalentSourcingSection() {
           })}
         </div>
 
-        {/* Basic-to-Advanced Training Readiness Bar */}
-        <div className="bg-white rounded-2xl border border-[#E8DCC4] p-5 sm:p-6 shadow-sm flex flex-col lg:flex-row lg:items-center justify-between gap-4">
-          <div className="space-y-2">
-            <div className="text-xs font-extrabold uppercase tracking-wider text-[#3B0764]">
-              Basic-to-Advanced Training Before Deployment
+        {/* 6-Step Structured Training & Readiness Process */}
+        <div className="bg-white rounded-3xl border border-[#E8DCC4] p-6 sm:p-8 shadow-sm space-y-6">
+          <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+            <div className="space-y-1">
+              <div className="text-xs font-extrabold uppercase tracking-wider text-[#3B0764]">
+                Structured Training &amp; Readiness Process
+              </div>
+              <h3 className="text-lg sm:text-xl font-heading font-bold text-[#1E1B4B]">
+                6-Step Preparation Before Client-Site Deployment
+              </h3>
             </div>
-            <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
-              {trainingModules.map((mod) => (
-                <span
-                  key={mod}
-                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-700"
-                >
-                  <CheckCircle2 className="w-4 h-4 text-[#C99B3B] flex-shrink-0" />
-                  <span>{mod}</span>
-                </span>
-              ))}
-            </div>
+
+            <a
+              href="#contact-form"
+              className="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-gradient-to-r from-[#F3E2B8] to-[#D4AF37] hover:from-[#E5C158] hover:to-[#C59B27] text-[#240046] font-bold text-xs sm:text-sm shadow-md transition-all whitespace-nowrap self-start lg:self-auto"
+            >
+              <span>Request Trained Staff</span>
+              <ArrowRight className="w-4 h-4 ml-1.5" />
+            </a>
           </div>
 
-          <a
-            href="#contact-form"
-            className="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-gradient-to-r from-[#F3E2B8] to-[#D4AF37] hover:from-[#E5C158] hover:to-[#C59B27] text-[#240046] font-bold text-xs sm:text-sm shadow-md transition-all whitespace-nowrap self-start lg:self-auto"
-          >
-            <span>Request Trained Staff</span>
-            <ArrowRight className="w-4 h-4 ml-1.5" />
-          </a>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-3.5">
+            {trainingProcessSteps.map((st) => {
+              const StepIcon = st.icon;
+              return (
+                <div
+                  key={st.step}
+                  className="rounded-2xl bg-[#FAF8FC] border border-slate-200/80 p-4 flex flex-col gap-2"
+                >
+                  <div className="flex items-center justify-between">
+                    <div className="w-8 h-8 rounded-lg bg-[#3B0764] text-white flex items-center justify-center">
+                      <StepIcon className="w-4 h-4" />
+                    </div>
+                    <span className="text-xs font-extrabold text-[#C99B3B]">
+                      {st.step}
+                    </span>
+                  </div>
+                  <div className="text-xs sm:text-[13px] font-bold text-[#1E1B4B] leading-snug">
+                    {st.title}
+                  </div>
+                  <p className="text-[11px] text-slate-600 leading-relaxed text-left">
+                    {st.desc}
+                  </p>
+                </div>
+              );
+            })}
+          </div>
+
+          {/* Healthcare Licensing & Compliance Note */}
+          <div className="rounded-2xl bg-[#FAF5EB] border border-[#E8DCC4] px-4 py-3 flex items-start gap-3">
+            <ShieldCheck className="w-4 h-4 text-[#3B0764] flex-shrink-0 mt-0.5" />
+            <p className="text-xs text-slate-700 leading-relaxed text-left">
+              <span className="font-bold text-[#3B0764]">Healthcare &amp; Regulated Roles Compliance:</span>{' '}
+              For nursing and clinical roles, recognized qualifications, applicable registration, and clinical competency verification are mandatory. Training alone never replaces professional licensing.
+            </p>
+          </div>
         </div>
       </div>
     </section>

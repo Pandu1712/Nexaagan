@@ -1,6 +1,7 @@
 import React from 'react';
 import HeroCarousel from '../components/sections/HeroCarousel';
 import ApproachSection from '../components/sections/ApproachSection';
+import TalentSourcingSection from '../components/sections/TalentSourcingSection';
 import HomeSectorsStrip from '../components/sections/HomeSectorsStrip';
 import HomeServicesShowcase from '../components/sections/HomeServicesShowcase';
 import WhyNexaagenSection from '../components/sections/WhyNexaagenSection';
@@ -15,6 +16,9 @@ export default function Home() {
 
       {/* 2. OUR APPROACH: 4-STEP TALENT TO WORKFORCE MODEL */}
       <ApproachSection />
+
+      {/* 3. TALENT SOURCING & TRAINING CHANNELS */}
+      <TalentSourcingSection />
 
       {/* 3. OUR SECTORS: 8 INDUSTRIES WE SUPPORT */}
       <HomeSectorsStrip />

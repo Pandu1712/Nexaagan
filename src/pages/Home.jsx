@@ -1,43 +1,34 @@
 import React from 'react';
-import { newsData } from '../data/newsData';
 import HeroCarousel from '../components/sections/HeroCarousel';
-import NexaagenAtAGlance from '../components/sections/NexaagenAtAGlance';
-import WorkforcePipelineSection from '../components/sections/WorkforcePipelineSection';
-import SectorServicesGrid from '../components/sections/SectorServicesGrid';
-import HistoryVisionMetrics from '../components/sections/HistoryVisionMetrics';
-import ESGCommitmentCard from '../components/sections/ESGCommitmentCard';
-import NewsCarousel from '../components/sections/NewsCarousel';
-import IndustryAccreditations from '../components/sections/IndustryAccreditations';
+import ApproachSection from '../components/sections/ApproachSection';
+import HomeSectorsStrip from '../components/sections/HomeSectorsStrip';
+import HomeServicesShowcase from '../components/sections/HomeServicesShowcase';
+import WhyNexaagenSection from '../components/sections/WhyNexaagenSection';
+import WorkforceCTABanner from '../components/sections/WorkforceCTABanner';
 import ContactForm from '../components/sections/ContactForm';
 
 export default function Home() {
   return (
-    <div className="w-full flex flex-col flex-1">
-      {/* 1. HERO CAROUSEL */}
+    <div className="w-full flex flex-col flex-1 bg-white">
+      {/* 1. SPLIT CURVED HERO + FLOATING 4-PILLAR TRUST BAR */}
       <HeroCarousel />
 
-      {/* 2. NEXAAGEN AT A GLANCE */}
-      <NexaagenAtAGlance />
+      {/* 2. OUR APPROACH: 4-STEP TALENT TO WORKFORCE MODEL */}
+      <ApproachSection />
 
-      {/* 3. WORKFORCE SOURCING, TRAINING & DEPLOYMENT PIPELINE */}
-      <WorkforcePipelineSection />
+      {/* 3. OUR SECTORS: 8 INDUSTRIES WE SUPPORT */}
+      <HomeSectorsStrip />
 
-      {/* 3. SECTOR SPECIFIC SERVICES */}
-      <SectorServicesGrid />
+      {/* 4. OUR SERVICES: END-TO-END WORKFORCE & FACILITY SUPPORT */}
+      <HomeServicesShowcase />
 
-      {/* 3. HISTORY, COLLEAGUES, CUSTOMERS AND VISION */}
-      <HistoryVisionMetrics />
+      {/* 5. WHY NEXAAGEN: 6 TRUST PILLARS */}
+      <WhyNexaagenSection />
 
-      {/* 4. NEXAAGEN ESG COMMITMENT */}
-      <ESGCommitmentCard />
+      {/* 6. SPLIT CURVED CTA BANNER */}
+      <WorkforceCTABanner />
 
-      {/* 5. NEXAAGEN INSIGHTS AND UPDATES */}
-      <NewsCarousel news={newsData} />
-
-      {/* 6. INDUSTRY ACCREDITATIONS */}
-      <IndustryAccreditations />
-
-      {/* 7. CONTACT FORM SECTION */}
+      {/* 7. WORKFORCE REQUEST & CONSULTATION FORM */}
       <ContactForm />
     </div>
   );

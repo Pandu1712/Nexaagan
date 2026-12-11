@@ -5,6 +5,7 @@ import TalentSourcingSection from '../components/sections/TalentSourcingSection'
 import HomeSectorsStrip from '../components/sections/HomeSectorsStrip';
 import HomeServicesShowcase from '../components/sections/HomeServicesShowcase';
 import WhyNexaagenSection from '../components/sections/WhyNexaagenSection';
+import WorkforceDeploymentModelSection from '../components/sections/WorkforceDeploymentModelSection';
 import WorkforceCTABanner from '../components/sections/WorkforceCTABanner';
 import ContactForm from '../components/sections/ContactForm';
 
@@ -28,6 +29,9 @@ export default function Home() {
 
       {/* 5. WHY NEXAAGEN: 6 TRUST PILLARS */}
       <WhyNexaagenSection />
+
+      {/* 6. NEXAAGEN WORKFORCE DEPLOYMENT MODEL (7-STEP PO FLOW) */}
+      <WorkforceDeploymentModelSection />
 
       {/* 6. SPLIT CURVED CTA BANNER */}
       <WorkforceCTABanner />

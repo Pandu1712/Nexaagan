@@ -88,6 +88,8 @@ export default function HeroCarousel() {
               <img
                 src={current.image}
                 alt={current.imageAlt}
+                loading="eager"
+                fetchPriority="high"
                 className="w-full h-full object-cover object-[center_20%]"
               />
               {/* Soft subtle edge fade into left purple */}

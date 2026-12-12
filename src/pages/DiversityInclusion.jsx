@@ -1,3 +1,4 @@
+import { img } from '../data/imageLibrary';
 import React, { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import {
@@ -135,7 +136,7 @@ export default function DiversityInclusion() {
             <div className="lg:col-span-5 flex justify-center lg:justify-end">
               <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-200/60 group">
                 <img
-                  src="https://images.unsplash.com/photo-1795508614064-1a7a1b8d383e?auto=format&fit=crop&w=1200&q=80"
+                  src={img.teamHealthcare}
                   alt="NEXAAGEN Frontline Colleague"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
                 />
@@ -164,7 +165,7 @@ export default function DiversityInclusion() {
             <div className="lg:col-span-5 flex justify-center lg:justify-start">
               <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-200/60 group">
                 <img
-                  src="https://images.unsplash.com/photo-1772505647624-296a8ff6f755?auto=format&fit=crop&w=1200&q=80"
+                  src={img.teamRetail}
                   alt="NEXAAGEN Colleague Championing DE&I"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
                 />
@@ -284,7 +285,7 @@ export default function DiversityInclusion() {
             <div className="lg:col-span-5 flex justify-center lg:justify-end">
               <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-200/60 group">
                 <img
-                  src="https://images.unsplash.com/photo-1795152919550-caf4fbe70308?auto=format&fit=crop&w=1200&q=80"
+                  src={img.controlRoom}
                   alt="NEXAAGEN Operations Supervisor in Control Room"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
                 />

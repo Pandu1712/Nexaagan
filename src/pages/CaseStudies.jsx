@@ -1,3 +1,4 @@
+import { img } from '../data/imageLibrary';
 import React, { useState, useMemo, useEffect } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import {
@@ -75,7 +76,7 @@ export default function CaseStudies() {
       excerpt: 'Harmonising factory hygiene, ISO 22000 food safety sanitization, and packaging plant facility operations across multiple production facilities.',
       sector: 'Manufacturing',
       service: 'Cleaning',
-      image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1000&q=80',
+      image: img.plantPump,
       challenge: 'Standardizing microbiological cleaning protocols across six distinct bottling and confectionery plants with zero cross-contamination risks.',
       solution: 'Customized dry-vapour steam sanitization, automated CIP chemical dosing, and digital audit checklists with real-time QA dashboards.',
       metrics: [
@@ -92,7 +93,7 @@ export default function CaseStudies() {
       excerpt: 'Sub-micron cleanroom air balancing, ESD-safe floor maintenance, and 11kV electrical switchgear servicing for smart device assembly lines.',
       sector: 'Manufacturing',
       service: 'Integrated FM',
-      image: 'https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1200&q=80',
+      image: img.plantLaptop,
       challenge: 'Electrostatic discharge hazards and micro-particulate contamination impacting high-yield semiconductor and surface-mount PCB lines.',
       solution: 'Continuous particle counter telemetry, automated ESD floor conductivity mapping, and predictive vibration analysis on AHU fans.',
       metrics: [
@@ -109,7 +110,7 @@ export default function CaseStudies() {
       excerpt: 'Elevating occupier experience, sustainable waste diversion, and five-star concierge hospitality across a 50-storey Grade-A landmark financial tower.',
       sector: 'Commercial',
       service: 'Soft Services',
-      image: 'https://images.unsplash.com/photo-1790095905328-9dafa6e2d11c?auto=format&fit=crop&w=1000&q=80',
+      image: img.openOffice,
       challenge: 'Balancing post-pandemic hybrid desk occupancy fluctuations with tenant expectations for hotel-grade amenities and BREEAM In-Use standards.',
       solution: 'Deployment of biophilic workspace plant maintenance, chemical-free aqueous ozone hygiene, and dynamic occupancy-based cleaning schedules.',
       metrics: [
@@ -160,7 +161,7 @@ export default function CaseStudies() {
       excerpt: 'Synchronized critical facilities management covering 120MW of high-density computing across tier-one colocation and cloud campuses.',
       sector: 'Data Centres',
       service: 'Hard Services',
-      image: 'https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=1200&q=80',
+      image: img.serverRacks,
       challenge: 'Zero tolerance for power or thermal interruption across 20 hyperscale sites supporting mission-critical banking and cloud workloads.',
       solution: 'Certified Data Centre Engineers (CDCE) managing 2N electrical distribution, automated fuel polishing, thermal containment, and strict access security.',
       metrics: [
@@ -177,7 +178,7 @@ export default function CaseStudies() {
       excerpt: 'Pre-commissioning particulate cleanroom wipe-down, black-start integrated systems testing, and day-one facility operations handover.',
       sector: 'Data Centres',
       service: 'Integrated FM',
-      image: 'https://images.unsplash.com/photo-1795257827161-1c86ccc7e87a?auto=format&fit=crop&w=1000&q=80',
+      image: img.dataCentreTech,
       challenge: 'Transitioning a massive 22,500 sqm industrial construction site into a sub-micron particle-free ISO 14644 Tier III operational cloud facility within 60 days.',
       solution: 'Multi-stage HEPA containment cleaning, thermal imaging electrical switchgear audits, and mock disaster recovery drills prior to server loading.',
       metrics: [
@@ -211,7 +212,7 @@ export default function CaseStudies() {
       excerpt: 'Maintaining ultra-pure water systems, nitrogen gas distribution, and Class 1 cleanroom environments for microelectronics fabrication.',
       sector: 'Manufacturing',
       service: 'Hard Services',
-      image: 'https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?auto=format&fit=crop&w=1200&q=80',
+      image: img.cleanroomOps,
       challenge: 'Nanoscale microchip lithography requires vibration isolation, sub-degree temperature stability, and continuous monitoring of toxic specialty gases.',
       solution: 'Specialist precision facilities technicians managing active vibration dampers, ultrasonic leak detection, and continuous SCADA telemetry.',
       metrics: [
@@ -228,7 +229,7 @@ export default function CaseStudies() {
       excerpt: 'Integrated facilities management supporting 3,500 research scientists and corporate executives across state-of-the-art laboratory and campus facilities.',
       sector: 'Manufacturing',
       service: 'Integrated FM',
-      image: '/assets/pharma/pharma-manufacturing-capsules.jpg',
+      image: img.fmWorkplace,
       challenge: 'Supporting GLP research laboratories with fume hood ventilation, biological waste handling, and premium workplace amenities for corporate staff.',
       solution: 'Dedicated dual-competency teams delivering lab compliance alongside corporate concierge hospitality, wellness centers, and café operations.',
       metrics: [
@@ -262,7 +263,7 @@ export default function CaseStudies() {
       excerpt: 'Coordinated planned shutdown engineering, paint-shop robotic booth decontamination, and HV switchgear maintenance for a premier EV & auto plant.',
       sector: 'Manufacturing',
       service: 'Hard Services',
-      image: 'https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=1200&q=80',
+      image: img.smartFactory,
       challenge: 'Executing deep mechanical servicing and paint-booth decontamination across 450,000 sq ft within strict 48-hour weekend shutdown windows.',
       solution: 'Mobilised multi-skilled MEP engineers and industrial hygiene crews working on synchronized critical-path checklists with CMMS live sign-off.',
       metrics: [
@@ -279,7 +280,7 @@ export default function CaseStudies() {
       excerpt: 'Sterile cleanroom validation, particulate monitoring, and regulatory audit readiness for a high-containment biopharmaceutical manufacturing campus.',
       sector: 'Healthcare',
       service: 'Cleaning',
-      image: '/assets/pharma/pharma-cleanroom-technician.jpg',
+      image: img.pharmaCleanroom,
       challenge: 'Maintaining ISO Grade B cleanroom particulate limits and microbial sterility across sterile fill-finish suites under continuous regulatory inspection.',
       solution: 'NEXAAGEN deployed sporicidal cleanroom specialists utilizing validated triple-bagged consumables, laminar flow sanitization, and electronic batch logging.',
       metrics: [
@@ -296,7 +297,7 @@ export default function CaseStudies() {
       excerpt: 'Transforming healthcare facility sustainability through solar integration, energy optimization, and eco-conscious clinical support operations.',
       sector: 'Healthcare',
       service: 'Integrated FM',
-      image: 'https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=80',
+      image: img.solarPanels,
       challenge: 'Reducing Scope 1 and Scope 2 emissions at a specialised care retreat while improving indoor air quality and therapeutic comfort for families.',
       solution: 'Retrofitted smart BMS HVAC zoning, LED daylight harvesting, chemical-free cleaning chemistry, and closed-loop recycling streams.',
       metrics: [
@@ -313,7 +314,7 @@ export default function CaseStudies() {
       excerpt: 'Delivering 24/7 integrated hard facilities management, biometric Digi Yatra gate maintenance, and rapid turn-around sanitisation across a premier international hub serving 40M+ passengers annually.',
       sector: 'Aviation',
       service: 'Hard Services',
-      image: 'https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80',
+      image: img.airportArrivals,
       challenge: 'Maintaining 99.99% baggage conveyor, airbridge, and biometric e-gate availability across bustling 24/7 international concourses under strict BCAS/ICAO security.',
       solution: 'Deployed airside-cleared MEP engineers, predictive vibration diagnostics on baggage belts, and mobile rapid-turnaround terminal sanitisation squads.',
       metrics: [
@@ -330,7 +331,7 @@ export default function CaseStudies() {
       excerpt: 'Transforming premium airline lounge experiences with five-star hospitality services, sensory cleanliness, and allergen-compliant catering management for over 1.2M annual business travelers.',
       sector: 'Aviation',
       service: 'Soft Services',
-      image: 'https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1200&q=80',
+      image: img.airportLounge,
       challenge: 'Delivering boutique hotel-grade ambience and HACCP-certified food safety during rapid peak-wave flight departures with zero passenger disruption.',
       solution: 'Trained hospitality ambassadors, continuous washroom IoT replenishment, and discrete fragrance-free clinical sanitisation cycles.',
       metrics: [
@@ -347,7 +348,7 @@ export default function CaseStudies() {
       excerpt: 'Deploying smart IoT lighting controls, variable frequency drives (VFD) on ventilation systems, and predictive MEP maintenance to achieve substantial carbon reduction and cost savings.',
       sector: 'Aviation',
       service: 'Integrated FM',
-      image: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80',
+      image: img.aircraftTaxi,
       challenge: 'High-bay maintenance hangars experienced massive thermal loss and peak electrical draw during 24/7 aircraft servicing operations.',
       solution: 'Installed occupancy-linked LED high-bay luminaires, VFD AHU retrofits, and BMS demand-controlled ventilation schedules.',
       metrics: [

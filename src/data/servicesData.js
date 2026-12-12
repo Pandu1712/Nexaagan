@@ -1,3 +1,4 @@
+import { img } from './imageLibrary';
 export const servicesData = [
   {
     id: "integrated-facility-management",
@@ -46,7 +47,7 @@ export const servicesData = [
     shortTitle: "Pharmaceutical FM",
     category: "Life Sciences & Critical Environments",
     tagline: "Stringent GMP, cleanroom classification, validated HVAC pressure cascades, and sterile environment compliance.",
-    heroImage: "https://images.unsplash.com/photo-1585435557343-3b092031a831?auto=format&fit=crop&w=1200&q=80",
+    heroImage: img.pharmaCleanroom,
     overview: "Specialized facility operations tailored for active pharmaceutical ingredient (API) manufacturing, biological laboratories, and packaging plants. NEXAAGEN ensures strict adherence to cGMP, FDA, and WHO standards with validated contamination control protocols and continuous environmental monitoring.",
     benefits: [
       "cGMP-compliant standard operating procedures (SOPs) with comprehensive audit trails",
@@ -126,7 +127,7 @@ export const servicesData = [
     shortTitle: "Hotel FM",
     category: "Hospitality & Guest Experience",
     tagline: "Flawless guest environments, acoustic luxury, premium culinary kitchen maintenance, and rapid 24/7 guestroom engineering.",
-    heroImage: "/assets/hotel/hotel-grand-luxury-lobby.jpg",
+    heroImage: img.hotelLobby,
     overview: "Elevating luxury hospitality portfolios with discreet, white-glove engineering, housekeeping, and energy optimization. NEXAAGEN ensures silent MEP operations, pristine guest public zones, preventative kitchen machinery uptime, and intelligent guestroom climate controls.",
     benefits: [
       "Quiet-hours predictive engineering preventing disruptive guestroom interventions",
@@ -246,7 +247,7 @@ export const servicesData = [
     shortTitle: "HVAC & Mechanical",
     category: "Critical Hard Engineering",
     tagline: "Mission-critical chiller plant, substation, ventilation, and mechanical engineering ensuring 99.98% uptime.",
-    heroImage: "https://images.unsplash.com/photo-1734067508667-f005bffaf01c?auto=format&fit=crop&w=1920&q=80",
+    heroImage: img.plantEngineers,
     overview: "Comprehensive MEP (Mechanical, Electrical, and Plumbing) engineering that safeguards enterprise assets. From central chiller overhauls and air handling units (AHUs) to HT/LT electrical panels, transformers, and pumping systems, NEXAAGEN engineers ensure unyielding reliability and energy efficiency.",
     benefits: [
       "Condition-based predictive maintenance reducing emergency equipment breakdowns by 40%",
@@ -286,7 +287,7 @@ export const servicesData = [
     shortTitle: "Engineering & Projects",
     category: "Capital Projects & Modernisation",
     tagline: "Turnkey fit-outs, plant retrofits, energy decarbonisation engineering, and precision capital project governance.",
-    heroImage: "https://images.unsplash.com/photo-1591088398332-8a7791972843?auto=format&fit=crop&w=1200&q=80",
+    heroImage: img.planReview,
     overview: "Delivering engineering advisory, asset retrofits, and facility modernization projects on time, on budget, and to international quality benchmarks. NEXAAGEN manages complex plant replacements, workspace reconfigurations, BMS migrations, and renewable solar installations with complete lifecycle transparency.",
     benefits: [
       "End-to-end PMO governance ensuring zero downtime during live facility renovations",
@@ -378,7 +379,7 @@ export const servicesData = [
     shortTitle: "Consultancy & Operations",
     category: "Strategic Advisory & Auditing",
     tagline: "Strategic facility master planning, ESG decarbonisation auditing, statutory compliance reviews, and CAFM optimization.",
-    heroImage: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1920&q=80",
+    heroImage: img.documentReview,
     overview: "Guiding C-suite leaders, property directors, and institutions in optimizing their real estate footprint and operational expenditures. NEXAAGEN delivers vendor-neutral operational audits, ESG Net Zero roadmaps, CAFM implementation frameworks, and ISO statutory compliance assurance across complex portfolios.",
     benefits: [
       "Actionable operational cost optimization unlocking 15-30% lifecycle efficiencies",

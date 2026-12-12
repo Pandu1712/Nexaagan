@@ -1,3 +1,4 @@
+import { img } from '../data/imageLibrary';
 import React, { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import {
@@ -78,7 +79,7 @@ export default function Foundation() {
       excerpt: 'NEXAAGEN was honoured to receive top commendations for its transformative People into Work initiative, recognizing frontline placement excellence.',
       author: 'DE&I Team',
       date: '28 Nov, 2026',
-      image: 'https://images.unsplash.com/photo-1520437358207-323b43b50729?auto=format&fit=crop&w=1200&q=80',
+      image: img.oneToOne,
       fullContent: 'The Employment Related Services Association (ERSA) recognized the NEXAAGEN Foundation for its pioneering partnership framework with local employment councils and charities, helping individuals facing acute barriers achieve long-term financial independence and career mobility.'
     },
     {
@@ -88,7 +89,7 @@ export default function Foundation() {
       excerpt: 'A passionate college student from an underprivileged rural area has been awarded the NEXAAGEN Foundation scholarship to complete sustainable facilities management training.',
       author: 'NEXAAGEN Foundation',
       date: '17 Nov, 2026',
-      image: 'https://images.unsplash.com/photo-1795102688761-3b7d0acf6b4a?auto=format&fit=crop&w=800&q=80',
+      image: img.graduation,
       fullContent: 'Through the NEXAAGEN Foundation Youth Education Fund, scholarships, living stipends, and dedicated industry mentors were provided to technical students, creating accessible paths into modern facilities engineering and smart building operations.'
     },
     {
@@ -98,7 +99,7 @@ export default function Foundation() {
       excerpt: 'People into Work is a unique community initiative providing training, paid internships, and wraparound support for marginalized jobseekers.',
       author: 'NEXAAGEN Foundation',
       date: '15 Nov, 2026',
-      image: 'https://images.unsplash.com/photo-1795152919585-b2af93fb19bd?auto=format&fit=crop&w=800&q=80',
+      image: img.mentoring,
       fullContent: 'Our signature People into Work framework addresses the root causes of systemic underemployment. By offering guaranteed living wage contracts, personalized life-skills mentoring, and childcare transit vouchers, we ensure new joiners thrive permanently.'
     },
     {
@@ -108,7 +109,7 @@ export default function Foundation() {
       excerpt: 'Appointed to accelerate our international decarbonisation and community legacy programmes across all operating territories.',
       author: 'ESG Team',
       date: '25 Oct, 2026',
-      image: 'https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=800&q=80',
+      image: img.boardroom,
       fullContent: 'With over two decades of experience leading corporate social value and Net Zero operations, our new Director of ESG will steer the Foundation’s global initiatives toward deeper community impact and measurable SROI metrics.'
     }
   ];
@@ -157,7 +158,7 @@ export default function Foundation() {
           <div className="lg:col-span-6">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100 group">
               <img
-                src="https://images.unsplash.com/photo-1795439867756-ae45a444114d?auto=format&fit=crop&w=1200&q=80"
+                src={img.communityGarden}
                 alt="Volunteers and colleagues working together in community garden"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
               />
@@ -282,7 +283,7 @@ export default function Foundation() {
           <div className="lg:col-span-5 flex justify-center lg:justify-end">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
               <img
-                src="https://images.unsplash.com/photo-1569154941061-e231b4725ef1?auto=format&fit=crop&w=1200&q=80"
+                src={img.foodDonation}
                 alt="NEXAAGEN Foundation India team and community volunteers"
                 className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
               />
@@ -299,7 +300,7 @@ export default function Foundation() {
         <div className="relative rounded-[32px] sm:rounded-[40px] overflow-hidden shadow-xl min-h-[360px] sm:min-h-[400px] flex items-center p-6 sm:p-10 lg:p-12">
           {/* Background: Sunlight through lush green tree canopy */}
           <img
-            src="https://images.unsplash.com/photo-1795072984629-f377a5aab3f7?auto=format&fit=crop&w=1800&q=85"
+            src={img.forestCanopy}
             alt="Sunlight streaming through tall forest canopy"
             className="absolute inset-0 w-full h-full object-cover"
           />
@@ -315,7 +316,7 @@ export default function Foundation() {
 
             <div className="flex items-center space-x-3 pt-2 border-t border-slate-100">
               <img
-                src="https://images.unsplash.com/photo-1794951603408-725ca85bf068?auto=format&fit=crop&w=200&h=200&q=80"
+                src={img.emblem}
                 alt="Bob Taylor"
                 className="w-10 h-10 rounded-full object-cover border-2 border-[#FF5722]"
               />

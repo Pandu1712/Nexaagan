@@ -14,7 +14,7 @@ import {
   Sparkles,
   CheckCircle2,
 } from 'lucide-react';
-import housekeepingCleanerImg from '../../assets/housekeeping/housekeeping-commercial-cleaner.jpg';
+import housekeepingCleanerImg from '../../assets/hero/hero-retail-active.jpg';
 import {
   SECTOR_PAGE_MODELS,
   OTHER_SECTOR_CARDS,
@@ -161,6 +161,8 @@ export default function SectorWorkforceTemplate({ sector }) {
             <img
               src={model.heroImage}
               alt={model.heroTitle}
+              loading="eager"
+              fetchPriority="high"
               className="w-full h-full object-cover object-[center_22%]"
             />
             <div className="absolute inset-0 bg-gradient-to-r from-[#3B0764]/45 via-transparent to-transparent" />
@@ -314,6 +316,59 @@ export default function SectorWorkforceTemplate({ sector }) {
           </div>
         </div>
       </section>
+
+      {/* 2A. BRANDED WORKFORCE UNIFORM SHOWCASE (LOGO-BASED ROYAL PURPLE & GOLD) */}
+      {model.uniformShowcase && (
+        <section className="w-full py-8 sm:py-10 bg-gradient-to-br from-[#240046] via-[#3B0764] to-[#2B0548] text-white">
+          <div className="container-custom grid grid-cols-1 lg:grid-cols-12 gap-7 items-center">
+            <div className="lg:col-span-6">
+              <div className="relative rounded-2xl overflow-hidden shadow-2xl border-2 border-[#D4AF37]/60 aspect-[16/9] bg-[#1A0330]">
+                <img
+                  src={model.uniformShowcase.image}
+                  alt={model.uniformShowcase.title}
+                  loading="lazy"
+                  className="w-full h-full object-cover object-center"
+                />
+                <div className="absolute top-3 left-3 inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#240046]/90 border border-[#D4AF37]/70 text-[#F3E2B8] text-[11px] font-bold uppercase tracking-wider backdrop-blur-sm">
+                  <span className="w-2.5 h-2.5 rounded-full bg-[#D4AF37]" />
+                  <span>Nexaagen Branded Uniform</span>
+                </div>
+              </div>
+            </div>
+
+            <div className="lg:col-span-6 space-y-4 text-left">
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-[#D4AF37]/40 text-[#E5C158] text-[11px] font-bold uppercase tracking-wider">
+                <ShieldCheck className="w-3.5 h-3.5 text-[#D4AF37]" />
+                <span>Signature Purple &amp; Gold Dress Code</span>
+              </div>
+
+              <h2 className="text-2xl sm:text-3xl font-heading font-extrabold text-white tracking-tight">
+                {model.uniformShowcase.title}
+              </h2>
+
+              <p className="text-xs sm:text-sm text-slate-200 leading-relaxed">
+                {model.uniformShowcase.subtitle}
+              </p>
+
+              <div className="space-y-2.5 pt-1">
+                {model.uniformShowcase.roles.map((item) => (
+                  <div
+                    key={item.role}
+                    className="p-3.5 rounded-xl bg-white/10 border border-white/15 backdrop-blur-sm"
+                  >
+                    <div className="text-xs sm:text-sm font-bold text-[#F3E2B8]">
+                      {item.role}
+                    </div>
+                    <div className="text-xs text-slate-200 mt-0.5 leading-relaxed">
+                      {item.attire}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* 2B. CLEANING & HOUSEKEEPING SERVICES AVAILABILITY (ALL SECTORS) */}
       <section className="w-full py-8 sm:py-10 bg-[#FAF5EB] border-y border-[#E8DCC4]/60">

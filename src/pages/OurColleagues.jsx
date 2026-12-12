@@ -1,3 +1,4 @@
+import { img } from '../data/imageLibrary';
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
@@ -27,7 +28,7 @@ export default function OurColleagues() {
       title: 'Sixty Years of Global Aviation Services: One Standard, Uncompromising Excellence',
       author: 'NEXAAGEN Team',
       date: '24 Aug, 2026',
-      image: 'https://images.unsplash.com/photo-1579684453423-f84349ef60b0?auto=format&fit=crop&w=1200&q=80',
+      image: img.airportApron,
       tag: 'Aviation',
       excerpt: 'Celebrating decades of world-class terminal operations, PRM mobility assistance, and ground handling across premier international gateways.'
     },
@@ -36,7 +37,7 @@ export default function OurColleagues() {
       title: 'The 60 Days That Decide a Data Centre’s Life: Why Pre-Commissioning FM Matters',
       author: 'NEXAAGEN Team',
       date: '16 Jul, 2026',
-      image: 'https://images.unsplash.com/photo-1794939954730-be6d6d140d28?auto=format&fit=crop&w=800&q=80',
+      image: img.serverRacks,
       tag: 'Critical Facilities',
       excerpt: 'Why ISO 14644 cleanroom protocols and calibrated air handling teams are essential before servers go live.'
     },
@@ -45,7 +46,7 @@ export default function OurColleagues() {
       title: 'Inside India’s Airport Transformation: Why FM is Moving From Janitorial to Experience Design',
       author: 'NEXAAGEN Team',
       date: '09 Jul, 2026',
-      image: 'https://images.unsplash.com/photo-1795000069825-6be99b50dea1?auto=format&fit=crop&w=800&q=80',
+      image: img.airportArrivals,
       tag: 'Experience Design',
       excerpt: 'How modern Indian airports are utilizing intelligent sensors, customer care ambassadors, and inclusive hiring.'
     },
@@ -54,7 +55,7 @@ export default function OurColleagues() {
       title: 'Why Post-Construction Cleaning Is Critical for Data Centre Commissioning',
       author: 'NEXAAGEN Team',
       date: '06 Jul, 2026',
-      image: 'https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=1200&q=80',
+      image: img.serverAisle,
       tag: 'Technical Hygiene',
       excerpt: 'Microscopic construction debris can trigger catastrophic hardware failure. How HEPA cleanroom protocols protect hyperscale operations.'
     }
@@ -132,7 +133,7 @@ export default function OurColleagues() {
           <div className="lg:col-span-5 flex justify-center lg:justify-end">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
               <img
-                src="https://images.unsplash.com/photo-1795204789041-dc04891d19b9?auto=format&fit=crop&w=1200&q=80"
+                src={img.teamManufacturing}
                 alt="NEXAAGEN Frontline Colleague with unwavering dedication"
                 className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
               />
@@ -152,7 +153,7 @@ export default function OurColleagues() {
             <div className="lg:col-span-5 order-2 lg:order-1 flex justify-center lg:justify-start">
               <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
                 <img
-                  src="https://images.unsplash.com/photo-1791493192217-b073e3641ebf?auto=format&fit=crop&w=1200&q=80"
+                  src={img.apprentices}
                   alt="Young enthusiastic apprentice and colleague at NEXAAGEN"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
                 />
@@ -215,7 +216,7 @@ export default function OurColleagues() {
           <div className="lg:col-span-5 flex justify-center lg:justify-end">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
               <img
-                src="https://images.unsplash.com/photo-1791724345854-0a4659970194?auto=format&fit=crop&w=1200&q=80"
+                src={img.chef}
                 alt="NEXAAGEN Professional Culinary and Catering Colleague"
                 className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
               />
@@ -235,7 +236,7 @@ export default function OurColleagues() {
             <div className="lg:col-span-5 order-2 lg:order-1 flex justify-center lg:justify-start">
               <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
                 <img
-                  src="https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?auto=format&fit=crop&w=1200&q=80"
+                  src={img.plantEngineers}
                   alt="NEXAAGEN TRUE Stars colleagues in technical plant room"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
                 />
@@ -303,7 +304,7 @@ export default function OurColleagues() {
           <div className="lg:col-span-5 flex justify-center lg:justify-end">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
               <img
-                src="https://images.unsplash.com/photo-1795103943921-e40008ae04df?auto=format&fit=crop&w=1200&q=80"
+                src={img.teamAviation}
                 alt="NEXAAGEN Colleague radiating pride, warmth and safety leadership"
                 className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
               />
@@ -320,7 +321,7 @@ export default function OurColleagues() {
         <div className="relative rounded-3xl overflow-hidden shadow-2xl min-h-[280px] sm:min-h-[320px] flex items-center p-6 sm:p-8 lg:p-10">
           {/* Background: Professional Colleague Looking Forward */}
           <img
-            src="https://images.unsplash.com/photo-1795191160621-d5a719a70216?auto=format&fit=crop&w=1800&q=85"
+            src={img.handsTogether}
             alt="People and Purpose at NEXAAGEN"
             className="absolute inset-0 w-full h-full object-cover object-center"
           />

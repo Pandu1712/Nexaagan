@@ -1,3 +1,4 @@
+import { img } from '../../data/imageLibrary';
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
@@ -35,21 +36,21 @@ export default function LandscapingContent({ service }) {
       id: 'royal-parks',
       tag: 'Public Sector & Heritage',
       title: "Driving sustainability goals to enhance India's corporate park greenery & natural heritage",
-      image: 'https://images.unsplash.com/photo-1641236709008-1b30ad669194?auto=format&fit=crop&w=800&q=80',
+      image: img.gardenPath,
       summary: 'Preserving over 5,000 acres of historic parkland, integrating biodiversity meadows, and establishing closed-loop composting cycles.'
     },
     {
       id: 'nhs-food',
       tag: 'Catering',
       title: 'Hospital food transformation that\'s having a positive environmental impact in Hyderabad',
-      image: 'https://images.unsplash.com/photo-1557429287-b2e26467fc2b?auto=format&fit=crop&w=800&q=80',
+      image: img.communityGarden,
       summary: 'Sustainable on-site herb gardens, community sensory allotments, and nutrient-rich organic waste recovery.'
     },
     {
       id: 'nec-spring-fair',
       tag: 'Venues and events',
       title: 'Creating custom solutions for the NEC Spring Fair – delivering best experience and outcomes',
-      image: 'https://images.unsplash.com/photo-1515187029135-18ee286d815b?auto=format&fit=crop&w=1200&q=80',
+      image: img.conferenceHall,
       summary: 'High-impact indoor botanical staging, biophilic living walls, and seamless multi-acre visitor concourse grounds maintenance.'
     }
   ];
@@ -97,7 +98,7 @@ export default function LandscapingContent({ service }) {
             {/* Background Image: Lush Garden Path & Modern Pavilion (Screenshot 1) */}
             <div className="absolute inset-0 z-0">
               <img
-                src="https://images.unsplash.com/photo-1581094288338-2314dddb7ece?auto=format&fit=crop&w=1200&q=80"
+                src={img.gardenArch}
                 alt="Commercial Architectural Landscaping Pathway and Lush Foliage"
                 className="w-full h-full object-cover object-center scale-[1.02]"
               />
@@ -144,8 +145,8 @@ export default function LandscapingContent({ service }) {
             <div className="lg:col-span-5">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100 aspect-[4/3] max-w-md mx-auto group">
                 <img
-                  src="https://images.unsplash.com/photo-1581579438747-1dc8d17bbce4?auto=format&fit=crop&w=1200&q=85"
-                  alt="NEXAAGEN Professional Horticulturist in Branded Uniform"
+                  src={img.planting}
+                  alt="Gloved hands planting a seedling"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute bottom-4 left-4 right-4 bg-brand-navy/90 backdrop-blur-md text-white p-4 rounded-2xl border border-white/10">
@@ -387,7 +388,7 @@ export default function LandscapingContent({ service }) {
             <div className="lg:col-span-5">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100 aspect-[4/3] max-w-md mx-auto group">
                 <img
-                  src="https://images.unsplash.com/photo-1742827871494-3a34fc06b69f?auto=format&fit=crop&w=1200&q=85"
+                  src={img.teamEducation}
                   alt="NEXAAGEN Landscaping Operations Leader"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
                 />
@@ -407,7 +408,7 @@ export default function LandscapingContent({ service }) {
             <div className="lg:col-span-5">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100 aspect-[4/3] max-w-md mx-auto group">
                 <img
-                  src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1200&q=85"
+                  src={img.groundsMower}
                   alt="NEXAAGEN Landscaping Operator on Commercial Ride-on Mower"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />

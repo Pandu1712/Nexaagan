@@ -1,3 +1,4 @@
+import { img } from '../../data/imageLibrary';
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { 
@@ -81,14 +82,14 @@ export default function CarbonEnergyManagementContent({ service }) {
       id: 'ripple-retreat',
       tag: 'Healthcare & Wellness',
       title: 'Reducing carbon at the Ripple Retreat – Positive customer impact and legacy',
-      image: 'https://images.unsplash.com/photo-1598837031713-a3b0094547b9?auto=format&fit=crop&w=1200&q=80',
+      image: img.solarPanels,
       summary: 'Delivering an off-grid solar-thermal architecture with zero fossil fuel dependency for acute wellness facilities.'
     },
     {
       id: 'royal-parks',
       tag: 'Public Sector & Heritage',
       title: 'Driving sustainability goals to enhance urban green heritage across Hyderabad Parks',
-      image: 'https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?auto=format&fit=crop&w=800&q=80',
+      image: img.gardenPath,
       summary: '100% green-waste diversion, organic soil micro-biome restoration, and closed-loop rainwater recycling across urban conservation estates.'
     }
   ];
@@ -98,28 +99,28 @@ export default function CarbonEnergyManagementContent({ service }) {
     {
       id: 'hard-services',
       title: 'Hard Services',
-      image: 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=800&q=80',
+      image: img.electricianPanel,
       description: 'Planned and preventative maintenance (PPM), minor works and capital projects.',
       link: '/services/hard-services'
     },
     {
       id: 'facilities-management',
       title: 'Facilities Management',
-      image: 'https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80',
+      image: img.fmWorkplace,
       description: 'Facilities Management of self-delivered services for the private and public sector.',
       link: '/services/facilities-management'
     },
     {
       id: 'cleaning',
       title: 'Cleaning',
-      image: 'https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&q=80',
+      image: img.surfaceCleaning,
       description: 'Cleaning services that deliver optimum health and hygiene for the best experiences and outcomes.',
       link: '/services/cleaning'
     },
     {
       id: 'landscaping',
       title: 'Landscaping',
-      image: 'https://images.unsplash.com/photo-1426604966848-d7adac402bff?auto=format&fit=crop&w=800&q=80',
+      image: img.groundsMower,
       description: 'Landscaping forms part of our Facilities Management offer across private and public sectors.',
       link: '/services/landscaping'
     }
@@ -168,7 +169,7 @@ export default function CarbonEnergyManagementContent({ service }) {
             {/* Background Image: Solar Technician on Commercial Rooftop (Screenshot 1) */}
             <div className="absolute inset-0 z-0">
               <img
-                src="https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?auto=format&fit=crop&w=2400&q=85"
+                src={img.solarEngineers}
                 alt="Commercial Rooftop Solar Panel Installation with Engineer"
                 className="w-full h-full object-cover object-center scale-[1.02]"
               />
@@ -407,7 +408,7 @@ export default function CarbonEnergyManagementContent({ service }) {
             <div className="lg:col-span-5">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100 aspect-square max-w-md mx-auto group">
                 <img
-                  src="https://images.unsplash.com/photo-1550684848-fac1c5b4e853?auto=format&fit=crop&w=1200&q=85"
+                  src={img.forest}
                   alt="Vibrant Biodiversity and Ecosystem Protection"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
@@ -427,7 +428,7 @@ export default function CarbonEnergyManagementContent({ service }) {
             <div className="lg:col-span-5">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100 aspect-[4/3] max-w-md mx-auto group">
                 <img
-                  src="https://images.unsplash.com/photo-1498084393753-b411b2d26b34?auto=format&fit=crop&w=1200&q=85"
+                  src={img.dataCentreTech}
                   alt="High-Tech Energy Telemetry in Hyperscale Data Centre"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />

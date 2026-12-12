@@ -1,3 +1,4 @@
+import { img } from '../data/imageLibrary';
 import React, { useState, useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { 
@@ -796,7 +797,7 @@ export default function Accreditations() {
     {
       id: 'aviation-services-sixty-years',
       title: 'Sixty Years of Global Aviation Services: One Standard,...',
-      image: 'https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=80',
+      image: img.airportApron,
       author: 'NEXAAGEN Team',
       date: '24 Aug, 2026',
       link: '/news'
@@ -804,7 +805,7 @@ export default function Accreditations() {
     {
       id: 'data-centre-commissioning-60-days',
       title: "The 60 Days That Decide a Data Centre's Life: Why Pre-...",
-      image: 'https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?auto=format&fit=crop&w=1200&q=80',
+      image: img.serverRacks,
       author: 'NEXAAGEN Team',
       date: '16 Jul, 2026',
       link: '/news'
@@ -821,7 +822,7 @@ export default function Accreditations() {
       id: 'post-construction-cleaning-critical',
       title: 'Why Post-Construction Cleaning Is Critical for Data...',
       excerpt: 'Post-construction cleaning is a critical milestone before sensitive hardware arrives...',
-      image: 'https://images.unsplash.com/photo-1749804732948-79336075a356?auto=format&fit=crop&w=800&q=80',
+      image: img.serverAisle,
       author: 'NEXAAGEN Team',
       date: '06 Jul, 2026',
       link: '/news'
@@ -1135,7 +1136,7 @@ export default function Accreditations() {
               <div className="flex items-center space-x-3">
                 <div className="w-9 h-9 rounded-full overflow-hidden bg-slate-200 border border-slate-300">
                   <img
-                    src="https://images.unsplash.com/photo-1795204789051-bcf58fed2514?auto=format&fit=crop&w=200&q=80"
+                    src={img.emblem}
                     alt="Group CEO, NEXAAGEN"
                     className="w-full h-full object-cover"
                   />

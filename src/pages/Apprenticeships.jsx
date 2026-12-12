@@ -1,3 +1,4 @@
+import { img } from '../data/imageLibrary';
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
@@ -160,7 +161,7 @@ export default function Apprenticeships() {
           <div className="lg:col-span-5 flex justify-center lg:justify-end">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
               <img
-                src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80"
+                src={img.apprentices}
                 alt="NEXAAGEN Colleague in technical high-vis vest participating in funded engineering training"
                 className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
               />

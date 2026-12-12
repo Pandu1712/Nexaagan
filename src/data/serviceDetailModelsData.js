@@ -1,15 +1,15 @@
 // Configurable detail-page data for all 10 core services in servicesData.js
 // No invented certifications, fake partnerships, or exaggerated workforce counts.
 
-import ifmImg from '../assets/housekeeping/housekeeping-commercial-cleaner.jpg';
+import ifmImg from '../assets/news/world-fm-day-2026.jpg';
 import pharmaImg from '../assets/hero/hero-pharma-active.jpg';
 import hospitalImg from '../assets/hero/hero-healthcare-active.jpg';
 import hotelImg from '../assets/hero/hero-hotel-active.jpg';
 import industrialImg from '../assets/sectors/sector-manufacturing.jpg';
-import housekeepingImg from '../assets/housekeeping/housekeeping-janitorial-machine.jpg';
-import hvacImg from '../assets/sectors/sector-data-centres.jpg';
+import housekeepingImg from '../assets/library/dust-mop.jpg';
+import hvacImg from '../assets/hero/hero-slide-5.jpg';
 import engineeringImg from '../assets/qhse/qhse-safety-audit.jpg';
-import cleaningImg from '../assets/housekeeping/housekeeping-hotel-room.jpg';
+import cleaningImg from '../assets/hero/hero-retail-active.jpg';
 import consultancyImg from '../assets/sectors/commercial-receptionist.jpg';
 
 export const SHARED_DELIVERY_METHODOLOGY = [

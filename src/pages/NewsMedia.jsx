@@ -1,3 +1,4 @@
+import { img } from '../data/imageLibrary';
 import React, { useState, useMemo, useEffect } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import {
@@ -160,7 +161,7 @@ export default function NewsMedia() {
           {/* Right Column: Aviation Hero Photo Directly Related to Content */}
           <div className="lg:col-span-6 relative h-[240px] sm:h-[280px] lg:h-[320px] w-full overflow-hidden">
             <img
-              src={featuredArticle.image || 'https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=1200&q=80'}
+              src={featuredArticle.image || img.airportApron}
               alt={featuredArticle.title}
               className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
             />

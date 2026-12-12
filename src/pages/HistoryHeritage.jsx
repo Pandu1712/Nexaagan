@@ -1,3 +1,4 @@
+import { img } from '../data/imageLibrary';
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
@@ -28,7 +29,7 @@ export default function HistoryHeritage() {
       excerpt: 'Group-wide colleague survey launching across all operational hubs to empower frontline staff and enhance career progression.',
       author: 'Valerie Dale',
       date: '05 Jan, 2024',
-      image: 'https://images.unsplash.com/photo-1544016768-982d1554f0b9?auto=format&fit=crop&w=1200&q=80',
+      image: img.teamMeeting,
       content: `Listening to our 150+ frontline colleagues is central to NEXAAGEN's culture of mutual respect, equality, and operational excellence.
 
 Our annual group-wide colleague survey provides every team member with a direct, confidential channel to share feedback, propose improvements, and help shape working conditions.
@@ -59,7 +60,7 @@ Frontline customer care ambassadors and security officers now undergo specialize
       excerpt: 'A reflection on our landmark milestones, colleague empowerment achievements, and future digital FM roadmap.',
       author: 'Rob Legge, Group CEO',
       date: '20 Dec, 2023',
-      image: 'https://images.unsplash.com/photo-1795337259685-2865d38f0e44?auto=format&fit=crop&w=800&q=80',
+      image: img.boardroom,
       content: `One year on from the strategic unification of our international divisions, Group CEO Rob Legge shares his perspective on the unprecedented momentum of NEXAAGEN worldwide.
 
 "Over the past 12 months, we have demonstrated that putting people first is the strongest commercial strategy in existence," Rob remarked. "By unifying our brand, accelerating robotics deployment, and investing heavily in apprentice career development, we are redefining what modern facilities management delivers."
@@ -73,7 +74,7 @@ The CEO also outlined upcoming milestones for 2024–2026, focusing on automated
       excerpt: 'Strategic consolidation combines technical engineering mastery, international aviation presence, and ESG leadership.',
       author: 'M&A Team',
       date: '31 Dec, 2023',
-      image: 'https://images.unsplash.com/photo-1795180138375-5f25eef9dd37?auto=format&fit=crop&w=800&q=80',
+      image: img.handshake,
       content: `The landmark consolidation between premier regional facility management operators has officially concluded, solidifying NEXAAGEN as one of the world's most formidable integrated enterprise service partners.
 
 With strong operational scale across Hyderabad and a workforce surpassing 150 colleagues, the unified company brings together deep sector specialisms across healthcare hygiene, hyperscale data centres, passenger transit terminals, and corporate headquarter campuses.`
@@ -124,7 +125,7 @@ With strong operational scale across Hyderabad and a workforce surpassing 150 co
           {/* Right Heritage Graphic / Visual */}
           <div className="lg:w-2/5 w-full relative aspect-[16/9] lg:aspect-auto self-stretch overflow-hidden">
             <img
-              src="https://images.unsplash.com/photo-1795099102899-2c34acb09248?auto=format&fit=crop&w=1200&q=80"
+              src={img.drafting}
               alt="NEXAAGEN Historic Craftsmanship and Heritage"
               className="w-full h-full object-cover object-center brightness-95"
             />
@@ -178,8 +179,8 @@ With strong operational scale across Hyderabad and a workforce surpassing 150 co
             >
               <div className="card-fx relative rounded-[28px] sm:rounded-[32px] overflow-hidden shadow-2xl aspect-[4/5] max-h-[450px] w-full max-w-[380px] bg-[#240046] group">
                 <img
-                  src="https://images.unsplash.com/photo-1506015391300-4802dc74de2e?auto=format&fit=crop&w=1200&q=80"
-                  alt="Founder of NEXAAGEN at Heritage Work Desk"
+                  src={img.technicalDrawings}
+                  alt="Engineer reviewing technical drawings at a desk"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700 sepia-[0.25]"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#240046]/90 via-[#240046]/20 to-transparent pointer-events-none" />
@@ -269,8 +270,8 @@ With strong operational scale across Hyderabad and a workforce surpassing 150 co
             <div className="lg:col-span-5 flex justify-center lg:justify-start">
               <div className="relative rounded-[24px] sm:rounded-[32px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 bg-white group">
                 <img
-                  src="https://images.unsplash.com/photo-1795180536929-e24553f1ceda?auto=format&fit=crop&w=1200&q=80"
-                  alt="NEXAAGEN Heritage Service Driver Colleague"
+                  src={img.electricianPanel}
+                  alt="Service technician working on an electrical panel"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700 grayscale"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/20 via-transparent to-transparent pointer-events-none" />
@@ -329,8 +330,8 @@ With strong operational scale across Hyderabad and a workforce surpassing 150 co
             <div className="lg:col-span-5">
               <div className="relative rounded-[24px] sm:rounded-[32px] overflow-hidden shadow-xl h-[260px] sm:h-[300px] lg:h-[340px] w-full border border-slate-100 bg-white group">
                 <img
-                  src="https://images.unsplash.com/photo-1795412288110-4669a977d984?auto=format&fit=crop&w=1200&q=80"
-                  alt="NEXAAGEN Mid-Century Archival Street Scene"
+                  src={img.towers}
+                  alt="City office towers"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 grayscale"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/20 via-transparent to-transparent pointer-events-none" />
@@ -389,8 +390,8 @@ With strong operational scale across Hyderabad and a workforce surpassing 150 co
             <div className="lg:col-span-5 flex justify-center lg:justify-start">
               <div className="relative rounded-[24px] sm:rounded-[32px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 bg-white group">
                 <img
-                  src="https://images.unsplash.com/photo-1795257834381-cd7ec320fe39?auto=format&fit=crop&w=1200&q=80"
-                  alt="Archival Newsletter and Senior Female Supervisors at NEXAAGEN"
+                  src={img.oneToOne}
+                  alt="Two colleagues in discussion"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700 grayscale"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/20 via-transparent to-transparent pointer-events-none" />

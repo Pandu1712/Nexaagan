@@ -1,3 +1,4 @@
+import { img } from '../data/imageLibrary';
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { 
@@ -177,7 +178,7 @@ export default function QHSE() {
           <div className="lg:col-span-5">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100">
               <img 
-                src="https://images.unsplash.com/photo-1775494117665-5e728dd2c818?auto=format&fit=crop&w=1200&q=80" 
+                src={img.solarEngineers} 
                 alt="NEXAAGEN Commitment to Environmental Sustainability & Solar Energy" 
                 className="w-full h-full object-cover object-center"
               />

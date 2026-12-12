@@ -32,6 +32,8 @@ export default function ServiceDetailTemplate({ service }) {
             <img
               src={heroImage}
               alt={service.title}
+              loading="eager"
+              fetchPriority="high"
               className="w-full h-full object-cover object-[center_22%]"
             />
             <div className="absolute inset-0 bg-gradient-to-r from-[#3B0764]/50 via-transparent to-transparent" />

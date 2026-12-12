@@ -17,7 +17,7 @@ import Breadcrumbs from '../components/layout/Breadcrumbs';
 import ContactForm from '../components/sections/ContactForm';
 import esgSolarImg from '../assets/esg/esg-solar-installation.jpg';
 import esgForestImg from '../assets/sectors/esg-environmental-forest.jpg';
-import fleetVanImg from '../assets/sectors/commercial-fleet-van-nexaagen.jpg';
+import { img } from '../data/imageLibrary';
 import gardenImg from '../assets/sectors/education-garden-sustainable.jpg';
 
 const netZeroScopes = [
@@ -159,7 +159,7 @@ export default function Environmental() {
           <div className="lg:col-span-5">
             <div className="card-fx relative rounded-3xl overflow-hidden shadow-xl h-full min-h-[240px] sm:min-h-[270px] group">
               <img
-                src={fleetVanImg}
+                src={img.evCharging}
                 alt="NEXAAGEN Sustainable Fleet Operations"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />

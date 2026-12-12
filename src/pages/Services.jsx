@@ -30,15 +30,15 @@ import { servicesData } from '../data/servicesData';
 import ContactForm from '../components/sections/ContactForm';
 
 import servicesHeroImg from '../assets/hero/hero-retail-active.jpg';
-import ifmImg from '../assets/housekeeping/housekeeping-commercial-cleaner.jpg';
+import ifmImg from '../assets/news/world-fm-day-2026.jpg';
 import pharmaImg from '../assets/hero/hero-pharma-active.jpg';
 import hospitalImg from '../assets/hero/hero-healthcare-active.jpg';
 import hotelImg from '../assets/hero/hero-hotel-active.jpg';
 import industrialImg from '../assets/sectors/sector-manufacturing.jpg';
-import housekeepingImg from '../assets/housekeeping/housekeeping-janitorial-machine.jpg';
-import hvacImg from '../assets/sectors/sector-data-centres.jpg';
+import housekeepingImg from '../assets/library/dust-mop.jpg';
+import hvacImg from '../assets/hero/hero-slide-5.jpg';
 import engineeringImg from '../assets/qhse/qhse-safety-audit.jpg';
-import cleaningImg from '../assets/housekeeping/housekeeping-hotel-room.jpg';
+import cleaningImg from '../assets/hero/hero-retail-active.jpg';
 import consultancyImg from '../assets/sectors/commercial-receptionist.jpg';
 
 import manufacturingImg from '../assets/sectors/sector-manufacturing.jpg';
@@ -117,6 +117,8 @@ export default function Services() {
             <img
               src={servicesHeroImg}
               alt="NEXAAGEN Workforce and Facility Management Teams"
+              loading="eager"
+              fetchPriority="high"
               className="w-full h-full object-cover object-[center_22%]"
             />
             <div className="absolute inset-0 bg-gradient-to-r from-[#3B0764]/45 via-transparent to-transparent" />

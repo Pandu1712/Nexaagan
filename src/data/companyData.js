@@ -1,3 +1,4 @@
+import { img } from './imageLibrary';
 export const companyData = {
   name: "NEXAAGEN",
   legalName: "Nexaagen Integrated Facility Management Services Private Limited",
@@ -74,25 +75,25 @@ export const companyData = {
       name: "Marcus Vance",
       title: "Group Chief Executive Officer",
       bio: "Over 25 years leading multinational facility operations, engineering transformation, and global enterprise services.",
-      image: "https://images.unsplash.com/photo-1738566061847-c8fa0e3992ad?auto=format&fit=crop&w=600&q=80"
+      image: img.emblem
     },
     {
       name: "Elena Rostova",
       title: "Chief Operating Officer",
       bio: "Former VP of Critical Infrastructure at global logistics hubs, specialist in large-scale operational standardisation.",
-      image: "https://images.unsplash.com/photo-1737301214226-3f959016436f?auto=format&fit=crop&w=600&q=80"
+      image: img.emblem
     },
     {
       name: "Dr. Tariq Al-Mansoor",
       title: "Chief Technology & ESG Officer",
       bio: "Pioneer in smart building IoT systems, building telemetry, and net-zero decarbonisation pathways.",
-      image: "https://images.unsplash.com/photo-1736836977797-8035ae65c0f8?auto=format&fit=crop&w=600&q=80"
+      image: img.emblem
     },
     {
       name: "Sarah Jenkins",
       title: "Group General Counsel & Head of Governance",
       bio: "Leading legal compliance, regulatory risk management, and rigorous transparent governance protocols.",
-      image: "https://images.unsplash.com/photo-1738178738577-9d5e653b7053?auto=format&fit=crop&w=600&q=80"
+      image: img.emblem
     }
   ]
 };

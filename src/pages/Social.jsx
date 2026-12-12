@@ -1,3 +1,4 @@
+import { img } from '../data/imageLibrary';
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { 
@@ -66,7 +67,7 @@ export default function Social() {
           {/* Background Image: Smiling Colleague in nature framing camera */}
           <div className="absolute inset-0 z-0">
             <img
-              src="https://images.unsplash.com/photo-1793824509583-e8973c006b30?auto=format&fit=crop&w=2000&q=85"
+              src={img.teamCommercial}
               alt="Social ESG - Empowering colleagues and communities"
               className="w-full h-full object-cover object-center transform scale-105"
             />
@@ -135,7 +136,7 @@ export default function Social() {
           <div className="lg:col-span-5">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100 group">
               <img
-                src="https://images.unsplash.com/photo-1788877813625-31c430c53c15?auto=format&fit=crop&w=1200&q=80"
+                src={img.atriumLeaders}
                 alt="NEXAAGEN Facilities leaders walking together in corporate plaza"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />
@@ -157,7 +158,7 @@ export default function Social() {
           <div className="lg:col-span-5">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100 group">
               <img
-                src="https://images.unsplash.com/photo-1794227702506-4368f12209c1?auto=format&fit=crop&w=1200&q=80"
+                src={img.teamRetail}
                 alt="NEXAAGEN Colleagues in team polo shirts"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />
@@ -289,7 +290,7 @@ export default function Social() {
           <div className="lg:col-span-5">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100 group">
               <img
-                src="https://images.unsplash.com/photo-1794413103044-379ca30669d4?auto=format&fit=crop&w=1200&q=80"
+                src={img.planting}
                 alt="NEXAAGEN Colleagues in community gardening outreach initiative"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />
@@ -346,7 +347,7 @@ export default function Social() {
           <div className="lg:col-span-5 flex justify-center lg:justify-end">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
               <img
-                src="https://images.unsplash.com/photo-1789223804862-2e69ce5a9150?auto=format&fit=crop&w=1200&q=80"
+                src={img.documentReview}
                 alt="NEXAAGEN Colleague championing ethical labour practices"
                 className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
               />

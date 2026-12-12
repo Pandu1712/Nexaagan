@@ -49,6 +49,8 @@ export default function Technology() {
             <img
               src={TECH_IMAGES.hero}
               alt="Smart Facility Operations and Infrastructure Monitoring"
+              loading="eager"
+              fetchPriority="high"
               className="w-full h-full object-cover object-center"
             />
             <div className="absolute inset-0 bg-gradient-to-r from-[#3B0764]/45 via-transparent to-transparent" />

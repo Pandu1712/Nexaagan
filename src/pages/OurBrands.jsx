@@ -1,3 +1,4 @@
+import { img } from '../data/imageLibrary';
 import React, { useState, useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import {
@@ -34,7 +35,7 @@ export default function OurBrands() {
       logoText: 'NEXAAGEN',
       logoSubtext: 'integrated fm',
       description: 'NEXAAGEN IFM is our core integrated facilities management division across India with 150+ deployed colleagues.',
-      image: 'https://images.unsplash.com/photo-1572021335469-31706a17aaef?auto=format&fit=crop&w=1200&q=80',
+      image: img.fmWorkplace,
       longBio: 'NEXAAGEN delivers end-to-end integrated facilities services across India, providing cleanroom housekeeping, technical MEP engineering, and audit-ready compliance to pharmaceutical plants, hospitals, and commercial campuses.',
       keyMetrics: ['150+ Colleagues', 'Pan-India Coverage', 'Audit-Ready FM']
     },
@@ -47,7 +48,7 @@ export default function OurBrands() {
       logoText: '1M',
       logoSubtext: 'MEP & HVAC Services',
       description: 'Specialized in advanced HVAC design, chillers, and MEP maintenance, ensuring compliant, uninterrupted workspaces across Indian clusters.',
-      image: 'https://images.unsplash.com/photo-1581092795360-fd1ca04f0952?auto=format&fit=crop&w=800&q=80',
+      image: img.plantEngineers,
       longBio: 'Provides critical mechanical, electrical, and HVAC maintenance engineering across commercial real estate, pharma facilities, and high-performance industrial spaces in India.',
       keyMetrics: ['HVAC Specialism', '24/7 Rapid Response', 'Critical Environments']
     },
@@ -60,7 +61,7 @@ export default function OurBrands() {
       logoText: 'Midcity',
       logoSubtext: 'A NEXAAGEN Division',
       description: 'Offers rapid reactive maintenance and building repairs, ensuring swift, expert solutions for Indian commercial and industrial properties.',
-      image: 'https://images.unsplash.com/photo-1795023383394-7081aad3402f?auto=format&fit=crop&w=800&q=80',
+      image: img.electricianPanel,
       longBio: 'Delivers rapid reactive building maintenance, structural upkeep, and emergency utility repairs across major Indian business corridors.',
       keyMetrics: ['Pan-India Coverage', 'Rapid Restoration', 'Preventive Upkeep']
     },
@@ -73,7 +74,7 @@ export default function OurBrands() {
       logoText: 'SWC',
       logoSubtext: 'Your specialist cleaning team',
       description: 'Specialist deep cleaning and cleanroom sanitation services creating safe, high-performing spaces across every regulated sector.',
-      image: 'https://images.unsplash.com/photo-1527689368864-3a821dbccc34?auto=format&fit=crop&w=800&q=80',
+      image: img.mallCleaning,
       longBio: 'Sets the benchmark for complex facade, cleanroom, and post-construction industrial cleaning across India.',
       keyMetrics: ['Cleanroom Protocols', 'High-Rise Facades', 'Zero-Accident Safety']
     },
@@ -86,7 +87,7 @@ export default function OurBrands() {
       logoText: 'amika',
       logoSubtext: 'Guest Services',
       description: 'Amika provides front-of-house and guest services, enhancing your corporate campus with seamless hospitality experiences.',
-      image: 'https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=800&q=80',
+      image: img.hotelConcierge,
       longBio: 'Transforms corporate receptions and visitor experiences across Indian business parks into 5-star hospitality encounters.',
       keyMetrics: ['5-Star Hospitality', 'Corporate Concierge', 'Executive Front-of-House']
     },
@@ -99,7 +100,7 @@ export default function OurBrands() {
       logoText: 'GROUNDHOUSE',
       logoSubtext: 'seed track roast relish',
       description: 'Groundhouse Coffee elevates Indian workplaces with vibrant, quality blends sourced from ethical estates.',
-      image: 'https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=800&q=80',
+      image: img.barista,
       longBio: 'Artisanal, ethically sourced workplace cafe concept featuring Indian specialty estate beans and trained baristas.',
       keyMetrics: ['Ethically Sourced', 'Indian Estate Blends', 'Workplace Baristas']
     },
@@ -112,7 +113,7 @@ export default function OurBrands() {
       logoText: 'goodness',
       logoSubtext: 'healthy workplace dining',
       description: 'Goodness emphasises balanced workplace nutrition through wholesome, freshly prepared meals.',
-      image: 'https://images.unsplash.com/photo-1771280776230-7cfdc28fa0aa?auto=format&fit=crop&w=800&q=80',
+      image: img.salad,
       longBio: 'Health-focused workplace dining concept developed to fuel productivity and wellness with fresh, seasonal menus.',
       keyMetrics: ['FSSAI Compliant', 'Fresh Menus', 'Workplace Wellness']
     },
@@ -125,7 +126,7 @@ export default function OurBrands() {
       logoText: 'essential goodness',
       logoSubtext: 'healthcare nourishment',
       description: 'Essential Goodness combines great taste with clinical nutrition to support patient recovery across Indian hospitals.',
-      image: 'https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=800&q=80',
+      image: img.saladBar,
       longBio: 'Provides specialized therapeutic and recovery-focused catering for Indian hospitals and healthcare facilities.',
       keyMetrics: ['NABH Hygiene', 'Patient Nutrition', 'Fresh Prep Daily']
     },
@@ -138,7 +139,7 @@ export default function OurBrands() {
       logoText: 'FRESH TABLE',
       logoSubtext: 'FOOD CO.',
       description: 'Delivers fresh, seasonal corporate catering with regional Indian and global flavours.',
-      image: 'https://images.unsplash.com/photo-1794654727842-59e3144b7751?auto=format&fit=crop&w=800&q=80',
+      image: img.chefLine,
       longBio: 'Crafts bespoke corporate catering across premier Indian business campuses with locally sourced ingredients.',
       keyMetrics: ['Chef-Led Menus', 'Local Sourcing', 'Zero Waste Target']
     }
@@ -149,7 +150,7 @@ export default function OurBrands() {
       id: 'profile-security-acquisition',
       category: 'Acquisition',
       title: 'NEXAAGEN announces the acquisition of Profile Security Services to strengthen regional security',
-      image: 'https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=800&q=80',
+      image: img.cctv,
       author: 'M&A Team',
       date: '12 Dec, 2026',
       link: '/news'
@@ -158,7 +159,7 @@ export default function OurBrands() {
       id: 'angel-hill-chef-win',
       category: 'Catering',
       title: "Angel Hill Food Co chef wins 'strEATfood Chef of the Year' at national hospitality awards",
-      image: 'https://images.unsplash.com/photo-1472851294608-062f824d29cc?auto=format&fit=crop&w=1200&q=80',
+      image: img.chef,
       author: 'Catering Team',
       date: '21 Nov, 2026',
       link: '/news'
@@ -168,7 +169,7 @@ export default function OurBrands() {
       category: 'Learning & Development',
       title: 'NEXAAGEN Group launches NEXA Academy to offer colleagues funded apprenticeships & career pathways',
       excerpt: 'NEXAAGEN has invited employees from across regional operating brands to enroll in certified leadership and engineering programs...',
-      image: 'https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1200&q=80',
+      image: img.apprentices,
       author: 'NEXA Academy',
       date: '03 Nov, 2026',
       link: '/news'
@@ -178,7 +179,7 @@ export default function OurBrands() {
       category: 'Merger',
       title: 'NEXAAGEN announces its first bolt-on acquisition under the Healthcare Clinical Services portfolio',
       excerpt: 'NEXAAGEN announces that it has acquired specialist healthcare logistics and decontamination operators to scale medical capabilities...',
-      image: 'https://images.unsplash.com/photo-1795010137132-3738a800c591?auto=format&fit=crop&w=800&q=80',
+      image: img.hospitalExterior,
       author: 'M&A Team',
       date: '17 Oct, 2026',
       link: '/news'

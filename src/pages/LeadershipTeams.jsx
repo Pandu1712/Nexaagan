@@ -1,3 +1,4 @@
+import { img } from '../data/imageLibrary';
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
@@ -32,7 +33,7 @@ export default function LeadershipTeams() {
       excerpt: 'Our India operations team welcomes senior engineering and compliance specialists to lead pharmaceutical, healthcare, and industrial hubs.',
       author: 'NEXAAGEN India',
       date: '25 Sep, 2025',
-      image: 'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80',
+      image: img.atriumLeaders,
       content: `NEXAAGEN India is expanding its regulated-site leadership bench across Hyderabad to support growing demand for single-contract, audit-ready integrated facility management.
 
 Bringing decades of experience across cGMP pharma plants, acute care hospitals, and Grade-A industrial parks, our regional leads focus on standardised SOPs, digital telemetry, and measurable ESG compliance.`
@@ -44,7 +45,7 @@ Bringing decades of experience across cGMP pharma plants, acute care hospitals, 
       excerpt: 'Best experiences, productivity, ESG leadership, and delivering the highest standards of service across enterprise sectors.',
       author: 'Rob Legge, Group CEO',
       date: '13 Nov, 2023',
-      image: 'https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=800&q=80',
+      image: img.teamBriefing,
       content: `In a comprehensive keynote address to international enterprise stakeholders, Group CEO Rob Legge unveiled the 'NEXAAGEN Best Strategy' — our unified roadmap for the next decade of sustainable operational leadership.
 
 The strategy is built upon five foundational pillars:
@@ -63,7 +64,7 @@ The strategy is built upon five foundational pillars:
       excerpt: 'Group-wide colleague survey launching across all operational hubs to empower frontline staff and enhance career progression pathways.',
       author: 'Valerie Dale',
       date: '05 Jan, 2024',
-      image: 'https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=800&q=80',
+      image: img.teamMeeting,
       content: `Listening to our 150+ frontline colleagues is central to NEXAAGEN's culture of mutual respect, equality, and operational excellence.
 
 Our annual group-wide colleague survey provides every team member — from hospital janitors and aviation PRM specialists to building engineers and catering staff — with a direct, confidential channel to share feedback, propose improvements, and help shape our working conditions.
@@ -80,7 +81,7 @@ Key initiatives born from colleague survey feedback include:
       excerpt: 'NEXAAGEN is delighted to appoint Gary McGaghey as Group Chief Financial Officer to spearhead global financial stewardship and growth.',
       author: 'NEXAAGEN Group',
       date: '11 Sep, 2023',
-      image: 'https://images.unsplash.com/photo-1548142813-c348350df52b?auto=format&fit=crop&w=800&q=80',
+      image: img.boardroom,
       content: `NEXAAGEN has officially confirmed the appointment of Gary McGaghey as Group Chief Financial Officer and member of the Group Executive Board.
 
 Gary brings decades of strategic financial stewardship across multinational industrial, commercial, and enterprise services organizations. He will oversee global financial planning, treasury, M&A due diligence, and capital allocation across all 18 operating territories.

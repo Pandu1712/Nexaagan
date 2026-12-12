@@ -1,3 +1,4 @@
+import { img } from '../data/imageLibrary';
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
@@ -30,7 +31,7 @@ export default function Careers() {
       excerpt: 'A college graduate with a passion for electrical engineering gains hands-on critical facility experience through our sponsored vocational programme.',
       author: 'NEXAAGEN Foundation',
       date: '17 Nov, 2025',
-      image: 'https://images.unsplash.com/photo-1795204788955-171326bb0f60?auto=format&fit=crop&w=800&q=80',
+      image: img.apprentices,
       content: `Through a pioneering partnership between the NEXAAGEN Foundation and technical institutes in Hyderabad, engineering trainee Arjun gained a fully funded 12-month vocational apprenticeship with our critical MEP engineering teams.
 
 Starting with HVAC telemetry and campus power diagnostics, Arjun received direct one-on-one mentorship from senior facility managers.
@@ -44,7 +45,7 @@ Starting with HVAC telemetry and campus power diagnostics, Arjun received direct
       excerpt: 'Recently, two members of our frontline operations team achieved nationally recognized certifications through the NEXAAGEN Academy.',
       author: 'NEXAAGEN Academy',
       date: '01 Nov, 2023',
-      image: 'https://images.unsplash.com/photo-1559599101-f09722fb4948?auto=format&fit=crop&w=1200&q=80',
+      image: img.graduation,
       content: `Celebrations were in order this month as members of our regional apprenticeship cohorts graduated with Level 3 and Level 4 Facilities Management diplomas, validated by industry accrediting bodies.
 
 The NEXAAGEN Academy fully funds training, study leave, and exam fees for colleagues across cleaning, catering, mechanical maintenance, and pest prevention services.
@@ -58,7 +59,7 @@ The NEXAAGEN Academy fully funds training, study leave, and exam fees for collea
       excerpt: 'NEXAAGEN has invited employees from across all operating regions to participate in digital micro-credentials and language skills workshops.',
       author: 'NEXAAGEN Academy',
       date: '03 Nov, 2023',
-      image: 'https://images.unsplash.com/photo-1795039364048-5209690e8969?auto=format&fit=crop&w=800&q=80',
+      image: img.trainingRoom,
       content: `NEXAAGEN Group has officially rolled out the NEXA Academy platform across our 18 operating countries, offering on-demand training modules accessible on smartphone devices in 12 languages.
 
 The platform provides bite-sized certifications spanning chemical safety, data centre cleanroom standards, customer hospitality etiquette, and energy decarbonization fundamentals.
@@ -72,7 +73,7 @@ By democratizing access to accredited education, the academy ensures that every 
       excerpt: 'Career progression, pathway and authentic frontline leadership: how starting on the floor shapes operational excellence.',
       author: 'NEXAAGEN Team',
       date: '22 Dec, 2025',
-      image: 'https://images.unsplash.com/photo-1793717804085-27230cd282f4?auto=format&fit=crop&w=800&q=80',
+      image: img.teamManufacturing,
       content: `Advancing from a frontline site technician to Operations Director is one of the most inspiring career pathways in facilities management.
 
 Joining our business over two decades ago as an evening site technician, consistent attention to detail, technical curiosity, and a natural ability to support fellow colleagues paved the path to site supervisor, regional contract director, and executive operations leadership in India.
@@ -140,7 +141,7 @@ Joining our business over two decades ago as an evening site technician, consist
             <div className="lg:col-span-5 flex justify-center lg:justify-start">
               <div className="relative rounded-[24px] sm:rounded-[32px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 bg-white group">
                 <img
-                  src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1200&q=80"
+                  src={img.chef}
                   alt="NEXAAGEN Hospitality and Catering Colleague"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
                 />
@@ -217,7 +218,7 @@ Joining our business over two decades ago as an evening site technician, consist
             <div className="lg:col-span-5 flex justify-center lg:justify-end">
               <div className="relative rounded-[24px] sm:rounded-[32px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 bg-white group">
                 <img
-                  src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=1200&q=80"
+                  src={img.mentoring}
                   alt="NEXAAGEN Foundation Colleague Beneficiary"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
                 />
@@ -238,7 +239,7 @@ Joining our business over two decades ago as an evening site technician, consist
             <div className="lg:col-span-5 flex justify-center lg:justify-start">
               <div className="relative rounded-[24px] sm:rounded-[32px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 bg-white group">
                 <img
-                  src="https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?auto=format&fit=crop&w=1200&q=80"
+                  src={img.teamCommercial}
                   alt="NEXAAGEN Frontline Colleague in Bright Atrium"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
                 />

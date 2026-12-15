@@ -426,12 +426,12 @@ export default function ContactForm({
                     Further Details (Optional)
                   </label>
                   <textarea
-                    rows={2}
+                    rows={4}
                     name="furtherDetails"
                     value={formData.furtherDetails}
                     onChange={handleChange}
                     placeholder="Specify required staff roles, approximate headcount, shift pattern (day / 24x7), and site location..."
-                    className={`${inputBaseClass} resize-none border-slate-200 focus:border-brand-navy`}
+                    className={`${inputBaseClass} !py-3 min-h-[120px] sm:min-h-[110px] leading-relaxed resize-y border-slate-200 focus:border-brand-navy`}
                   />
                 </div>
 

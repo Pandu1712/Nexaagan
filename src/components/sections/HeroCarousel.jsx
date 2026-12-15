@@ -20,6 +20,99 @@ import collageInspection from '../../assets/qhse/qhse-safety-audit.jpg';
 import collageDataCentre from '../../assets/workforce/workforce-data-centres.jpg';
 
 const GOLD = '#E5C158';
+const VIOLET = '#8B5CF6';
+
+/* ---------- Network background geometry (viewBox 1440 x 820) ---------- */
+const nodes = [
+  { x: 250, y: 120, c: VIOLET, r: 7 },
+  { x: 430, y: 330, c: GOLD, r: 9 },
+  { x: 380, y: 560, c: VIOLET, r: 8 },
+  { x: 470, y: 760, c: GOLD, r: 8 },
+  { x: 720, y: 60, c: VIOLET, r: 5 },
+  { x: 720, y: 480, c: GOLD, r: 10 },
+  { x: 1010, y: 330, c: GOLD, r: 9 },
+  { x: 1070, y: 560, c: VIOLET, r: 8 },
+  { x: 980, y: 760, c: GOLD, r: 8 },
+  { x: 1190, y: 120, c: VIOLET, r: 7 },
+  { x: 90, y: 380, c: VIOLET, r: 4 },
+  { x: 1350, y: 400, c: VIOLET, r: 4 },
+  { x: 160, y: 700, c: VIOLET, r: 4 },
+  { x: 1290, y: 700, c: VIOLET, r: 4 },
+];
+
+const edges = [
+  [0, 1], [1, 2], [2, 3], [1, 5], [2, 5], [5, 3], [0, 4], [4, 9],
+  [4, 5], [5, 6], [5, 7], [5, 8], [6, 7], [7, 8], [9, 6], [6, 11],
+  [1, 10], [2, 12], [7, 13], [1, 6],
+];
+
+function NetworkBackground({ reduceMotion }) {
+  return (
+    <svg
+      aria-hidden="true"
+      viewBox="0 0 1440 820"
+      preserveAspectRatio="xMidYMid slice"
+      className="absolute inset-0 w-full h-full"
+    >
+      <defs>
+        <radialGradient id="hero-node-gold">
+          <stop offset="0%" stopColor={GOLD} stopOpacity="0.55" />
+          <stop offset="100%" stopColor={GOLD} stopOpacity="0" />
+        </radialGradient>
+        <radialGradient id="hero-node-violet">
+          <stop offset="0%" stopColor={VIOLET} stopOpacity="0.6" />
+          <stop offset="100%" stopColor={VIOLET} stopOpacity="0" />
+        </radialGradient>
+              </defs>
+
+      {/* Orbit rings */}
+      <circle cx="720" cy="440" r="430" fill="none" stroke="#ffffff" strokeOpacity="0.05" />
+      <circle cx="720" cy="440" r="300" fill="none" stroke="#ffffff" strokeOpacity="0.04" />
+      <line x1="720" y1="0" x2="720" y2="820" stroke="#ffffff" strokeOpacity="0.05" />
+
+      {/* Edges */}
+      {edges.map(([a, b], i) => {
+        const p = nodes[a];
+        const q = nodes[b];
+        return (
+          <g key={`e-${i}`}>
+            <line x1={p.x} y1={p.y} x2={q.x} y2={q.y} stroke="#A78BFA" strokeOpacity="0.16" strokeWidth="1.2" />
+            {!reduceMotion && (
+              <line
+                x1={p.x}
+                y1={p.y}
+                x2={q.x}
+                y2={q.y}
+                stroke={i % 3 === 0 ? GOLD : '#A78BFA'}
+                strokeOpacity="0.85"
+                strokeWidth="2.4"
+                strokeLinecap="round"
+                className="hero-packet"
+                style={{ animationDelay: `${(i * 0.7) % 6}s`, animationDuration: `${5 + (i % 4)}s` }}
+              />
+            )}
+          </g>
+        );
+      })}
+
+      {/* Nodes */}
+      {nodes.map((n, i) => (
+        <g key={`n-${i}`}>
+          <circle
+            cx={n.x}
+            cy={n.y}
+            r={n.r * 5}
+            fill={`url(#hero-node-${n.c === GOLD ? 'gold' : 'violet'})`}
+            className="hero-node-glow"
+            style={{ animationDelay: `${(i * 0.6) % 4.5}s` }}
+          />
+          <circle cx={n.x} cy={n.y} r={n.r} fill={n.c} fillOpacity="0.35" />
+          <circle cx={n.x} cy={n.y} r={n.r * 0.45} fill="#F5F3FF" fillOpacity="0.9" />
+        </g>
+      ))}
+    </svg>
+  );
+}
 
 /* ---------- Content ---------- */
 const findStat = (label) => companyData?.stats?.find((s) => s.label === label)?.value;
@@ -128,7 +221,7 @@ function GlassBadge({ className = '', children }) {
 
 function HeroCollage({ reduceMotion }) {
   return (
-    <div className="relative w-full max-w-[380px] sm:max-w-[600px] aspect-square mx-auto [perspective:1200px]">
+    <div className="relative w-full max-w-[380px] sm:max-w-[560px] lg:max-w-[min(100%,calc(100svh-190px))] aspect-square mx-auto [perspective:1200px]">
       <CollageNetwork reduceMotion={reduceMotion} />
 
       {collageCards.map((card, i) => (
@@ -247,8 +340,11 @@ export default function HeroCarousel() {
             'radial-gradient(ellipse 60% 55% at 78% 45%, rgba(91,26,154,0.45) 0%, transparent 70%), radial-gradient(ellipse 45% 40% at 5% 95%, rgba(197,155,39,0.18) 0%, transparent 70%), linear-gradient(160deg, #0E0A1C 0%, #160C2A 55%, #1E0F35 100%)',
         }}
       >
-        <div className="container-custom relative z-10 pt-10 sm:pt-12 lg:pt-14 pb-20 sm:pb-24">
-          <div className="grid grid-cols-1 lg:grid-cols-[1.05fr_1fr] gap-10 lg:gap-6 items-center">
+        <NetworkBackground reduceMotion={reduceMotion} />
+        <div aria-hidden="true" className="absolute inset-0 bg-[linear-gradient(90deg,rgba(14,10,28,0.85)_0%,rgba(14,10,28,0.45)_45%,transparent_70%)]" />
+
+        <div className="container-custom relative z-10 pb-20 sm:pb-24">
+          <div className="grid grid-cols-1 lg:grid-cols-[1.15fr_1fr] gap-8 lg:gap-6 items-center pt-8 sm:pt-10 lg:pt-4 lg:min-h-[calc(100svh-125px)]">
             {/* Left: copy */}
             <div className="text-left">
               <motion.div
@@ -265,7 +361,7 @@ export default function HeroCarousel() {
 
               <motion.h1
                 {...fadeUp(0.1)}
-                className="!text-left mt-6 sm:mt-7 font-heading font-bold text-white tracking-[-0.03em] leading-[1.02] text-[40px] sm:text-[56px] lg:text-[60px] xl:text-[72px]"
+                className="!text-left mt-5 sm:mt-6 font-heading font-bold text-white tracking-[-0.03em] leading-[1.02] text-[38px] sm:text-[54px] lg:text-[50px] xl:text-[58px] 2xl:text-[70px]"
               >
                 We source <GoldText>talent,</GoldText>
                 <br />
@@ -324,7 +420,7 @@ export default function HeroCarousel() {
           </div>
 
           {/* Industries we staff */}
-          <motion.div {...fadeUp(0.5)} className="mt-12 lg:mt-10">
+          <motion.div {...fadeUp(0.5)} className="mt-10 lg:mt-2">
             <div className="flex items-center gap-4 mb-5">
               <Sparkle className="w-4 h-4 text-[#E5C158] fill-current flex-shrink-0" aria-hidden="true" />
               <Link

@@ -201,9 +201,9 @@ export default function PeopleIntoWork() {
           <div className="lg:col-span-5 flex justify-center lg:justify-end">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
               <img
-                src={img.teamRetail}
-                alt="NEXAAGEN Colleague thriving through People into Work programme"
-                className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
+                src={img.handsTogether}
+                alt="Community partners joining hands to open doors to employment"
+                className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/20 via-transparent to-transparent pointer-events-none" />
             </div>
@@ -221,9 +221,9 @@ export default function PeopleIntoWork() {
             <div className="lg:col-span-5 order-2 lg:order-1 flex justify-center lg:justify-start">
               <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
                 <img
-                  src={img.teamBriefing}
-                  alt="NEXAAGEN Mentorship and group coaching session"
-                  className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
+                  src={img.apprentices}
+                  alt="Mentored apprentices learning technical skills on the job"
+                  className="w-full h-full object-cover object-[72%_center] group-hover:scale-105 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/25 via-transparent to-transparent pointer-events-none" />
               </div>
@@ -279,9 +279,9 @@ export default function PeopleIntoWork() {
           <div className="lg:col-span-5 flex justify-center lg:justify-end">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
               <img
-                src={img.teamCommercial}
-                alt="Empowered colleague thriving in career"
-                className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
+                src={img.handshake}
+                alt="A new start: welcoming a programme candidate into work"
+                className="w-full h-full object-cover object-[60%_center] group-hover:scale-105 transition-transform duration-700"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/20 via-transparent to-transparent pointer-events-none" />
             </div>

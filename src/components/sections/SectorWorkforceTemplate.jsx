@@ -19,7 +19,6 @@ import {
   SECTOR_PAGE_MODELS,
   OTHER_SECTOR_CARDS,
 } from '../../data/sectorPageModelData';
-import ContactForm from './ContactForm';
 
 const PILLAR_ICONS = [GraduationCap, Presentation, Users, ShieldCheck];
 
@@ -427,7 +426,7 @@ export default function SectorWorkforceTemplate({ sector }) {
           <div className="lg:col-span-5">
             <div className="rounded-2xl overflow-hidden shadow-lg border border-[#E8DCC4] aspect-[16/10] bg-white">
               <img
-                src={housekeepingCleanerImg}
+                src={model.housekeepingImage || housekeepingCleanerImg}
                 alt={`Housekeeping and Cleaning Services for ${sector.title}`}
                 loading="lazy"
                 className="w-full h-full object-cover object-center"
@@ -616,7 +615,7 @@ export default function SectorWorkforceTemplate({ sector }) {
                   loading="lazy"
                   className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#0A1633]/90 via-[#0A1633]/20 to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#240046]/90 via-[#240046]/20 to-transparent" />
                 <div className="absolute inset-x-0 bottom-0 p-3 text-center">
                   <span className="text-xs font-bold text-white">
                     {os.title}
@@ -628,12 +627,6 @@ export default function SectorWorkforceTemplate({ sector }) {
         </div>
       </section>
 
-      {/* 8. REQUEST WORKFORCE / CONTACT FORM */}
-      <ContactForm
-        title={`Request ${sector.shortTitle || sector.title} Workforce`}
-        subtitle={`Share your ${sector.title.toLowerCase()} staffing requirements, headcount, and location to receive a commercial proposal.`}
-        defaultSector={sector.title}
-      />
     </div>
   );
 }

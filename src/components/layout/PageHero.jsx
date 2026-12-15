@@ -38,11 +38,11 @@ export default function PageHero({
               {/* Dotted Radial Wave Watermark */}
               <div className="absolute -left-16 top-1/2 -translate-y-1/2 w-80 h-80 pointer-events-none opacity-[0.14] hidden sm:block">
                 <svg viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <circle cx="150" cy="150" r="40" stroke="#FF5722" strokeWidth="2" strokeDasharray="4 6" />
-                  <circle cx="150" cy="150" r="70" stroke="#FF5722" strokeWidth="2" strokeDasharray="5 7" />
-                  <circle cx="150" cy="150" r="100" stroke="#FF5722" strokeWidth="2" strokeDasharray="5 8" />
-                  <circle cx="150" cy="150" r="130" stroke="#FF5722" strokeWidth="2" strokeDasharray="6 9" />
-                  <circle cx="150" cy="150" r="160" stroke="#FF5722" strokeWidth="2" strokeDasharray="6 10" />
+                  <circle cx="150" cy="150" r="40" stroke="#C59B27" strokeWidth="2" strokeDasharray="4 6" />
+                  <circle cx="150" cy="150" r="70" stroke="#C59B27" strokeWidth="2" strokeDasharray="5 7" />
+                  <circle cx="150" cy="150" r="100" stroke="#C59B27" strokeWidth="2" strokeDasharray="5 8" />
+                  <circle cx="150" cy="150" r="130" stroke="#C59B27" strokeWidth="2" strokeDasharray="6 9" />
+                  <circle cx="150" cy="150" r="160" stroke="#C59B27" strokeWidth="2" strokeDasharray="6 10" />
                 </svg>
               </div>
 
@@ -50,7 +50,7 @@ export default function PageHero({
                 {/* Badge + Optional Link Row */}
                 <div className="flex flex-wrap items-center gap-2 sm:gap-3 text-xs sm:text-sm">
                   {badge && (
-                    <span className="inline-flex items-center px-3.5 sm:px-4 py-1 rounded-full text-white font-bold text-[11px] sm:text-xs bg-gradient-to-r from-[#FF5722] to-[#D8232A] shadow-sm tracking-wide">
+                    <span className="inline-flex items-center px-3.5 sm:px-4 py-1 rounded-full text-[#240046] font-bold text-[11px] sm:text-xs bg-gradient-to-r from-[#E5C158] to-[#C59B27] shadow-sm tracking-wide">
                       {badge}
                     </span>
                   )}
@@ -98,14 +98,14 @@ export default function PageHero({
                       primaryCta.isAnchor ? (
                         <a
                           href={primaryCta.url}
-                          className="inline-flex items-center justify-center font-bold text-white px-5 sm:px-6 py-2.5 sm:py-3 rounded-full text-xs sm:text-sm bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:from-[#F4511E] hover:to-[#B71C1C] shadow-md hover:shadow-lg transition-all duration-300 active:scale-[0.98] text-center"
+                          className="inline-flex items-center justify-center font-bold text-[#240046] px-5 sm:px-6 py-2.5 sm:py-3 rounded-full text-xs sm:text-sm bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:from-[#D9B24A] hover:to-[#A8771F] shadow-md hover:shadow-lg transition-all duration-300 active:scale-[0.98] text-center"
                         >
                           <span>{primaryCta.text}</span>
                         </a>
                       ) : (
                         <Link
                           to={primaryCta.url}
-                          className="inline-flex items-center justify-center font-bold text-white px-5 sm:px-6 py-2.5 sm:py-3 rounded-full text-xs sm:text-sm bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:from-[#F4511E] hover:to-[#B71C1C] shadow-md hover:shadow-lg transition-all duration-300 active:scale-[0.98] text-center"
+                          className="inline-flex items-center justify-center font-bold text-[#240046] px-5 sm:px-6 py-2.5 sm:py-3 rounded-full text-xs sm:text-sm bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:from-[#D9B24A] hover:to-[#A8771F] shadow-md hover:shadow-lg transition-all duration-300 active:scale-[0.98] text-center"
                         >
                           <span>{primaryCta.text}</span>
                         </Link>

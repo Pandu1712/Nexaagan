@@ -19,8 +19,6 @@ import {
   X
 } from 'lucide-react';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
-import FinancialPlanSection from '../components/sections/FinancialPlanSection';
-import TheAskSection from '../components/sections/TheAskSection';
 import { newsData } from '../data/newsData';
 import esgGovernanceImg from '../assets/sectors/esg-governance-architecture.jpg';
 
@@ -102,7 +100,7 @@ export default function Governance() {
             <div className="space-y-4 pt-2">
               {/* Point 1 */}
               <div className="flex items-start space-x-3.5">
-                <div className="w-6 h-6 rounded-full bg-[#D8232A] text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
+                <div className="w-6 h-6 rounded-full bg-brand-orange text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
                   <CheckCircle2 className="w-4 h-4 text-white" />
                 </div>
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed font-normal">
@@ -112,7 +110,7 @@ export default function Governance() {
 
               {/* Point 2 */}
               <div className="flex items-start space-x-3.5">
-                <div className="w-6 h-6 rounded-full bg-[#D8232A] text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
+                <div className="w-6 h-6 rounded-full bg-brand-orange text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
                   <CheckCircle2 className="w-4 h-4 text-white" />
                 </div>
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed font-normal">
@@ -122,7 +120,7 @@ export default function Governance() {
 
               {/* Point 3 */}
               <div className="flex items-start space-x-3.5">
-                <div className="w-6 h-6 rounded-full bg-[#D8232A] text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
+                <div className="w-6 h-6 rounded-full bg-brand-orange text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
                   <CheckCircle2 className="w-4 h-4 text-white" />
                 </div>
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed font-normal">
@@ -132,7 +130,7 @@ export default function Governance() {
 
               {/* Point 4 */}
               <div className="flex items-start space-x-3.5">
-                <div className="w-6 h-6 rounded-full bg-[#D8232A] text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
+                <div className="w-6 h-6 rounded-full bg-brand-orange text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
                   <CheckCircle2 className="w-4 h-4 text-white" />
                 </div>
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed font-normal">
@@ -168,7 +166,7 @@ export default function Governance() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           {/* Left Column: Illustrated Mission Poster Card */}
           <div className="lg:col-span-5">
-            <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] bg-gradient-to-br from-[#E04B26] via-[#D8232A] to-[#B01B20] p-8 sm:p-10 text-white flex flex-col justify-between border border-orange-600/30">
+            <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] bg-gradient-to-br from-[#E04B26] via-[#C59B27] to-[#B01B20] p-8 sm:p-10 text-white flex flex-col justify-between border border-amber-600/30">
               {/* Graphic background accents */}
               <div className="absolute -right-8 -top-8 w-44 h-44 rounded-full bg-white/10 blur-2xl pointer-events-none" />
               <div className="absolute right-4 bottom-4 opacity-20 pointer-events-none">
@@ -219,7 +217,7 @@ export default function Governance() {
             <div className="pt-2 flex flex-wrap gap-3">
               <Link
                 to="/code-of-conduct"
-                className="inline-flex items-center px-7 py-3.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300 group"
+                className="inline-flex items-center px-7 py-3.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/25 transition-all duration-300 group"
               >
                 <span>Read Full Code of Conduct</span>
                 <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
@@ -255,7 +253,7 @@ export default function Governance() {
             <div className="pt-2">
               <Link
                 to="/qhse"
-                className="inline-flex items-center px-7 py-3.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300 group"
+                className="inline-flex items-center px-7 py-3.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/25 transition-all duration-300 group"
               >
                 <span>QHSE Policy</span>
                 <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
@@ -314,7 +312,7 @@ export default function Governance() {
             <div className="pt-2">
               <button
                 onClick={() => setShowPrinciplesModal(true)}
-                className="inline-flex items-center px-7 py-3.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300 group"
+                className="inline-flex items-center px-7 py-3.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/25 transition-all duration-300 group"
               >
                 <span>Guiding Principles</span>
                 <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
@@ -343,7 +341,7 @@ export default function Governance() {
                 href="https://www.cips.org"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-slate-900 font-semibold underline decoration-[#FF5722] decoration-2 underline-offset-2 hover:text-[#FF5722]"
+                className="text-slate-900 font-semibold underline decoration-[#C59B27] decoration-2 underline-offset-2 hover:text-brand-orange"
               >
                 www.cips.org
               </a>
@@ -353,7 +351,7 @@ export default function Governance() {
             <div className="pt-2">
               <Link
                 to="/modern-slavery-act"
-                className="inline-flex items-center px-6 py-3 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all group"
+                className="inline-flex items-center px-6 py-3 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/25 transition-all group"
               >
                 <span>Read Full Modern Slavery Act Statement</span>
                 <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
@@ -423,7 +421,7 @@ export default function Governance() {
 
           {/* Floating White Card on the left (Exactly matching screenshot) */}
           <div className="relative z-10 bg-white/95 backdrop-blur-md rounded-[24px] sm:rounded-[32px] p-6 sm:p-10 max-w-lg shadow-2xl border border-white/70 space-y-4">
-            <Quote className="w-8 h-8 text-[#FF5722] opacity-80" />
+            <Quote className="w-8 h-8 text-brand-orange opacity-80" />
 
             <p className="text-base sm:text-lg text-slate-800 leading-relaxed font-medium">
               “Unifying our global team means working to the same standards, operating with a single code of conduct and guided by shared principles. Building a modern-day sustainable business is significantly dependent on good governance and compliance.”
@@ -442,19 +440,13 @@ export default function Governance() {
       </section>
 
 
-      {/* FINANCIAL PLAN (3-YEAR OUTLOOK) */}
-      <FinancialPlanSection />
-
-      {/* THE ASK (CAPITAL ALLOCATION) */}
-      <TheAskSection />
-
       {/* MODAL 1: CODE OF CONDUCT */}
       {showCodeModal && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm animate-in fade-in duration-200">
           <div className="bg-white rounded-3xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl border border-slate-100 max-h-[90vh] overflow-y-auto space-y-6">
             <div className="flex items-center justify-between pb-4 border-b border-slate-100">
               <div className="flex items-center space-x-3">
-                <div className="w-10 h-10 rounded-xl bg-orange-100 text-[#FF5722] flex items-center justify-center font-bold">
+                <div className="w-10 h-10 rounded-xl bg-amber-100 text-brand-orange flex items-center justify-center font-bold">
                   <FileText className="w-5 h-5" />
                 </div>
                 <div>
@@ -495,7 +487,7 @@ export default function Governance() {
               <Link
                 to="/contact"
                 onClick={() => setShowCodeModal(false)}
-                className="px-6 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider bg-gradient-to-r from-[#FF5722] to-[#D8232A] text-white hover:shadow-md transition-all"
+                className="px-6 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider bg-gradient-to-r from-[#E5C158] to-[#C59B27] text-[#240046] hover:shadow-md transition-all"
               >
                 Request Full Governance Pack
               </Link>
@@ -510,7 +502,7 @@ export default function Governance() {
           <div className="bg-white rounded-3xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl border border-slate-100 max-h-[90vh] overflow-y-auto space-y-6">
             <div className="flex items-center justify-between pb-4 border-b border-slate-100">
               <div className="flex items-center space-x-3">
-                <div className="w-10 h-10 rounded-xl bg-orange-100 text-[#FF5722] flex items-center justify-center font-bold">
+                <div className="w-10 h-10 rounded-xl bg-amber-100 text-brand-orange flex items-center justify-center font-bold">
                   <Compass className="w-5 h-5" />
                 </div>
                 <div>
@@ -529,8 +521,8 @@ export default function Governance() {
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
-              <div className="p-4 rounded-2xl bg-orange-50/50 border border-orange-100 space-y-1">
-                <div className="font-heading font-extrabold text-[#FF5722]">Trust</div>
+              <div className="p-4 rounded-2xl bg-amber-50/50 border border-amber-100 space-y-1">
+                <div className="font-heading font-extrabold text-brand-orange">Trust</div>
                 <p className="text-xs text-slate-600">We do what we say we will do, delivering consistent outcomes with transparency and honesty.</p>
               </div>
               <div className="p-4 rounded-2xl bg-emerald-50/50 border border-emerald-100 space-y-1">

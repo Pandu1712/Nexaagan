@@ -1,18 +1,18 @@
 // NEXAAGEN International B2B Corporate Design System Tokens
-// Palette: Premium Navy Blue (#0A224E), Pure White (#FFFFFF), Orange-Red Accent (#E84A27)
+// Palette: Royal Purple (#3B0764), Pure White (#FFFFFF), Antique Gold Accent (#A8771F)
 
 export const COLORS = {
   navy: {
-    primary: '#0A224E',
-    dark: '#061533',
-    light: '#173B7A',
-    surface: '#F4F7FB',
+    primary: '#3B0764',
+    dark: '#240046',
+    light: '#5B1A9A',
+    surface: '#F7F2FA',
   },
   accent: {
-    orangeRed: '#E84A27',
-    gradientStart: '#FF5722',
-    gradientEnd: '#D8232A',
-    hover: '#C83516',
+    orangeRed: '#A8771F',
+    gradientStart: '#E5C158',
+    gradientEnd: '#C59B27',
+    hover: '#8A6118',
   },
   neutral: {
     white: '#FFFFFF',
@@ -42,8 +42,8 @@ export const SPACING = {
 
 export const SURFACES = {
   card: 'bg-white rounded-2xl border border-slate-200/80 shadow-card-subtle hover:shadow-card-hover transition-all duration-300',
-  cardSoft: 'bg-[#F4F7FB] rounded-2xl border border-[#0A224E]/10 shadow-card-subtle hover:shadow-card-hover transition-all duration-300',
-  cardDark: 'bg-[#0A224E] text-white rounded-3xl shadow-card-hover',
+  cardSoft: 'bg-[#F4F7FB] rounded-2xl border border-[#3B0764]/10 shadow-card-subtle hover:shadow-card-hover transition-all duration-300',
+  cardDark: 'bg-[#3B0764] text-white rounded-3xl shadow-card-hover',
 };
 
 export const BUTTONS = {

@@ -25,7 +25,7 @@ export function SectionContainer({
     white: 'bg-white text-slate-800',
     muted: 'bg-[#F4F7FB] text-slate-800',
     slate: 'bg-slate-50 text-slate-800',
-    navy: 'bg-[#0A224E] text-white',
+    navy: 'bg-[#3B0764] text-white',
   };
 
   const spacingClass = compact ? 'py-6 sm:py-10' : 'py-10 sm:py-14 lg:py-16';
@@ -64,7 +64,7 @@ export function SectionHeading({
           className={`inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full ${TYPOGRAPHY.eyebrow} ${
             dark
               ? 'bg-white/10 text-white border border-white/20'
-              : 'bg-[#F4F7FB] text-[#0A224E] border border-[#0A224E]/15'
+              : 'bg-[#F4F7FB] text-[#3B0764] border border-[#3B0764]/15'
           }`}
         >
           {eyebrow}
@@ -72,7 +72,7 @@ export function SectionHeading({
       )}
       <h2
         className={`${TYPOGRAPHY.h2} ${
-          dark ? 'text-white' : 'text-[#0A224E]'
+          dark ? 'text-white' : 'text-[#3B0764]'
         }`}
       >
         {title}

@@ -20,7 +20,6 @@ import {
   CheckCircle2,
   Building2
 } from 'lucide-react';
-import ContactForm from '../sections/ContactForm';
 
 export default function CleaningContent({ service }) {
   // State for FAQ Accordions
@@ -254,8 +253,8 @@ export default function CleaningContent({ service }) {
           <div className="relative z-10 p-3 sm:p-5 max-w-lg ml-2 sm:ml-4 my-1">
             <div className="bg-white/95 backdrop-blur-md rounded-xl sm:rounded-2xl p-4 sm:p-5 shadow-xl border border-white/40">
               {/* Hiring Badge */}
-              <div className="inline-flex items-center space-x-2 bg-gradient-to-r from-[#FF5722]/10 to-[#D8232A]/10 border border-[#FF5722]/20 rounded-full px-2.5 py-0.5 mb-2">
-                <span className="bg-gradient-to-r from-[#FF5722] to-[#D8232A] text-white text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full">
+              <div className="inline-flex items-center space-x-2 bg-gradient-to-r from-[#E5C158]/10 to-[#C59B27]/10 border border-[#C59B27]/20 rounded-full px-2.5 py-0.5 mb-2">
+                <span className="bg-gradient-to-r from-[#E5C158] to-[#C59B27] text-[#240046] text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full">
                   We're hiring
                 </span>
                 <Link to="/careers" className="text-xs font-semibold text-slate-800 hover:text-brand-orange transition-colors flex items-center">
@@ -278,7 +277,7 @@ export default function CleaningContent({ service }) {
               <div className="flex flex-wrap items-center gap-4">
                 <a
                   href="#contact-form"
-                  className="inline-flex items-center justify-center px-5 sm:px-6 py-2 sm:py-2.5 rounded-lg font-heading font-bold text-xs sm:text-sm text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300 group"
+                  className="inline-flex items-center justify-center px-5 sm:px-6 py-2 sm:py-2.5 rounded-lg font-heading font-bold text-xs sm:text-sm text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/25 transition-all duration-300 group"
                 >
                   <span>Connect with Our Team</span>
                   <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
@@ -355,7 +354,7 @@ export default function CleaningContent({ service }) {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               {serviceCapabilities.map((item, index) => (
                 <div key={index} className="flex items-center space-x-3 p-2 rounded-xl hover:bg-slate-50 transition-colors">
-                  <div className="w-2 h-2 rounded-full bg-[#FF5722] flex-shrink-0" />
+                  <div className="w-2 h-2 rounded-full bg-brand-orange flex-shrink-0" />
                   <span className="text-sm sm:text-[15px] font-medium text-slate-800">
                     {item}
                   </span>
@@ -372,7 +371,7 @@ export default function CleaningContent({ service }) {
       <section className="py-12 sm:py-16 bg-slate-50/80">
         <div className="container-custom">
           <div className="max-w-3xl text-left mb-12">
-            <span className="inline-block px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-widest text-brand-orange bg-orange-500/10 border border-orange-500/20 mb-3">
+            <span className="inline-block px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-widest text-brand-orange bg-amber-500/10 border border-amber-500/20 mb-3">
               Standardized Methodologies
             </span>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
@@ -393,7 +392,7 @@ export default function CleaningContent({ service }) {
                 >
                   <div className="space-y-4">
                     <div className="flex items-center justify-between">
-                      <div className="w-12 h-12 rounded-2xl bg-orange-500/10 text-brand-orange flex items-center justify-center font-bold">
+                      <div className="w-12 h-12 rounded-2xl bg-amber-500/10 text-brand-orange flex items-center justify-center font-bold">
                         <IconComp className="w-6 h-6" />
                       </div>
                       <span className="text-xs font-bold text-slate-400">
@@ -560,7 +559,7 @@ export default function CleaningContent({ service }) {
                 <div>
                   <a
                     href="#contact-form"
-                    className="inline-flex items-center text-sm font-semibold text-[#FF5722] hover:text-[#D8232A] group/link"
+                    className="inline-flex items-center text-sm font-semibold text-brand-orange hover:text-brand-orange group/link"
                   >
                     <span>Read their story</span>
                     <ArrowRight className="w-4 h-4 ml-1.5 group-hover/link:translate-x-1 transition-transform" />
@@ -591,7 +590,7 @@ export default function CleaningContent({ service }) {
                 'Energy-efficient equipment and practices in cleaning operations, contributing to the reduction of the overall carbon footprint.'
               ].map((pt, i) => (
                 <div key={i} className="flex items-start space-x-3">
-                  <div className="w-5 h-5 rounded-full bg-gradient-to-r from-[#FF5722] to-[#D8232A] flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <div className="w-5 h-5 rounded-full bg-gradient-to-r from-[#E5C158] to-[#C59B27] flex items-center justify-center flex-shrink-0 mt-0.5">
                     <Check className="w-3 h-3 text-white stroke-[2.5]" />
                   </div>
                   <span className="text-sm sm:text-base text-slate-700 font-medium">
@@ -604,7 +603,7 @@ export default function CleaningContent({ service }) {
             <div className="flex justify-center">
               <a
                 href="#contact-form"
-                className="inline-flex items-center justify-center px-6 sm:px-8 py-3 rounded-xl font-heading font-bold text-sm text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300"
+                className="inline-flex items-center justify-center px-6 sm:px-8 py-3 rounded-xl font-heading font-bold text-sm text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/25 transition-all duration-300"
               >
                 <span>Connect with our ESG team to learn more</span>
               </a>
@@ -654,7 +653,7 @@ export default function CleaningContent({ service }) {
                 'Instant communication between facility managers, colleagues, and customers, enabling rapid response to requests, incidents and feedback.'
               ].map((pt, i) => (
                 <div key={i} className="flex items-start space-x-3">
-                  <div className="w-5 h-5 rounded-full bg-gradient-to-r from-[#FF5722] to-[#D8232A] flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <div className="w-5 h-5 rounded-full bg-gradient-to-r from-[#E5C158] to-[#C59B27] flex items-center justify-center flex-shrink-0 mt-0.5">
                     <Check className="w-3 h-3 text-white stroke-[2.5]" />
                   </div>
                   <span className="text-sm sm:text-base text-slate-700 font-medium">
@@ -666,7 +665,7 @@ export default function CleaningContent({ service }) {
 
             <a
               href="#contact-form"
-              className="inline-flex items-center justify-center px-6 sm:px-8 py-3 rounded-xl font-heading font-bold text-sm text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300"
+              className="inline-flex items-center justify-center px-6 sm:px-8 py-3 rounded-xl font-heading font-bold text-sm text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/25 transition-all duration-300"
             >
               <span>Connect with our Technology team to learn more</span>
             </a>
@@ -776,7 +775,7 @@ export default function CleaningContent({ service }) {
                     alt={item.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
-                  <div className="absolute top-4 right-4 w-10 h-10 rounded-full bg-gradient-to-r from-[#FF5722] to-[#D8232A] text-white flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
+                  <div className="absolute top-4 right-4 w-10 h-10 rounded-full bg-gradient-to-r from-[#E5C158] to-[#C59B27] text-[#240046] flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
                     <ArrowUpRight className="w-5 h-5" />
                   </div>
                 </div>
@@ -840,7 +839,7 @@ export default function CleaningContent({ service }) {
 
       {/* SECTION 13: CONNECT BANNER (Screenshot 14) */}
       <section className="py-3 sm:py-5 container-custom">
-        <div className="relative rounded-[28px] sm:rounded-[36px] bg-[#0A192F] text-white p-6 sm:p-10 lg:p-12 overflow-hidden text-center shadow-2xl">
+        <div className="relative rounded-[28px] sm:rounded-[36px] bg-[#240046] text-white p-6 sm:p-10 lg:p-12 overflow-hidden text-center shadow-2xl">
           {/* Subtle geometric dot grid pattern */}
           <div
             className="absolute inset-0 opacity-10 pointer-events-none"
@@ -859,7 +858,7 @@ export default function CleaningContent({ service }) {
             </p>
             <a
               href="#contact-form"
-              className="inline-flex items-center justify-center px-8 py-3.5 rounded-xl font-heading font-bold text-base text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-xl hover:shadow-orange-500/30 transition-all duration-300"
+              className="inline-flex items-center justify-center px-8 py-3.5 rounded-xl font-heading font-bold text-base text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-xl hover:shadow-amber-500/30 transition-all duration-300"
             >
               <span>Contact Us</span>
             </a>
@@ -867,8 +866,6 @@ export default function CleaningContent({ service }) {
         </div>
       </section>
 
-      {/* SECTION 14: SIGNATURE CONTACT FORM */}
-      <ContactForm defaultService="cleaning" />
 
     </div>
   );

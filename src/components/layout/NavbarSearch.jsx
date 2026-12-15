@@ -93,7 +93,7 @@ export default function NavbarSearch({ isOpen, onToggle, onClose, isMobile = fal
         serviceMatches.push({
           type: 'Service',
           icon: Wrench,
-          badgeColor: 'text-brand-orange bg-orange-50 border-orange-200/80',
+          badgeColor: 'text-brand-orange bg-amber-50 border-amber-200/80',
           title: item.title,
           shortTitle: item.shortTitle || item.title,
           desc: item.tagline || item.overview,
@@ -161,7 +161,7 @@ export default function NavbarSearch({ isOpen, onToggle, onClose, isMobile = fal
         serviceMatches.push({
           type: 'Service',
           icon: Wrench,
-          badgeColor: 'text-brand-orange bg-orange-50 border-orange-200/80',
+          badgeColor: 'text-brand-orange bg-amber-50 border-amber-200/80',
           title: item.title,
           shortTitle: item.shortTitle || item.title,
           desc: item.tagline || item.overview,
@@ -660,7 +660,7 @@ export default function NavbarSearch({ isOpen, onToggle, onClose, isMobile = fal
                     >
                       <div className={`p-1.5 rounded-lg flex-shrink-0 transition-colors mt-0.5 ${
                         res.type === 'Service'
-                          ? 'bg-orange-100 text-brand-orange group-hover:bg-brand-orange group-hover:text-white'
+                          ? 'bg-amber-100 text-brand-orange group-hover:bg-brand-orange group-hover:text-white'
                           : res.type === 'Sector'
                           ? 'bg-blue-100 text-brand-navy group-hover:bg-brand-navy group-hover:text-white'
                           : 'bg-purple-100 text-purple-700 group-hover:bg-purple-700 group-hover:text-white'

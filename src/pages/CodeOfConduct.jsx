@@ -113,7 +113,7 @@ export default function CodeOfConduct() {
 
           {/* Q1 */}
           <div className="space-y-2">
-            <h3 className="text-lg sm:text-xl font-heading font-bold text-[#E65100]">
+            <h3 className="text-lg sm:text-xl font-heading font-bold text-[#A8771F]">
               Why do we have a Code?
             </h3>
             <p className="text-base sm:text-lg text-slate-700 leading-relaxed font-normal">
@@ -123,7 +123,7 @@ export default function CodeOfConduct() {
 
           {/* Q2 */}
           <div className="space-y-2">
-            <h3 className="text-lg sm:text-xl font-heading font-bold text-[#E65100]">
+            <h3 className="text-lg sm:text-xl font-heading font-bold text-[#A8771F]">
               What about different country laws?
             </h3>
             <p className="text-base sm:text-lg text-slate-700 leading-relaxed font-normal">
@@ -133,7 +133,7 @@ export default function CodeOfConduct() {
 
           {/* Q3 */}
           <div className="space-y-2">
-            <h3 className="text-lg sm:text-xl font-heading font-bold text-[#E65100]">
+            <h3 className="text-lg sm:text-xl font-heading font-bold text-[#A8771F]">
               Does our Code include all the policies I need to know?
             </h3>
             <p className="text-base sm:text-lg text-slate-700 leading-relaxed font-normal">
@@ -143,7 +143,7 @@ export default function CodeOfConduct() {
 
           {/* Q4 */}
           <div className="space-y-3">
-            <h3 className="text-lg sm:text-xl font-heading font-bold text-[#E65100]">
+            <h3 className="text-lg sm:text-xl font-heading font-bold text-[#A8771F]">
               How to use our Code
             </h3>
             <p className="text-base sm:text-lg text-slate-700 leading-relaxed font-normal">
@@ -154,27 +154,27 @@ export default function CodeOfConduct() {
             </p>
             <ul className="space-y-2 pl-4 text-base sm:text-lg text-slate-700">
               <li className="flex items-center space-x-3">
-                <span className="w-2 h-2 rounded-full bg-[#E65100]" />
+                <span className="w-2 h-2 rounded-full bg-[#A8771F]" />
                 <span>Show respect</span>
               </li>
               <li className="flex items-center space-x-3">
-                <span className="w-2 h-2 rounded-full bg-[#E65100]" />
+                <span className="w-2 h-2 rounded-full bg-[#A8771F]" />
                 <span>Act with integrity</span>
               </li>
               <li className="flex items-center space-x-3">
-                <span className="w-2 h-2 rounded-full bg-[#E65100]" />
+                <span className="w-2 h-2 rounded-full bg-[#A8771F]" />
                 <span>Work ethically and responsibly</span>
               </li>
               <li className="flex items-center space-x-3">
-                <span className="w-2 h-2 rounded-full bg-[#E65100]" />
+                <span className="w-2 h-2 rounded-full bg-[#A8771F]" />
                 <span>Fulfil our commitments to our customers</span>
               </li>
             </ul>
           </div>
 
           {/* Breaches of our Code */}
-          <div className="space-y-2 p-6 rounded-2xl bg-orange-50/60 border border-orange-100">
-            <h3 className="text-lg sm:text-xl font-heading font-bold text-[#E65100]">
+          <div className="space-y-2 p-6 rounded-2xl bg-amber-50/60 border border-amber-100">
+            <h3 className="text-lg sm:text-xl font-heading font-bold text-[#A8771F]">
               Breaches of our Code
             </h3>
             <p className="text-base sm:text-lg text-slate-700 leading-relaxed font-normal">
@@ -210,7 +210,7 @@ export default function CodeOfConduct() {
               <h3 className="text-xl sm:text-2xl font-heading font-bold text-slate-900">
                 Trust.
               </h3>
-              <div className="text-sm sm:text-base font-semibold italic text-[#E65100]">
+              <div className="text-sm sm:text-base font-semibold italic text-[#A8771F]">
                 Honesty, consistency and excellence.
               </div>
               <p className="text-sm sm:text-base font-medium text-slate-800 pt-1">
@@ -226,7 +226,7 @@ export default function CodeOfConduct() {
               <h3 className="text-xl sm:text-2xl font-heading font-bold text-slate-900">
                 Respect.
               </h3>
-              <div className="text-sm sm:text-base font-semibold italic text-[#E65100]">
+              <div className="text-sm sm:text-base font-semibold italic text-[#A8771F]">
                 People, planet and purpose.
               </div>
               <p className="text-sm sm:text-base font-medium text-slate-800 pt-1">
@@ -242,7 +242,7 @@ export default function CodeOfConduct() {
               <h3 className="text-xl sm:text-2xl font-heading font-bold text-slate-900">
                 Unity.
               </h3>
-              <div className="text-sm sm:text-base font-semibold italic text-[#E65100]">
+              <div className="text-sm sm:text-base font-semibold italic text-[#A8771F]">
                 Inclusive, diverse and together.
               </div>
               <p className="text-sm sm:text-base font-medium text-slate-800 pt-1">
@@ -258,7 +258,7 @@ export default function CodeOfConduct() {
               <h3 className="text-xl sm:text-2xl font-heading font-bold text-slate-900">
                 Empowerment.
               </h3>
-              <div className="text-sm sm:text-base font-semibold italic text-[#E65100]">
+              <div className="text-sm sm:text-base font-semibold italic text-[#A8771F]">
                 Dynamic, driven and agile.
               </div>
               <p className="text-sm sm:text-base font-medium text-slate-800 pt-1">
@@ -351,7 +351,7 @@ export default function CodeOfConduct() {
               </li>
             </ul>
 
-            <p className="text-base sm:text-lg text-[#E65100] font-medium pt-2">
+            <p className="text-base sm:text-lg text-[#A8771F] font-medium pt-2">
               At NEXAAGEN, we won't tolerate verbal or physical behaviour considered intimidating, hostile, or offensive. We'll take appropriate disciplinary action in cases of unacceptable conduct.
             </p>
           </div>
@@ -398,7 +398,7 @@ export default function CodeOfConduct() {
             <p className="text-base sm:text-lg text-slate-700 leading-relaxed font-normal">
               At NEXAAGEN, we care for one another. We must all play our part in putting safety first and building a zero-harm incident culture.
             </p>
-            <p className="text-base sm:text-lg text-[#E65100] font-medium italic">
+            <p className="text-base sm:text-lg text-[#A8771F] font-medium italic">
               Our health and safety ethics and policies are the same in every country we work in.
             </p>
           </div>
@@ -450,7 +450,7 @@ export default function CodeOfConduct() {
 
           {/* Golden Rules */}
           <div className="space-y-3 p-6 sm:p-8 rounded-3xl bg-amber-50/70 border border-amber-200/80">
-            <h3 className="text-xl sm:text-2xl font-heading font-extrabold text-[#E65100]">
+            <h3 className="text-xl sm:text-2xl font-heading font-extrabold text-[#A8771F]">
               Our health and safety golden rules
             </h3>
             <p className="text-base sm:text-lg font-bold text-slate-800">
@@ -458,27 +458,27 @@ export default function CodeOfConduct() {
             </p>
             <ul className="space-y-2.5 pl-4 text-base sm:text-lg text-slate-700">
               <li className="flex items-start space-x-3">
-                <span className="w-2 h-2 rounded-full bg-[#E65100] mt-2.5 flex-shrink-0" />
+                <span className="w-2 h-2 rounded-full bg-[#A8771F] mt-2.5 flex-shrink-0" />
                 <span>You believe it’s not safe to do the job</span>
               </li>
               <li className="flex items-start space-x-3">
-                <span className="w-2 h-2 rounded-full bg-[#E65100] mt-2.5 flex-shrink-0" />
+                <span className="w-2 h-2 rounded-full bg-[#A8771F] mt-2.5 flex-shrink-0" />
                 <span>You believe the site isn't safe</span>
               </li>
               <li className="flex items-start space-x-3">
-                <span className="w-2 h-2 rounded-full bg-[#E65100] mt-2.5 flex-shrink-0" />
+                <span className="w-2 h-2 rounded-full bg-[#A8771F] mt-2.5 flex-shrink-0" />
                 <span>You believe the equipment is faulty or you don't have the correct equipment</span>
               </li>
               <li className="flex items-start space-x-3">
-                <span className="w-2 h-2 rounded-full bg-[#E65100] mt-2.5 flex-shrink-0" />
+                <span className="w-2 h-2 rounded-full bg-[#A8771F] mt-2.5 flex-shrink-0" />
                 <span>You're not trained to do the job or don't feel competent</span>
               </li>
               <li className="flex items-start space-x-3">
-                <span className="w-2 h-2 rounded-full bg-[#E65100] mt-2.5 flex-shrink-0" />
+                <span className="w-2 h-2 rounded-full bg-[#A8771F] mt-2.5 flex-shrink-0" />
                 <span>You don't have the appropriate personal protective equipment</span>
               </li>
               <li className="flex items-start space-x-3">
-                <span className="w-2 h-2 rounded-full bg-[#E65100] mt-2.5 flex-shrink-0" />
+                <span className="w-2 h-2 rounded-full bg-[#A8771F] mt-2.5 flex-shrink-0" />
                 <span>You see something that could cause injury or damage the environment</span>
               </li>
             </ul>
@@ -580,7 +580,7 @@ export default function CodeOfConduct() {
             <h3 className="text-lg sm:text-xl font-heading font-bold text-slate-900">
               We must take care of personal data and protect information.
             </h3>
-            <h4 className="text-lg font-heading font-bold text-[#E65100]">
+            <h4 className="text-lg font-heading font-bold text-[#A8771F]">
               Personal data
             </h4>
             <p className="text-base sm:text-lg text-slate-700 leading-relaxed font-normal">
@@ -631,7 +631,7 @@ export default function CodeOfConduct() {
           </p>
 
           <div className="space-y-3 pt-4 border-t border-slate-100">
-            <h4 className="text-lg font-heading font-bold text-[#E65100]">
+            <h4 className="text-lg font-heading font-bold text-[#A8771F]">
               Information security
             </h4>
             <p className="text-base sm:text-lg text-slate-700 leading-relaxed font-normal">
@@ -660,7 +660,7 @@ export default function CodeOfConduct() {
             </Link>
             <Link
               to="/contact"
-              className="inline-flex items-center px-6 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider bg-gradient-to-r from-[#FF5722] to-[#D8232A] text-white hover:shadow-md transition-all"
+              className="inline-flex items-center px-6 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider bg-gradient-to-r from-[#E5C158] to-[#C59B27] text-[#240046] hover:shadow-md transition-all"
             >
               Contact Ethics Team
             </Link>

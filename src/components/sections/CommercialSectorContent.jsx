@@ -214,7 +214,7 @@ export default function CommercialSectorContent() {
               <div className="pt-1">
                 <Link
                   to="/about"
-                  className="inline-flex items-center justify-center px-6 py-2.5 rounded-full bg-gradient-to-r from-[#E03A00] to-[#FF5E00] text-white font-semibold text-xs sm:text-sm shadow-md hover:shadow-lg hover:brightness-105 transition-all duration-300"
+                  className="inline-flex items-center justify-center px-6 py-2.5 rounded-full bg-gradient-to-r from-[#A8771F] to-[#A8771F] text-white font-semibold text-xs sm:text-sm shadow-md hover:shadow-lg hover:brightness-105 transition-all duration-300"
                 >
                   Our Mission &amp; Best Strategy
                 </Link>
@@ -231,14 +231,14 @@ export default function CommercialSectorContent() {
                       onClick={() => toggleBest(idx)}
                       className="w-full flex items-center justify-between text-left group focus:outline-none"
                     >
-                      <span className="text-sm sm:text-base font-bold text-[#1E293B] group-hover:text-[#E03A00] transition-colors pr-4">
+                      <span className="text-sm sm:text-base font-bold text-[#1E293B] group-hover:text-[#A8771F] transition-colors pr-4">
                         {acc.title}
                       </span>
                       <div
                         className={`w-8 h-8 rounded-full flex items-center justify-center border transition-all duration-300 shrink-0 ${
                           isOpen
-                            ? 'bg-[#E03A00] text-white border-[#E03A00] rotate-45'
-                            : 'border-[#FFD2C2] text-[#E03A00] bg-white group-hover:border-[#E03A00]'
+                            ? 'bg-[#A8771F] text-white border-[#A8771F] rotate-45'
+                            : 'border-[#E8DCC4] text-[#A8771F] bg-white group-hover:border-[#A8771F]'
                         }`}
                       >
                         <Plus className="w-4 h-4" />
@@ -283,14 +283,14 @@ export default function CommercialSectorContent() {
                       onClick={() => toggleService(idx)}
                       className="w-full flex items-center justify-between text-left group focus:outline-none"
                     >
-                      <span className="text-sm sm:text-base font-bold text-[#1E293B] group-hover:text-[#E03A00] transition-colors pr-4">
+                      <span className="text-sm sm:text-base font-bold text-[#1E293B] group-hover:text-[#A8771F] transition-colors pr-4">
                         {srv.title}
                       </span>
                       <div
                         className={`w-8 h-8 rounded-full flex items-center justify-center border transition-all duration-300 shrink-0 ${
                           isOpen
-                            ? 'bg-[#E03A00] text-white border-[#E03A00] rotate-45'
-                            : 'border-[#FFD2C2] text-[#E03A00] bg-white group-hover:border-[#E03A00]'
+                            ? 'bg-[#A8771F] text-white border-[#A8771F] rotate-45'
+                            : 'border-[#E8DCC4] text-[#A8771F] bg-white group-hover:border-[#A8771F]'
                         }`}
                       >
                         <Plus className="w-4 h-4" />
@@ -327,7 +327,7 @@ export default function CommercialSectorContent() {
               <div className="pt-1">
                 <Link
                   to="/contact"
-                  className="inline-flex items-center justify-center px-6 py-2.5 rounded-full bg-gradient-to-r from-[#E03A00] to-[#FF5E00] text-white font-semibold text-xs sm:text-sm shadow-md hover:shadow-lg hover:brightness-105 transition-all duration-300"
+                  className="inline-flex items-center justify-center px-6 py-2.5 rounded-full bg-gradient-to-r from-[#A8771F] to-[#A8771F] text-white font-semibold text-xs sm:text-sm shadow-md hover:shadow-lg hover:brightness-105 transition-all duration-300"
                 >
                   Contact Us
                 </Link>
@@ -423,7 +423,7 @@ export default function CommercialSectorContent() {
             {/* Right: 6 Partner / Accreditation Badges */}
             <div className="lg:col-span-6 grid grid-cols-2 sm:grid-cols-3 gap-6 sm:gap-8 items-center justify-items-center">
               {/* Badge 1: BSA */}
-              <div className="h-20 w-36 bg-[#FAFAFA] rounded-xl border border-[#EAEAEA] flex flex-col items-center justify-center p-3 text-center shadow-xs hover:border-[#E03A00] transition-colors">
+              <div className="h-20 w-36 bg-[#FAFAFA] rounded-xl border border-[#EAEAEA] flex flex-col items-center justify-center p-3 text-center shadow-xs hover:border-[#A8771F] transition-colors">
                 <span className="text-xs font-bold text-[#006699] tracking-wider">The BSA</span>
                 <span className="text-[9px] text-slate-600 leading-tight mt-1">Business Services Association</span>
               </div>
@@ -435,7 +435,7 @@ export default function CommercialSectorContent() {
               </div>
 
               {/* Badge 3: ISO */}
-              <div className="h-20 w-36 bg-[#FAFAFA] rounded-xl border border-[#EAEAEA] flex flex-col items-center justify-center p-3 text-center shadow-xs hover:border-[#E03A00] transition-colors">
+              <div className="h-20 w-36 bg-[#FAFAFA] rounded-xl border border-[#EAEAEA] flex flex-col items-center justify-center p-3 text-center shadow-xs hover:border-[#A8771F] transition-colors">
                 <div className="w-6 h-6 rounded-full border-2 border-[#006699] flex items-center justify-center mb-0.5">
                   <span className="text-[9px] font-bold text-[#006699]">ISO</span>
                 </div>
@@ -443,18 +443,18 @@ export default function CommercialSectorContent() {
               </div>
 
               {/* Badge 4: RoSPA */}
-              <div className="h-20 w-36 bg-[#FAFAFA] rounded-xl border border-[#EAEAEA] flex flex-col items-center justify-center p-3 text-center shadow-xs hover:border-[#E03A00] transition-colors">
+              <div className="h-20 w-36 bg-[#FAFAFA] rounded-xl border border-[#EAEAEA] flex flex-col items-center justify-center p-3 text-center shadow-xs hover:border-[#A8771F] transition-colors">
                 <span className="text-sm font-black text-[#006699] tracking-wider">RoSPA</span>
                 <span className="text-[9px] text-slate-600">Accredited Safety</span>
               </div>
 
               {/* Badge 5: BSI */}
-              <div className="h-20 w-36 bg-[#FAFAFA] rounded-xl border border-[#EAEAEA] flex items-center justify-center p-3 text-center shadow-xs hover:border-[#E03A00] transition-colors">
+              <div className="h-20 w-36 bg-[#FAFAFA] rounded-xl border border-[#EAEAEA] flex items-center justify-center p-3 text-center shadow-xs hover:border-[#A8771F] transition-colors">
                 <span className="text-xl font-bold text-black tracking-tight">bsi.</span>
               </div>
 
               {/* Badge 6: IWFM */}
-              <div className="h-20 w-36 bg-[#FAFAFA] rounded-xl border border-[#EAEAEA] flex flex-col items-center justify-center p-3 text-center shadow-xs hover:border-[#E03A00] transition-colors">
+              <div className="h-20 w-36 bg-[#FAFAFA] rounded-xl border border-[#EAEAEA] flex flex-col items-center justify-center p-3 text-center shadow-xs hover:border-[#A8771F] transition-colors">
                 <span className="text-sm font-extrabold text-[#008080] tracking-wider">iwfm</span>
                 <span className="text-[8px] text-slate-600 leading-tight mt-0.5">Workplace &amp; FM</span>
               </div>
@@ -567,14 +567,14 @@ export default function CommercialSectorContent() {
                       onClick={() => toggleFaq(faq.id)}
                       className="w-full flex items-start justify-between text-left group focus:outline-none"
                     >
-                      <span className="text-base sm:text-lg font-medium text-[#1E293B] group-hover:text-[#E03A00] transition-colors pr-4">
+                      <span className="text-base sm:text-lg font-medium text-[#1E293B] group-hover:text-[#A8771F] transition-colors pr-4">
                         {faq.question}
                       </span>
                       <div
                         className={`w-8 h-8 rounded-full flex items-center justify-center border transition-all duration-300 shrink-0 mt-0.5 ${
                           isOpen
-                            ? 'bg-[#E03A00] text-white border-[#E03A00] rotate-45'
-                            : 'border-[#FFD2C2] text-[#E03A00] bg-white group-hover:border-[#E03A00]'
+                            ? 'bg-[#A8771F] text-white border-[#A8771F] rotate-45'
+                            : 'border-[#E8DCC4] text-[#A8771F] bg-white group-hover:border-[#A8771F]'
                         }`}
                       >
                         <Plus className="w-4 h-4" />
@@ -610,14 +610,14 @@ export default function CommercialSectorContent() {
                       onClick={() => toggleFaq(faq.id)}
                       className="w-full flex items-start justify-between text-left group focus:outline-none"
                     >
-                      <span className="text-base sm:text-lg font-medium text-[#1E293B] group-hover:text-[#E03A00] transition-colors pr-4">
+                      <span className="text-base sm:text-lg font-medium text-[#1E293B] group-hover:text-[#A8771F] transition-colors pr-4">
                         {faq.question}
                       </span>
                       <div
                         className={`w-8 h-8 rounded-full flex items-center justify-center border transition-all duration-300 shrink-0 mt-0.5 ${
                           isOpen
-                            ? 'bg-[#E03A00] text-white border-[#E03A00] rotate-45'
-                            : 'border-[#FFD2C2] text-[#E03A00] bg-white group-hover:border-[#E03A00]'
+                            ? 'bg-[#A8771F] text-white border-[#A8771F] rotate-45'
+                            : 'border-[#E8DCC4] text-[#A8771F] bg-white group-hover:border-[#A8771F]'
                         }`}
                       >
                         <Plus className="w-4 h-4" />
@@ -684,7 +684,7 @@ export default function CommercialSectorContent() {
                   </div>
                   <Link
                     to={story.link}
-                    className="inline-flex items-center text-sm font-semibold text-[#E03A00] hover:text-[#FF5E00] transition-colors underline underline-offset-4"
+                    className="inline-flex items-center text-sm font-semibold text-[#A8771F] hover:text-[#A8771F] transition-colors underline underline-offset-4"
                   >
                     Read their story
                   </Link>

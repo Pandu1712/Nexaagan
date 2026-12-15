@@ -97,7 +97,7 @@ export default function DataCentreFAQ() {
                     <span
                       className={`w-7 h-7 sm:w-8 sm:h-8 rounded-full border flex items-center justify-center flex-shrink-0 transition-all duration-300 ${isOpen
                           ? 'border-brand-orange bg-brand-orange text-white rotate-45'
-                          : 'border-orange-200/90 text-brand-orange bg-orange-50/40 group-hover:border-brand-orange'
+                          : 'border-amber-200/90 text-brand-orange bg-amber-50/40 group-hover:border-brand-orange'
                         }`}
                     >
                       <Plus className="w-4 h-4" />
@@ -145,7 +145,7 @@ export default function DataCentreFAQ() {
                     <span
                       className={`w-7 h-7 sm:w-8 sm:h-8 rounded-full border flex items-center justify-center flex-shrink-0 transition-all duration-300 ${isOpen
                           ? 'border-brand-orange bg-brand-orange text-white rotate-45'
-                          : 'border-orange-200/90 text-brand-orange bg-orange-50/40 group-hover:border-brand-orange'
+                          : 'border-amber-200/90 text-brand-orange bg-amber-50/40 group-hover:border-brand-orange'
                         }`}
                     >
                       <Plus className="w-4 h-4" />

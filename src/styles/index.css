@@ -4,20 +4,20 @@
 
 /* ========================================================
    GLOBAL APP THEME: INTERNATIONAL B2B CORPORATE SYSTEM
-   Primary: Corporate Navy (#0A224E) | Canvas: Pure White (#FFFFFF)
-   Accent: Orange-Red (#E84A27 / #FF5722 -> #D8232A)
+   Primary: Royal Purple (#3B0764) | Canvas: Pure White (#FFFFFF)
+   Accent: Antique Gold (#A8771F / #E5C158 -> #C59B27)
    ======================================================== */
 :root {
   --app-bg: #FFFFFF;
-  --app-bg-blue: #F4F7FB;
+  --app-bg-blue: #F7F2FA;
   --app-bg-yellow: #FFFFFF;
   --app-bg-white: #FFFFFF;
-  --brand-navy: #0A224E;
-  --brand-navy-dark: #061533;
-  --brand-navy-soft: #F4F7FB;
-  --brand-orange: #E84A27;
-  --brand-orange-start: #FF5722;
-  --brand-orange-end: #D8232A;
+  --brand-navy: #3B0764;
+  --brand-navy-dark: #240046;
+  --brand-navy-soft: #F7F2FA;
+  --brand-orange: #A8771F;
+  --brand-orange-start: #E5C158;
+  --brand-orange-end: #C59B27;
 }
 
 html,
@@ -152,26 +152,22 @@ body,
   .section-header p,
   .page-subtitle {
     @apply text-base sm:text-lg text-slate-600 font-normal leading-relaxed;
-    text-align: justify;
-    text-justify: inter-word;
     overflow-wrap: break-word;
   }
 
-  /* Justify text content across all sections */
+  /* Body copy: inherit alignment from its container (left by default, centred in
+     text-center blocks). Full justification is avoided because it opens large
+     word gaps on narrow mobile columns. Use .text-justify where it is wanted. */
   p {
     @apply leading-relaxed;
-    text-align: justify;
-    text-justify: inter-word;
     overflow-wrap: break-word;
     font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
   }
 
-  /* For centered sections/cards, justify paragraphs and center the last line for clean symmetry */
+  /* Centred sections/cards: centre their paragraphs */
   .text-center p,
   p.text-center {
-    text-align: justify;
-    text-justify: inter-word;
-    text-align-last: center;
+    text-align: center;
   }
 
   /* Explicit text justification utilities across sections and cards */
@@ -214,24 +210,24 @@ body,
 
 @layer components {
 
-  /* Primary CTA Button: Orange-Red Accent Gradient with White Text */
+  /* Primary CTA Button: Gold Gradient with Deep Purple Text */
   .btn-gradient {
-    @apply inline-flex items-center justify-center font-bold text-white px-6 py-3.5 rounded-xl bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:from-[#F4511E] hover:to-[#B71C1C] shadow-cta hover:shadow-lg transition-all duration-300 ease-out active:scale-[0.98];
+    @apply inline-flex items-center justify-center font-bold text-[#240046] px-6 py-3.5 rounded-xl bg-gradient-to-r from-[#F3E2B8] via-[#E5C158] to-[#D4AF37] hover:from-[#E5C158] hover:via-[#D4AF37] hover:to-[#C59B27] shadow-cta hover:shadow-lg transition-all duration-300 ease-out active:scale-[0.98];
   }
 
-  /* Secondary Button: Corporate Navy Blue with White Text */
+  /* Secondary Button: Royal Purple with White Text */
   .btn-navy {
-    @apply inline-flex items-center justify-center font-bold text-white px-6 py-3.5 rounded-xl bg-[#0A224E] hover:bg-[#061533] shadow-md hover:shadow-lg transition-all duration-300 ease-out active:scale-[0.98];
+    @apply inline-flex items-center justify-center font-bold text-white px-6 py-3.5 rounded-xl bg-[#3B0764] hover:bg-[#240046] shadow-md hover:shadow-lg transition-all duration-300 ease-out active:scale-[0.98];
   }
 
   /* Outline Button */
   .btn-outline {
-    @apply inline-flex items-center justify-center font-semibold text-[#0A224E] px-6 py-3.5 rounded-xl border-2 border-[#0A224E]/25 hover:border-[#0A224E] hover:bg-[#F4F7FB] transition-all duration-300 ease-out active:scale-[0.98];
+    @apply inline-flex items-center justify-center font-semibold text-[#3B0764] px-6 py-3.5 rounded-xl border-2 border-[#3B0764]/25 hover:border-[#3B0764] hover:bg-[#F7F2FA] transition-all duration-300 ease-out active:scale-[0.98];
   }
 
   /* White Button */
   .btn-white {
-    @apply inline-flex items-center justify-center font-semibold text-[#0A224E] px-6 py-3.5 rounded-xl bg-white hover:bg-[#F4F7FB] shadow-md hover:shadow-lg transition-all duration-300 ease-out active:scale-[0.98];
+    @apply inline-flex items-center justify-center font-semibold text-[#3B0764] px-6 py-3.5 rounded-xl bg-white hover:bg-[#F7F2FA] shadow-md hover:shadow-lg transition-all duration-300 ease-out active:scale-[0.98];
   }
 
   /* Corporate Card & Badge Primitives */
@@ -240,7 +236,7 @@ body,
   }
 
   .corporate-badge {
-    @apply inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-[11px] font-bold uppercase tracking-widest bg-[#F4F7FB] text-[#0A224E] border border-[#0A224E]/10;
+    @apply inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-[11px] font-bold uppercase tracking-widest bg-[#F7F2FA] text-[#3B0764] border border-[#3B0764]/10;
   }
 
   /* Container wrapper - Enterprise Wide Layout (Up to 1680px) */
@@ -556,23 +552,8 @@ section.pb-10 {
   color: #3B0764 !important;
 }
 
-.text-\[\#D8232A\],
-.text-\[\#FF5722\] {
-  color: #B8860B !important;
-}
-
 .border-l-emerald-600 {
   border-left-color: #D4AF37 !important;
-}
-
-.bg-gradient-to-r.from-\[\#FF5722\].to-\[\#D8232A\] {
-  background-image: linear-gradient(to right, #E5C158, #C59B27) !important;
-  color: #240046 !important;
-}
-
-.bg-gradient-to-br.from-\[\#FF5722\].to-\[\#D8232A\] {
-  background-image: linear-gradient(to bottom right, #E5C158, #C59B27) !important;
-  color: #240046 !important;
 }
 
 /* ========================================================
@@ -647,4 +628,19 @@ section.pb-10 {
   .hero-node-glow {
     animation: none;
   }
+}
+
+/* Home hero sits flush under the fixed navbar (overrides the global compact section padding) */
+section.hero-flush {
+  padding-top: 0 !important;
+}
+
+/* Keep the form heading clear of the fixed navbar when jumped to */
+#contact-form {
+  scroll-margin-top: 110px;
+}
+
+/* A page that opens with a full-bleed banner section sits flush under the fixed navbar */
+main > div > section:first-child {
+  padding-top: 0 !important;
 }

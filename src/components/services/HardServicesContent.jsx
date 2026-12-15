@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import ContactForm from '../sections/ContactForm';
 import {
   ArrowRight,
   ArrowUpRight,
@@ -236,7 +235,7 @@ export default function HardServicesContent({ service }) {
       {/* ============================================================== */}
       <section className="w-full py-1.5 sm:py-2.5 bg-transparent overflow-hidden">
         <div className="container-custom">
-          <div className="relative w-full rounded-2xl sm:rounded-[24px] lg:rounded-[28px] overflow-hidden min-h-[220px] sm:min-h-[250px] lg:min-h-[280px] flex items-center shadow-lg border border-slate-200/60 bg-[#0A192F]">
+          <div className="relative w-full rounded-2xl sm:rounded-[24px] lg:rounded-[28px] overflow-hidden min-h-[220px] sm:min-h-[250px] lg:min-h-[280px] flex items-center shadow-lg border border-slate-200/60 bg-[#240046]">
 
             {/* Background Industrial MEP Infrastructure with Blue Cyan Overlay */}
             <div className="absolute inset-0 z-0">
@@ -249,7 +248,7 @@ export default function HardServicesContent({ service }) {
 
               {/* Geometric Technical Accent Outlines (as shown in Screenshot 1) */}
               <div className="absolute right-10 top-1/2 -translate-y-1/2 w-[240px] h-[240px] border border-cyan-400/20 rounded-3xl rotate-12 hidden lg:block pointer-events-none" />
-              <div className="absolute right-20 top-1/2 -translate-y-1/2 w-[200px] h-[200px] border border-orange-500/25 rounded-3xl -rotate-6 hidden lg:block pointer-events-none" />
+              <div className="absolute right-20 top-1/2 -translate-y-1/2 w-[200px] h-[200px] border border-amber-500/25 rounded-3xl -rotate-6 hidden lg:block pointer-events-none" />
             </div>
 
             {/* Left Content */}
@@ -265,7 +264,7 @@ export default function HardServicesContent({ service }) {
               <div className="pt-1 sm:pt-2">
                 <a
                   href="#contact-form"
-                  className="inline-flex items-center justify-center font-bold text-white px-5 sm:px-6 py-2 sm:py-2.5 rounded-full text-xs sm:text-sm bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:from-[#F4511E] hover:to-[#B71C1C] shadow-lg hover:shadow-orange-500/30 transition-all duration-300"
+                  className="inline-flex items-center justify-center font-bold text-[#240046] px-5 sm:px-6 py-2 sm:py-2.5 rounded-full text-xs sm:text-sm bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:from-[#D9B24A] hover:to-[#A8771F] shadow-lg hover:shadow-amber-500/30 transition-all duration-300"
                 >
                   Speak to a Hard Services expert
                 </a>
@@ -332,7 +331,7 @@ export default function HardServicesContent({ service }) {
               {/* 3 Red/Orange Checkpoints */}
               <div className="space-y-4 pt-2">
                 <div className="flex items-start space-x-3.5">
-                  <div className="w-5 h-5 rounded-full bg-[#E53935] text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
+                  <div className="w-5 h-5 rounded-full bg-[#A8771F] text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
                     <Check className="w-3.5 h-3.5 stroke-[3]" />
                   </div>
                   <span className="text-xs sm:text-sm text-slate-700 leading-relaxed font-medium">
@@ -341,7 +340,7 @@ export default function HardServicesContent({ service }) {
                 </div>
 
                 <div className="flex items-start space-x-3.5">
-                  <div className="w-5 h-5 rounded-full bg-[#E53935] text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
+                  <div className="w-5 h-5 rounded-full bg-[#A8771F] text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
                     <Check className="w-3.5 h-3.5 stroke-[3]" />
                   </div>
                   <span className="text-xs sm:text-sm text-slate-700 leading-relaxed font-medium">
@@ -350,7 +349,7 @@ export default function HardServicesContent({ service }) {
                 </div>
 
                 <div className="flex items-start space-x-3.5">
-                  <div className="w-5 h-5 rounded-full bg-[#E53935] text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
+                  <div className="w-5 h-5 rounded-full bg-[#A8771F] text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
                     <Check className="w-3.5 h-3.5 stroke-[3]" />
                   </div>
                   <span className="text-xs sm:text-sm text-slate-700 leading-relaxed font-medium">
@@ -363,7 +362,7 @@ export default function HardServicesContent({ service }) {
               <div className="pt-3">
                 <a
                   href="#contact-form"
-                  className="inline-flex items-center justify-center px-8 py-3.5 rounded-full text-sm font-bold text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:from-[#F4511E] hover:to-[#B71C1C] shadow-lg hover:shadow-orange-500/25 transition-all duration-300"
+                  className="inline-flex items-center justify-center px-8 py-3.5 rounded-full text-sm font-bold text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:from-[#D9B24A] hover:to-[#A8771F] shadow-lg hover:shadow-amber-500/25 transition-all duration-300"
                 >
                   Connect With Our Team
                 </a>
@@ -485,7 +484,7 @@ export default function HardServicesContent({ service }) {
 
             <a
               href="#contact-form"
-              className="inline-flex items-center justify-center px-7 py-3 rounded-full text-xs sm:text-sm font-bold text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:from-[#F4511E] hover:to-[#B71C1C] shadow-md self-start md:self-auto transition-all whitespace-nowrap"
+              className="inline-flex items-center justify-center px-7 py-3 rounded-full text-xs sm:text-sm font-bold text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:from-[#D9B24A] hover:to-[#A8771F] shadow-md self-start md:self-auto transition-all whitespace-nowrap"
             >
               Connect With Our Team
             </a>
@@ -601,7 +600,7 @@ export default function HardServicesContent({ service }) {
             <div className="flex-shrink-0">
               <a
                 href="#contact-form"
-                className="inline-flex items-center justify-center px-7 py-3 rounded-full text-xs sm:text-sm font-bold text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:from-[#F4511E] hover:to-[#B71C1C] shadow-md hover:shadow-lg transition-all whitespace-nowrap"
+                className="inline-flex items-center justify-center px-7 py-3 rounded-full text-xs sm:text-sm font-bold text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:from-[#D9B24A] hover:to-[#A8771F] shadow-md hover:shadow-lg transition-all whitespace-nowrap"
               >
                 NEXAAGEN QHSE Policy
               </a>
@@ -630,10 +629,6 @@ export default function HardServicesContent({ service }) {
       {/* ============================================================== */}
       {/* SECTION 8: CONTACT FORM (Standard Royal Purple & Gold UI)      */}
       {/* ============================================================== */}
-      <ContactForm
-        title="Ready to Optimise Your Buildings with a Trusted Hard Services Partner?"
-        subtitle="From maintaining critical systems to improving efficiency and reliability, NEXAAGEN keeps your infrastructure performing at its best."
-      />
     </div>
   );
 }

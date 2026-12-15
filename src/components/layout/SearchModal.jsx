@@ -70,7 +70,7 @@ export default function SearchModal({ isOpen, onClose }) {
         serviceMatches.push({
           type: 'Service',
           icon: Wrench,
-          badgeColor: 'bg-orange-50 text-brand-orange border-orange-200/80',
+          badgeColor: 'bg-amber-50 text-brand-orange border-amber-200/80',
           title: item.title,
           shortTitle: item.shortTitle || item.title,
           desc: item.tagline || item.overview,
@@ -151,7 +151,7 @@ export default function SearchModal({ isOpen, onClose }) {
         serviceMatches.push({
           type: 'Service',
           icon: Wrench,
-          badgeColor: 'bg-orange-50 text-brand-orange border-orange-200/80',
+          badgeColor: 'bg-amber-50 text-brand-orange border-amber-200/80',
           title: item.title,
           shortTitle: item.shortTitle || item.title,
           desc: item.tagline || item.overview,
@@ -590,10 +590,10 @@ export default function SearchModal({ isOpen, onClose }) {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                   <button
                     onClick={() => setActiveTab('services')}
-                    className="p-3 rounded-xl border border-slate-200/80 hover:border-brand-orange hover:bg-orange-50/40 text-left transition-all group flex items-center justify-between"
+                    className="p-3 rounded-xl border border-slate-200/80 hover:border-brand-orange hover:bg-amber-50/40 text-left transition-all group flex items-center justify-between"
                   >
                     <div className="flex items-center space-x-3">
-                      <div className="w-9 h-9 rounded-lg bg-orange-100 text-brand-orange flex items-center justify-center group-hover:bg-brand-orange group-hover:text-white transition-colors">
+                      <div className="w-9 h-9 rounded-lg bg-amber-100 text-brand-orange flex items-center justify-center group-hover:bg-brand-orange group-hover:text-white transition-colors">
                         <Wrench className="w-4 h-4" />
                       </div>
                       <div>
@@ -654,7 +654,7 @@ export default function SearchModal({ isOpen, onClose }) {
                     {/* Icon Column */}
                     <div className={`p-2.5 rounded-xl flex-shrink-0 transition-colors ${
                       res.type === 'Service'
-                        ? 'bg-orange-100 text-brand-orange group-hover:bg-brand-orange group-hover:text-white'
+                        ? 'bg-amber-100 text-brand-orange group-hover:bg-brand-orange group-hover:text-white'
                         : res.type === 'Sector'
                         ? 'bg-blue-100 text-brand-navy group-hover:bg-brand-navy group-hover:text-white'
                         : res.type === 'Case Study'

@@ -113,7 +113,7 @@ export default function IndiaOfficeLocations() {
           {filteredLocations.map((loc) => (
             <div
               key={loc.id}
-              className="bg-[#FAF8F5] rounded-3xl p-5 sm:p-6 border border-slate-100/90 shadow-sm hover:shadow-md hover:border-orange-200 transition-all duration-300 flex flex-col justify-between space-y-4 group"
+              className="bg-[#FAF8F5] rounded-3xl p-5 sm:p-6 border border-slate-100/90 shadow-sm hover:shadow-md hover:border-amber-200 transition-all duration-300 flex flex-col justify-between space-y-4 group"
             >
               <div>
                 {/* Header: City Name */}
@@ -122,7 +122,7 @@ export default function IndiaOfficeLocations() {
                     {loc.city}
                   </h2>
                   {loc.isHQ && (
-                    <span className="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-[#FF5722] text-white uppercase tracking-wider shadow-sm">
+                    <span className="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-brand-orange text-white uppercase tracking-wider shadow-sm">
                       National HQ
                     </span>
                   )}
@@ -130,7 +130,7 @@ export default function IndiaOfficeLocations() {
 
                 {/* 1. Address Block */}
                 <div className="space-y-1.5 mb-4">
-                  <div className="flex items-center space-x-1.5 text-xs font-semibold text-[#FF5722]">
+                  <div className="flex items-center space-x-1.5 text-xs font-semibold text-brand-orange">
                     <MapPin className="w-3.5 h-3.5" />
                     <span>Address</span>
                   </div>
@@ -141,7 +141,7 @@ export default function IndiaOfficeLocations() {
 
                 {/* 2. Telephone Number Block */}
                 <div className="space-y-1.5 mb-4">
-                  <div className="flex items-center space-x-1.5 text-xs font-semibold text-[#FF5722]">
+                  <div className="flex items-center space-x-1.5 text-xs font-semibold text-brand-orange">
                     <Phone className="w-3.5 h-3.5" />
                     <span>Telephone Number</span>
                   </div>
@@ -155,7 +155,7 @@ export default function IndiaOfficeLocations() {
 
                 {/* 3. Email Block */}
                 <div className="space-y-1.5">
-                  <div className="flex items-center space-x-1.5 text-xs font-semibold text-[#FF5722]">
+                  <div className="flex items-center space-x-1.5 text-xs font-semibold text-brand-orange">
                     <Mail className="w-3.5 h-3.5" />
                     <span>Email</span>
                   </div>
@@ -207,7 +207,7 @@ export default function IndiaOfficeLocations() {
       {/* SECTION 3: NATIONWIDE OPERATIONS SUPPORT BANNER                           */}
       {/* ========================================================================= */}
       <section className="py-3 sm:py-5 container-custom">
-        <div className="relative rounded-[32px] sm:rounded-[36px] bg-gradient-to-r from-slate-900 to-[#0A192F] p-6 sm:p-8 lg:p-10 text-white flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl">
+        <div className="relative rounded-[32px] sm:rounded-[36px] bg-gradient-to-r from-slate-900 to-[#240046] p-6 sm:p-8 lg:p-10 text-white flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl">
           <div className="space-y-2 max-w-xl">
             <h3 className="text-xl sm:text-2xl lg:text-3xl font-heading font-extrabold tracking-tight">
               Looking for facilities services for your facility?
@@ -220,7 +220,7 @@ export default function IndiaOfficeLocations() {
           <div className="shrink-0 flex flex-col sm:flex-row items-center gap-3">
             <Link
               to="/contact"
-              className="inline-flex items-center justify-center px-7 py-2.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/30 hover:scale-105 transition-all duration-300"
+              className="inline-flex items-center justify-center px-7 py-2.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/30 hover:scale-105 transition-all duration-300"
             >
               <span>Contact Us Today</span>
             </Link>

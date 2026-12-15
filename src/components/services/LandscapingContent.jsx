@@ -20,7 +20,6 @@ import {
   Clock,
   CheckCircle2
 } from 'lucide-react';
-import ContactForm from '../sections/ContactForm';
 
 export default function LandscapingContent({ service }) {
   // State for FAQ Accordions
@@ -110,7 +109,7 @@ export default function LandscapingContent({ service }) {
               <div className="bg-white/95 backdrop-blur-md p-4 sm:p-5 rounded-xl sm:rounded-2xl shadow-xl border border-slate-100 space-y-2 sm:space-y-2.5">
                 {/* Red "We're hiring | Careers" Badge */}
                 <div className="inline-flex items-center space-x-2 text-xs font-semibold">
-                  <span className="bg-[#D8232A] text-white px-2.5 py-0.5 rounded-full text-[11px] font-bold tracking-wide">
+                  <span className="bg-brand-orange text-white px-2.5 py-0.5 rounded-full text-[11px] font-bold tracking-wide">
                     We're hiring
                   </span>
                   <Link
@@ -173,7 +172,7 @@ export default function LandscapingContent({ service }) {
               {/* 5 Red/Orange Checkpoints */}
               <div className="space-y-3 pt-2">
                 <div className="flex items-center space-x-3">
-                  <div className="w-5 h-5 rounded-full bg-[#E53935] text-white flex items-center justify-center flex-shrink-0 shadow-sm">
+                  <div className="w-5 h-5 rounded-full bg-[#A8771F] text-white flex items-center justify-center flex-shrink-0 shadow-sm">
                     <Check className="w-3.5 h-3.5 stroke-[3]" />
                   </div>
                   <span className="text-xs sm:text-sm font-semibold text-slate-700">
@@ -182,7 +181,7 @@ export default function LandscapingContent({ service }) {
                 </div>
 
                 <div className="flex items-center space-x-3">
-                  <div className="w-5 h-5 rounded-full bg-[#E53935] text-white flex items-center justify-center flex-shrink-0 shadow-sm">
+                  <div className="w-5 h-5 rounded-full bg-[#A8771F] text-white flex items-center justify-center flex-shrink-0 shadow-sm">
                     <Check className="w-3.5 h-3.5 stroke-[3]" />
                   </div>
                   <span className="text-xs sm:text-sm font-semibold text-slate-700">
@@ -191,7 +190,7 @@ export default function LandscapingContent({ service }) {
                 </div>
 
                 <div className="flex items-center space-x-3">
-                  <div className="w-5 h-5 rounded-full bg-[#E53935] text-white flex items-center justify-center flex-shrink-0 shadow-sm">
+                  <div className="w-5 h-5 rounded-full bg-[#A8771F] text-white flex items-center justify-center flex-shrink-0 shadow-sm">
                     <Check className="w-3.5 h-3.5 stroke-[3]" />
                   </div>
                   <span className="text-xs sm:text-sm font-semibold text-slate-700">
@@ -200,7 +199,7 @@ export default function LandscapingContent({ service }) {
                 </div>
 
                 <div className="flex items-center space-x-3">
-                  <div className="w-5 h-5 rounded-full bg-[#E53935] text-white flex items-center justify-center flex-shrink-0 shadow-sm">
+                  <div className="w-5 h-5 rounded-full bg-[#A8771F] text-white flex items-center justify-center flex-shrink-0 shadow-sm">
                     <Check className="w-3.5 h-3.5 stroke-[3]" />
                   </div>
                   <span className="text-xs sm:text-sm font-semibold text-slate-700">
@@ -209,7 +208,7 @@ export default function LandscapingContent({ service }) {
                 </div>
 
                 <div className="flex items-center space-x-3">
-                  <div className="w-5 h-5 rounded-full bg-[#E53935] text-white flex items-center justify-center flex-shrink-0 shadow-sm">
+                  <div className="w-5 h-5 rounded-full bg-[#A8771F] text-white flex items-center justify-center flex-shrink-0 shadow-sm">
                     <Check className="w-3.5 h-3.5 stroke-[3]" />
                   </div>
                   <span className="text-xs sm:text-sm font-semibold text-slate-700">
@@ -222,7 +221,7 @@ export default function LandscapingContent({ service }) {
               <div className="pt-3">
                 <Link
                   to="/services#places-we-service"
-                  className="inline-flex items-center justify-center px-8 py-3.5 rounded-full text-sm font-bold text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:from-[#F4511E] hover:to-[#B71C1C] shadow-lg hover:shadow-orange-500/25 transition-all duration-300"
+                  className="inline-flex items-center justify-center px-8 py-3.5 rounded-full text-sm font-bold text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:from-[#D9B24A] hover:to-[#A8771F] shadow-lg hover:shadow-amber-500/25 transition-all duration-300"
                 >
                   Search Locations We Service
                 </Link>
@@ -347,7 +346,7 @@ export default function LandscapingContent({ service }) {
               {/* 3 Checkpoints */}
               <div className="space-y-4 pt-2">
                 <div className="flex items-start space-x-3.5">
-                  <div className="w-5 h-5 rounded-full bg-[#E53935] text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
+                  <div className="w-5 h-5 rounded-full bg-[#A8771F] text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
                     <Check className="w-3.5 h-3.5 stroke-[3]" />
                   </div>
                   <span className="text-xs sm:text-sm text-slate-700 leading-relaxed font-medium">
@@ -356,7 +355,7 @@ export default function LandscapingContent({ service }) {
                 </div>
 
                 <div className="flex items-start space-x-3.5">
-                  <div className="w-5 h-5 rounded-full bg-[#E53935] text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
+                  <div className="w-5 h-5 rounded-full bg-[#A8771F] text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
                     <Check className="w-3.5 h-3.5 stroke-[3]" />
                   </div>
                   <span className="text-xs sm:text-sm text-slate-700 leading-relaxed font-medium">
@@ -365,7 +364,7 @@ export default function LandscapingContent({ service }) {
                 </div>
 
                 <div className="flex items-start space-x-3.5">
-                  <div className="w-5 h-5 rounded-full bg-[#E53935] text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
+                  <div className="w-5 h-5 rounded-full bg-[#A8771F] text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
                     <Check className="w-3.5 h-3.5 stroke-[3]" />
                   </div>
                   <span className="text-xs sm:text-sm text-slate-700 leading-relaxed font-medium">
@@ -377,7 +376,7 @@ export default function LandscapingContent({ service }) {
               <div className="pt-3">
                 <Link
                   to="/esg"
-                  className="inline-flex items-center justify-center px-8 py-3.5 rounded-full text-sm font-bold text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:from-[#F4511E] hover:to-[#B71C1C] shadow-lg hover:shadow-orange-500/25 transition-all duration-300"
+                  className="inline-flex items-center justify-center px-8 py-3.5 rounded-full text-sm font-bold text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:from-[#D9B24A] hover:to-[#A8771F] shadow-lg hover:shadow-amber-500/25 transition-all duration-300"
                 >
                   Find out more
                 </Link>
@@ -428,7 +427,7 @@ export default function LandscapingContent({ service }) {
               {/* 3 Checkpoints */}
               <div className="space-y-4 pt-2">
                 <div className="flex items-start space-x-3.5">
-                  <div className="w-5 h-5 rounded-full bg-[#E53935] text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
+                  <div className="w-5 h-5 rounded-full bg-[#A8771F] text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
                     <Check className="w-3.5 h-3.5 stroke-[3]" />
                   </div>
                   <span className="text-xs sm:text-sm text-slate-700 leading-relaxed font-medium">
@@ -437,7 +436,7 @@ export default function LandscapingContent({ service }) {
                 </div>
 
                 <div className="flex items-start space-x-3.5">
-                  <div className="w-5 h-5 rounded-full bg-[#E53935] text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
+                  <div className="w-5 h-5 rounded-full bg-[#A8771F] text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
                     <Check className="w-3.5 h-3.5 stroke-[3]" />
                   </div>
                   <span className="text-xs sm:text-sm text-slate-700 leading-relaxed font-medium">
@@ -446,7 +445,7 @@ export default function LandscapingContent({ service }) {
                 </div>
 
                 <div className="flex items-start space-x-3.5">
-                  <div className="w-5 h-5 rounded-full bg-[#E53935] text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
+                  <div className="w-5 h-5 rounded-full bg-[#A8771F] text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
                     <Check className="w-3.5 h-3.5 stroke-[3]" />
                   </div>
                   <span className="text-xs sm:text-sm text-slate-700 leading-relaxed font-medium">
@@ -458,7 +457,7 @@ export default function LandscapingContent({ service }) {
               <div className="pt-3">
                 <Link
                   to="/technology"
-                  className="inline-flex items-center justify-center px-8 py-3.5 rounded-full text-sm font-bold text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:from-[#F4511E] hover:to-[#B71C1C] shadow-lg hover:shadow-orange-500/25 transition-all duration-300"
+                  className="inline-flex items-center justify-center px-8 py-3.5 rounded-full text-sm font-bold text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:from-[#D9B24A] hover:to-[#A8771F] shadow-lg hover:shadow-amber-500/25 transition-all duration-300"
                 >
                   Find out more
                 </Link>
@@ -512,7 +511,7 @@ export default function LandscapingContent({ service }) {
 
             {/* 5: Achilles UVDB */}
             <div className="p-4 rounded-2xl border border-slate-200/80 hover:border-slate-300 hover:shadow-sm transition-all flex flex-col items-center justify-center w-full max-w-[170px] h-24 bg-white text-center">
-              <span className="text-xs font-bold text-[#D8232A]">Achilles</span>
+              <span className="text-xs font-bold text-brand-orange">Achilles</span>
               <span className="text-[9px] text-slate-400 font-semibold mt-1">UVDB Audited</span>
             </div>
 
@@ -571,11 +570,6 @@ export default function LandscapingContent({ service }) {
         </div>
       </section>
 
-      {/* Contact Form Component */}
-      <ContactForm
-        title="Consult Our Commercial Landscaping Experts"
-        subtitle="Speak with our certified horticulturists to plan your corporate campus grounds maintenance, biophilic indoor plants, or seasonal planting contract."
-      />
     </div>
   );
 }

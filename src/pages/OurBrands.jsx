@@ -265,7 +265,7 @@ export default function OurBrands() {
                 <select
                   value={selectedRegion}
                   onChange={(e) => setSelectedRegion(e.target.value)}
-                  className="w-full appearance-none bg-white border border-slate-300 rounded-xl px-4 py-2.5 text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#FF5722] cursor-pointer shadow-sm pr-10"
+                  className="w-full appearance-none bg-white border border-slate-300 rounded-xl px-4 py-2.5 text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#C59B27] cursor-pointer shadow-sm pr-10"
                 >
                   {regionOptions.map((opt) => (
                     <option key={opt} value={opt}>
@@ -286,7 +286,7 @@ export default function OurBrands() {
                 <select
                   value={selectedService}
                   onChange={(e) => setSelectedService(e.target.value)}
-                  className="w-full appearance-none bg-white border border-slate-300 rounded-xl px-4 py-2.5 text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#FF5722] cursor-pointer shadow-sm pr-10"
+                  className="w-full appearance-none bg-white border border-slate-300 rounded-xl px-4 py-2.5 text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#C59B27] cursor-pointer shadow-sm pr-10"
                 >
                   {serviceOptions.map((opt) => (
                     <option key={opt} value={opt}>
@@ -380,7 +380,7 @@ export default function OurBrands() {
                   setSelectedRegion('Showing All');
                   setSelectedService('Showing All');
                 }}
-                className="mt-3 px-5 py-2 rounded-full text-xs font-bold text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A]"
+                className="mt-3 px-5 py-2 rounded-full text-xs font-bold text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27]"
               >
                 Clear Filters
               </button>
@@ -423,7 +423,7 @@ export default function OurBrands() {
                 <div className="p-4 sm:p-5 flex-1 flex flex-col justify-between space-y-2">
                   <div className="space-y-1.5">
                     {item.category && (
-                      <span className="text-[11px] font-bold uppercase tracking-wider text-[#FF5722]">
+                      <span className="text-[11px] font-bold uppercase tracking-wider text-brand-orange">
                         {item.category}
                       </span>
                     )}
@@ -433,7 +433,7 @@ export default function OurBrands() {
                   </div>
 
                   <div className="flex items-center space-x-2 text-xs text-slate-400 pt-2 border-t border-slate-100">
-                    <div className="w-5 h-5 rounded-full bg-orange-100 text-[#FF5722] font-black text-[9px] flex items-center justify-center flex-shrink-0">
+                    <div className="w-5 h-5 rounded-full bg-amber-100 text-brand-orange font-black text-[9px] flex items-center justify-center flex-shrink-0">
                       N
                     </div>
                     <span className="font-semibold text-slate-700">{item.author}</span>
@@ -460,7 +460,7 @@ export default function OurBrands() {
                   <h3 className="text-xl font-heading font-bold text-slate-900">
                     {activeBrandModal.name}
                   </h3>
-                  <p className="text-xs text-[#FF5722] font-semibold">{activeBrandModal.tagline}</p>
+                  <p className="text-xs text-brand-orange font-semibold">{activeBrandModal.tagline}</p>
                 </div>
               </div>
               <button
@@ -503,7 +503,7 @@ export default function OurBrands() {
               <Link
                 to="/contact"
                 onClick={() => setActiveBrandModal(null)}
-                className="inline-flex items-center px-6 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A]"
+                className="inline-flex items-center px-6 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27]"
               >
                 <span>Enquire With Brand Team</span>
                 <ArrowRight className="w-3.5 h-3.5 ml-1.5" />

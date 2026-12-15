@@ -57,6 +57,12 @@ export default function AnimatedCounter({ value, duration = 1800, className = ''
       return;
     }
 
+    // Respect reduced-motion preferences: show the final figure immediately
+    if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) {
+      setDisplayValue(formatValue(targetNum));
+      return;
+    }
+
     let animationFrameId = null;
 
     const startAnimation = () => {

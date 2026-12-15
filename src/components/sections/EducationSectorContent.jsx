@@ -154,7 +154,7 @@ export default function EducationSectorContent() {
               <div className="pt-2">
                 <a
                   href="#contact-form"
-                  className="inline-flex items-center justify-center font-bold text-white px-8 py-3.5 rounded-full text-xs sm:text-sm bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:from-[#F4511E] hover:to-[#B71C1C] shadow-md hover:shadow-orange-500/25 transition-all duration-300 ease-out active:scale-[0.98]"
+                  className="inline-flex items-center justify-center font-bold text-[#240046] px-8 py-3.5 rounded-full text-xs sm:text-sm bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:from-[#D9B24A] hover:to-[#A8771F] shadow-md hover:shadow-amber-500/25 transition-all duration-300 ease-out active:scale-[0.98]"
                 >
                   Contact Our Educational Team
                 </a>
@@ -196,7 +196,7 @@ export default function EducationSectorContent() {
                 <div>
                   <a
                     href="#contact-form"
-                    className="inline-flex items-center justify-center font-bold text-white px-7 py-3 rounded-full text-xs sm:text-sm bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:from-[#F4511E] hover:to-[#B71C1C] shadow-md hover:shadow-orange-500/25 transition-all duration-300 ease-out active:scale-[0.98]"
+                    className="inline-flex items-center justify-center font-bold text-[#240046] px-7 py-3 rounded-full text-xs sm:text-sm bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:from-[#D9B24A] hover:to-[#A8771F] shadow-md hover:shadow-amber-500/25 transition-all duration-300 ease-out active:scale-[0.98]"
                   >
                     Our Mission & Best Strategy
                   </a>
@@ -225,7 +225,7 @@ export default function EducationSectorContent() {
                         className={`w-6 h-6 sm:w-7 sm:h-7 rounded-full border flex items-center justify-center flex-shrink-0 transition-all duration-300 ${
                           isOpen
                             ? 'border-brand-orange bg-brand-orange text-white rotate-45'
-                            : 'border-orange-200/90 text-brand-orange bg-orange-50/40 group-hover:border-brand-orange'
+                            : 'border-amber-200/90 text-brand-orange bg-amber-50/40 group-hover:border-brand-orange'
                         }`}
                       >
                         <Plus className="w-4 h-4" />
@@ -282,7 +282,7 @@ export default function EducationSectorContent() {
                         className={`w-6 h-6 sm:w-7 sm:h-7 rounded-full border flex items-center justify-center flex-shrink-0 transition-all duration-300 ${
                           isOpen
                             ? 'border-brand-orange bg-brand-orange text-white rotate-45'
-                            : 'border-orange-200/90 text-brand-orange bg-orange-50/40 group-hover:border-brand-orange'
+                            : 'border-amber-200/90 text-brand-orange bg-amber-50/40 group-hover:border-brand-orange'
                         }`}
                       >
                         <Plus className="w-4 h-4" />
@@ -323,7 +323,7 @@ export default function EducationSectorContent() {
                 <div>
                   <a
                     href="#contact-form"
-                    className="inline-flex items-center justify-center font-bold text-white px-7 py-3 rounded-full text-xs sm:text-sm bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:from-[#F4511E] hover:to-[#B71C1C] shadow-md hover:shadow-orange-500/25 transition-all duration-300 ease-out active:scale-[0.98]"
+                    className="inline-flex items-center justify-center font-bold text-[#240046] px-7 py-3 rounded-full text-xs sm:text-sm bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:from-[#D9B24A] hover:to-[#A8771F] shadow-md hover:shadow-amber-500/25 transition-all duration-300 ease-out active:scale-[0.98]"
                   >
                     Contact Our Education Team
                   </a>
@@ -389,7 +389,7 @@ export default function EducationSectorContent() {
               {/* 3 Red/Orange Checkmark Bullets */}
               <div className="space-y-4 pt-1">
                 <div className="flex items-start space-x-3.5">
-                  <div className="w-5 h-5 rounded-full bg-[#D8232A] text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
+                  <div className="w-5 h-5 rounded-full bg-brand-orange text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
                     <Check className="w-3 h-3 stroke-[3]" />
                   </div>
                   <p className="text-xs sm:text-sm text-slate-700 leading-relaxed font-normal">
@@ -398,7 +398,7 @@ export default function EducationSectorContent() {
                 </div>
 
                 <div className="flex items-start space-x-3.5">
-                  <div className="w-5 h-5 rounded-full bg-[#D8232A] text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
+                  <div className="w-5 h-5 rounded-full bg-brand-orange text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
                     <Check className="w-3 h-3 stroke-[3]" />
                   </div>
                   <p className="text-xs sm:text-sm text-slate-700 leading-relaxed font-normal">
@@ -407,7 +407,7 @@ export default function EducationSectorContent() {
                 </div>
 
                 <div className="flex items-start space-x-3.5">
-                  <div className="w-5 h-5 rounded-full bg-[#D8232A] text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
+                  <div className="w-5 h-5 rounded-full bg-brand-orange text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
                     <Check className="w-3 h-3 stroke-[3]" />
                   </div>
                   <p className="text-xs sm:text-sm text-slate-700 leading-relaxed font-normal">
@@ -420,7 +420,7 @@ export default function EducationSectorContent() {
               <div className="pt-2">
                 <Link
                   to="/esg"
-                  className="inline-flex items-center justify-center font-bold text-white px-8 py-3.5 rounded-full text-xs sm:text-sm bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:from-[#F4511E] hover:to-[#B71C1C] shadow-md hover:shadow-orange-500/25 transition-all duration-300 ease-out active:scale-[0.98]"
+                  className="inline-flex items-center justify-center font-bold text-[#240046] px-8 py-3.5 rounded-full text-xs sm:text-sm bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:from-[#D9B24A] hover:to-[#A8771F] shadow-md hover:shadow-amber-500/25 transition-all duration-300 ease-out active:scale-[0.98]"
                 >
                   More On ESG
                 </Link>
@@ -538,7 +538,7 @@ export default function EducationSectorContent() {
                         className={`w-7 h-7 sm:w-8 sm:h-8 rounded-full border flex items-center justify-center flex-shrink-0 transition-all duration-300 ${
                           isOpen
                             ? 'border-brand-orange bg-brand-orange text-white rotate-45'
-                            : 'border-orange-200/90 text-brand-orange bg-orange-50/40 group-hover:border-brand-orange'
+                            : 'border-amber-200/90 text-brand-orange bg-amber-50/40 group-hover:border-brand-orange'
                         }`}
                       >
                         <Plus className="w-4 h-4" />
@@ -587,7 +587,7 @@ export default function EducationSectorContent() {
                         className={`w-7 h-7 sm:w-8 sm:h-8 rounded-full border flex items-center justify-center flex-shrink-0 transition-all duration-300 ${
                           isOpen
                             ? 'border-brand-orange bg-brand-orange text-white rotate-45'
-                            : 'border-orange-200/90 text-brand-orange bg-orange-50/40 group-hover:border-brand-orange'
+                            : 'border-amber-200/90 text-brand-orange bg-amber-50/40 group-hover:border-brand-orange'
                         }`}
                       >
                         <Plus className="w-4 h-4" />

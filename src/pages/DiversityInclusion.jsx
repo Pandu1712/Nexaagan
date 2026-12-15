@@ -121,7 +121,7 @@ export default function DiversityInclusion() {
 
               <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
                 Diversity, equity, and inclusion (DE&I) intertwine with our{' '}
-                <Link to="/true-values" className="font-semibold text-slate-900 underline decoration-[#FF5722] decoration-2 underline-offset-2 hover:text-[#FF5722] transition-colors">
+                <Link to="/true-values" className="font-semibold text-slate-900 underline decoration-[#C59B27] decoration-2 underline-offset-2 hover:text-brand-orange transition-colors">
                   TRUE Values
                 </Link>
                 , ethos and approach. We’re a global facilities services business that employs over 1,500 individuals speaking multiple languages and representing many cultures, religions and beliefs. The importance of an inclusive, non-discriminatory approach cannot be overstated. It’s a minimum expectation for a global enterprise striving to become the best in its field.
@@ -225,7 +225,7 @@ export default function DiversityInclusion() {
 
               <div className="space-y-2.5 pt-1">
                 <div className="flex items-center space-x-3">
-                  <div className="w-4 h-4 rounded-full bg-[#D8232A] text-white flex items-center justify-center flex-shrink-0 shadow-sm">
+                  <div className="w-4 h-4 rounded-full bg-brand-orange text-white flex items-center justify-center flex-shrink-0 shadow-sm">
                     <CheckCircle2 className="w-3 h-3 text-white" />
                   </div>
                   <span className="text-xs sm:text-sm text-slate-700 font-medium">
@@ -234,7 +234,7 @@ export default function DiversityInclusion() {
                 </div>
 
                 <div className="flex items-center space-x-3">
-                  <div className="w-4 h-4 rounded-full bg-[#D8232A] text-white flex items-center justify-center flex-shrink-0 shadow-sm">
+                  <div className="w-4 h-4 rounded-full bg-brand-orange text-white flex items-center justify-center flex-shrink-0 shadow-sm">
                     <CheckCircle2 className="w-3 h-3 text-white" />
                   </div>
                   <span className="text-xs sm:text-sm text-slate-700 font-medium">
@@ -243,7 +243,7 @@ export default function DiversityInclusion() {
                 </div>
 
                 <div className="flex items-center space-x-3">
-                  <div className="w-4 h-4 rounded-full bg-[#D8232A] text-white flex items-center justify-center flex-shrink-0 shadow-sm">
+                  <div className="w-4 h-4 rounded-full bg-brand-orange text-white flex items-center justify-center flex-shrink-0 shadow-sm">
                     <CheckCircle2 className="w-3 h-3 text-white" />
                   </div>
                   <span className="text-xs sm:text-sm text-slate-700 font-medium">
@@ -252,7 +252,7 @@ export default function DiversityInclusion() {
                 </div>
 
                 <div className="flex items-center space-x-3">
-                  <div className="w-4 h-4 rounded-full bg-[#D8232A] text-white flex items-center justify-center flex-shrink-0 shadow-sm">
+                  <div className="w-4 h-4 rounded-full bg-brand-orange text-white flex items-center justify-center flex-shrink-0 shadow-sm">
                     <CheckCircle2 className="w-3 h-3 text-white" />
                   </div>
                   <span className="text-xs sm:text-sm text-slate-700 font-medium">
@@ -261,7 +261,7 @@ export default function DiversityInclusion() {
                 </div>
 
                 <div className="flex items-center space-x-3">
-                  <div className="w-4 h-4 rounded-full bg-[#D8232A] text-white flex items-center justify-center flex-shrink-0 shadow-sm">
+                  <div className="w-4 h-4 rounded-full bg-brand-orange text-white flex items-center justify-center flex-shrink-0 shadow-sm">
                     <CheckCircle2 className="w-3 h-3 text-white" />
                   </div>
                   <span className="text-xs sm:text-sm text-slate-700 font-medium">
@@ -274,7 +274,7 @@ export default function DiversityInclusion() {
                 <button
                   type="button"
                   onClick={() => setShowAccreditationsModal(true)}
-                  className="inline-flex items-center px-6 py-2.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300 group cursor-pointer"
+                  className="inline-flex items-center px-6 py-2.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/25 transition-all duration-300 group cursor-pointer"
                 >
                   <span>Accreditations and Certifications</span>
                 </button>
@@ -313,7 +313,7 @@ export default function DiversityInclusion() {
               <div>
                 <Link
                   to="/contact"
-                  className="inline-flex items-center px-6 py-2.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300"
+                  className="inline-flex items-center px-6 py-2.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/25 transition-all duration-300"
                 >
                   <span>Connect with NEXAAGEN</span>
                 </Link>
@@ -325,7 +325,7 @@ export default function DiversityInclusion() {
                   type="button"
                   onClick={handlePrev}
                   aria-label="Previous ESG Pillar"
-                  className="w-9 h-9 rounded-full border border-slate-300 bg-white hover:bg-slate-50 flex items-center justify-center text-slate-600 hover:text-[#FF5722] transition-colors shadow-sm cursor-pointer"
+                  className="w-9 h-9 rounded-full border border-slate-300 bg-white hover:bg-slate-50 flex items-center justify-center text-slate-600 hover:text-brand-orange transition-colors shadow-sm cursor-pointer"
                 >
                   <ChevronLeft className="w-4 h-4" />
                 </button>
@@ -333,7 +333,7 @@ export default function DiversityInclusion() {
                   type="button"
                   onClick={handleNext}
                   aria-label="Next ESG Pillar"
-                  className="w-9 h-9 rounded-full border border-slate-300 bg-white hover:bg-slate-50 flex items-center justify-center text-slate-600 hover:text-[#FF5722] transition-colors shadow-sm cursor-pointer"
+                  className="w-9 h-9 rounded-full border border-slate-300 bg-white hover:bg-slate-50 flex items-center justify-center text-slate-600 hover:text-brand-orange transition-colors shadow-sm cursor-pointer"
                 >
                   <ChevronRight className="w-4 h-4" />
                 </button>
@@ -368,7 +368,7 @@ export default function DiversityInclusion() {
                             <h3 className="text-base sm:text-lg font-heading font-bold text-slate-900 group-hover:text-brand-orange transition-colors">
                               {card.title}
                             </h3>
-                            <div className="w-6 h-6 rounded-full bg-[#D8232A] text-white flex items-center justify-center shadow-sm group-hover:scale-110 transition-transform flex-shrink-0">
+                            <div className="w-6 h-6 rounded-full bg-brand-orange text-white flex items-center justify-center shadow-sm group-hover:scale-110 transition-transform flex-shrink-0">
                               <ArrowUpRight className="w-3 h-3" />
                             </div>
                           </div>
@@ -426,7 +426,7 @@ export default function DiversityInclusion() {
           <div className="bg-white rounded-3xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl border border-slate-100 max-h-[90vh] overflow-y-auto space-y-6">
             <div className="flex items-center justify-between pb-4 border-b border-slate-100">
               <div className="flex items-center space-x-3">
-                <div className="w-10 h-10 rounded-xl bg-orange-100 text-[#FF5722] flex items-center justify-center font-bold">
+                <div className="w-10 h-10 rounded-xl bg-amber-100 text-brand-orange flex items-center justify-center font-bold">
                   <Award className="w-5 h-5" />
                 </div>
                 <div>

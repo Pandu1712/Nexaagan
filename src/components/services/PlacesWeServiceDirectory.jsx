@@ -355,7 +355,7 @@ export default function PlacesWeServiceDirectory() {
         {/* Directory Grid */}
         {filteredPlaces.length === 0 ? (
           <div className="bg-white rounded-2xl p-12 text-center border border-slate-200/80">
-            <div className="w-12 h-12 rounded-full bg-orange-50 text-brand-orange flex items-center justify-center mx-auto mb-3">
+            <div className="w-12 h-12 rounded-full bg-amber-50 text-brand-orange flex items-center justify-center mx-auto mb-3">
               <Search className="w-6 h-6" />
             </div>
             <h3 className="text-lg font-bold text-brand-navy">No Facility Types Found</h3>
@@ -387,7 +387,7 @@ export default function PlacesWeServiceDirectory() {
                       >
                         <div>
                           <div className="flex items-center justify-between mb-2">
-                            <span className="text-[10px] font-bold uppercase tracking-wider text-brand-orange bg-orange-50 px-2.5 py-0.5 rounded-full border border-orange-100">
+                            <span className="text-[10px] font-bold uppercase tracking-wider text-brand-orange bg-amber-50 px-2.5 py-0.5 rounded-full border border-amber-100">
                               {place.category}
                             </span>
                           </div>

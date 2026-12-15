@@ -9,34 +9,41 @@ import WorkforceDeploymentModelSection from '../components/sections/WorkforceDep
 import WorkforceCTABanner from '../components/sections/WorkforceCTABanner';
 import ContactForm from '../components/sections/ContactForm';
 
+/*
+ * Home page narrative:
+ *   1. Who we are (hero)            -> 2. Who we serve (industries)
+ *   3. How it works (approach)      -> 4. Where talent comes from (institutions + training)
+ *   5. What we offer (services)     -> 6. Why choose us
+ *   7. How to engage (PO flow)      -> 8. CTA -> 9. Request form
+ */
 export default function Home() {
   return (
     <div className="w-full flex flex-col flex-1 bg-white">
-      {/* 1. SPLIT CURVED HERO + FLOATING 4-PILLAR TRUST BAR */}
+      {/* 1. DARK NETWORK HERO + FLOATING 4-PILLAR TRUST BAR */}
       <HeroCarousel />
 
-      {/* 2. OUR APPROACH: 4-STEP TALENT TO WORKFORCE MODEL */}
-      <ApproachSection />
-
-      {/* 3. TALENT SOURCING & TRAINING CHANNELS */}
-      <TalentSourcingSection />
-
-      {/* 3. OUR SECTORS: 8 INDUSTRIES WE SUPPORT */}
+      {/* 2. OUR SECTORS: INDUSTRIES WE SUPPORT (visual, answers "do you serve my industry?") */}
       <HomeSectorsStrip />
 
-      {/* 4. OUR SERVICES: END-TO-END WORKFORCE & FACILITY SUPPORT */}
+      {/* 3. OUR APPROACH: 4-STEP TALENT TO WORKFORCE MODEL */}
+      <ApproachSection />
+
+      {/* 4. TALENT SOURCING & TRAINING CHANNELS */}
+      <TalentSourcingSection />
+
+      {/* 5. OUR SERVICES: END-TO-END WORKFORCE & FACILITY SUPPORT */}
       <HomeServicesShowcase />
 
-      {/* 5. WHY NEXAAGEN: 6 TRUST PILLARS */}
+      {/* 6. WHY NEXAAGEN: 6 TRUST PILLARS */}
       <WhyNexaagenSection />
 
-      {/* 6. NEXAAGEN WORKFORCE DEPLOYMENT MODEL (7-STEP PO FLOW) */}
+      {/* 7. NEXAAGEN WORKFORCE DEPLOYMENT MODEL (7-STEP PO FLOW) */}
       <WorkforceDeploymentModelSection />
 
-      {/* 6. SPLIT CURVED CTA BANNER */}
+      {/* 8. CTA BANNER */}
       <WorkforceCTABanner />
 
-      {/* 7. WORKFORCE REQUEST & CONSULTATION FORM */}
+      {/* 9. WORKFORCE REQUEST & CONSULTATION FORM */}
       <ContactForm />
     </div>
   );

@@ -194,7 +194,7 @@ export default function OurColleagues() {
 
             <div className="space-y-4 text-slate-600 text-sm sm:text-base leading-relaxed font-normal">
               <p>
-                Joining NEXAAGEN means becoming part of a global team <span className="font-semibold text-slate-900 underline decoration-orange-400">united by a singular mission</span>: to make people and places the best they can be. In this mission, every individual plays a crucial role. Your contributions, no matter the size or scope, are integral to our collective success. Each person’s unique skills, perspectives, and efforts are vital in achieving our goal.
+                Joining NEXAAGEN means becoming part of a global team <span className="font-semibold text-slate-900 underline decoration-amber-400">united by a singular mission</span>: to make people and places the best they can be. In this mission, every individual plays a crucial role. Your contributions, no matter the size or scope, are integral to our collective success. Each person’s unique skills, perspectives, and efforts are vital in achieving our goal.
               </p>
 
               <p>
@@ -205,7 +205,7 @@ export default function OurColleagues() {
             <div className="pt-2">
               <Link
                 to="/a-z-of-spaces-and-places"
-                className="inline-flex items-center justify-center px-8 py-3.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300"
+                className="inline-flex items-center justify-center px-8 py-3.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/25 transition-all duration-300"
               >
                 <span>Find Your Career Location</span>
               </Link>
@@ -246,7 +246,7 @@ export default function OurColleagues() {
 
             {/* Right Column: TRUE Stars Narrative */}
             <div className="lg:col-span-7 order-1 lg:order-2 space-y-6">
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-orange-100 text-[#EA580C] text-xs font-bold uppercase tracking-wider">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-100 text-[#A8771F] text-xs font-bold uppercase tracking-wider">
                 <Star className="w-3.5 h-3.5 fill-current" />
                 <span>Colleague Recognition</span>
               </div>
@@ -257,7 +257,7 @@ export default function OurColleagues() {
 
               <div className="space-y-4 text-slate-600 text-sm sm:text-base leading-relaxed font-normal">
                 <p>
-                  <span className="font-semibold text-slate-900">NEXAAGEN TRUE Stars</span> is our recognition programme focused on acknowledging those who consistently exceed expectations and embody our <span className="font-semibold text-slate-900 underline decoration-orange-400">TRUE Values</span> in their work. It's a simple, meaningful way to show appreciation for colleagues making a real difference through their dedication and outstanding performance.
+                  <span className="font-semibold text-slate-900">NEXAAGEN TRUE Stars</span> is our recognition programme focused on acknowledging those who consistently exceed expectations and embody our <span className="font-semibold text-slate-900 underline decoration-amber-400">TRUE Values</span> in their work. It's a simple, meaningful way to show appreciation for colleagues making a real difference through their dedication and outstanding performance.
                 </p>
 
                 <p>
@@ -293,7 +293,7 @@ export default function OurColleagues() {
             <div className="pt-2">
               <Link
                 to="/contact"
-                className="inline-flex items-center justify-center px-8 py-3.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300"
+                className="inline-flex items-center justify-center px-8 py-3.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/25 transition-all duration-300"
               >
                 <span>Contact Us</span>
               </Link>
@@ -346,7 +346,7 @@ export default function OurColleagues() {
             <div className="pt-2">
               <Link
                 to="/vision-mission"
-                className="inline-flex items-center justify-center px-8 py-3.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/30 hover:scale-105 transition-all duration-300"
+                className="inline-flex items-center justify-center px-8 py-3.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/30 hover:scale-105 transition-all duration-300"
               >
                 <span>Vision & Mission</span>
               </Link>
@@ -375,7 +375,7 @@ export default function OurColleagues() {
             </div>
 
             <div className="p-6 sm:p-8 space-y-4">
-              <span className="text-xs font-bold text-[#EA580C] uppercase tracking-wider block">
+              <span className="text-xs font-bold text-[#A8771F] uppercase tracking-wider block">
                 {selectedArticle.tag}
               </span>
 
@@ -397,7 +397,7 @@ export default function OurColleagues() {
                 <Link
                   to="/news"
                   onClick={() => setSelectedArticle(null)}
-                  className="text-xs font-bold text-[#FF5722] hover:underline inline-flex items-center gap-1"
+                  className="text-xs font-bold text-brand-orange hover:underline inline-flex items-center gap-1"
                 >
                   <span>Explore More News & Media</span>
                   <ArrowRight className="w-3.5 h-3.5" />

@@ -353,7 +353,7 @@ export default function SectorLocationsDirectory() {
         {/* Directory Content List */}
         {filteredLocations.length === 0 ? (
           <div className="bg-white rounded-2xl p-12 text-center border border-slate-200/80">
-            <div className="w-12 h-12 rounded-full bg-orange-50 text-brand-orange flex items-center justify-center mx-auto mb-3">
+            <div className="w-12 h-12 rounded-full bg-amber-50 text-brand-orange flex items-center justify-center mx-auto mb-3">
               <Search className="w-6 h-6" />
             </div>
             <h3 className="text-lg font-bold text-brand-navy">No Sector Locations Found</h3>

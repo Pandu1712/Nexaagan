@@ -16,7 +16,7 @@ import {
 import { sectorsData } from '../../data/sectorsData';
 import { servicesData } from '../../data/servicesData';
 import { companyData } from '../../data/companyData';
-import hqOperationsImg from '../../assets/sectors/sector-commercial.jpg';
+import hqOperationsImg from '../../assets/sectors/esg-governance-architecture.jpg';
 
 export default function ContactForm({
   title = "Request Trained Workforce & Facility Teams",
@@ -467,11 +467,11 @@ export default function ContactForm({
             <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg flex-1 min-h-[170px] group">
               <img
                 src={hqOperationsImg}
-                alt="NEXAAGEN Global Headquarters"
+                alt="NEXAAGEN corporate operations and enterprise advisory"
                 className="absolute inset-0 w-full h-full object-cover card-img-zoom"
                 loading="lazy"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-brand-navy-dark/90 via-brand-navy/40 to-transparent pointer-events-none" />
+              <div className="absolute inset-0 bg-gradient-to-t from-brand-navy-dark/95 via-brand-navy/65 to-brand-navy/5 pointer-events-none" />
               <div className="absolute bottom-4 left-5 right-5 text-white">
                 <span className="text-[11px] uppercase tracking-widest font-bold text-brand-orange block mb-0.5">
                   Global Operations Desk

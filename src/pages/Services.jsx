@@ -27,19 +27,19 @@ import {
   Server,
 } from 'lucide-react';
 import { servicesData } from '../data/servicesData';
-import ContactForm from '../components/sections/ContactForm';
 
-import servicesHeroImg from '../assets/hero/hero-retail-active.jpg';
+import servicesHeroImg from '../assets/hero/hero-slide-1.jpg';
 import ifmImg from '../assets/news/world-fm-day-2026.jpg';
 import pharmaImg from '../assets/hero/hero-pharma-active.jpg';
-import hospitalImg from '../assets/hero/hero-healthcare-active.jpg';
-import hotelImg from '../assets/hero/hero-hotel-active.jpg';
-import industrialImg from '../assets/sectors/sector-manufacturing.jpg';
+import hospitalImg from '../assets/sectors/sector-healthcare.jpg';
+import hotelImg from '../assets/hotel/hotel-reception-lounge.jpg';
+import industrialImg from '../assets/workforce/workforce-manufacturing.jpg';
 import housekeepingImg from '../assets/library/dust-mop.jpg';
 import hvacImg from '../assets/hero/hero-slide-5.jpg';
 import engineeringImg from '../assets/qhse/qhse-safety-audit.jpg';
-import cleaningImg from '../assets/hero/hero-retail-active.jpg';
+import cleaningImg from '../assets/library/retail-cleaning.jpg';
 import consultancyImg from '../assets/sectors/commercial-receptionist.jpg';
+import advisoryTeamImg from '../assets/workforce/workforce-commercial.jpg';
 
 import manufacturingImg from '../assets/sectors/sector-manufacturing.jpg';
 import healthcareImg from '../assets/hero/hero-healthcare-active.jpg';
@@ -374,7 +374,7 @@ export default function Services() {
                     loading="lazy"
                     className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#0A1633]/90 via-[#0A1633]/25 to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#240046]/90 via-[#240046]/25 to-transparent" />
                   <div className="absolute inset-x-0 bottom-0 p-3 flex flex-col items-center text-center gap-1.5">
                     <div className="w-7 h-7 rounded-lg bg-white/15 backdrop-blur-sm border border-white/25 text-white flex items-center justify-center group-hover:bg-[#D4AF37] group-hover:text-[#240046] transition-colors">
                       <Icon className="w-3.5 h-3.5" />
@@ -396,7 +396,7 @@ export default function Services() {
           <div className="relative rounded-3xl overflow-hidden bg-gradient-to-r from-[#2B0548] via-[#3B0764] to-[#531285] shadow-xl min-h-[210px] sm:min-h-[240px] flex items-center">
             <div className="hidden md:block absolute top-0 left-0 bottom-0 w-[40%] z-0">
               <img
-                src={consultancyImg}
+                src={advisoryTeamImg}
                 alt="NEXAAGEN Advisory and Operations Team"
                 loading="lazy"
                 className="w-full h-full object-cover object-center"
@@ -442,11 +442,6 @@ export default function Services() {
         </div>
       </section>
 
-      {/* 6. CONTACT / SERVICE REQUEST FORM */}
-      <ContactForm
-        title="Request a Facility or Workforce Service"
-        subtitle="Select your sector and required service to receive a tailored deployment and commercial proposal."
-      />
     </div>
   );
 }

@@ -233,7 +233,7 @@ export default function HealthcareSectorContent() {
                   'Real-time performance tracking.',
                 ].map((item, idx) => (
                   <div key={idx} className="flex items-center space-x-3">
-                    <div className="w-5 h-5 rounded-full bg-gradient-to-r from-[#E03A00] to-[#FF5E00] flex items-center justify-center text-white shrink-0 shadow-sm">
+                    <div className="w-5 h-5 rounded-full bg-gradient-to-r from-[#A8771F] to-[#A8771F] flex items-center justify-center text-white shrink-0 shadow-sm">
                       <Check className="w-3 h-3 stroke-[3]" />
                     </div>
                     <span className="text-base sm:text-lg text-[#334155] font-medium">
@@ -285,8 +285,8 @@ export default function HealthcareSectorContent() {
                       onClick={() => setActiveTab(tab.id)}
                       className={`px-4 sm:px-6 py-2.5 sm:py-3 rounded-full text-xs sm:text-sm font-semibold transition-all duration-300 text-center whitespace-nowrap flex-shrink-0 ${
                         isActive
-                          ? 'bg-gradient-to-r from-[#E03A00] to-[#FF5E00] text-white shadow-md'
-                          : 'text-[#E03A00] hover:bg-[#FFF5F2]'
+                          ? 'bg-gradient-to-r from-[#A8771F] to-[#A8771F] text-white shadow-md'
+                          : 'text-[#A8771F] hover:bg-[#FFF5F2]'
                       }`}
                     >
                       {tab.label}
@@ -337,7 +337,7 @@ export default function HealthcareSectorContent() {
                   <ul className="space-y-2">
                     {currentTab.whyList.map((item, i) => (
                       <li key={i} className="flex items-start text-sm text-[#475569]">
-                        <span className="w-1.5 h-1.5 rounded-full bg-[#E03A00] mt-2 mr-3 shrink-0" />
+                        <span className="w-1.5 h-1.5 rounded-full bg-[#A8771F] mt-2 mr-3 shrink-0" />
                         <span>{item}</span>
                       </li>
                     ))}
@@ -352,7 +352,7 @@ export default function HealthcareSectorContent() {
                   <ul className="space-y-2">
                     {currentTab.deliversList.map((item, i) => (
                       <li key={i} className="flex items-start text-sm text-[#475569]">
-                        <span className="w-1.5 h-1.5 rounded-full bg-[#E03A00] mt-2 mr-3 shrink-0" />
+                        <span className="w-1.5 h-1.5 rounded-full bg-[#A8771F] mt-2 mr-3 shrink-0" />
                         <span>{item}</span>
                       </li>
                     ))}
@@ -539,7 +539,7 @@ export default function HealthcareSectorContent() {
                         required
                         value={formData.firstName}
                         onChange={handleFormChange}
-                        className="w-full px-3.5 py-2 rounded-xl border border-[#CBD5E1] bg-white text-xs sm:text-sm text-[#1E293B] focus:outline-none focus:border-[#E03A00]"
+                        className="w-full px-3.5 py-2 rounded-xl border border-[#CBD5E1] bg-white text-xs sm:text-sm text-[#1E293B] focus:outline-none focus:border-[#A8771F]"
                       />
                     </div>
                     <div>
@@ -552,7 +552,7 @@ export default function HealthcareSectorContent() {
                         required
                         value={formData.lastName}
                         onChange={handleFormChange}
-                        className="w-full px-3.5 py-2 rounded-xl border border-[#CBD5E1] bg-white text-xs sm:text-sm text-[#1E293B] focus:outline-none focus:border-[#E03A00]"
+                        className="w-full px-3.5 py-2 rounded-xl border border-[#CBD5E1] bg-white text-xs sm:text-sm text-[#1E293B] focus:outline-none focus:border-[#A8771F]"
                       />
                     </div>
                     <div>
@@ -565,7 +565,7 @@ export default function HealthcareSectorContent() {
                         required
                         value={formData.company}
                         onChange={handleFormChange}
-                        className="w-full px-3.5 py-2 rounded-xl border border-[#CBD5E1] bg-white text-xs sm:text-sm text-[#1E293B] focus:outline-none focus:border-[#E03A00]"
+                        className="w-full px-3.5 py-2 rounded-xl border border-[#CBD5E1] bg-white text-xs sm:text-sm text-[#1E293B] focus:outline-none focus:border-[#A8771F]"
                       />
                     </div>
                   </div>
@@ -582,7 +582,7 @@ export default function HealthcareSectorContent() {
                         required
                         value={formData.email}
                         onChange={handleFormChange}
-                        className="w-full px-3.5 py-2 rounded-xl border border-[#CBD5E1] bg-white text-xs sm:text-sm text-[#1E293B] focus:outline-none focus:border-[#E03A00]"
+                        className="w-full px-3.5 py-2 rounded-xl border border-[#CBD5E1] bg-white text-xs sm:text-sm text-[#1E293B] focus:outline-none focus:border-[#A8771F]"
                       />
                     </div>
                     <div>
@@ -595,7 +595,7 @@ export default function HealthcareSectorContent() {
                         required
                         value={formData.phone}
                         onChange={handleFormChange}
-                        className="w-full px-3.5 py-2 rounded-xl border border-[#CBD5E1] bg-white text-xs sm:text-sm text-[#1E293B] focus:outline-none focus:border-[#E03A00]"
+                        className="w-full px-3.5 py-2 rounded-xl border border-[#CBD5E1] bg-white text-xs sm:text-sm text-[#1E293B] focus:outline-none focus:border-[#A8771F]"
                       />
                     </div>
                     <div>
@@ -608,7 +608,7 @@ export default function HealthcareSectorContent() {
                         required
                         value={formData.postCode}
                         onChange={handleFormChange}
-                        className="w-full px-3.5 py-2 rounded-xl border border-[#CBD5E1] bg-white text-xs sm:text-sm text-[#1E293B] focus:outline-none focus:border-[#E03A00]"
+                        className="w-full px-3.5 py-2 rounded-xl border border-[#CBD5E1] bg-white text-xs sm:text-sm text-[#1E293B] focus:outline-none focus:border-[#A8771F]"
                       />
                     </div>
                   </div>
@@ -623,7 +623,7 @@ export default function HealthcareSectorContent() {
                         name="sector"
                         value={formData.sector}
                         onChange={handleFormChange}
-                        className="w-full px-3.5 py-2 rounded-xl border border-[#CBD5E1] bg-white text-xs sm:text-sm text-[#1E293B] focus:outline-none focus:border-[#E03A00]"
+                        className="w-full px-3.5 py-2 rounded-xl border border-[#CBD5E1] bg-white text-xs sm:text-sm text-[#1E293B] focus:outline-none focus:border-[#A8771F]"
                       >
                         <option value="Healthcare">Healthcare</option>
                         <option value="Commercial">Commercial</option>
@@ -639,7 +639,7 @@ export default function HealthcareSectorContent() {
                         name="serviceRequired"
                         value={formData.serviceRequired}
                         onChange={handleFormChange}
-                        className="w-full px-3.5 py-2 rounded-xl border border-[#CBD5E1] bg-white text-xs sm:text-sm text-[#1E293B] focus:outline-none focus:border-[#E03A00]"
+                        className="w-full px-3.5 py-2 rounded-xl border border-[#CBD5E1] bg-white text-xs sm:text-sm text-[#1E293B] focus:outline-none focus:border-[#A8771F]"
                       >
                         <option value="Integrated Facilities Management">Integrated Facilities Management</option>
                         <option value="Clinical Hygiene & Infection Control">Clinical Hygiene &amp; Infection Control</option>
@@ -661,7 +661,7 @@ export default function HealthcareSectorContent() {
                       required
                       value={formData.details}
                       onChange={handleFormChange}
-                      className="w-full px-3.5 py-2 rounded-xl border border-[#CBD5E1] bg-white text-xs sm:text-sm text-[#1E293B] focus:outline-none focus:border-[#E03A00] resize-none"
+                      className="w-full px-3.5 py-2 rounded-xl border border-[#CBD5E1] bg-white text-xs sm:text-sm text-[#1E293B] focus:outline-none focus:border-[#A8771F] resize-none"
                     />
                   </div>
 
@@ -675,7 +675,7 @@ export default function HealthcareSectorContent() {
                         required
                         checked={formData.agreed}
                         onChange={handleFormChange}
-                        className="mt-0.5 accent-[#E03A00]"
+                        className="mt-0.5 accent-[#A8771F]"
                       />
                       <label htmlFor="agreed" className="text-[11px] text-slate-600 leading-snug">
                         I agree to the Terms and Conditions and Privacy Policy. *
@@ -684,7 +684,7 @@ export default function HealthcareSectorContent() {
 
                     <button
                       type="submit"
-                      className="w-full sm:w-auto px-7 py-2.5 rounded-full bg-gradient-to-r from-[#E03A00] to-[#FF5E00] text-white font-bold text-xs sm:text-sm shadow-md hover:shadow-lg hover:brightness-105 transition-all duration-300 shrink-0"
+                      className="w-full sm:w-auto px-7 py-2.5 rounded-full bg-gradient-to-r from-[#A8771F] to-[#A8771F] text-white font-bold text-xs sm:text-sm shadow-md hover:shadow-lg hover:brightness-105 transition-all duration-300 shrink-0"
                     >
                       Submit Form
                     </button>

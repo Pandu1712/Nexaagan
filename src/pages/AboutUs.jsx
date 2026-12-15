@@ -24,13 +24,12 @@ import {
   User,
 } from 'lucide-react';
 import { companyData } from '../data/companyData';
-import ContactForm from '../components/sections/ContactForm';
 
-import heroImg from '../assets/sectors/sector-commercial.jpg';
+import heroImg from '../assets/hero/hero-slide-1.jpg';
 import whoWeAreImg from '../assets/sectors/commercial-receptionist.jpg';
-import healthcarePeopleImg from '../assets/hero/hero-healthcare-active.jpg';
-import techPeopleImg from '../assets/sectors/sector-data-centres.jpg';
-import industrialPeopleImg from '../assets/sectors/sector-manufacturing.jpg';
+import healthcarePeopleImg from '../assets/workforce/workforce-healthcare.jpg';
+import techPeopleImg from '../assets/workforce/workforce-data-centres.jpg';
+import industrialPeopleImg from '../assets/workforce/workforce-manufacturing.jpg';
 import trainingPeopleImg from '../assets/sectors/education-classroom-teacher.jpg';
 import whyNexaagenImg from '../assets/qhse/qhse-safety-audit.jpg';
 
@@ -515,7 +514,7 @@ export default function AboutUs() {
                   loading="lazy"
                   className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#0A1633]/90 via-[#0A1633]/25 to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#240046]/90 via-[#240046]/25 to-transparent" />
                 <div className="absolute inset-x-0 bottom-0 p-4 text-left">
                   <div className="text-sm font-bold text-white">{item.title}</div>
                   <div className="text-[11px] text-[#E5C158]">{item.subtitle}</div>
@@ -654,7 +653,7 @@ export default function AboutUs() {
                   loading="lazy"
                   className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#0A1633]/90 via-[#0A1633]/25 to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#240046]/90 via-[#240046]/25 to-transparent" />
                 <div className="absolute inset-x-0 bottom-0 p-3 text-center">
                   <span className="text-xs font-bold text-white leading-tight">
                     {sec.title}
@@ -699,10 +698,6 @@ export default function AboutUs() {
         </div>
       </section>
 
-      <ContactForm
-        title="Connect With NEXAAGEN"
-        subtitle="Share your workforce or facility support requirements with our Hyderabad team."
-      />
     </div>
   );
 }

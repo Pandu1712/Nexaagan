@@ -247,7 +247,7 @@ export default function VisionMission() {
               Best Strategy Mission Fuel
             </h2>
             <p className="text-slate-200 text-sm sm:text-base lg:text-lg leading-relaxed font-normal">
-              Our mission’s <span className="font-bold text-white">BEST strategy and ethos</span> addresses five critical areas of concern that industry leaders highlight in reference to facilities management and services: <span className="text-[#FF5722] font-semibold">Experience, Productivity, Practices, Resilience, and Outcomes</span>.
+              Our mission’s <span className="font-bold text-white">BEST strategy and ethos</span> addresses five critical areas of concern that industry leaders highlight in reference to facilities management and services: <span className="text-brand-orange font-semibold">Experience, Productivity, Practices, Resilience, and Outcomes</span>.
             </p>
           </div>
         </div>
@@ -458,7 +458,7 @@ export default function VisionMission() {
             <div className="pt-2">
               <Link
                 to="/about"
-                className="inline-flex items-center justify-center px-8 py-3.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300"
+                className="inline-flex items-center justify-center px-8 py-3.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/25 transition-all duration-300"
               >
                 <span>Read More on Group CEO’s Best Approach</span>
               </Link>
@@ -482,7 +482,7 @@ export default function VisionMission() {
 
           {/* Floating White Quote Card on Left */}
           <div className="relative z-10 max-w-xl bg-white/95 backdrop-blur-md rounded-3xl p-5 sm:p-8 shadow-2xl border border-white/40 space-y-4">
-            <Quote className="w-8 h-8 text-[#FF5722] opacity-80" />
+            <Quote className="w-8 h-8 text-brand-orange opacity-80" />
 
             <p className="text-slate-800 text-sm sm:text-base lg:text-lg leading-relaxed font-normal">
               “We’re in the business of outcomes, and the services we provide help deliver the best outcomes for people. That’s our purpose. We make people and places the best they can be, and we do it because we want the people in those places to thrive.”
@@ -492,7 +492,7 @@ export default function VisionMission() {
               <img
                 src={img.emblem}
                 alt="Rob Legge"
-                className="w-12 h-12 rounded-full object-cover border-2 border-[#FF5722]"
+                className="w-12 h-12 rounded-full object-cover border-2 border-[#C59B27]"
               />
               <div>
                 <h4 className="text-sm font-heading font-bold text-slate-900">
@@ -527,7 +527,7 @@ export default function VisionMission() {
             <div
               key={story.id}
               onClick={() => setSelectedStory(story)}
-              className="bg-white rounded-3xl border border-slate-100 hover:border-orange-200 overflow-hidden shadow-[0_2px_12px_rgba(0,0,0,0.04)] hover:shadow-xl transition-all duration-300 flex flex-col justify-between cursor-pointer group"
+              className="bg-white rounded-3xl border border-slate-100 hover:border-amber-200 overflow-hidden shadow-[0_2px_12px_rgba(0,0,0,0.04)] hover:shadow-xl transition-all duration-300 flex flex-col justify-between cursor-pointer group"
             >
               <div>
                 <div className="relative aspect-[16/10] w-full overflow-hidden bg-slate-100">
@@ -542,14 +542,14 @@ export default function VisionMission() {
                   <span className="text-[11px] font-semibold text-slate-400 uppercase tracking-wider block">
                     {story.tags}
                   </span>
-                  <h3 className="text-base sm:text-lg font-heading font-bold text-slate-900 group-hover:text-[#FF5722] transition-colors line-clamp-2">
+                  <h3 className="text-base sm:text-lg font-heading font-bold text-slate-900 group-hover:text-brand-orange transition-colors line-clamp-2">
                     {story.title}
                   </h3>
                 </div>
               </div>
 
               <div className="px-6 pb-6 pt-2">
-                <span className="text-xs font-semibold text-[#EA580C] underline decoration-[#EA580C]/40 underline-offset-4 group-hover:decoration-[#EA580C] inline-flex items-center gap-1">
+                <span className="text-xs font-semibold text-[#A8771F] underline decoration-[#A8771F]/40 underline-offset-4 group-hover:decoration-[#A8771F] inline-flex items-center gap-1">
                   Read their story
                   <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
                 </span>
@@ -565,7 +565,7 @@ export default function VisionMission() {
       <section className="py-3 sm:py-5 container-custom">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
           {/* Card 1: Search by Sector */}
-          <div className="relative rounded-3xl overflow-hidden bg-[#0A192F] text-white p-6 sm:p-8 text-center shadow-xl flex flex-col justify-between space-y-4">
+          <div className="relative rounded-3xl overflow-hidden bg-[#240046] text-white p-6 sm:p-8 text-center shadow-xl flex flex-col justify-between space-y-4">
             <div
               className="absolute inset-0 opacity-20 pointer-events-none"
               style={{
@@ -586,7 +586,7 @@ export default function VisionMission() {
             <div className="relative z-10 pt-2">
               <Link
                 to="/sectors"
-                className="inline-flex items-center justify-center px-8 py-3 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/30 hover:scale-105 transition-all duration-300"
+                className="inline-flex items-center justify-center px-8 py-3 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/30 hover:scale-105 transition-all duration-300"
               >
                 <span>Search Sectors</span>
               </Link>
@@ -594,7 +594,7 @@ export default function VisionMission() {
           </div>
 
           {/* Card 2: Find Your Location */}
-          <div className="relative rounded-3xl overflow-hidden bg-[#0A192F] text-white p-6 sm:p-8 text-center shadow-xl flex flex-col justify-between space-y-4">
+          <div className="relative rounded-3xl overflow-hidden bg-[#240046] text-white p-6 sm:p-8 text-center shadow-xl flex flex-col justify-between space-y-4">
             <div
               className="absolute inset-0 opacity-20 pointer-events-none"
               style={{
@@ -615,7 +615,7 @@ export default function VisionMission() {
             <div className="relative z-10 pt-2">
               <Link
                 to="/a-z-of-spaces-and-places"
-                className="inline-flex items-center justify-center px-8 py-3 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/30 hover:scale-105 transition-all duration-300"
+                className="inline-flex items-center justify-center px-8 py-3 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/30 hover:scale-105 transition-all duration-300"
               >
                 <span>Search Locations</span>
               </Link>
@@ -647,7 +647,7 @@ export default function VisionMission() {
             </div>
 
             <div className="p-6 sm:p-8 space-y-4">
-              <span className="text-xs font-bold text-[#EA580C] uppercase tracking-wider block">
+              <span className="text-xs font-bold text-[#A8771F] uppercase tracking-wider block">
                 {selectedStory.tags}
               </span>
 
@@ -669,7 +669,7 @@ export default function VisionMission() {
                 <Link
                   to="/services"
                   onClick={() => setSelectedStory(null)}
-                  className="text-xs font-bold text-[#FF5722] hover:underline inline-flex items-center gap-1"
+                  className="text-xs font-bold text-brand-orange hover:underline inline-flex items-center gap-1"
                 >
                   <span>Explore Facilities Services</span>
                   <ArrowRight className="w-3.5 h-3.5" />

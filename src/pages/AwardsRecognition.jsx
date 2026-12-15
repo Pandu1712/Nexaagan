@@ -126,7 +126,7 @@ export default function AwardsRecognition() {
 
             <div className="space-y-4 text-slate-600 text-sm sm:text-base leading-relaxed font-normal">
               <p>
-                Industry awards play a pivotal role in recognising and celebrating our teams' hard work and dedication, who are committed to making people and places the best they can be. These accolades underscore our commitment to excellence and innovation, becoming the best we can be. Our award-winning teams show hard work and dedication and champion our <Link to="/true-values" className="font-semibold text-slate-900 underline decoration-orange-400 hover:text-brand-orange">TRUE Values</Link> in all they do.
+                Industry awards play a pivotal role in recognising and celebrating our teams' hard work and dedication, who are committed to making people and places the best they can be. These accolades underscore our commitment to excellence and innovation, becoming the best we can be. Our award-winning teams show hard work and dedication and champion our <Link to="/true-values" className="font-semibold text-slate-900 underline decoration-amber-400 hover:text-brand-orange">TRUE Values</Link> in all they do.
               </p>
 
               <p>
@@ -162,21 +162,21 @@ export default function AwardsRecognition() {
               {/* Accolade List */}
               <div className="pt-2 space-y-3">
                 <div className="flex items-center space-x-3 text-sm text-slate-800 font-medium">
-                  <div className="w-5 h-5 rounded-full bg-gradient-to-br from-[#FF5722] to-[#D8232A] text-white flex items-center justify-center shrink-0">
+                  <div className="w-5 h-5 rounded-full bg-gradient-to-br from-[#E5C158] to-[#C59B27] text-[#240046] flex items-center justify-center shrink-0">
                     <CheckCircle2 className="w-3.5 h-3.5" />
                   </div>
                   <span>Frontline Safety &amp; Zero-Incident Excellence</span>
                 </div>
 
                 <div className="flex items-center space-x-3 text-sm text-slate-800 font-medium">
-                  <div className="w-5 h-5 rounded-full bg-gradient-to-br from-[#FF5722] to-[#D8232A] text-white flex items-center justify-center shrink-0">
+                  <div className="w-5 h-5 rounded-full bg-gradient-to-br from-[#E5C158] to-[#C59B27] text-[#240046] flex items-center justify-center shrink-0">
                     <CheckCircle2 className="w-3.5 h-3.5" />
                   </div>
                   <span>Regulated Pharma &amp; Healthcare Audit Recognition</span>
                 </div>
 
                 <div className="flex items-center space-x-3 text-sm text-slate-800 font-medium">
-                  <div className="w-5 h-5 rounded-full bg-gradient-to-br from-[#FF5722] to-[#D8232A] text-white flex items-center justify-center shrink-0">
+                  <div className="w-5 h-5 rounded-full bg-gradient-to-br from-[#E5C158] to-[#C59B27] text-[#240046] flex items-center justify-center shrink-0">
                     <CheckCircle2 className="w-3.5 h-3.5" />
                   </div>
                   <span>Workplace Operations &amp; Employer Excellence</span>
@@ -231,14 +231,14 @@ export default function AwardsRecognition() {
             {/* Accolades List */}
             <div className="pt-2 space-y-3">
               <div className="flex items-center space-x-3 text-sm text-slate-800 font-medium">
-                <div className="w-5 h-5 rounded-full bg-gradient-to-br from-[#FF5722] to-[#D8232A] text-white flex items-center justify-center shrink-0">
+                <div className="w-5 h-5 rounded-full bg-gradient-to-br from-[#E5C158] to-[#C59B27] text-[#240046] flex items-center justify-center shrink-0">
                   <CheckCircle2 className="w-3.5 h-3.5" />
                 </div>
                 <span>2019 CFO Awards – Financial Innovation Project of the Year Award</span>
               </div>
 
               <div className="flex items-center space-x-3 text-sm text-slate-800 font-medium">
-                <div className="w-5 h-5 rounded-full bg-gradient-to-br from-[#FF5722] to-[#D8232A] text-white flex items-center justify-center shrink-0">
+                <div className="w-5 h-5 rounded-full bg-gradient-to-br from-[#E5C158] to-[#C59B27] text-[#240046] flex items-center justify-center shrink-0">
                   <CheckCircle2 className="w-3.5 h-3.5" />
                 </div>
                 <span>2019 Air Transport Awards – Best Airport Facilities Management Company</span>
@@ -269,35 +269,35 @@ export default function AwardsRecognition() {
               {/* 5 India Accolades */}
               <div className="pt-2 space-y-3">
                 <div className="flex items-start space-x-3 text-sm text-slate-800 font-medium">
-                  <div className="w-5 h-5 rounded-full bg-gradient-to-br from-[#FF5722] to-[#D8232A] text-white flex items-center justify-center shrink-0 mt-0.5">
+                  <div className="w-5 h-5 rounded-full bg-gradient-to-br from-[#E5C158] to-[#C59B27] text-[#240046] flex items-center justify-center shrink-0 mt-0.5">
                     <CheckCircle2 className="w-3.5 h-3.5" />
                   </div>
                   <span>2021 Seven Hills COVID Hospital – COVID Warriors Award</span>
                 </div>
 
                 <div className="flex items-start space-x-3 text-sm text-slate-800 font-medium">
-                  <div className="w-5 h-5 rounded-full bg-gradient-to-br from-[#FF5722] to-[#D8232A] text-white flex items-center justify-center shrink-0 mt-0.5">
+                  <div className="w-5 h-5 rounded-full bg-gradient-to-br from-[#E5C158] to-[#C59B27] text-[#240046] flex items-center justify-center shrink-0 mt-0.5">
                     <CheckCircle2 className="w-3.5 h-3.5" />
                   </div>
                   <span>2021 Hyderabad Cloud & Data Convention – Datacentre Service & Maintenance Award</span>
                 </div>
 
                 <div className="flex items-start space-x-3 text-sm text-slate-800 font-medium">
-                  <div className="w-5 h-5 rounded-full bg-gradient-to-br from-[#FF5722] to-[#D8232A] text-white flex items-center justify-center shrink-0 mt-0.5">
+                  <div className="w-5 h-5 rounded-full bg-gradient-to-br from-[#E5C158] to-[#C59B27] text-[#240046] flex items-center justify-center shrink-0 mt-0.5">
                     <CheckCircle2 className="w-3.5 h-3.5" />
                   </div>
                   <span>2021 CXO Virtual Tech Summit & Awards – CXO Innovation Award</span>
                 </div>
 
                 <div className="flex items-start space-x-3 text-sm text-slate-800 font-medium">
-                  <div className="w-5 h-5 rounded-full bg-gradient-to-br from-[#FF5722] to-[#D8232A] text-white flex items-center justify-center shrink-0 mt-0.5">
+                  <div className="w-5 h-5 rounded-full bg-gradient-to-br from-[#E5C158] to-[#C59B27] text-[#240046] flex items-center justify-center shrink-0 mt-0.5">
                     <CheckCircle2 className="w-3.5 h-3.5" />
                   </div>
                   <span>2021 Catalyst Company Awards | FITS Asia – Transformative Technology Company Award</span>
                 </div>
 
                 <div className="flex items-start space-x-3 text-sm text-slate-800 font-medium">
-                  <div className="w-5 h-5 rounded-full bg-gradient-to-br from-[#FF5722] to-[#D8232A] text-white flex items-center justify-center shrink-0 mt-0.5">
+                  <div className="w-5 h-5 rounded-full bg-gradient-to-br from-[#E5C158] to-[#C59B27] text-[#240046] flex items-center justify-center shrink-0 mt-0.5">
                     <CheckCircle2 className="w-3.5 h-3.5" />
                   </div>
                   <span>2021 Express Computer Awards – Innovation/IP Creation Category Award</span>
@@ -354,21 +354,21 @@ export default function AwardsRecognition() {
               {/* Accolades List */}
               <div className="pt-2 space-y-3">
                 <div className="flex items-start space-x-3 text-sm text-slate-800 font-medium">
-                  <div className="w-5 h-5 rounded-full bg-gradient-to-br from-[#FF5722] to-[#D8232A] text-white flex items-center justify-center shrink-0 mt-0.5">
+                  <div className="w-5 h-5 rounded-full bg-gradient-to-br from-[#E5C158] to-[#C59B27] text-[#240046] flex items-center justify-center shrink-0 mt-0.5">
                     <CheckCircle2 className="w-3.5 h-3.5" />
                   </div>
                   <span>2021 AMCHAM CSR Excellence Special Award Finalist for Sustainability, Diversity and Inclusion</span>
                 </div>
 
                 <div className="flex items-start space-x-3 text-sm text-slate-800 font-medium">
-                  <div className="w-5 h-5 rounded-full bg-gradient-to-br from-[#FF5722] to-[#D8232A] text-white flex items-center justify-center shrink-0 mt-0.5">
+                  <div className="w-5 h-5 rounded-full bg-gradient-to-br from-[#E5C158] to-[#C59B27] text-[#240046] flex items-center justify-center shrink-0 mt-0.5">
                     <CheckCircle2 className="w-3.5 h-3.5" />
                   </div>
                   <span>2021 AMCHAM CSR Excellence Recognition Award, Bronze Level</span>
                 </div>
 
                 <div className="flex items-start space-x-3 text-sm text-slate-800 font-medium">
-                  <div className="w-5 h-5 rounded-full bg-gradient-to-br from-[#FF5722] to-[#D8232A] text-white flex items-center justify-center shrink-0 mt-0.5">
+                  <div className="w-5 h-5 rounded-full bg-gradient-to-br from-[#E5C158] to-[#C59B27] text-[#240046] flex items-center justify-center shrink-0 mt-0.5">
                     <CheckCircle2 className="w-3.5 h-3.5" />
                   </div>
                   <span>2020 AMCHAM CSR Excellence Recognition Award</span>
@@ -403,7 +403,7 @@ export default function AwardsRecognition() {
             {/* Accolade */}
             <div className="pt-2">
               <div className="flex items-center space-x-3 text-sm text-slate-800 font-medium">
-                <div className="w-5 h-5 rounded-full bg-gradient-to-br from-[#FF5722] to-[#D8232A] text-white flex items-center justify-center shrink-0">
+                <div className="w-5 h-5 rounded-full bg-gradient-to-br from-[#E5C158] to-[#C59B27] text-[#240046] flex items-center justify-center shrink-0">
                   <CheckCircle2 className="w-3.5 h-3.5" />
                 </div>
                 <span>2021 RoSPA Silver Award</span>
@@ -448,7 +448,7 @@ export default function AwardsRecognition() {
             </div>
 
             <div className="p-6 sm:p-8 space-y-4">
-              <span className="text-xs font-bold text-[#EA580C] uppercase tracking-wider block">
+              <span className="text-xs font-bold text-[#A8771F] uppercase tracking-wider block">
                 {selectedArticle.tag}
               </span>
 
@@ -470,7 +470,7 @@ export default function AwardsRecognition() {
                 <Link
                   to="/news"
                   onClick={() => setSelectedArticle(null)}
-                  className="text-xs font-bold text-[#FF5722] hover:underline inline-flex items-center gap-1"
+                  className="text-xs font-bold text-brand-orange hover:underline inline-flex items-center gap-1"
                 >
                   <span>Explore More News & Media</span>
                   <ArrowRight className="w-3.5 h-3.5" />

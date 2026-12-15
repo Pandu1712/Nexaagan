@@ -14,7 +14,6 @@ import {
   TrendingDown,
 } from 'lucide-react';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
-import ContactForm from '../components/sections/ContactForm';
 import esgSolarImg from '../assets/esg/esg-solar-installation.jpg';
 import esgForestImg from '../assets/sectors/esg-environmental-forest.jpg';
 import { img } from '../data/imageLibrary';
@@ -356,23 +355,6 @@ export default function Environmental() {
             </Link>
           </div>
         </div>
-      </section>
-
-      {/* SECTION 8: INQUIRY / CONTACT SECTION */}
-      <section id="contact-form" className="py-4 sm:py-6">
-        <div className="container-custom space-y-2 mb-2 text-left">
-          <span className="inline-flex items-center px-3.5 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-[#F5E7C6] text-[#3B0764]">
-            Connect With Us
-          </span>
-          <h2 className="text-2xl sm:text-3xl font-heading font-bold text-[#3B0764] tracking-tight leading-tight">
-            Partner with NEXAAGEN for Net Zero &amp; Sustainability
-          </h2>
-          <p className="text-xs sm:text-sm text-[#4C2A69] max-w-2xl">
-            Learn how our energy management and zero-carbon facility solutions can help your organization reach its ESG milestones.
-          </p>
-        </div>
-
-        <ContactForm defaultService="Environmental & Net Zero Solutions" />
       </section>
     </div>
   );

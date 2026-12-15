@@ -239,7 +239,7 @@ export default function ManufacturingSectorContent() {
                   'Regionally consistent FM delivery with global governance and local expertise',
                 ].map((item, idx) => (
                   <div key={idx} className="flex items-start space-x-3.5">
-                    <span className="w-5 h-5 rounded-full bg-gradient-to-r from-[#FF5722] to-[#D8232A] flex items-center justify-center text-white flex-shrink-0 mt-0.5 shadow-sm">
+                    <span className="w-5 h-5 rounded-full bg-gradient-to-r from-[#E5C158] to-[#C59B27] flex items-center justify-center text-[#240046] flex-shrink-0 mt-0.5 shadow-sm">
                       <Check className="w-3 h-3 stroke-[3]" />
                     </span>
                     <span className="text-slate-700 text-xs sm:text-sm font-medium leading-snug">
@@ -290,8 +290,8 @@ export default function ManufacturingSectorContent() {
                     key={tab.id}
                     onClick={() => setActiveTab(tab.id)}
                     className={`px-5 sm:px-6 py-2.5 rounded-full text-xs sm:text-sm font-semibold whitespace-nowrap flex-shrink-0 transition-all duration-300 ${isActive
-                      ? 'bg-gradient-to-r from-[#FF5722] to-[#D8232A] text-white shadow-md shadow-orange-500/25'
-                      : 'bg-white text-slate-700 hover:text-brand-orange border border-slate-200/80 hover:border-orange-200'
+                      ? 'bg-gradient-to-r from-[#E5C158] to-[#C59B27] text-[#240046] shadow-md shadow-amber-500/25'
+                      : 'bg-white text-slate-700 hover:text-brand-orange border border-slate-200/80 hover:border-amber-200'
                       }`}
                   >
                     {tab.label}
@@ -706,7 +706,7 @@ export default function ManufacturingSectorContent() {
 
                   <button
                     type="submit"
-                    className="w-full sm:w-auto px-7 py-2.5 rounded-full text-white font-bold text-xs sm:text-sm bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:from-[#F4511E] hover:to-[#B71C1C] shadow-md hover:shadow-orange-500/25 transition-all duration-300 active:scale-[0.99] shrink-0"
+                    className="w-full sm:w-auto px-7 py-2.5 rounded-full text-[#240046] font-bold text-xs sm:text-sm bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:from-[#D9B24A] hover:to-[#A8771F] shadow-md hover:shadow-amber-500/25 transition-all duration-300 active:scale-[0.99] shrink-0"
                   >
                     Submit Form
                   </button>

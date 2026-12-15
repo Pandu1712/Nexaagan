@@ -151,7 +151,7 @@ export default function HeroCarousel() {
   }, [sectorIndex, paused, reduceMotion]);
 
   return (
-    <section className="relative w-full bg-white pb-8 sm:pb-10" aria-label="NEXAAGEN Hero Section">
+    <section className="hero-flush relative w-full bg-white pb-8 sm:pb-10" aria-label="NEXAAGEN Hero Section">
       <div className="relative w-full overflow-hidden bg-[#05010B]">
         <NetworkBackground reduceMotion={reduceMotion} />
 
@@ -173,7 +173,7 @@ export default function HeroCarousel() {
           {/* Eyebrow */}
           <motion.p
             {...fadeUp(0)}
-            className="inline-flex items-center gap-2.5 font-mono text-[11px] sm:text-xs uppercase tracking-[0.28em] text-white/60"
+            className="inline-flex items-center justify-center gap-2 sm:gap-2.5 font-mono text-[10px] sm:text-xs uppercase tracking-[0.16em] sm:tracking-[0.28em] text-white/60 text-center"
           >
             <span className="w-1.5 h-1.5 rounded-full bg-[#E5C158] shadow-[0_0_12px_#E5C158]" />
             Talent &middot; Training &middot; Workforce Deployment

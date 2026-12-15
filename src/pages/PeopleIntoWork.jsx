@@ -307,7 +307,7 @@ export default function PeopleIntoWork() {
             <div className="pt-2">
               <Link
                 to="/contact"
-                className="inline-flex items-center justify-center px-8 py-3.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300"
+                className="inline-flex items-center justify-center px-8 py-3.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/25 transition-all duration-300"
               >
                 <span>Contact Us</span>
               </Link>
@@ -323,10 +323,10 @@ export default function PeopleIntoWork() {
                   onClick={() => toggleFaq(idx)}
                   className="w-full flex items-center justify-between text-left group gap-4 focus:outline-none"
                 >
-                  <span className="text-base sm:text-lg font-heading font-medium text-slate-800 group-hover:text-[#FF5722] transition-colors">
+                  <span className="text-base sm:text-lg font-heading font-medium text-slate-800 group-hover:text-brand-orange transition-colors">
                     {faq.q}
                   </span>
-                  <div className="w-8 h-8 rounded-full border border-orange-200 text-[#FF5722] flex items-center justify-center flex-shrink-0 group-hover:border-[#FF5722] transition-colors">
+                  <div className="w-8 h-8 rounded-full border border-amber-200 text-brand-orange flex items-center justify-center flex-shrink-0 group-hover:border-[#C59B27] transition-colors">
                     {openFaq === idx ? (
                       <span className="text-lg leading-none font-light">−</span>
                     ) : (
@@ -381,7 +381,7 @@ export default function PeopleIntoWork() {
       {/* SECTION 7: CONNECT WITH YOUR LOCAL TEAM BANNER (Screenshot 7)             */}
       {/* ========================================================================= */}
       <section className="py-3 sm:py-5 container-custom">
-        <div className="relative rounded-3xl overflow-hidden bg-[#0A192F] text-white p-6 sm:p-10 lg:p-12 text-center shadow-2xl">
+        <div className="relative rounded-3xl overflow-hidden bg-[#240046] text-white p-6 sm:p-10 lg:p-12 text-center shadow-2xl">
           {/* Subtle Dot Grid Watermark */}
           <div
             className="absolute inset-0 opacity-20 pointer-events-none"
@@ -407,7 +407,7 @@ export default function PeopleIntoWork() {
             <div className="pt-4">
               <Link
                 to="/a-z-of-spaces-and-places"
-                className="inline-flex items-center justify-center px-8 py-3.5 rounded-full font-heading font-bold text-sm text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/30 hover:scale-105 transition-all duration-300"
+                className="inline-flex items-center justify-center px-8 py-3.5 rounded-full font-heading font-bold text-sm text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/30 hover:scale-105 transition-all duration-300"
               >
                 <span>Global Locations</span>
               </Link>
@@ -436,7 +436,7 @@ export default function PeopleIntoWork() {
             <div
               key={item.id}
               onClick={() => setSelectedArticle(item)}
-              className="bg-white rounded-3xl border border-slate-100 hover:border-orange-200 overflow-hidden shadow-[0_2px_12px_rgba(0,0,0,0.04)] hover:shadow-xl transition-all duration-300 flex flex-col cursor-pointer group"
+              className="bg-white rounded-3xl border border-slate-100 hover:border-amber-200 overflow-hidden shadow-[0_2px_12px_rgba(0,0,0,0.04)] hover:shadow-xl transition-all duration-300 flex flex-col cursor-pointer group"
             >
               <div className="relative aspect-[16/9] w-full overflow-hidden bg-slate-100">
                 <img
@@ -444,14 +444,14 @@ export default function PeopleIntoWork() {
                   alt={item.title}
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
-                <div className="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-[11px] font-bold text-[#EA580C] uppercase tracking-wider shadow-sm">
+                <div className="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-[11px] font-bold text-[#A8771F] uppercase tracking-wider shadow-sm">
                   {item.tag}
                 </div>
               </div>
 
               <div className="p-6 sm:p-7 flex-1 flex flex-col justify-between space-y-4">
                 <div className="space-y-2.5">
-                  <h3 className="text-base sm:text-lg font-heading font-bold text-slate-900 group-hover:text-[#FF5722] transition-colors line-clamp-2">
+                  <h3 className="text-base sm:text-lg font-heading font-bold text-slate-900 group-hover:text-brand-orange transition-colors line-clamp-2">
                     {item.title}
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-500 line-clamp-2 leading-relaxed">
@@ -461,7 +461,7 @@ export default function PeopleIntoWork() {
 
                 <div className="pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-400">
                   <div className="flex items-center space-x-2">
-                    <div className="w-6 h-6 rounded-full bg-slate-100 text-[#0A192F] font-bold text-[10px] flex items-center justify-center">
+                    <div className="w-6 h-6 rounded-full bg-slate-100 text-[#240046] font-bold text-[10px] flex items-center justify-center">
                       N
                     </div>
                     <span className="font-medium text-slate-600">{item.author}</span>
@@ -494,7 +494,7 @@ export default function PeopleIntoWork() {
 
             <div className="p-6 sm:p-8 space-y-4">
               <div className="flex items-center justify-between text-xs text-slate-400">
-                <span className="px-3 py-1 rounded-full bg-orange-100 text-[#EA580C] font-bold uppercase tracking-wider">
+                <span className="px-3 py-1 rounded-full bg-amber-100 text-[#A8771F] font-bold uppercase tracking-wider">
                   {selectedArticle.tag}
                 </span>
                 <span>{selectedArticle.date}</span>
@@ -513,7 +513,7 @@ export default function PeopleIntoWork() {
                 <Link
                   to="/news"
                   onClick={() => setSelectedArticle(null)}
-                  className="text-xs font-bold text-[#FF5722] hover:underline inline-flex items-center gap-1"
+                  className="text-xs font-bold text-brand-orange hover:underline inline-flex items-center gap-1"
                 >
                   <span>Explore More News & Media</span>
                   <ArrowRight className="w-3.5 h-3.5" />

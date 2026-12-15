@@ -1,9 +1,9 @@
 // Configurable Technology Page Data for NEXAAGEN
 // Presents practical operational technology capabilities without inventing proprietary software, AI claims, or unconfirmed tech partnerships.
 
-import heroTechImg from '../assets/sectors/sector-data-centres.jpg';
-import approachImg from '../assets/sectors/sector-commercial.jpg';
-import smartInfraImg from '../assets/sectors/sector-manufacturing.jpg';
+import heroTechImg from '../assets/library/server-aisle.jpg';
+import approachImg from '../assets/news/world-fm-day-2026.jpg';
+import smartInfraImg from '../assets/hero/hero-slide-5.jpg';
 import workforceTechImg from '../assets/sectors/commercial-receptionist.jpg';
 import ctaTechImg from '../assets/qhse/qhse-safety-audit.jpg';
 

@@ -187,7 +187,7 @@ export default function RetailSectorContent() {
               <div>
                 <a
                   href="#contact-form"
-                  className="inline-flex items-center justify-center font-bold text-white px-7 py-3 rounded-full text-xs sm:text-sm bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:from-[#F4511E] hover:to-[#B71C1C] shadow-lg hover:shadow-orange-500/25 transition-all duration-300 ease-out active:scale-[0.98]"
+                  className="inline-flex items-center justify-center font-bold text-[#240046] px-7 py-3 rounded-full text-xs sm:text-sm bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:from-[#D9B24A] hover:to-[#A8771F] shadow-lg hover:shadow-amber-500/25 transition-all duration-300 ease-out active:scale-[0.98]"
                 >
                   Contact Our Retail Team
                 </a>
@@ -230,7 +230,7 @@ export default function RetailSectorContent() {
               <div className="pt-2">
                 <Link
                   to="/about"
-                  className="inline-flex items-center justify-center font-bold text-white px-7 py-3 rounded-full text-xs sm:text-sm bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:from-[#F4511E] hover:to-[#B71C1C] shadow-md hover:shadow-orange-500/25 transition-all duration-300 active:scale-[0.98]"
+                  className="inline-flex items-center justify-center font-bold text-[#240046] px-7 py-3 rounded-full text-xs sm:text-sm bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:from-[#D9B24A] hover:to-[#A8771F] shadow-md hover:shadow-amber-500/25 transition-all duration-300 active:scale-[0.98]"
                 >
                   Our Mission & Best Strategy
                 </Link>
@@ -251,7 +251,7 @@ export default function RetailSectorContent() {
                     <span className="text-slate-800 font-bold text-sm sm:text-base group-hover:text-brand-orange transition-colors">
                       {item.title}
                     </span>
-                    <span className="w-8 h-8 rounded-full border border-orange-200/80 flex items-center justify-center text-brand-orange group-hover:bg-brand-orange group-hover:text-white transition-all flex-shrink-0 ml-4">
+                    <span className="w-8 h-8 rounded-full border border-amber-200/80 flex items-center justify-center text-brand-orange group-hover:bg-brand-orange group-hover:text-white transition-all flex-shrink-0 ml-4">
                       {isOpen ? <Minus className="w-4 h-4" /> : <Plus className="w-4 h-4" />}
                     </span>
                   </button>
@@ -292,7 +292,7 @@ export default function RetailSectorContent() {
                     <span className="text-slate-800 font-bold text-sm sm:text-base group-hover:text-brand-orange transition-colors">
                       {item.title}
                     </span>
-                    <span className="w-8 h-8 rounded-full border border-orange-200/80 flex items-center justify-center text-brand-orange group-hover:bg-brand-orange group-hover:text-white transition-all flex-shrink-0 ml-4">
+                    <span className="w-8 h-8 rounded-full border border-amber-200/80 flex items-center justify-center text-brand-orange group-hover:bg-brand-orange group-hover:text-white transition-all flex-shrink-0 ml-4">
                       {isOpen ? <Minus className="w-4 h-4" /> : <Plus className="w-4 h-4" />}
                     </span>
                   </button>
@@ -329,7 +329,7 @@ export default function RetailSectorContent() {
               <div className="pt-2">
                 <a
                   href="#contact-form"
-                  className="inline-flex items-center justify-center font-bold text-white px-7 py-3 rounded-full text-xs sm:text-sm bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:from-[#F4511E] hover:to-[#B71C1C] shadow-md hover:shadow-orange-500/25 transition-all duration-300 active:scale-[0.98]"
+                  className="inline-flex items-center justify-center font-bold text-[#240046] px-7 py-3 rounded-full text-xs sm:text-sm bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:from-[#D9B24A] hover:to-[#A8771F] shadow-md hover:shadow-amber-500/25 transition-all duration-300 active:scale-[0.98]"
                 >
                   Contact Our Retail Team
                 </a>
@@ -375,7 +375,7 @@ export default function RetailSectorContent() {
                 'Sourcing products from sustainable and ethical suppliers, using materials that are environmentally friendly to ensure fair trade practices.',
               ].map((item, idx) => (
                 <div key={idx} className="flex items-start space-x-3.5">
-                  <span className="w-5 h-5 rounded-full bg-gradient-to-r from-[#FF5722] to-[#D8232A] flex items-center justify-center text-white flex-shrink-0 mt-0.5 shadow-sm">
+                  <span className="w-5 h-5 rounded-full bg-gradient-to-r from-[#E5C158] to-[#C59B27] flex items-center justify-center text-[#240046] flex-shrink-0 mt-0.5 shadow-sm">
                     <Check className="w-3 h-3 stroke-[3]" />
                   </span>
                   <span className="text-slate-700 text-xs sm:text-sm font-medium leading-relaxed">
@@ -388,7 +388,7 @@ export default function RetailSectorContent() {
             <div className="pt-2">
               <a
                 href="#esg-change"
-                className="inline-flex items-center justify-center font-bold text-white px-7 py-3 rounded-full text-xs sm:text-sm bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:from-[#F4511E] hover:to-[#B71C1C] shadow-md hover:shadow-orange-500/25 transition-all duration-300 active:scale-[0.98]"
+                className="inline-flex items-center justify-center font-bold text-[#240046] px-7 py-3 rounded-full text-xs sm:text-sm bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:from-[#D9B24A] hover:to-[#A8771F] shadow-md hover:shadow-amber-500/25 transition-all duration-300 active:scale-[0.98]"
               >
                 More on ESG
               </a>
@@ -417,7 +417,7 @@ export default function RetailSectorContent() {
             {accreditations.map((item, idx) => (
               <div
                 key={idx}
-                className="h-20 sm:h-24 bg-white rounded-2xl border border-slate-200/80 shadow-sm p-4 flex flex-col items-center justify-center hover:shadow-md hover:border-orange-200 transition-all group"
+                className="h-20 sm:h-24 bg-white rounded-2xl border border-slate-200/80 shadow-sm p-4 flex flex-col items-center justify-center hover:shadow-md hover:border-amber-200 transition-all group"
               >
                 <span className="font-heading font-extrabold text-base sm:text-lg text-slate-800 tracking-tight group-hover:text-brand-orange transition-colors">
                   {item.name}
@@ -524,7 +524,7 @@ export default function RetailSectorContent() {
                     <span className="text-slate-800 font-bold text-sm sm:text-[15px] leading-snug group-hover:text-brand-orange transition-colors pr-4">
                       {faq.question}
                     </span>
-                    <span className="w-7 h-7 rounded-full border border-orange-200/80 flex items-center justify-center text-brand-orange group-hover:bg-brand-orange group-hover:text-white transition-all flex-shrink-0 mt-0.5">
+                    <span className="w-7 h-7 rounded-full border border-amber-200/80 flex items-center justify-center text-brand-orange group-hover:bg-brand-orange group-hover:text-white transition-all flex-shrink-0 mt-0.5">
                       {isOpen ? <Minus className="w-3.5 h-3.5" /> : <Plus className="w-3.5 h-3.5" />}
                     </span>
                   </button>

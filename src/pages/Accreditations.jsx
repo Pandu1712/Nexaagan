@@ -115,9 +115,9 @@ export default function Accreditations() {
       service: 'Hard Services & HVAC',
       sector: 'Commercial & Corporate',
       description: 'BAFE scheme SP203-1 accredited for fire detection and fire alarm systems design, installation, commissioning, and maintenance.',
-      accentColor: '#1A237E',
+      accentColor: '#240046',
       renderLogo: () => (
-        <div className="bg-[#1A237E] text-white p-2 rounded text-center">
+        <div className="bg-[#240046] text-white p-2 rounded text-center">
           <div className="font-heading font-black text-xl tracking-wider leading-none">BAFE</div>
           <span className="text-[7px] font-bold block uppercase tracking-tighter text-red-400 mt-0.5">Fire Safety Register</span>
         </div>
@@ -154,7 +154,7 @@ export default function Accreditations() {
       description: 'Building Engineering Services Association technical member ensuring ventilation hygiene and MEP engineering standards.',
       accentColor: '#303F9F',
       renderLogo: () => (
-        <div className="bg-[#1A237E] text-white px-3 py-2 rounded-lg text-center">
+        <div className="bg-[#240046] text-white px-3 py-2 rounded-lg text-center">
           <span className="font-heading font-black text-lg tracking-tight block">BESA</span>
           <span className="text-[6px] uppercase tracking-tighter text-slate-300 block">Building Engineering Services</span>
         </div>
@@ -563,7 +563,7 @@ export default function Accreditations() {
       description: 'Compliant with India DPDP Act 2023 and ISO 27001 standards upholding strict visitor data protection and privacy.',
       accentColor: '#0D47A1',
       renderLogo: () => (
-        <div className="bg-[#0B1B3D] text-white px-3 py-1.5 rounded">
+        <div className="bg-[#3B0764] text-white px-3 py-1.5 rounded">
           <span className="font-heading font-black text-xl tracking-tight">ico.</span>
         </div>
       )
@@ -699,7 +699,7 @@ export default function Accreditations() {
       service: 'Security',
       sector: 'Aviation',
       description: 'Joint Security and Resilience Centre industry contributor for national infrastructure security and threat intelligence.',
-      accentColor: '#1A237E',
+      accentColor: '#240046',
       renderLogo: () => (
         <span className="font-heading font-black text-lg text-slate-800 tracking-tight">JSaRC</span>
       )
@@ -896,7 +896,7 @@ export default function Accreditations() {
                 <select
                   value={selectedType}
                   onChange={(e) => setSelectedType(e.target.value)}
-                  className="w-full appearance-none bg-white border border-slate-300 rounded-xl px-4 py-2 text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#FF5722] cursor-pointer pr-10 shadow-xs"
+                  className="w-full appearance-none bg-white border border-slate-300 rounded-xl px-4 py-2 text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#C59B27] cursor-pointer pr-10 shadow-xs"
                 >
                   {typeOptions.map((opt) => (
                     <option key={opt} value={opt}>
@@ -917,7 +917,7 @@ export default function Accreditations() {
                 <select
                   value={selectedService}
                   onChange={(e) => setSelectedService(e.target.value)}
-                  className="w-full appearance-none bg-white border border-slate-300 rounded-xl px-4 py-2 text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#FF5722] cursor-pointer pr-10 shadow-xs"
+                  className="w-full appearance-none bg-white border border-slate-300 rounded-xl px-4 py-2 text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#C59B27] cursor-pointer pr-10 shadow-xs"
                 >
                   {serviceOptions.map((opt) => (
                     <option key={opt} value={opt}>
@@ -938,7 +938,7 @@ export default function Accreditations() {
                 <select
                   value={selectedSector}
                   onChange={(e) => setSelectedSector(e.target.value)}
-                  className="w-full appearance-none bg-white border border-slate-300 rounded-xl px-4 py-2 text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#FF5722] cursor-pointer pr-10 shadow-xs"
+                  className="w-full appearance-none bg-white border border-slate-300 rounded-xl px-4 py-2 text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#C59B27] cursor-pointer pr-10 shadow-xs"
                 >
                   {sectorOptions.map((opt) => (
                     <option key={opt} value={opt}>
@@ -962,7 +962,7 @@ export default function Accreditations() {
                     value={searchQuery}
                     onChange={(e) => setSearchQuery(e.target.value)}
                     placeholder="Search accreditations..."
-                    className="w-full bg-white border border-slate-300 rounded-xl px-3.5 py-2 text-sm font-medium text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-[#FF5722] shadow-xs"
+                    className="w-full bg-white border border-slate-300 rounded-xl px-3.5 py-2 text-sm font-medium text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-[#C59B27] shadow-xs"
                   />
                   {searchQuery && (
                     <button
@@ -977,7 +977,7 @@ export default function Accreditations() {
 
                 <button
                   type="button"
-                  className="px-5 py-2 rounded-xl font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-md transition-all cursor-pointer flex-shrink-0"
+                  className="px-5 py-2 rounded-xl font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-md transition-all cursor-pointer flex-shrink-0"
                 >
                   Search
                 </button>
@@ -1001,7 +1001,7 @@ export default function Accreditations() {
                   setSelectedSector('Showing All');
                   setSearchQuery('');
                 }}
-                className="text-[#FF5722] hover:underline font-bold"
+                className="text-brand-orange hover:underline font-bold"
               >
                 Clear all filters
               </button>
@@ -1019,7 +1019,7 @@ export default function Accreditations() {
                 <div className="w-full h-full flex items-center justify-center group-hover:scale-105 transition-transform duration-300">
                   {item.renderLogo ? item.renderLogo() : (
                     <div className="flex flex-col items-center">
-                      <Award className="w-8 h-8 text-[#FF5722] mb-1" />
+                      <Award className="w-8 h-8 text-brand-orange mb-1" />
                       <span className="font-heading font-bold text-xs text-slate-800">{item.name}</span>
                     </div>
                   )}
@@ -1049,7 +1049,7 @@ export default function Accreditations() {
                   setSelectedSector('Showing All');
                   setSearchQuery('');
                 }}
-                className="mt-4 px-6 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A]"
+                className="mt-4 px-6 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27]"
               >
                 Reset Filters
               </button>
@@ -1066,7 +1066,7 @@ export default function Accreditations() {
             <div className="grid grid-cols-2 gap-3 sm:gap-5">
               {/* Card 1: Revenue / Growth */}
               <div className="p-5 rounded-3xl bg-[#FAF9F6] border border-slate-200/70 shadow-xs space-y-1.5">
-                <div className="w-8 h-8 rounded-full bg-orange-100/80 text-[#FF5722] flex items-center justify-center">
+                <div className="w-8 h-8 rounded-full bg-amber-100/80 text-brand-orange flex items-center justify-center">
                   <TrendingUp className="w-4 h-4" />
                 </div>
                 <div className="text-2xl sm:text-3xl font-heading font-black text-slate-900 tracking-tight">
@@ -1079,7 +1079,7 @@ export default function Accreditations() {
 
               {/* Card 2: Combined Years */}
               <div className="p-5 rounded-3xl bg-[#FAF9F6] border border-slate-200/70 shadow-xs space-y-1.5">
-                <div className="w-8 h-8 rounded-full bg-orange-100/80 text-[#FF5722] flex items-center justify-center">
+                <div className="w-8 h-8 rounded-full bg-amber-100/80 text-brand-orange flex items-center justify-center">
                   <Clock className="w-4 h-4" />
                 </div>
                 <div className="text-2xl sm:text-3xl font-heading font-black text-slate-900 tracking-tight">
@@ -1092,7 +1092,7 @@ export default function Accreditations() {
 
               {/* Card 3: Customers */}
               <div className="p-5 rounded-3xl bg-[#FAF9F6] border border-slate-200/70 shadow-xs space-y-1.5">
-                <div className="w-8 h-8 rounded-full bg-orange-100/80 text-[#FF5722] flex items-center justify-center">
+                <div className="w-8 h-8 rounded-full bg-amber-100/80 text-brand-orange flex items-center justify-center">
                   <Building2 className="w-4 h-4" />
                 </div>
                 <div className="text-2xl sm:text-3xl font-heading font-black text-slate-900 tracking-tight">
@@ -1105,7 +1105,7 @@ export default function Accreditations() {
 
               {/* Card 4: Global Colleagues */}
               <div className="p-5 rounded-3xl bg-[#FAF9F6] border border-slate-200/70 shadow-xs space-y-1.5">
-                <div className="w-8 h-8 rounded-full bg-orange-100/80 text-[#FF5722] flex items-center justify-center">
+                <div className="w-8 h-8 rounded-full bg-amber-100/80 text-brand-orange flex items-center justify-center">
                   <Globe2 className="w-4 h-4" />
                 </div>
                 <div className="text-2xl sm:text-3xl font-heading font-black text-slate-900 tracking-tight">
@@ -1162,7 +1162,7 @@ export default function Accreditations() {
           <div className="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-slate-100 space-y-5">
             <div className="flex items-center justify-between pb-3 border-b border-slate-100">
               <div className="flex items-center space-x-3">
-                <div className="w-10 h-10 rounded-xl bg-orange-100/80 text-[#FF5722] flex items-center justify-center font-bold">
+                <div className="w-10 h-10 rounded-xl bg-amber-100/80 text-brand-orange flex items-center justify-center font-bold">
                   <ShieldCheck className="w-5 h-5" />
                 </div>
                 <div>
@@ -1201,7 +1201,7 @@ export default function Accreditations() {
               <Link
                 to="/contact"
                 onClick={() => setActiveModalItem(null)}
-                className="inline-flex items-center text-xs font-bold text-[#FF5722] hover:text-[#D8232A]"
+                className="inline-flex items-center text-xs font-bold text-brand-orange hover:text-brand-orange"
               >
                 <span>Request compliance proof</span>
                 <ArrowRight className="w-3.5 h-3.5 ml-1" />

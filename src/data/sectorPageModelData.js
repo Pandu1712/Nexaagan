@@ -14,6 +14,12 @@ import educationHeroImg from '../assets/sectors/sector-education.jpg';
 import retailHeroImg from '../assets/hero/hero-retail-active.jpg';
 
 import nurseCareImg from '../assets/nurses/nurse-patient-care.jpg';
+import nurseStethoscopeImg from '../assets/nurses/nurse-scrubs-stethoscope.jpg';
+import clinicalEquipmentRoomImg from '../assets/nurses/nurses-hospital-station.jpg';
+import pharmacyTabletsImg from '../assets/pharma/pharma-lab-formulation.jpg';
+import hotelReceptionLoungeImg from '../assets/hotel/hotel-reception-lounge.jpg';
+import hotelRoomTurndownImg from '../assets/housekeeping/housekeeping-hotel-room.jpg';
+import ppeCleanerImg from '../assets/housekeeping/housekeeping-commercial-cleaner.jpg';
 import pharmaBiotechImg from '../assets/pharma/pharma-biotech-facility.jpg';
 import commercialReceptionistImg from '../assets/sectors/commercial-receptionist.jpg';
 
@@ -47,6 +53,7 @@ export const SECTOR_PAGE_MODELS = {
     heroSubtitle:
       'Reliable, trained and deployment-ready healthcare workforce for hospitals, clinics and healthcare facilities.',
     heroImage: healthcareHeroImg,
+    housekeepingImage: ppeCleanerImg,
     trustPillars: [
       'Institution Talent Sourcing',
       'Industry-Oriented Training',
@@ -66,7 +73,7 @@ export const SECTOR_PAGE_MODELS = {
       {
         title: 'Nursing Assistants',
         desc: 'Trained nursing aides supporting clinical teams and daily ward operations.',
-        image: img.healthcareWard,
+        image: nurseStethoscopeImg,
         to: '/services/hospital-facility-management',
       },
       {
@@ -84,7 +91,7 @@ export const SECTOR_PAGE_MODELS = {
       {
         title: 'Medical Equipment Technicians',
         desc: 'Skilled technicians supporting diagnostic, lab and clinical equipment upkeep.',
-        image: img.clinicalTech,
+        image: clinicalEquipmentRoomImg,
         to: '/services/hvac-electrical-mechanical-maintenance',
       },
       {
@@ -98,7 +105,7 @@ export const SECTOR_PAGE_MODELS = {
     sourcingChannels: [
       { title: 'Colleges & Universities', image: img.students },
       { title: 'Nursing & Allied Health Institutions', image: img.hospitalWard },
-      { title: 'Pharmacy Colleges', image: pharmaBiotechImg },
+      { title: 'Pharmacy Colleges', image: pharmacyTabletsImg },
       { title: 'Skill & Training Centers', image: img.trainingRoom },
     ],
     trainingCards: SHARED_TRAINING_CARDS,
@@ -127,7 +134,8 @@ export const SECTOR_PAGE_MODELS = {
     heroTitle: 'Hospitality Sector',
     heroSubtitle:
       'Trained bellboys, front-desk executives, room attendants and guest-relations staff for 5-star hotels and resorts.',
-    heroImage: hospitalityHeroImg,
+    heroImage: hotelReceptionLoungeImg,
+    housekeepingImage: img.dustMop,
     trustPillars: [
       'Hospitality Academy Sourcing',
       '5-Star Etiquette Training',
@@ -177,14 +185,14 @@ export const SECTOR_PAGE_MODELS = {
     ],
     howHeading: 'How We Source & Deploy Hospitality Staff',
     sourcingChannels: [
-      { title: 'Hotel Management Institutes', image: img.hotelLobby },
-      { title: 'Hospitality Academies', image: hospitalityLoungeImg },
+      { title: 'Hotel Management Institutes', image: img.chef },
+      { title: 'Hospitality Academies', image: img.barista },
       { title: 'ITI Technical Institutes', image: img.apprentices },
       { title: 'Skill & Training Centers', image: img.trainingRoom },
     ],
     trainingCards: [
-      { title: 'Guest Etiquette & Grooming', image: hospitalityLoungeImg },
-      { title: 'Hands-on Room & Bell Desk Drills', image: img.hotelRoom },
+      { title: 'Guest Etiquette & Grooming', image: img.mentoring },
+      { title: 'Hands-on Room & Bell Desk Drills', image: hotelRoomTurndownImg },
       { title: 'Communication & Workplace Skills', image: img.presentation },
     ],
     uniformShowcase: {
@@ -213,6 +221,7 @@ export const SECTOR_PAGE_MODELS = {
     heroSubtitle:
       'Skilled plant technicians, cGMP cleanroom operators and industrial housekeeping teams for factories and pharma sites.',
     heroImage: manufacturingHeroImg,
+    housekeepingImage: ppeCleanerImg,
     trustPillars: [
       'ITI & Pharma College Sourcing',
       'cGMP & Industrial Safety Training',
@@ -226,13 +235,13 @@ export const SECTOR_PAGE_MODELS = {
       {
         title: 'Production Operators',
         desc: 'Trained assembly-line and production-floor operators for continuous shift output.',
-        image: manufacturingHeroImg,
+        image: img.plantLaptop,
         to: '/services/industrial-commercial-facility-management',
       },
       {
         title: 'ITI Technicians',
         desc: 'Institute-certified ITI trade specialists ready for shop-floor and equipment operations.',
-        image: pharmaHeroImg,
+        image: img.electricianWiring,
         to: '/services/hvac-electrical-mechanical-maintenance',
       },
       {
@@ -256,7 +265,7 @@ export const SECTOR_PAGE_MODELS = {
       {
         title: 'Industrial Housekeeping',
         desc: '5S shop-floor cleaning, machine-bay upkeep and warehouse sanitisation crews.',
-        image: img.mallCleaning,
+        image: img.dustMop,
         to: '/services/cleaning-sanitisation-hygiene',
       },
     ],
@@ -298,6 +307,7 @@ export const SECTOR_PAGE_MODELS = {
     heroSubtitle:
       'Mission-critical MEP engineers, UPS/chiller operators and contamination-control teams for Tier III & IV facilities.',
     heroImage: dataCentresHeroImg,
+    housekeepingImage: img.dustMop,
     trustPillars: [
       'Technical Institute Sourcing',
       'Zero-Downtime Protocol Training',
@@ -311,7 +321,7 @@ export const SECTOR_PAGE_MODELS = {
       {
         title: 'Data Centre Operators',
         desc: '24/7 command-centre operators monitoring DCIM, BMS alarms and shift handovers.',
-        image: dataCentresHeroImg,
+        image: img.controlRoom,
         to: '/services/integrated-facility-management',
       },
       {
@@ -335,7 +345,7 @@ export const SECTOR_PAGE_MODELS = {
       {
         title: 'Facility Technicians',
         desc: 'Multi-skilled facility technicians maintaining access, fire-safety and site upkeep.',
-        image: img.controlRoom,
+        image: img.plantLaptop,
         to: '/services/consultancy-facility-operations',
       },
     ],
@@ -347,8 +357,8 @@ export const SECTOR_PAGE_MODELS = {
       { title: 'Skill & Training Centers', image: img.trainingRoom },
     ],
     trainingCards: [
-      { title: 'Tier III/IV Uptime Protocols', image: dataCentresHeroImg },
-      { title: 'Hands-on Switchgear & Cooling', image: img.switchgear },
+      { title: 'Tier III/IV Uptime Protocols', image: img.serverAisle },
+      { title: 'Hands-on Switchgear & Cooling', image: img.electricianWiring },
       { title: 'Communication & Shift Handover', image: img.presentation },
     ],
     uniformShowcase: {
@@ -377,6 +387,7 @@ export const SECTOR_PAGE_MODELS = {
     heroSubtitle:
       'Security-vetted terminal housekeeping, VIP lounge hospitality and airside technical support for airports.',
     heroImage: aviationHeroImg,
+    housekeepingImage: img.retailCleaning,
     trustPillars: [
       'Accredited Institute Sourcing',
       'Aviation Hygiene & Etiquette',
@@ -390,13 +401,13 @@ export const SECTOR_PAGE_MODELS = {
       {
         title: 'Ground Support Staff',
         desc: 'Security-cleared ramp, baggage-trolley and turnaround support crews.',
-        image: aviationHeroImg,
+        image: img.aircraftAtGate,
         to: '/services/integrated-facility-management',
       },
       {
         title: 'Terminal Housekeeping',
         desc: '24/7 concourse, boarding-gate and high-traffic washroom sanitisation teams.',
-        image: img.mallCleaning,
+        image: img.disinfection,
         to: '/services/cleaning-sanitisation-hygiene',
       },
       {
@@ -408,7 +419,7 @@ export const SECTOR_PAGE_MODELS = {
       {
         title: 'Customer Support',
         desc: 'Uniformed lounge hosts, helpdesk and passenger-assistance staff.',
-        image: hospitalityLoungeImg,
+        image: img.airportLounge,
         to: '/services/front-of-house-concierge',
       },
       {
@@ -426,7 +437,7 @@ export const SECTOR_PAGE_MODELS = {
       { title: 'Skill & Training Centers', image: img.trainingRoom },
     ],
     trainingCards: [
-      { title: 'Airport Security & Safety Induction', image: aviationHeroImg },
+      { title: 'Airport Security & Safety Induction', image: img.airportConcourse },
       { title: 'Hands-on Terminal Hygiene', image: img.surfaceCleaning },
       { title: 'Passenger Care & Communication', image: img.presentation },
     ],
@@ -456,6 +467,7 @@ export const SECTOR_PAGE_MODELS = {
     heroSubtitle:
       'Polished corporate receptionists, office housekeeping and BMS/MEP engineers for modern business parks.',
     heroImage: commercialHeroImg,
+    housekeepingImage: ppeCleanerImg,
     trustPillars: [
       'College & Institute Sourcing',
       'Corporate Etiquette Training',
@@ -506,14 +518,14 @@ export const SECTOR_PAGE_MODELS = {
     howHeading: 'How We Source & Deploy Commercial Staff',
     sourcingChannels: [
       { title: 'Colleges & Universities', image: img.students },
-      { title: 'Hospitality & Front-Desk Academies', image: commercialReceptionistImg },
+      { title: 'Hospitality & Front-Desk Academies', image: img.classroom },
       { title: 'ITI Technical Institutes', image: img.apprentices },
       { title: 'Skill & Training Centers', image: img.trainingRoom },
     ],
     trainingCards: [
-      { title: 'Workplace & SOP Training', image: img.trainingRoom },
-      { title: 'Hands-on Facility Operations', image: img.mallCleaning },
-      { title: 'Communication & Client Etiquette', image: commercialReceptionistImg },
+      { title: 'Workplace & SOP Training', image: img.teamBriefing },
+      { title: 'Hands-on Facility Operations', image: img.dustMop },
+      { title: 'Communication & Client Etiquette', image: img.handshake },
     ],
     uniformShowcase: {
       title: 'Corporate & Grade-A Office Uniforms',
@@ -541,6 +553,7 @@ export const SECTOR_PAGE_MODELS = {
     heroSubtitle:
       'Background-verified campus housekeeping, hostel support, lab attendants and maintenance staff for institutions.',
     heroImage: educationHeroImg,
+    housekeepingImage: ppeCleanerImg,
     trustPillars: [
       'Verified Campus Sourcing',
       'Child-Safe & SOP Training',
@@ -596,8 +609,8 @@ export const SECTOR_PAGE_MODELS = {
       { title: 'Skill & Training Centers', image: img.trainingRoom },
     ],
     trainingCards: [
-      { title: 'Campus Safety & Hygiene Training', image: img.trainingRoom },
-      { title: 'Hands-on Maintenance & Grounds', image: img.groundsMower },
+      { title: 'Campus Safety & Hygiene Training', image: img.teamBriefing },
+      { title: 'Hands-on Maintenance & Grounds', image: img.planting },
       { title: 'Communication & Student Support', image: img.presentation },
     ],
     uniformShowcase: {
@@ -626,6 +639,7 @@ export const SECTOR_PAGE_MODELS = {
     heroSubtitle:
       'High-visibility mall housekeeping, customer helpdesk and retail engineering teams for shopping centres.',
     heroImage: retailHeroImg,
+    housekeepingImage: ppeCleanerImg,
     trustPillars: [
       'Retail & Service Sourcing',
       'Peak-Hour Operations Training',
@@ -639,7 +653,7 @@ export const SECTOR_PAGE_MODELS = {
       {
         title: 'Mall Housekeeping Staff',
         desc: 'Uniformed operators keeping marble floors and glass railings spotless.',
-        image: retailHeroImg,
+        image: img.dustMop,
         to: '/services/cleaning-sanitisation-hygiene',
       },
       {
@@ -676,13 +690,13 @@ export const SECTOR_PAGE_MODELS = {
     howHeading: 'How We Source & Deploy Retail Staff',
     sourcingChannels: [
       { title: 'Colleges & Universities', image: img.students },
-      { title: 'Retail & Hospitality Institutes', image: commercialReceptionistImg },
+      { title: 'Retail & Hospitality Institutes', image: img.classroom },
       { title: 'ITI Technical Institutes', image: img.apprentices },
       { title: 'Skill & Training Centers', image: img.trainingRoom },
     ],
     trainingCards: [
-      { title: 'Shopper Experience & SOP Training', image: img.trainingRoom },
-      { title: 'Hands-on Scrubber & Mall Care', image: retailHeroImg },
+      { title: 'Shopper Experience & SOP Training', image: img.teamBriefing },
+      { title: 'Hands-on Scrubber & Mall Care', image: img.disinfection },
       { title: 'Communication & Helpdesk Skills', image: img.presentation },
     ],
     uniformShowcase: {

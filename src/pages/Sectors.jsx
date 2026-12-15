@@ -5,10 +5,9 @@ import { sectorsData } from '../data/sectorsData';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
 import PageHero from '../components/layout/PageHero';
 import SectionTitle from '../components/common/SectionTitle';
-import ContactForm from '../components/sections/ContactForm';
 import AnimatedCounter from '../components/common/AnimatedCounter';
 import MarketShiftSection from '../components/sections/MarketShiftSection';
-import sectorCommercialImg from '../assets/sectors/sector-commercial.jpg';
+import sectorCommercialImg from '../assets/hero/hero-slide-1.jpg';
 
 export default function Sectors() {
   const [searchQuery, setSearchQuery] = useState('');
@@ -156,11 +155,6 @@ export default function Sectors() {
       {/* India IFM Market Outlook */}
       <MarketShiftSection />
 
-      {/* Contact Form Section */}
-      <ContactForm
-        title="Consult Our Sector Specialists"
-        subtitle="Connect with our practice leaders to discuss service integration, SLA design, or upcoming tenders."
-      />
     </div>
   );
 }

@@ -51,7 +51,7 @@ export const newsData = [
     date: "09 Jul, 2026",
     readTime: "4 min read",
     author: "NEXAAGEN Team",
-    image: aviationServicesImg,
+    image: img.airportConcourse,
     content: "As India's aviation network expands exponentially, NEXAAGEN's integrated facility management powers world-class terminal operations, passenger comfort, and zero-downtime maintenance."
   },
   {
@@ -66,7 +66,7 @@ export const newsData = [
     date: "06 Jul, 2026",
     readTime: "4 min read",
     author: "NEXAAGEN Team",
-    image: sectorDataCentresImg,
+    image: img.dustMop,
     content: "Data centre commissioning requires an uncompromising standard of environmental cleanliness. Before delicate optical transceivers and hyperscale GPU clusters are energized, the physical room must be completely cleared of conductive sub-micron construction debris."
   },
   {

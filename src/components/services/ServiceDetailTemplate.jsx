@@ -14,7 +14,6 @@ import {
   SERVICE_DETAIL_MODELS,
   SHARED_DELIVERY_METHODOLOGY,
 } from '../../data/serviceDetailModelsData';
-import ContactForm from '../sections/ContactForm';
 
 export default function ServiceDetailTemplate({ service }) {
   const model =
@@ -308,11 +307,6 @@ export default function ServiceDetailTemplate({ service }) {
         </div>
       </section>
 
-      <ContactForm
-        title={`Request ${service.shortTitle || service.title}`}
-        subtitle={`Connect with our team to discuss ${service.title.toLowerCase()} requirements for your organisation.`}
-        defaultService={service.title}
-      />
     </div>
   );
 }

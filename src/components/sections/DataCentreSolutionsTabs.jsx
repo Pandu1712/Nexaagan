@@ -206,8 +206,8 @@ export default function DataCentreSolutionsTabs() {
                       onClick={() => setActiveTab(idx)}
                       className={`px-4 sm:px-5 lg:px-6 py-2.5 sm:py-3 rounded-full text-center transition-all duration-300 focus:outline-none whitespace-nowrap text-xs sm:text-[13px] lg:text-sm font-semibold flex-shrink-0 ${
                         isActive
-                          ? 'bg-gradient-to-r from-[#FF5722] to-[#D8232A] text-white shadow-md shadow-orange-500/25'
-                          : 'text-[#FF5722] hover:bg-orange-50/60'
+                          ? 'bg-gradient-to-r from-[#E5C158] to-[#C59B27] text-[#240046] shadow-md shadow-amber-500/25'
+                          : 'text-brand-orange hover:bg-amber-50/60'
                       }`}
                     >
                       <span>{tab.name}</span>

@@ -9,10 +9,10 @@ export default {
       colors: {
         brand: {
           navy: {
-            DEFAULT: '#0A224E', // Corporate Navy Blue (Primary)
-            dark: '#061533',    // Deep Executive Navy
-            light: '#173B7A',   // Elevated Navy
-            surface: '#F4F7FB', // Soft Navy-Tinted Surface
+            DEFAULT: '#3B0764', // Royal Purple (Primary)
+            dark: '#240046',    // Deep Royal Purple
+            light: '#5B1A9A',   // Elevated Purple
+            surface: '#F7F2FA', // Soft Purple-Tinted Surface
           },
           charcoal: {
             DEFAULT: '#1E293B', // Slate 800 Body Text
@@ -20,10 +20,11 @@ export default {
             light: '#64748B',   // Slate 500 Muted Text
           },
           orange: {
-            DEFAULT: '#E84A27',       // Corporate Orange-Red (Primary Accent)
-            gradientStart: '#FF5722', // Vibrant Orange-Red
-            gradientEnd: '#D8232A',   // Deep Crimson-Red
-            hover: '#C83516',         // Hover Accent
+            DEFAULT: '#A8771F',       // Antique Gold (Primary Accent, AA-readable on white)
+            light: '#F5E7C6',         // Champagne Tint
+            gradientStart: '#E5C158', // Bright Gold
+            gradientEnd: '#C59B27',   // Deep Gold
+            hover: '#8A6118',         // Hover Accent
           },
           surface: {
             DEFAULT: '#FFFFFF',
@@ -32,7 +33,7 @@ export default {
             border: '#E2E8F0',
           },
           accent: {
-            blue: '#173B7A',
+            blue: '#5B1A9A',
             emerald: '#0F766E',
           },
         },
@@ -44,17 +45,17 @@ export default {
         mono: ['"Inter"', 'system-ui', '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'Roboto', 'sans-serif'],
       },
       backgroundImage: {
-        'brand-gradient': 'linear-gradient(135deg, #FF5722 0%, #D8232A 100%)',
-        'brand-gradient-hover': 'linear-gradient(135deg, #F4511E 0%, #B71C1C 100%)',
-        'navy-gradient': 'linear-gradient(180deg, rgba(10,34,78,0.92) 0%, rgba(6,21,51,0.98) 100%)',
-        'hero-overlay': 'linear-gradient(90deg, rgba(6,21,51,0.90) 0%, rgba(10,34,78,0.68) 52%, rgba(6,21,51,0.28) 100%)',
-        'card-gradient': 'linear-gradient(180deg, #FFFFFF 0%, #F4F7FB 100%)',
+        'brand-gradient': 'linear-gradient(135deg, #E5C158 0%, #C59B27 100%)',
+        'brand-gradient-hover': 'linear-gradient(135deg, #D9B24A 0%, #A8771F 100%)',
+        'navy-gradient': 'linear-gradient(180deg, rgba(59,7,100,0.92) 0%, rgba(36,0,70,0.98) 100%)',
+        'hero-overlay': 'linear-gradient(90deg, rgba(26,0,51,0.90) 0%, rgba(59,7,100,0.68) 52%, rgba(26,0,51,0.28) 100%)',
+        'card-gradient': 'linear-gradient(180deg, #FFFFFF 0%, #F7F2FA 100%)',
       },
       boxShadow: {
-        'card-subtle': '0 4px 20px -2px rgba(10, 34, 78, 0.06)',
-        'card-hover': '0 16px 32px -4px rgba(10, 34, 78, 0.12)',
-        'dropdown': '0 12px 30px rgba(10, 34, 78, 0.14)',
-        'cta': '0 8px 20px -4px rgba(232, 74, 39, 0.32)',
+        'card-subtle': '0 4px 20px -2px rgba(59, 7, 100, 0.06)',
+        'card-hover': '0 16px 32px -4px rgba(59, 7, 100, 0.12)',
+        'dropdown': '0 12px 30px rgba(59, 7, 100, 0.14)',
+        'cta': '0 8px 20px -4px rgba(197, 155, 39, 0.40)',
       },
       borderRadius: {
         'xl': '0.875rem',

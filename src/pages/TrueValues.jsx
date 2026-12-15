@@ -418,7 +418,7 @@ NEXAAGEN installed building IoT telemetry sensors that automatically regulate ve
             </div>
 
             <div className="p-6 sm:p-8 space-y-5">
-              <span className="text-xs font-bold text-[#EA580C] uppercase tracking-wider block">
+              <span className="text-xs font-bold text-[#A8771F] uppercase tracking-wider block">
                 {selectedStory.category}
               </span>
 
@@ -427,14 +427,14 @@ NEXAAGEN installed building IoT telemetry sensors that automatically regulate ve
               </h2>
 
               {selectedStory.impact && (
-                <div className="p-4 rounded-2xl bg-orange-50 border border-orange-100">
+                <div className="p-4 rounded-2xl bg-amber-50 border border-amber-100">
                   <div className="flex items-start space-x-2.5">
-                    <CheckCircle2 className="w-5 h-5 text-[#FF5722] shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-5 h-5 text-brand-orange shrink-0 mt-0.5" />
                     <div>
-                      <h4 className="text-xs font-bold uppercase tracking-wider text-orange-950">
+                      <h4 className="text-xs font-bold uppercase tracking-wider text-amber-950">
                         Demonstrated Impact
                       </h4>
-                      <p className="text-xs sm:text-sm text-orange-900 font-medium mt-0.5">
+                      <p className="text-xs sm:text-sm text-amber-900 font-medium mt-0.5">
                         {selectedStory.impact}
                       </p>
                     </div>
@@ -456,7 +456,7 @@ NEXAAGEN installed building IoT telemetry sensors that automatically regulate ve
                 <Link
                   to="/contact"
                   onClick={() => setSelectedStory(null)}
-                  className="text-xs font-bold text-[#FF5722] hover:underline inline-flex items-center gap-1"
+                  className="text-xs font-bold text-brand-orange hover:underline inline-flex items-center gap-1"
                 >
                   <span>Discuss Your Project with Us</span>
                   <ArrowRight className="w-3.5 h-3.5" />
@@ -489,7 +489,7 @@ NEXAAGEN installed building IoT telemetry sensors that automatically regulate ve
             </div>
 
             <div className="p-6 sm:p-8 space-y-4">
-              <span className="text-xs font-bold text-[#EA580C] uppercase tracking-wider block">
+              <span className="text-xs font-bold text-[#A8771F] uppercase tracking-wider block">
                 {selectedNews.tag}
               </span>
 
@@ -511,7 +511,7 @@ NEXAAGEN installed building IoT telemetry sensors that automatically regulate ve
                 <Link
                   to="/news"
                   onClick={() => setSelectedNews(null)}
-                  className="text-xs font-bold text-[#FF5722] hover:underline inline-flex items-center gap-1"
+                  className="text-xs font-bold text-brand-orange hover:underline inline-flex items-center gap-1"
                 >
                   <span>Explore More News & Media</span>
                   <ArrowRight className="w-3.5 h-3.5" />

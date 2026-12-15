@@ -423,7 +423,7 @@ With strong operational scale across Hyderabad and a workforce surpassing 150 co
                   Recognition of our early stars
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
-                  Company newsletters have consistently celebrated frontline excellence, heroic community deeds, and long-service milestones. That tradition lives on directly today in the <Link to="/our-colleagues" className="font-semibold text-slate-900 underline decoration-orange-400 hover:text-brand-orange">NEXAAGEN TRUE Stars</Link> programme.
+                  Company newsletters have consistently celebrated frontline excellence, heroic community deeds, and long-service milestones. That tradition lives on directly today in the <Link to="/our-colleagues" className="font-semibold text-slate-900 underline decoration-amber-400 hover:text-brand-orange">NEXAAGEN TRUE Stars</Link> programme.
                 </p>
               </div>
             </div>
@@ -451,7 +451,7 @@ With strong operational scale across Hyderabad and a workforce surpassing 150 co
               <div
                 key={article.id}
                 onClick={() => setSelectedArticle(article)}
-                className="bg-white rounded-3xl border border-slate-100 hover:border-orange-200 overflow-hidden shadow-[0_2px_12px_rgba(0,0,0,0.04)] hover:shadow-xl transition-all duration-300 flex flex-col cursor-pointer group"
+                className="bg-white rounded-3xl border border-slate-100 hover:border-amber-200 overflow-hidden shadow-[0_2px_12px_rgba(0,0,0,0.04)] hover:shadow-xl transition-all duration-300 flex flex-col cursor-pointer group"
               >
                 <div className="relative aspect-[16/10] w-full overflow-hidden bg-slate-100">
                   <img
@@ -459,14 +459,14 @@ With strong operational scale across Hyderabad and a workforce surpassing 150 co
                     alt={article.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
-                  <div className="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-[11px] font-bold text-[#EA580C] uppercase tracking-wider shadow-sm">
+                  <div className="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-[11px] font-bold text-[#A8771F] uppercase tracking-wider shadow-sm">
                     {article.tag}
                   </div>
                 </div>
 
                 <div className="p-5 sm:p-6 flex-1 flex flex-col justify-between space-y-3">
                   <div className="space-y-1.5">
-                    <h3 className="text-sm sm:text-base font-heading font-bold text-slate-900 group-hover:text-[#FF5722] transition-colors line-clamp-2 leading-snug">
+                    <h3 className="text-sm sm:text-base font-heading font-bold text-slate-900 group-hover:text-brand-orange transition-colors line-clamp-2 leading-snug">
                       {article.title}
                     </h3>
                     <p className="text-xs text-slate-500 line-clamp-2 leading-relaxed">
@@ -476,7 +476,7 @@ With strong operational scale across Hyderabad and a workforce surpassing 150 co
 
                   <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs text-slate-400">
                     <div className="flex items-center space-x-2">
-                      <div className="w-5 h-5 rounded-full bg-slate-100 text-[#0A192F] font-bold text-[9px] flex items-center justify-center">
+                      <div className="w-5 h-5 rounded-full bg-slate-100 text-[#240046] font-bold text-[9px] flex items-center justify-center">
                         N
                       </div>
                       <span className="font-medium text-slate-600">{article.author}</span>
@@ -512,7 +512,7 @@ With strong operational scale across Hyderabad and a workforce surpassing 150 co
             </div>
 
             <div className="p-6 sm:p-8 space-y-4">
-              <span className="text-xs font-bold text-[#EA580C] uppercase tracking-wider block">
+              <span className="text-xs font-bold text-[#A8771F] uppercase tracking-wider block">
                 {selectedArticle.tag}
               </span>
 
@@ -540,7 +540,7 @@ With strong operational scale across Hyderabad and a workforce surpassing 150 co
                 <Link
                   to="/news"
                   onClick={() => setSelectedArticle(null)}
-                  className="text-xs font-bold text-[#FF5722] hover:underline inline-flex items-center gap-1"
+                  className="text-xs font-bold text-brand-orange hover:underline inline-flex items-center gap-1"
                 >
                   <span>Explore More News & Media</span>
                   <ArrowRight className="w-3.5 h-3.5" />

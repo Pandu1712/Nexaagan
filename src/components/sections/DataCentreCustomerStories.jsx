@@ -75,7 +75,7 @@ export default function DataCentreCustomerStories() {
             <div className="pt-2 flex items-center gap-3 sm:gap-4 flex-wrap sm:flex-nowrap">
               <a
                 href="#contact-form"
-                className="inline-flex items-center justify-center font-bold text-white px-6 sm:px-7 py-3 rounded-full text-xs sm:text-sm bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:from-[#F4511E] hover:to-[#B71C1C] shadow-md hover:shadow-orange-500/25 transition-all duration-300 ease-out active:scale-[0.98] flex-shrink-0"
+                className="inline-flex items-center justify-center font-bold text-[#240046] px-6 sm:px-7 py-3 rounded-full text-xs sm:text-sm bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:from-[#D9B24A] hover:to-[#A8771F] shadow-md hover:shadow-amber-500/25 transition-all duration-300 ease-out active:scale-[0.98] flex-shrink-0"
               >
                 Connect with us
               </a>
@@ -92,11 +92,11 @@ export default function DataCentreCustomerStories() {
                 </button>
                 <button
                   onClick={() => handleScroll('right')}
-                  className="w-8 h-8 rounded-full bg-white hover:bg-slate-100 text-[#0B1B3D] border border-slate-400 shadow-sm flex items-center justify-center transition-all duration-200 active:scale-95 focus:outline-none"
+                  className="w-8 h-8 rounded-full bg-white hover:bg-slate-100 text-[#3B0764] border border-slate-400 shadow-sm flex items-center justify-center transition-all duration-200 active:scale-95 focus:outline-none"
                   aria-label="Next customer story"
                   title="Next story"
                 >
-                  <ArrowRight className="w-3.5 h-3.5 text-[#0B1B3D]" />
+                  <ArrowRight className="w-3.5 h-3.5 text-[#3B0764]" />
                 </button>
               </div>
             </div>
@@ -147,7 +147,7 @@ export default function DataCentreCustomerStories() {
                     <div className="pt-4 border-t border-slate-100">
                       <a
                         href="#contact-form"
-                        className="inline-block text-xs sm:text-sm font-semibold text-[#FF5722] hover:text-[#D8232A] underline underline-offset-4 decoration-[#FF5722]/60 hover:decoration-[#D8232A] transition-colors"
+                        className="inline-block text-xs sm:text-sm font-semibold text-brand-orange hover:text-brand-orange underline underline-offset-4 decoration-[#C59B27]/60 hover:decoration-[#C59B27] transition-colors"
                       >
                         {story.linkText}
                       </a>

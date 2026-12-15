@@ -182,7 +182,7 @@ export default function Foundation() {
               </p>
 
               <p>
-                One of our core programmes, <Link to="/people-into-work" className="font-semibold text-slate-900 hover:text-[#FF5722] underline decoration-[#FF5722]/40 underline-offset-2 transition-colors">People into Work</Link>, provides positive outcomes for people with significant barriers to entering and succeeding in the workplace.
+                One of our core programmes, <Link to="/people-into-work" className="font-semibold text-slate-900 hover:text-brand-orange underline decoration-[#C59B27]/40 underline-offset-2 transition-colors">People into Work</Link>, provides positive outcomes for people with significant barriers to entering and succeeding in the workplace.
               </p>
             </div>
           </div>
@@ -214,7 +214,7 @@ export default function Foundation() {
                   className="bg-white border border-slate-200/80 rounded-2xl p-6 sm:p-7 shadow-[0_2px_12px_rgba(0,0,0,0.03)] hover:shadow-md transition-all duration-300 flex flex-col justify-between"
                 >
                   <div className="space-y-4">
-                    <div className="w-12 h-12 rounded-full bg-orange-100/80 text-[#FF5722] flex items-center justify-center">
+                    <div className="w-12 h-12 rounded-full bg-amber-100/80 text-brand-orange flex items-center justify-center">
                       <Icon className="w-5 h-5" />
                     </div>
 
@@ -308,7 +308,7 @@ export default function Foundation() {
 
           {/* Floating White Card */}
           <div className="relative z-10 max-w-xl bg-white/95 backdrop-blur-md rounded-3xl p-6 sm:p-8 shadow-2xl border border-white/40 space-y-4">
-            <Quote className="w-7 h-7 text-[#FF5722] opacity-80" />
+            <Quote className="w-7 h-7 text-brand-orange opacity-80" />
 
             <p className="text-slate-800 text-xs sm:text-sm lg:text-base leading-relaxed font-normal">
               “The NEXAAGEN and regional Foundations are a critical part of our business. Helping others and sharing success whilst doing good business is a win for everyone. I’m pleased with what we’ve achieved to date, and I’m looking forward to driving more good work and sound together.”
@@ -318,7 +318,7 @@ export default function Foundation() {
               <img
                 src={img.emblem}
                 alt="Bob Taylor"
-                className="w-10 h-10 rounded-full object-cover border-2 border-[#FF5722]"
+                className="w-10 h-10 rounded-full object-cover border-2 border-[#C59B27]"
               />
               <div>
                 <h4 className="text-xs sm:text-sm font-heading font-bold text-slate-900">
@@ -349,7 +349,7 @@ export default function Foundation() {
           <div className="pt-2">
             <Link
               to="/about/global-locations"
-              className="inline-flex items-center justify-center px-7 py-2.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300"
+              className="inline-flex items-center justify-center px-7 py-2.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/25 transition-all duration-300"
             >
               <span>View Global Locations</span>
             </Link>
@@ -378,7 +378,7 @@ export default function Foundation() {
 
             <div className="p-6 sm:p-8 space-y-4">
               <div className="flex items-center justify-between text-xs text-slate-400">
-                <span className="px-3 py-1 rounded-full bg-orange-100 text-[#EA580C] font-bold uppercase tracking-wider">
+                <span className="px-3 py-1 rounded-full bg-amber-100 text-[#A8771F] font-bold uppercase tracking-wider">
                   {selectedArticle.category}
                 </span>
                 <span>{selectedArticle.date}</span>
@@ -397,7 +397,7 @@ export default function Foundation() {
                 <Link
                   to="/news"
                   onClick={() => setSelectedArticle(null)}
-                  className="text-xs font-bold text-[#FF5722] hover:underline inline-flex items-center gap-1"
+                  className="text-xs font-bold text-brand-orange hover:underline inline-flex items-center gap-1"
                 >
                   <span>Explore More News & Media</span>
                   <ArrowRight className="w-3.5 h-3.5" />

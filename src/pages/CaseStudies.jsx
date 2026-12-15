@@ -440,7 +440,7 @@ export default function CaseStudies() {
           <div
             className="absolute inset-0 opacity-[0.25] pointer-events-none"
             style={{
-              backgroundImage: 'radial-gradient(#FF5722 1.1px, transparent 1.1px)',
+              backgroundImage: 'radial-gradient(#C59B27 1.1px, transparent 1.1px)',
               backgroundSize: '24px 24px'
             }}
           />
@@ -468,7 +468,7 @@ export default function CaseStudies() {
           {/* Left Side: Text and Badges */}
           <div className="lg:col-span-6 p-6 sm:p-8 lg:p-10 flex flex-col justify-center space-y-4 sm:space-y-5">
             <div className="flex items-center space-x-2">
-              <span className="px-3.5 py-1 rounded-full bg-gradient-to-r from-[#FF5722] to-[#D8232A] text-white text-xs font-bold uppercase tracking-wider shadow-sm">
+              <span className="px-3.5 py-1 rounded-full bg-gradient-to-r from-[#E5C158] to-[#C59B27] text-[#240046] text-xs font-bold uppercase tracking-wider shadow-sm">
                 Latest Story
               </span>
               <span className="px-3.5 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-semibold">
@@ -476,7 +476,7 @@ export default function CaseStudies() {
               </span>
             </div>
 
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight group-hover:text-[#FF5722] transition-colors">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight group-hover:text-brand-orange transition-colors">
               {featuredStory.title}
             </h2>
 
@@ -487,7 +487,7 @@ export default function CaseStudies() {
             <div className="pt-1">
               <button
                 type="button"
-                className="inline-flex items-center justify-center px-6 py-2.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 group-hover:scale-105 transition-all duration-300"
+                className="inline-flex items-center justify-center px-6 py-2.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/25 group-hover:scale-105 transition-all duration-300"
               >
                 <span>Read Their Story</span>
               </button>
@@ -520,7 +520,7 @@ export default function CaseStudies() {
                 value={selectedSector}
                 onChange={(e) => setSelectedSector(e.target.value)}
                 aria-label="Filter by Sector"
-                className="w-full appearance-none bg-slate-50 border border-slate-200/80 rounded-xl px-3 py-2 text-xs sm:text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#FF5722] cursor-pointer"
+                className="w-full appearance-none bg-slate-50 border border-slate-200/80 rounded-xl px-3 py-2 text-xs sm:text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#C59B27] cursor-pointer"
               >
                 {sectorOptions.map((opt) => (
                   <option key={opt} value={opt}>{opt}</option>
@@ -540,7 +540,7 @@ export default function CaseStudies() {
                 value={selectedService}
                 onChange={(e) => setSelectedService(e.target.value)}
                 aria-label="Filter by Service"
-                className="w-full appearance-none bg-slate-50 border border-slate-200/80 rounded-xl px-3 py-2 text-xs sm:text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#FF5722] cursor-pointer"
+                className="w-full appearance-none bg-slate-50 border border-slate-200/80 rounded-xl px-3 py-2 text-xs sm:text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#C59B27] cursor-pointer"
               >
                 {serviceOptions.map((opt) => (
                   <option key={opt} value={opt}>{opt}</option>
@@ -560,7 +560,7 @@ export default function CaseStudies() {
                 value={sortBy}
                 onChange={(e) => setSortBy(e.target.value)}
                 aria-label="Sort Customer Stories"
-                className="w-full appearance-none bg-slate-50 border border-slate-200/80 rounded-xl px-3 py-2 text-xs sm:text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#FF5722] cursor-pointer"
+                className="w-full appearance-none bg-slate-50 border border-slate-200/80 rounded-xl px-3 py-2 text-xs sm:text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#C59B27] cursor-pointer"
               >
                 {sortOptions.map((opt) => (
                   <option key={opt} value={opt}>{opt}</option>
@@ -583,7 +583,7 @@ export default function CaseStudies() {
                 setSortBy('Latest');
                 setSearchQuery('');
               }}
-              className="text-[#FF5722] font-semibold hover:underline"
+              className="text-brand-orange font-semibold hover:underline"
             >
               Reset Filters
             </button>
@@ -616,19 +616,19 @@ export default function CaseStudies() {
                 {/* Left Side: Title, Badge, Link */}
                 <div className="p-5 sm:p-6 flex-1 flex flex-col justify-between sm:w-1/2">
                   <div className="space-y-2">
-                    <h3 className="text-sm sm:text-base font-heading font-bold text-brand-navy group-hover:text-[#FF5722] transition-colors leading-snug line-clamp-3">
+                    <h3 className="text-sm sm:text-base font-heading font-bold text-brand-navy group-hover:text-brand-orange transition-colors leading-snug line-clamp-3">
                       {story.title}
                     </h3>
 
                     <div>
-                      <span className="inline-block px-2.5 py-0.5 rounded-full bg-orange-50 text-[#EA580C] text-[11px] font-semibold tracking-wide">
+                      <span className="inline-block px-2.5 py-0.5 rounded-full bg-amber-50 text-[#A8771F] text-[11px] font-semibold tracking-wide">
                         {story.sector}
                       </span>
                     </div>
                   </div>
 
                   <div>
-                    <span className="text-xs font-medium text-[#EA580C] underline decoration-[#EA580C]/40 group-hover:decoration-[#EA580C] transition-all">
+                    <span className="text-xs font-medium text-[#A8771F] underline decoration-[#A8771F]/40 group-hover:decoration-[#A8771F] transition-all">
                       Find out more
                     </span>
                   </div>
@@ -655,7 +655,7 @@ export default function CaseStudies() {
       <section className="py-3 sm:py-6 container-custom">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
           {/* Card 1: Making people and places the best they can be */}
-          <div className="relative rounded-[28px] sm:rounded-[32px] overflow-hidden bg-[#0A192F] text-white p-6 sm:p-8 lg:p-10 text-center shadow-xl flex flex-col justify-between min-h-[260px] sm:min-h-[290px]">
+          <div className="relative rounded-[28px] sm:rounded-[32px] overflow-hidden bg-[#240046] text-white p-6 sm:p-8 lg:p-10 text-center shadow-xl flex flex-col justify-between min-h-[260px] sm:min-h-[290px]">
             {/* Subtle matrix dots */}
             <div
               className="absolute inset-0 opacity-15 pointer-events-none"
@@ -678,7 +678,7 @@ export default function CaseStudies() {
             <div className="relative z-10 pt-3">
               <Link
                 to="/services"
-                className="inline-flex items-center justify-center px-7 py-2.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300"
+                className="inline-flex items-center justify-center px-7 py-2.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/25 transition-all duration-300"
               >
                 <span>Our Services</span>
               </Link>
@@ -686,7 +686,7 @@ export default function CaseStudies() {
           </div>
 
           {/* Card 2: Local heart, global reach, community impact */}
-          <div className="relative rounded-[28px] sm:rounded-[32px] overflow-hidden bg-[#0A192F] text-white p-6 sm:p-8 lg:p-10 text-center shadow-xl flex flex-col justify-between min-h-[260px] sm:min-h-[290px]">
+          <div className="relative rounded-[28px] sm:rounded-[32px] overflow-hidden bg-[#240046] text-white p-6 sm:p-8 lg:p-10 text-center shadow-xl flex flex-col justify-between min-h-[260px] sm:min-h-[290px]">
             {/* Subtle matrix dots */}
             <div
               className="absolute inset-0 opacity-15 pointer-events-none"
@@ -709,7 +709,7 @@ export default function CaseStudies() {
             <div className="relative z-10 pt-3">
               <Link
                 to="/about/global-locations"
-                className="inline-flex items-center justify-center px-7 py-2.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300"
+                className="inline-flex items-center justify-center px-7 py-2.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/25 transition-all duration-300"
               >
                 <span>Our Locations</span>
               </Link>
@@ -751,7 +751,7 @@ export default function CaseStudies() {
 
               {/* Bottom Left Category Badges */}
               <div className="absolute bottom-4 left-5 right-5 flex flex-wrap items-center gap-2 z-10">
-                <span className="px-3 py-1 rounded-full bg-[#FF5722] text-white text-[11px] font-bold uppercase tracking-wider shadow-sm">
+                <span className="px-3 py-1 rounded-full bg-brand-orange text-white text-[11px] font-bold uppercase tracking-wider shadow-sm">
                   {activeStory.sector}
                 </span>
                 <span className="px-3 py-1 rounded-full bg-white/90 backdrop-blur-sm text-brand-navy text-[11px] font-semibold">
@@ -783,7 +783,7 @@ export default function CaseStudies() {
                         key={mIdx}
                         className="bg-slate-50 rounded-xl p-2.5 sm:p-3 text-center space-y-0.5"
                       >
-                        <div className="text-sm sm:text-lg font-heading font-extrabold text-[#FF5722]">
+                        <div className="text-sm sm:text-lg font-heading font-extrabold text-brand-orange">
                           {metric.value}
                         </div>
                         <div className="text-[10px] sm:text-[11px] text-slate-600 font-medium leading-tight">
@@ -806,8 +806,8 @@ export default function CaseStudies() {
                   </p>
                 </div>
 
-                <div className="bg-orange-50/70 rounded-2xl p-4 space-y-1">
-                  <span className="text-[11px] font-bold uppercase tracking-wider text-[#EA580C] block">
+                <div className="bg-amber-50/70 rounded-2xl p-4 space-y-1">
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-[#A8771F] block">
                     NEXAAGEN Solution
                   </span>
                   <p className="text-xs sm:text-[13px] text-slate-700 leading-relaxed">
@@ -818,7 +818,7 @@ export default function CaseStudies() {
 
               {/* Client Quote */}
               {activeStory.quote && (
-                <div className="p-3.5 sm:p-4 rounded-2xl bg-slate-50 border-l-4 border-[#FF5722] space-y-1">
+                <div className="p-3.5 sm:p-4 rounded-2xl bg-slate-50 border-l-4 border-[#C59B27] space-y-1">
                   <p className="text-xs sm:text-sm text-slate-700 italic">
                     "{activeStory.quote}"
                   </p>
@@ -852,7 +852,7 @@ export default function CaseStudies() {
               <div className="flex items-center space-x-2">
                 <Link
                   to="/contact"
-                  className="inline-flex items-center px-5 py-2 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all"
+                  className="inline-flex items-center px-5 py-2 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/25 transition-all"
                 >
                   <span>Connect With Us</span>
                 </Link>

@@ -75,7 +75,7 @@ export default function ModernSlaveryAct() {
           {/* Key Commitments Callout Card */}
           <div className="p-6 sm:p-8 rounded-3xl bg-slate-50 border border-slate-200/80 shadow-sm space-y-4">
             <h3 className="text-lg font-heading font-bold text-slate-900 flex items-center space-x-2">
-              <HeartHandshake className="w-5 h-5 text-[#FF5722]" />
+              <HeartHandshake className="w-5 h-5 text-brand-orange" />
               <span>Our Core Principles for Global Supply Chain Vigilance</span>
             </h3>
 
@@ -111,7 +111,7 @@ export default function ModernSlaveryAct() {
 
             <Link
               to="/contact"
-              className="inline-flex items-center justify-center px-6 py-2.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all"
+              className="inline-flex items-center justify-center px-6 py-2.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/25 transition-all"
             >
               <span>Contact Compliance & Ethics Team</span>
             </Link>

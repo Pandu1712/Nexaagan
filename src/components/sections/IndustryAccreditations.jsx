@@ -72,7 +72,7 @@ export default function IndustryAccreditations() {
               <path d="M50 0L61 35H98L68 57L79 91L50 70L21 91L32 57L2 35H39L50 0Z" />
             </svg>
           </div>
-          <span className="text-[11px] font-heading font-extrabold text-[#0B1B3D] tracking-wider uppercase">nebosh</span>
+          <span className="text-[11px] font-heading font-extrabold text-[#3B0764] tracking-wider uppercase">nebosh</span>
           <span className="text-[9px] text-slate-400 font-medium">Safety Standard</span>
         </div>
       ),

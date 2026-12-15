@@ -77,10 +77,10 @@ export default function Social() {
           {/* Floating White Card on the Left */}
           <div className="relative z-10 bg-white/95 backdrop-blur-md rounded-xl sm:rounded-2xl p-4 sm:p-5 max-w-lg shadow-xl border border-white/60 space-y-2 sm:space-y-2.5">
             <div className="flex items-center space-x-2">
-              <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-orange-100 text-[#D8232A]">
+              <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-amber-100 text-brand-orange">
                 View Global Sites
               </span>
-              <Link to="/contact" className="text-xs font-bold text-slate-700 hover:text-[#FF5722] transition-colors">
+              <Link to="/contact" className="text-xs font-bold text-slate-700 hover:text-brand-orange transition-colors">
                 NEXAAGEN Careers →
               </Link>
             </div>
@@ -96,7 +96,7 @@ export default function Social() {
             <div className="pt-1 flex flex-wrap gap-2.5">
               <a
                 href="#talent-pool"
-                className="inline-flex items-center px-4 sm:px-5 py-2 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300 group"
+                className="inline-flex items-center px-4 sm:px-5 py-2 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/25 transition-all duration-300 group"
               >
                 <span>Widest Talent Pool</span>
                 <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
@@ -185,7 +185,7 @@ export default function Social() {
             <div className="pt-2">
               <Link
                 to="/apprenticeships-funded-learning"
-                className="inline-flex items-center px-7 py-3.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300 group"
+                className="inline-flex items-center px-7 py-3.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/25 transition-all duration-300 group"
               >
                 <span>Explore NEXAAGEN Academy & Apprenticeships</span>
                 <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
@@ -215,7 +215,7 @@ export default function Social() {
             <div className="pt-2">
               <Link
                 to="/diversity-equality-and-inclusion"
-                className="inline-flex items-center px-7 py-3.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300 group"
+                className="inline-flex items-center px-7 py-3.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/25 transition-all duration-300 group"
               >
                 <span>Read Full DE&I Framework</span>
                 <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
@@ -247,7 +247,7 @@ export default function Social() {
                 key={idx}
                 className="p-5 rounded-2xl bg-slate-50 border border-slate-200/80 shadow-sm flex flex-col justify-between space-y-2 hover:border-slate-300 transition-colors"
               >
-                <div className="w-8 h-8 rounded-xl bg-orange-100 text-[#FF5722] flex items-center justify-center font-bold text-xs">
+                <div className="w-8 h-8 rounded-xl bg-amber-100 text-brand-orange flex items-center justify-center font-bold text-xs">
                   <Award className="w-4 h-4" />
                 </div>
                 <div className="font-heading font-bold text-xs sm:text-sm text-slate-900 leading-snug">
@@ -273,7 +273,7 @@ export default function Social() {
             <div className="pt-2">
               <Link
                 to="/diversity-equality-and-inclusion"
-                className="inline-flex items-center space-x-2 text-sm font-bold text-[#FF5722] hover:text-[#D8232A] group"
+                className="inline-flex items-center space-x-2 text-sm font-bold text-brand-orange hover:text-brand-orange group"
               >
                 <span>View all verified certifications & standards</span>
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
@@ -335,7 +335,7 @@ export default function Social() {
             <div className="pt-2">
               <Link
                 to="/modern-slavery-act"
-                className="inline-flex items-center px-7 py-3.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300 group"
+                className="inline-flex items-center px-7 py-3.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/25 transition-all duration-300 group"
               >
                 <span>Modern Slavery Act</span>
                 <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
@@ -359,7 +359,7 @@ export default function Social() {
 
       {/* SECTION 8: CONTACT YOUR GLOBAL PEOPLE TEAM TODAY BANNER (Reference Image 8) */}
       <section className="py-3 sm:py-5 container-custom">
-        <div className="relative rounded-3xl overflow-hidden bg-[#0A192F] text-white p-6 sm:p-10 lg:p-12 text-center shadow-2xl">
+        <div className="relative rounded-3xl overflow-hidden bg-[#240046] text-white p-6 sm:p-10 lg:p-12 text-center shadow-2xl">
           {/* Subtle Dot Grid Pattern */}
           <div 
             className="absolute inset-0 opacity-20 pointer-events-none"
@@ -381,7 +381,7 @@ export default function Social() {
             <div className="pt-4">
               <Link
                 to="/a-z-of-spaces-and-places"
-                className="inline-flex items-center justify-center px-8 py-3.5 rounded-full font-heading font-bold text-sm text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/30 hover:scale-105 transition-all duration-300"
+                className="inline-flex items-center justify-center px-8 py-3.5 rounded-full font-heading font-bold text-sm text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/30 hover:scale-105 transition-all duration-300"
               >
                 <span>View Global Locations</span>
               </Link>

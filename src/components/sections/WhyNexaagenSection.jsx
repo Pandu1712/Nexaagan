@@ -46,7 +46,7 @@ export default function WhyNexaagenSection() {
                 key={pillar.title}
                 className="bg-white rounded-2xl border border-slate-200/80 shadow-[0_4px_18px_-6px_rgba(30,27,75,0.08)] hover:shadow-[0_12px_26px_-6px_rgba(59,7,100,0.14)] hover:border-[#D4AF37]/70 p-4 sm:p-5 flex flex-col items-center text-center justify-center gap-3 transition-all duration-200 hover:-translate-y-1"
               >
-                <div className="w-11 h-11 rounded-xl bg-[#F4F7FB] text-[#1E3A8A] flex items-center justify-center">
+                <div className="w-11 h-11 rounded-xl bg-[#F4F7FB] text-[#3B0764] flex items-center justify-center">
                   <Icon className="w-5 h-5" />
                 </div>
                 <div className="text-xs sm:text-[13px] font-bold text-[#1E1B4B] leading-snug">

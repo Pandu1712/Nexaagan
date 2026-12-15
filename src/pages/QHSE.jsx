@@ -13,7 +13,6 @@ import {
   Sparkles
 } from 'lucide-react';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
-import ContactForm from '../components/sections/ContactForm';
 import qhseSafetyAuditImg from '../assets/qhse/qhse-safety-audit.jpg';
 import hvacEngineersImg from '../assets/hero/hero-slide-5.jpg';
 
@@ -59,7 +58,7 @@ export default function QHSE() {
             <div className="pt-2">
               <a
                 href="#contact-form"
-                className="inline-flex items-center justify-center px-7 py-3.5 rounded-full font-heading font-bold text-sm text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300"
+                className="inline-flex items-center justify-center px-7 py-3.5 rounded-full font-heading font-bold text-sm text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/25 transition-all duration-300"
               >
                 <span>View our QHSE Policy</span>
               </a>
@@ -209,7 +208,7 @@ export default function QHSE() {
             <div className="pt-2">
               <Link
                 to="/esg"
-                className="inline-flex items-center justify-center px-7 py-3.5 rounded-full font-heading font-bold text-sm text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300"
+                className="inline-flex items-center justify-center px-7 py-3.5 rounded-full font-heading font-bold text-sm text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/25 transition-all duration-300"
               >
                 <span>Our ESG Commitments</span>
               </Link>
@@ -220,12 +219,6 @@ export default function QHSE() {
 
 
 
-      {/* SIGNATURE CONTACT FORM */}
-      <ContactForm 
-            title="Connect With Our QHSE & Compliance Leaders"
-            subtitle="Learn more about our ISO-accredited quality assurance, zero-harm safety protocols, and environmental impact audits."
-            defaultService="QHSE & Compliance" 
-          />
 
     </div>
   );

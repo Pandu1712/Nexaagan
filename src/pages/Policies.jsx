@@ -182,7 +182,7 @@ Vigil Mechanism desk (+91 99 88 33 1575) or by emailing info@nexaagen.com.
     <div className="w-full flex flex-col flex-1 bg-transparent text-slate-900 font-sans overflow-hidden">
       {/* Toast Notification */}
       {downloadSuccess && (
-        <div className="fixed bottom-6 right-6 z-50 bg-[#0A192F] text-white px-5 py-3.5 rounded-2xl shadow-2xl flex items-center space-x-3 border border-slate-700 animate-slide-in">
+        <div className="fixed bottom-6 right-6 z-50 bg-[#240046] text-white px-5 py-3.5 rounded-2xl shadow-2xl flex items-center space-x-3 border border-slate-700 animate-slide-in">
           <div className="w-8 h-8 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center flex-shrink-0">
             <Check className="w-4 h-4" />
           </div>
@@ -261,17 +261,17 @@ Vigil Mechanism desk (+91 99 88 33 1575) or by emailing info@nexaagen.com.
           {policies.map((policy) => (
             <div
               key={policy.id}
-              className="bg-white border border-slate-100 hover:border-orange-200 rounded-2xl p-5 sm:p-6 shadow-[0_2px_12px_rgba(0,0,0,0.04)] hover:shadow-[0_8px_24px_rgba(0,0,0,0.08)] transition-all duration-300 flex items-center justify-between group"
+              className="bg-white border border-slate-100 hover:border-amber-200 rounded-2xl p-5 sm:p-6 shadow-[0_2px_12px_rgba(0,0,0,0.04)] hover:shadow-[0_8px_24px_rgba(0,0,0,0.08)] transition-all duration-300 flex items-center justify-between group"
             >
               <div className="text-sm sm:text-[15px] text-[#334155] font-normal leading-relaxed flex-1 pr-3">
                 Download our{' '}
                 <button
                   type="button"
                   onClick={() => handleDownload(policy)}
-                  className="text-[#EA580C] underline decoration-[#EA580C]/40 underline-offset-4 hover:decoration-[#EA580C] hover:text-[#C2410C] font-normal sm:font-medium text-left transition-colors inline-flex items-center gap-1.5 focus:outline-none"
+                  className="text-[#A8771F] underline decoration-[#A8771F]/40 underline-offset-4 hover:decoration-[#A8771F] hover:text-[#C2410C] font-normal sm:font-medium text-left transition-colors inline-flex items-center gap-1.5 focus:outline-none"
                 >
                   <span>{policy.title}</span>
-                  <Download className="w-4 h-4 text-[#EA580C] flex-shrink-0 inline group-hover:translate-y-0.5 transition-transform" />
+                  <Download className="w-4 h-4 text-[#A8771F] flex-shrink-0 inline group-hover:translate-y-0.5 transition-transform" />
                 </button>
               </div>
 
@@ -280,7 +280,7 @@ Vigil Mechanism desk (+91 99 88 33 1575) or by emailing info@nexaagen.com.
                 type="button"
                 onClick={() => setSelectedPolicy(policy)}
                 title="View policy details & clauses"
-                className="w-8 h-8 rounded-full bg-slate-50 hover:bg-orange-50 text-slate-400 hover:text-[#EA580C] flex items-center justify-center flex-shrink-0 transition-colors"
+                className="w-8 h-8 rounded-full bg-slate-50 hover:bg-amber-50 text-slate-400 hover:text-[#A8771F] flex items-center justify-center flex-shrink-0 transition-colors"
               >
                 <Eye className="w-4 h-4" />
               </button>
@@ -299,7 +299,7 @@ Vigil Mechanism desk (+91 99 88 33 1575) or by emailing info@nexaagen.com.
             <div className="p-6 border-b border-slate-100 flex items-start justify-between sticky top-0 bg-white/95 backdrop-blur z-10">
               <div className="space-y-1">
                 <div className="flex items-center gap-2">
-                  <span className="text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-md bg-orange-100 text-[#EA580C]">
+                  <span className="text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-md bg-amber-100 text-[#A8771F]">
                     {selectedPolicy.category}
                   </span>
                   <span className="text-xs text-slate-400">Version 2026.1 • {selectedPolicy.fileSize}</span>
@@ -330,7 +330,7 @@ Vigil Mechanism desk (+91 99 88 33 1575) or by emailing info@nexaagen.com.
                 <ul className="space-y-2.5">
                   {selectedPolicy.keyPoints.map((point, i) => (
                     <li key={i} className="flex items-start gap-2.5 text-xs sm:text-sm text-slate-700">
-                      <CheckCircle2 className="w-4 h-4 text-[#FF5722] flex-shrink-0 mt-0.5" />
+                      <CheckCircle2 className="w-4 h-4 text-brand-orange flex-shrink-0 mt-0.5" />
                       <span>{point}</span>
                     </li>
                   ))}
@@ -373,7 +373,7 @@ Vigil Mechanism desk (+91 99 88 33 1575) or by emailing info@nexaagen.com.
                     handleDownload(selectedPolicy);
                     setSelectedPolicy(null);
                   }}
-                  className="w-1/2 sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-full text-xs font-bold text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all"
+                  className="w-1/2 sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-full text-xs font-bold text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/25 transition-all"
                 >
                   <Download className="w-3.5 h-3.5" />
                   <span>Download Document</span>

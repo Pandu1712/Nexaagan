@@ -426,7 +426,7 @@ export default function Technology() {
                   loading="lazy"
                   className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#0A1633]/90 via-[#0A1633]/25 to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#240046]/90 via-[#240046]/25 to-transparent" />
                 <div className="absolute inset-x-0 bottom-0 p-3 text-center">
                   <span className="text-xs font-bold text-white leading-tight">
                     {sec.title}

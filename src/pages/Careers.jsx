@@ -170,7 +170,7 @@ Joining our business over two decades ago as an evening site technician, consist
               <div className="pt-1">
                 <Link
                   to="/a-z-of-spaces-and-places"
-                  className="inline-flex items-center justify-center px-7 py-2.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300"
+                  className="inline-flex items-center justify-center px-7 py-2.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/25 transition-all duration-300"
                 >
                   <span>Find Your Career Location</span>
                 </Link>
@@ -196,7 +196,7 @@ Joining our business over two decades ago as an evening site technician, consist
 
               <div className="space-y-3.5 text-slate-600 text-xs sm:text-sm lg:text-[15px] leading-relaxed font-normal">
                 <p>
-                  People into Work is a programme that was launched by the <Link to="/foundation" className="font-semibold text-slate-900 underline decoration-orange-400 hover:text-brand-orange">NEXAAGEN Foundation</Link> in partnership with NEXAAGEN. Its purpose is to find, connect and enable people into sustainable careers who might otherwise not have access to opportunity.
+                  People into Work is a programme that was launched by the <Link to="/foundation" className="font-semibold text-slate-900 underline decoration-amber-400 hover:text-brand-orange">NEXAAGEN Foundation</Link> in partnership with NEXAAGEN. Its purpose is to find, connect and enable people into sustainable careers who might otherwise not have access to opportunity.
                 </p>
 
                 <p>
@@ -207,7 +207,7 @@ Joining our business over two decades ago as an evening site technician, consist
               <div className="pt-1">
                 <Link
                   to="/people-into-work"
-                  className="inline-flex items-center justify-center px-7 py-2.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300"
+                  className="inline-flex items-center justify-center px-7 py-2.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/25 transition-all duration-300"
                 >
                   <span>People Into Work Scheme</span>
                 </Link>
@@ -266,7 +266,7 @@ Joining our business over two decades ago as an evening site technician, consist
               <div className="pt-1">
                 <Link
                   to="/apprenticeships-funded-learning"
-                  className="inline-flex items-center justify-center px-7 py-2.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300"
+                  className="inline-flex items-center justify-center px-7 py-2.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/25 transition-all duration-300"
                 >
                   <span>Apprenticeships & Funded Learning</span>
                 </Link>
@@ -297,7 +297,7 @@ Joining our business over two decades ago as an evening site technician, consist
               <div
                 key={story.id}
                 onClick={() => setSelectedStory(story)}
-                className="bg-white rounded-3xl border border-slate-100 hover:border-orange-200 overflow-hidden shadow-[0_2px_12px_rgba(0,0,0,0.04)] hover:shadow-xl transition-all duration-300 flex flex-col cursor-pointer group"
+                className="bg-white rounded-3xl border border-slate-100 hover:border-amber-200 overflow-hidden shadow-[0_2px_12px_rgba(0,0,0,0.04)] hover:shadow-xl transition-all duration-300 flex flex-col cursor-pointer group"
               >
                 {/* Image */}
                 <div className="relative aspect-[16/10] w-full overflow-hidden bg-slate-100">
@@ -306,7 +306,7 @@ Joining our business over two decades ago as an evening site technician, consist
                     alt={story.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
-                  <div className="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-[11px] font-bold text-[#EA580C] uppercase tracking-wider shadow-sm">
+                  <div className="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-[11px] font-bold text-[#A8771F] uppercase tracking-wider shadow-sm">
                     {story.tag}
                   </div>
                 </div>
@@ -314,7 +314,7 @@ Joining our business over two decades ago as an evening site technician, consist
                 {/* Content */}
                 <div className="p-6 sm:p-7 flex-1 flex flex-col justify-between space-y-4">
                   <div className="space-y-2">
-                    <h3 className="text-base sm:text-lg font-heading font-bold text-slate-900 group-hover:text-[#FF5722] transition-colors line-clamp-2 leading-snug">
+                    <h3 className="text-base sm:text-lg font-heading font-bold text-slate-900 group-hover:text-brand-orange transition-colors line-clamp-2 leading-snug">
                       {story.title}
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-500 line-clamp-2 leading-relaxed">
@@ -324,7 +324,7 @@ Joining our business over two decades ago as an evening site technician, consist
 
                   <div className="pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-400">
                     <div className="flex items-center space-x-2">
-                      <div className="w-6 h-6 rounded-full bg-slate-100 text-[#0A192F] font-bold text-[10px] flex items-center justify-center">
+                      <div className="w-6 h-6 rounded-full bg-slate-100 text-[#240046] font-bold text-[10px] flex items-center justify-center">
                         N
                       </div>
                       <span className="font-medium text-slate-600">{story.author}</span>
@@ -360,7 +360,7 @@ Joining our business over two decades ago as an evening site technician, consist
             </div>
 
             <div className="p-6 sm:p-8 space-y-4">
-              <span className="text-xs font-bold text-[#EA580C] uppercase tracking-wider block">
+              <span className="text-xs font-bold text-[#A8771F] uppercase tracking-wider block">
                 {selectedStory.tag}
               </span>
 
@@ -388,7 +388,7 @@ Joining our business over two decades ago as an evening site technician, consist
                 <Link
                   to="/a-z-of-spaces-and-places"
                   onClick={() => setSelectedStory(null)}
-                  className="text-xs font-bold text-[#FF5722] hover:underline inline-flex items-center gap-1"
+                  className="text-xs font-bold text-brand-orange hover:underline inline-flex items-center gap-1"
                 >
                   <span>Explore Open Roles</span>
                   <ArrowRight className="w-3.5 h-3.5" />

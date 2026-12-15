@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, Building2, MapPin, Search } from 'lucide-react';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
 import PlacesWeServiceDirectory from '../components/services/PlacesWeServiceDirectory';
-import ContactForm from '../components/sections/ContactForm';
 
 export default function SpacesAndPlaces() {
   return (
@@ -33,8 +32,8 @@ export default function SpacesAndPlaces() {
           <div className="relative z-10 p-3 sm:p-5 max-w-lg ml-2 sm:ml-4 my-1">
             <div className="bg-white/95 backdrop-blur-md rounded-xl sm:rounded-2xl p-4 sm:p-5 shadow-xl border border-white/40">
               {/* Badge: "View Global Locations ->" */}
-              <div className="inline-flex items-center space-x-2 bg-gradient-to-r from-[#FF5722]/10 to-[#D8232A]/10 border border-[#FF5722]/20 rounded-full px-2.5 py-0.5 mb-2">
-                <span className="bg-gradient-to-r from-[#FF5722] to-[#D8232A] text-white text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full">
+              <div className="inline-flex items-center space-x-2 bg-gradient-to-r from-[#E5C158]/10 to-[#C59B27]/10 border border-[#C59B27]/20 rounded-full px-2.5 py-0.5 mb-2">
+                <span className="bg-gradient-to-r from-[#E5C158] to-[#C59B27] text-[#240046] text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full">
                   View Global
                 </span>
                 <Link to="/sectors" className="text-xs font-semibold text-slate-800 hover:text-brand-orange transition-colors flex items-center">
@@ -57,7 +56,7 @@ export default function SpacesAndPlaces() {
               <div className="flex flex-wrap items-center gap-3">
                 <a
                   href="#places-we-service"
-                  className="inline-flex items-center justify-center px-5 sm:px-6 py-2 sm:py-2.5 rounded-lg font-heading font-bold text-xs sm:text-sm text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300 group"
+                  className="inline-flex items-center justify-center px-5 sm:px-6 py-2 sm:py-2.5 rounded-lg font-heading font-bold text-xs sm:text-sm text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/25 transition-all duration-300 group"
                 >
                   <span>Explore A-Z Directory</span>
                   <ArrowRight className="w-3.5 h-3.5 ml-1.5 group-hover:translate-x-1 transition-transform" />
@@ -77,11 +76,6 @@ export default function SpacesAndPlaces() {
       {/* FULL A-Z OF PLACES WE SERVICE DIRECTORY */}
       <PlacesWeServiceDirectory />
 
-      {/* CONTACT FORM */}
-      <ContactForm
-            title="Inquire About Your Facility or Sector Location"
-            subtitle="Connect with our facility specialists to discuss tailored engineering, hygiene, carbon reduction, and concierge services."
-          />
     </div>
   );
 }

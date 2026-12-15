@@ -16,7 +16,6 @@ import {
   Cpu,
   Leaf
 } from 'lucide-react';
-import ContactForm from '../sections/ContactForm';
 
 export default function FacilitiesManagementContent({ service }) {
   // State for Accordions in FAQ section
@@ -186,7 +185,7 @@ export default function FacilitiesManagementContent({ service }) {
               <div className="bg-white/95 backdrop-blur-md p-4 sm:p-5 rounded-xl sm:rounded-2xl shadow-xl border border-slate-100 space-y-2 sm:space-y-2.5">
                 {/* Red "We're hiring | Careers" Badge */}
                 <div className="inline-flex items-center space-x-2 text-xs font-semibold">
-                  <span className="bg-[#D8232A] text-white px-2.5 py-0.5 rounded-full text-[11px] font-bold tracking-wide">
+                  <span className="bg-brand-orange text-white px-2.5 py-0.5 rounded-full text-[11px] font-bold tracking-wide">
                     We're hiring
                   </span>
                   <Link
@@ -258,7 +257,7 @@ export default function FacilitiesManagementContent({ service }) {
               {/* 3 Red/Orange Checkpoints */}
               <div className="space-y-3.5 pt-2 border-t border-slate-100">
                 <div className="flex items-start space-x-3">
-                  <div className="w-5 h-5 rounded-full bg-[#E53935] text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
+                  <div className="w-5 h-5 rounded-full bg-[#A8771F] text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
                     <Check className="w-3.5 h-3.5 stroke-[3]" />
                   </div>
                   <span className="text-sm sm:text-base font-semibold text-slate-700">
@@ -267,7 +266,7 @@ export default function FacilitiesManagementContent({ service }) {
                 </div>
 
                 <div className="flex items-start space-x-3">
-                  <div className="w-5 h-5 rounded-full bg-[#E53935] text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
+                  <div className="w-5 h-5 rounded-full bg-[#A8771F] text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
                     <Check className="w-3.5 h-3.5 stroke-[3]" />
                   </div>
                   <span className="text-sm sm:text-base font-semibold text-slate-700">
@@ -276,7 +275,7 @@ export default function FacilitiesManagementContent({ service }) {
                 </div>
 
                 <div className="flex items-start space-x-3">
-                  <div className="w-5 h-5 rounded-full bg-[#E53935] text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
+                  <div className="w-5 h-5 rounded-full bg-[#A8771F] text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
                     <Check className="w-3.5 h-3.5 stroke-[3]" />
                   </div>
                   <span className="text-sm sm:text-base font-semibold text-slate-700">
@@ -289,7 +288,7 @@ export default function FacilitiesManagementContent({ service }) {
               <div className="pt-4">
                 <a
                   href="#contact-form"
-                  className="inline-flex items-center justify-center px-8 py-3.5 rounded-full text-sm font-bold text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:from-[#F4511E] hover:to-[#B71C1C] shadow-lg hover:shadow-orange-500/25 transition-all duration-300"
+                  className="inline-flex items-center justify-center px-8 py-3.5 rounded-full text-sm font-bold text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:from-[#D9B24A] hover:to-[#A8771F] shadow-lg hover:shadow-amber-500/25 transition-all duration-300"
                 >
                   Contact Your FM Team
                 </a>
@@ -356,7 +355,7 @@ export default function FacilitiesManagementContent({ service }) {
               <div className="pt-8 space-y-5">
                 <Link
                   to="/sectors"
-                  className="inline-flex items-center justify-center px-7 py-3 rounded-full text-xs sm:text-sm font-bold text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:from-[#F4511E] hover:to-[#B71C1C] shadow-md transition-all"
+                  className="inline-flex items-center justify-center px-7 py-3 rounded-full text-xs sm:text-sm font-bold text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:from-[#D9B24A] hover:to-[#A8771F] shadow-md transition-all"
                 >
                   View All Sectors
                 </Link>
@@ -416,7 +415,7 @@ export default function FacilitiesManagementContent({ service }) {
                           <h4 className="text-xl font-bold font-heading text-brand-navy group-hover:text-brand-orange transition-colors">
                             {card.title}
                           </h4>
-                          <div className="w-8 h-8 rounded-full bg-gradient-to-r from-[#FF5722] to-[#D8232A] text-white flex items-center justify-center shadow-md group-hover:scale-110 transition-transform">
+                          <div className="w-8 h-8 rounded-full bg-gradient-to-r from-[#E5C158] to-[#C59B27] text-[#240046] flex items-center justify-center shadow-md group-hover:scale-110 transition-transform">
                             <ArrowUpRight className="w-4 h-4" />
                           </div>
                         </div>
@@ -453,7 +452,7 @@ export default function FacilitiesManagementContent({ service }) {
               <div className="pt-8 space-y-5">
                 <Link
                   to="/sectors"
-                  className="inline-flex items-center justify-center px-7 py-3 rounded-full text-xs sm:text-sm font-bold text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:from-[#F4511E] hover:to-[#B71C1C] shadow-md transition-all"
+                  className="inline-flex items-center justify-center px-7 py-3 rounded-full text-xs sm:text-sm font-bold text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:from-[#D9B24A] hover:to-[#A8771F] shadow-md transition-all"
                 >
                   View All Sectors
                 </Link>
@@ -508,7 +507,7 @@ export default function FacilitiesManagementContent({ service }) {
                           <h4 className="text-xl font-bold font-heading text-brand-navy group-hover:text-brand-orange transition-colors">
                             {card.title}
                           </h4>
-                          <div className="w-8 h-8 rounded-full bg-gradient-to-r from-[#FF5722] to-[#D8232A] text-white flex items-center justify-center shadow-md group-hover:scale-110 transition-transform">
+                          <div className="w-8 h-8 rounded-full bg-gradient-to-r from-[#E5C158] to-[#C59B27] text-[#240046] flex items-center justify-center shadow-md group-hover:scale-110 transition-transform">
                             <ArrowUpRight className="w-4 h-4" />
                           </div>
                         </div>
@@ -544,7 +543,7 @@ export default function FacilitiesManagementContent({ service }) {
               {/* 3 Checkpoints */}
               <div className="space-y-4 pt-2 border-t border-slate-100">
                 <div className="flex items-start space-x-3">
-                  <div className="w-5 h-5 rounded-full bg-[#E53935] text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
+                  <div className="w-5 h-5 rounded-full bg-[#A8771F] text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
                     <Check className="w-3.5 h-3.5 stroke-[3]" />
                   </div>
                   <span className="text-xs sm:text-sm text-slate-700 leading-relaxed font-medium">
@@ -553,7 +552,7 @@ export default function FacilitiesManagementContent({ service }) {
                 </div>
 
                 <div className="flex items-start space-x-3">
-                  <div className="w-5 h-5 rounded-full bg-[#E53935] text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
+                  <div className="w-5 h-5 rounded-full bg-[#A8771F] text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
                     <Check className="w-3.5 h-3.5 stroke-[3]" />
                   </div>
                   <span className="text-xs sm:text-sm text-slate-700 leading-relaxed font-medium">
@@ -562,7 +561,7 @@ export default function FacilitiesManagementContent({ service }) {
                 </div>
 
                 <div className="flex items-start space-x-3">
-                  <div className="w-5 h-5 rounded-full bg-[#E53935] text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
+                  <div className="w-5 h-5 rounded-full bg-[#A8771F] text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
                     <Check className="w-3.5 h-3.5 stroke-[3]" />
                   </div>
                   <span className="text-xs sm:text-sm text-slate-700 leading-relaxed font-medium">
@@ -575,7 +574,7 @@ export default function FacilitiesManagementContent({ service }) {
               <div className="pt-3">
                 <Link
                   to="/esg"
-                  className="inline-flex items-center justify-center px-8 py-3.5 rounded-full text-sm font-bold text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:from-[#F4511E] hover:to-[#B71C1C] shadow-lg hover:shadow-orange-500/25 transition-all duration-300"
+                  className="inline-flex items-center justify-center px-8 py-3.5 rounded-full text-sm font-bold text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:from-[#D9B24A] hover:to-[#A8771F] shadow-lg hover:shadow-amber-500/25 transition-all duration-300"
                 >
                   Contact Our ESG Team
                 </Link>
@@ -626,7 +625,7 @@ export default function FacilitiesManagementContent({ service }) {
               {/* 3 Checkpoints */}
               <div className="space-y-4 pt-2 border-t border-slate-100">
                 <div className="flex items-start space-x-3">
-                  <div className="w-5 h-5 rounded-full bg-[#E53935] text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
+                  <div className="w-5 h-5 rounded-full bg-[#A8771F] text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
                     <Check className="w-3.5 h-3.5 stroke-[3]" />
                   </div>
                   <span className="text-xs sm:text-sm text-slate-700 leading-relaxed font-medium">
@@ -635,7 +634,7 @@ export default function FacilitiesManagementContent({ service }) {
                 </div>
 
                 <div className="flex items-start space-x-3">
-                  <div className="w-5 h-5 rounded-full bg-[#E53935] text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
+                  <div className="w-5 h-5 rounded-full bg-[#A8771F] text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
                     <Check className="w-3.5 h-3.5 stroke-[3]" />
                   </div>
                   <span className="text-xs sm:text-sm text-slate-700 leading-relaxed font-medium">
@@ -644,7 +643,7 @@ export default function FacilitiesManagementContent({ service }) {
                 </div>
 
                 <div className="flex items-start space-x-3">
-                  <div className="w-5 h-5 rounded-full bg-[#E53935] text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
+                  <div className="w-5 h-5 rounded-full bg-[#A8771F] text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
                     <Check className="w-3.5 h-3.5 stroke-[3]" />
                   </div>
                   <span className="text-xs sm:text-sm text-slate-700 leading-relaxed font-medium">
@@ -657,7 +656,7 @@ export default function FacilitiesManagementContent({ service }) {
               <div className="pt-3">
                 <Link
                   to="/technology"
-                  className="inline-flex items-center justify-center px-8 py-3.5 rounded-full text-sm font-bold text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:from-[#F4511E] hover:to-[#B71C1C] shadow-lg hover:shadow-orange-500/25 transition-all duration-300"
+                  className="inline-flex items-center justify-center px-8 py-3.5 rounded-full text-sm font-bold text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:from-[#D9B24A] hover:to-[#A8771F] shadow-lg hover:shadow-amber-500/25 transition-all duration-300"
                 >
                   Contact Our Technology Team
                 </Link>
@@ -709,7 +708,7 @@ export default function FacilitiesManagementContent({ service }) {
 
             {/* 4: ISO Seal */}
             <div className="p-4 rounded-2xl border border-slate-100 hover:border-slate-300 hover:shadow-sm transition-all flex flex-col items-center justify-center w-full max-w-[170px] h-24 bg-white">
-              <div className="w-12 h-8 rounded-md bg-[#D8232A] text-white flex items-center justify-center text-xs font-black tracking-wider shadow-sm">
+              <div className="w-12 h-8 rounded-md bg-brand-orange text-white flex items-center justify-center text-xs font-black tracking-wider shadow-sm">
                 ISO
               </div>
               <span className="text-[10px] text-slate-500 font-semibold mt-1">Asset Certified</span>
@@ -725,7 +724,7 @@ export default function FacilitiesManagementContent({ service }) {
 
             {/* 6: BICSc Hygiene */}
             <div className="p-4 rounded-2xl border border-slate-100 hover:border-slate-300 hover:shadow-sm transition-all flex flex-col items-center justify-center w-full max-w-[170px] h-24 bg-white">
-              <div className="w-8 h-8 rounded-lg bg-orange-50 border border-brand-orange text-brand-orange flex items-center justify-center font-bold text-xs">
+              <div className="w-8 h-8 rounded-lg bg-amber-50 border border-brand-orange text-brand-orange flex items-center justify-center font-bold text-xs">
                 BICSc
               </div>
               <span className="text-[10px] text-slate-500 font-semibold mt-1">Cleaning Standard</span>
@@ -798,7 +797,7 @@ export default function FacilitiesManagementContent({ service }) {
               <div className="pt-8 space-y-5">
                 <a
                   href="#contact-form"
-                  className="inline-flex items-center justify-center px-7 py-3 rounded-full text-xs sm:text-sm font-bold text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:from-[#F4511E] hover:to-[#B71C1C] shadow-md transition-all"
+                  className="inline-flex items-center justify-center px-7 py-3 rounded-full text-xs sm:text-sm font-bold text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:from-[#D9B24A] hover:to-[#A8771F] shadow-md transition-all"
                 >
                   Contact Our Team
                 </a>
@@ -853,7 +852,7 @@ export default function FacilitiesManagementContent({ service }) {
                           <h4 className="text-xl font-bold font-heading text-brand-navy group-hover:text-brand-orange transition-colors">
                             {srv.title}
                           </h4>
-                          <div className="w-8 h-8 rounded-full bg-gradient-to-r from-[#FF5722] to-[#D8232A] text-white flex items-center justify-center shadow-md group-hover:scale-110 transition-transform">
+                          <div className="w-8 h-8 rounded-full bg-gradient-to-r from-[#E5C158] to-[#C59B27] text-[#240046] flex items-center justify-center shadow-md group-hover:scale-110 transition-transform">
                             <ArrowUpRight className="w-4 h-4" />
                           </div>
                         </div>
@@ -873,10 +872,6 @@ export default function FacilitiesManagementContent({ service }) {
       {/* ============================================================== */}
       {/* SECTION 11: CONTACT FORM                                       */}
       {/* ============================================================== */}
-      <ContactForm
-        title="Contact Your Facilities Management Team"
-        subtitle="Connect with our practice directors to discuss multi-site consolidation, integrated SLA design, or upcoming corporate tenders."
-      />
     </div>
   );
 }

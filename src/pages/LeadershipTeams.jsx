@@ -19,6 +19,53 @@ import {
 import Breadcrumbs from '../components/layout/Breadcrumbs';
 import leadershipHeroImg from '../assets/hero/hero-slide-1.jpg';
 
+// Leadership profiles shown on this page. The section stays hidden until at least
+// one entry has a real name, so unfinished template text never reaches visitors.
+// Fill in name, role and three short proof points per leader.
+const LEADER_TEMPLATE = [
+              {
+                id: 'leader-1',
+                name: '[Name]',
+                role: '[Role]',
+                initials: '01',
+                circleClass: 'bg-gradient-to-br from-[#3B0764] to-[#581C87] text-[#F5E7C6]',
+                bullets: [
+                  '[Years in FM, pharma or healthcare operations]',
+                  '[Companies and sites run, with scale]',
+                  '[One concrete achievement]',
+                ],
+              },
+              {
+                id: 'leader-2',
+                name: '[Name]',
+                role: '[Role]',
+                initials: '02',
+                circleClass: 'bg-gradient-to-br from-[#D4AF37] to-[#C59B27] text-[#240046]',
+                bullets: [
+                  '[Years in FM, pharma or healthcare operations]',
+                  '[Companies and sites run, with scale]',
+                  '[One concrete achievement]',
+                ],
+              },
+              {
+                id: 'leader-3',
+                name: '[Name]',
+                role: '[Role]',
+                initials: '03',
+                circleClass: 'bg-gradient-to-br from-[#581C87] to-[#3B0764] text-[#F3E2B8]',
+                bullets: [
+                  '[Years in FM, pharma or healthcare operations]',
+                  '[Companies and sites run, with scale]',
+                  '[One concrete achievement]',
+                ],
+              },
+            ];
+
+const LEADERS = LEADER_TEMPLATE.filter((m) => m.name && !m.name.startsWith('['));
+
+// Advisors, e.g. 'Dr. A. Sharma, former QA head at a Tier-1 pharma plant'
+const ADVISORS = [];
+
 export default function LeadershipTeams() {
   const [selectedLeader, setSelectedLeader] = useState(null);
   const [selectedArticle, setSelectedArticle] = useState(null);
@@ -142,6 +189,7 @@ Gary brings decades of strategic financial stewardship across multinational indu
       {/* ========================================================================= */}
       {/* REGULATED-SITE LEADERSHIP TEAM HIGHLIGHTS (3-Column Slide Design)         */}
       {/* ========================================================================= */}
+      {LEADERS.length > 0 && (
       <section className="w-full py-8 sm:py-12 bg-[#FDF8EC]">
         <div className="container-custom space-y-8">
           <div className="space-y-2 max-w-3xl">
@@ -154,44 +202,7 @@ Gary brings decades of strategic financial stewardship across multinational indu
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
-            {[
-              {
-                id: 'leader-1',
-                name: '[Name]',
-                role: '[Role]',
-                initials: '01',
-                circleClass: 'bg-gradient-to-br from-[#3B0764] to-[#581C87] text-[#F5E7C6]',
-                bullets: [
-                  '[Years in FM, pharma or healthcare operations]',
-                  '[Companies and sites run, with scale]',
-                  '[One concrete achievement]',
-                ],
-              },
-              {
-                id: 'leader-2',
-                name: '[Name]',
-                role: '[Role]',
-                initials: '02',
-                circleClass: 'bg-gradient-to-br from-[#D4AF37] to-[#C59B27] text-[#240046]',
-                bullets: [
-                  '[Years in FM, pharma or healthcare operations]',
-                  '[Companies and sites run, with scale]',
-                  '[One concrete achievement]',
-                ],
-              },
-              {
-                id: 'leader-3',
-                name: '[Name]',
-                role: '[Role]',
-                initials: '03',
-                circleClass: 'bg-gradient-to-br from-[#581C87] to-[#3B0764] text-[#F3E2B8]',
-                bullets: [
-                  '[Years in FM, pharma or healthcare operations]',
-                  '[Companies and sites run, with scale]',
-                  '[One concrete achievement]',
-                ],
-              },
-            ].map((member) => (
+            {LEADERS.map((member) => (
               <div
                 key={member.id}
                 className="card-fx bg-[#F3EAF3] hover:bg-[#FAF5FC] rounded-3xl p-6 sm:p-7 space-y-5 shadow-sm hover:-translate-y-1.5"
@@ -224,16 +235,19 @@ Gary brings decades of strategic financial stewardship across multinational indu
             ))}
           </div>
 
+          {ADVISORS.length > 0 && (
           <div className="rounded-2xl bg-[#3B0764] text-[#FDF8EC] px-6 py-4 flex flex-wrap items-center gap-3 text-xs sm:text-sm shadow-md">
             <span className="font-heading font-extrabold text-[#F3E2B8] uppercase tracking-wider">
               Advisors:
             </span>
             <span className="text-[#F3EAF3]">
-              [Name, background] &nbsp;•&nbsp; [Name, background]
+              {ADVISORS.join('  •  ')}
             </span>
           </div>
+          )}
         </div>
       </section>
+      )}
 
       {/* ========================================================================= */}
       {/* SECTION 3: LEADERSHIP NEWS, INSIGHTS & UPDATES                            */}
@@ -257,7 +271,7 @@ Gary brings decades of strategic financial stewardship across multinational indu
               <div
                 key={news.id}
                 onClick={() => setSelectedArticle(news)}
-                className="bg-white rounded-2xl sm:rounded-3xl border border-slate-100 hover:border-orange-200 overflow-hidden shadow-[0_2px_10px_rgba(0,0,0,0.03)] hover:shadow-xl transition-all duration-300 flex flex-col sm:flex-row cursor-pointer group"
+                className="bg-white rounded-2xl sm:rounded-3xl border border-slate-100 hover:border-amber-200 overflow-hidden shadow-[0_2px_10px_rgba(0,0,0,0.03)] hover:shadow-xl transition-all duration-300 flex flex-col sm:flex-row cursor-pointer group"
               >
                 {/* Thumbnail Image */}
                 <div className="sm:w-44 lg:w-48 aspect-[16/10] sm:aspect-auto h-48 sm:h-auto shrink-0 overflow-hidden bg-slate-100">
@@ -273,12 +287,12 @@ Gary brings decades of strategic financial stewardship across multinational indu
                 <div className="p-5 sm:p-6 flex-1 flex flex-col justify-between space-y-3">
                   <div className="space-y-2">
                     {/* Tags */}
-                    <div className="text-[11px] font-bold text-[#EA580C] uppercase tracking-wider">
+                    <div className="text-[11px] font-bold text-[#A8771F] uppercase tracking-wider">
                       {news.tags.join(' | ')}
                     </div>
 
                     {/* Title */}
-                    <h3 className="text-sm sm:text-base font-heading font-bold text-slate-900 group-hover:text-[#FF5722] transition-colors line-clamp-2 leading-snug">
+                    <h3 className="text-sm sm:text-base font-heading font-bold text-slate-900 group-hover:text-brand-orange transition-colors line-clamp-2 leading-snug">
                       {news.title}
                     </h3>
 
@@ -291,7 +305,7 @@ Gary brings decades of strategic financial stewardship across multinational indu
                   {/* Metadata Footer */}
                   <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-[11px] text-slate-400">
                     <div className="flex items-center space-x-1.5">
-                      <div className="w-5 h-5 rounded-full bg-slate-100 text-[#0A192F] font-bold text-[9px] flex items-center justify-center">
+                      <div className="w-5 h-5 rounded-full bg-slate-100 text-[#240046] font-bold text-[9px] flex items-center justify-center">
                         N
                       </div>
                       <span className="font-medium text-slate-600">{news.author}</span>
@@ -324,7 +338,7 @@ Gary brings decades of strategic financial stewardship across multinational indu
                   <h3 className="text-xl sm:text-2xl font-heading font-bold text-slate-900">
                     {selectedLeader.name}
                   </h3>
-                  <p className="text-xs sm:text-sm font-semibold text-[#FF5722]">
+                  <p className="text-xs sm:text-sm font-semibold text-brand-orange">
                     {selectedLeader.title}
                   </p>
                   <p className="text-xs text-slate-500 mt-0.5">
@@ -384,7 +398,7 @@ Gary brings decades of strategic financial stewardship across multinational indu
                 <Link
                   to="/contact"
                   onClick={() => setSelectedLeader(null)}
-                  className="inline-flex items-center gap-1.5 px-5 py-2 rounded-full text-xs font-bold text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-md transition-all"
+                  className="inline-flex items-center gap-1.5 px-5 py-2 rounded-full text-xs font-bold text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-md transition-all"
                 >
                   <span>Connect with Leadership</span>
                   <ArrowRight className="w-3.5 h-3.5" />
@@ -417,7 +431,7 @@ Gary brings decades of strategic financial stewardship across multinational indu
             </div>
 
             <div className="p-6 sm:p-8 space-y-4">
-              <span className="text-xs font-bold text-[#EA580C] uppercase tracking-wider block">
+              <span className="text-xs font-bold text-[#A8771F] uppercase tracking-wider block">
                 {selectedArticle.tags.join(' | ')}
               </span>
 
@@ -445,7 +459,7 @@ Gary brings decades of strategic financial stewardship across multinational indu
                 <Link
                   to="/news"
                   onClick={() => setSelectedArticle(null)}
-                  className="text-xs font-bold text-[#FF5722] hover:underline inline-flex items-center gap-1"
+                  className="text-xs font-bold text-brand-orange hover:underline inline-flex items-center gap-1"
                 >
                   <span>Explore All News & Media</span>
                   <ArrowRight className="w-3.5 h-3.5" />

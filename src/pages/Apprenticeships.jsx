@@ -123,7 +123,7 @@ export default function Apprenticeships() {
             <div className="pt-2">
               <button
                 onClick={() => setShowPathwaysModal(true)}
-                className="inline-flex items-center px-7 py-3.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-gradient-to-r from-[#FF5722] to-[#D8232A] hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300 group"
+                className="inline-flex items-center px-7 py-3.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/25 transition-all duration-300 group"
               >
                 <span>Explore Available Pathways</span>
                 <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
@@ -183,7 +183,7 @@ export default function Apprenticeships() {
           <div className="bg-white rounded-3xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl border border-slate-100 max-h-[90vh] overflow-y-auto space-y-6">
             <div className="flex items-center justify-between pb-4 border-b border-slate-100">
               <div className="flex items-center space-x-3">
-                <div className="w-10 h-10 rounded-xl bg-orange-100 text-[#FF5722] flex items-center justify-center font-bold">
+                <div className="w-10 h-10 rounded-xl bg-amber-100 text-brand-orange flex items-center justify-center font-bold">
                   <GraduationCap className="w-5 h-5" />
                 </div>
                 <div>
@@ -202,8 +202,8 @@ export default function Apprenticeships() {
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
-              <div className="p-4 rounded-2xl bg-orange-50/50 border border-orange-100 space-y-1">
-                <div className="font-bold text-[#FF5722]">Technical Hard Services</div>
+              <div className="p-4 rounded-2xl bg-amber-50/50 border border-amber-100 space-y-1">
+                <div className="font-bold text-brand-orange">Technical Hard Services</div>
                 <p className="text-xs text-slate-600">Electrical engineering, HVAC, mechanical maintenance, and BMS digital controls.</p>
               </div>
 
@@ -233,7 +233,7 @@ export default function Apprenticeships() {
               <Link
                 to="/contact"
                 onClick={() => setShowPathwaysModal(false)}
-                className="px-6 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider bg-gradient-to-r from-[#FF5722] to-[#D8232A] text-white hover:shadow-md transition-all"
+                className="px-6 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider bg-gradient-to-r from-[#E5C158] to-[#C59B27] text-[#240046] hover:shadow-md transition-all"
               >
                 Apply for Apprenticeships
               </Link>

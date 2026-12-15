@@ -131,15 +131,15 @@ export default function NewsMedia() {
       <section className="pt-3 pb-2 sm:pt-4 sm:pb-3 container-custom">
         <div
           onClick={() => setSelectedArticle(featuredArticle)}
-          className="bg-[#FAF7F2] rounded-[24px] sm:rounded-[28px] overflow-hidden border border-orange-100/70 shadow-sm hover:shadow-xl transition-all duration-300 grid grid-cols-1 lg:grid-cols-12 items-center cursor-pointer group"
+          className="bg-[#FAF7F2] rounded-[24px] sm:rounded-[28px] overflow-hidden border border-amber-100/70 shadow-sm hover:shadow-xl transition-all duration-300 grid grid-cols-1 lg:grid-cols-12 items-center cursor-pointer group"
         >
           {/* Left Column: Article Narrative */}
           <div className="lg:col-span-6 p-5 sm:p-7 lg:p-8 flex flex-col justify-center space-y-3 sm:space-y-4">
-            <span className="text-xs font-bold uppercase tracking-wider text-[#FF5722]">
+            <span className="text-xs font-bold uppercase tracking-wider text-brand-orange">
               Latest Article
             </span>
 
-            <h1 className="text-xl sm:text-2xl lg:text-[28px] font-heading font-bold text-brand-navy tracking-tight leading-snug group-hover:text-[#FF5722] transition-colors">
+            <h1 className="text-xl sm:text-2xl lg:text-[28px] font-heading font-bold text-brand-navy tracking-tight leading-snug group-hover:text-brand-orange transition-colors">
               {featuredArticle.title}
             </h1>
 
@@ -147,7 +147,7 @@ export default function NewsMedia() {
               {featuredArticle.excerpt}
             </p>
 
-            <div className="flex items-center space-x-3 pt-2.5 border-t border-orange-200/40 text-xs text-slate-500">
+            <div className="flex items-center space-x-3 pt-2.5 border-t border-amber-200/40 text-xs text-slate-500">
               <div className="w-7 h-7 rounded-full bg-white border border-slate-200 flex items-center justify-center font-bold text-slate-700 text-xs">
                 N
               </div>
@@ -180,7 +180,7 @@ export default function NewsMedia() {
             onClick={() => setIsMobileFiltersOpen((prev) => !prev)}
             aria-expanded={isMobileFiltersOpen}
             className={`flex-1 inline-flex items-center justify-between py-2.5 px-4 rounded-xl border text-xs font-bold transition-all shadow-sm ${isMobileFiltersOpen || activeFiltersCount > 0
-                ? 'bg-brand-orange text-white border-brand-orange shadow-orange-500/20'
+                ? 'bg-brand-orange text-white border-brand-orange shadow-amber-500/20'
                 : 'bg-white text-slate-700 border-slate-200 hover:border-brand-orange/40'
               }`}
           >
@@ -213,7 +213,7 @@ export default function NewsMedia() {
                 value={selectedType}
                 onChange={(e) => setSelectedType(e.target.value)}
                 aria-label="Filter by Type"
-                className="w-full appearance-none bg-slate-50 border border-slate-200/80 rounded-xl px-3 py-2 text-xs sm:text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#FF5722] cursor-pointer"
+                className="w-full appearance-none bg-slate-50 border border-slate-200/80 rounded-xl px-3 py-2 text-xs sm:text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#C59B27] cursor-pointer"
               >
                 {typeOptions.map((opt) => (
                   <option key={opt} value={opt}>{opt}</option>
@@ -233,7 +233,7 @@ export default function NewsMedia() {
                 value={selectedSector}
                 onChange={(e) => setSelectedSector(e.target.value)}
                 aria-label="Filter by Sector"
-                className="w-full appearance-none bg-slate-50 border border-slate-200/80 rounded-xl px-3 py-2 text-xs sm:text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#FF5722] cursor-pointer"
+                className="w-full appearance-none bg-slate-50 border border-slate-200/80 rounded-xl px-3 py-2 text-xs sm:text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#C59B27] cursor-pointer"
               >
                 {sectorOptions.map((opt) => (
                   <option key={opt} value={opt}>{opt}</option>
@@ -253,7 +253,7 @@ export default function NewsMedia() {
                 value={selectedService}
                 onChange={(e) => setSelectedService(e.target.value)}
                 aria-label="Filter by Service"
-                className="w-full appearance-none bg-slate-50 border border-slate-200/80 rounded-xl px-3 py-2 text-xs sm:text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#FF5722] cursor-pointer"
+                className="w-full appearance-none bg-slate-50 border border-slate-200/80 rounded-xl px-3 py-2 text-xs sm:text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#C59B27] cursor-pointer"
               >
                 {serviceOptions.map((opt) => (
                   <option key={opt} value={opt}>{opt}</option>
@@ -273,7 +273,7 @@ export default function NewsMedia() {
                 value={selectedCountry}
                 onChange={(e) => setSelectedCountry(e.target.value)}
                 aria-label="Filter by Country"
-                className="w-full appearance-none bg-slate-50 border border-slate-200/80 rounded-xl px-3 py-2 text-xs sm:text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#FF5722] cursor-pointer"
+                className="w-full appearance-none bg-slate-50 border border-slate-200/80 rounded-xl px-3 py-2 text-xs sm:text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#C59B27] cursor-pointer"
               >
                 {countryOptions.map((opt) => (
                   <option key={opt} value={opt}>{opt}</option>
@@ -293,7 +293,7 @@ export default function NewsMedia() {
                 value={sortBy}
                 onChange={(e) => setSortBy(e.target.value)}
                 aria-label="Sort Articles"
-                className="w-full appearance-none bg-slate-50 border border-slate-200/80 rounded-xl px-3 py-2 text-xs sm:text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#FF5722] cursor-pointer"
+                className="w-full appearance-none bg-slate-50 border border-slate-200/80 rounded-xl px-3 py-2 text-xs sm:text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#C59B27] cursor-pointer"
               >
                 {sortOptions.map((opt) => (
                   <option key={opt} value={opt}>{opt}</option>
@@ -319,7 +319,7 @@ export default function NewsMedia() {
                   setSearchQuery('');
                   setSortBy('Latest');
                 }}
-                className="text-[#FF5722] font-semibold hover:underline inline-flex items-center gap-1 ml-2"
+                className="text-brand-orange font-semibold hover:underline inline-flex items-center gap-1 ml-2"
               >
                 <X className="w-3.5 h-3.5" />
                 <span>Reset Filters</span>
@@ -334,7 +334,7 @@ export default function NewsMedia() {
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Search news..."
-              className="w-full pl-9 pr-3 py-1.5 bg-slate-50 border border-slate-200 rounded-lg text-xs text-slate-800 focus:outline-none focus:ring-1 focus:ring-[#FF5722]"
+              className="w-full pl-9 pr-3 py-1.5 bg-slate-50 border border-slate-200 rounded-lg text-xs text-slate-800 focus:outline-none focus:ring-1 focus:ring-[#C59B27]"
             />
           </div>
         </div>
@@ -360,7 +360,7 @@ export default function NewsMedia() {
               <div
                 key={article.id}
                 onClick={() => setSelectedArticle(article)}
-                className="bg-white rounded-3xl border border-slate-100 hover:border-orange-200 shadow-[0_2px_12px_rgba(0,0,0,0.03)] hover:shadow-lg transition-all duration-300 p-4 sm:p-5 flex flex-col sm:flex-row gap-5 cursor-pointer group"
+                className="bg-white rounded-3xl border border-slate-100 hover:border-amber-200 shadow-[0_2px_12px_rgba(0,0,0,0.03)] hover:shadow-lg transition-all duration-300 p-4 sm:p-5 flex flex-col sm:flex-row gap-5 cursor-pointer group"
               >
                 {/* Thumbnail Image (Fixed aspect on left) */}
                 <div className="sm:w-44 lg:w-48 aspect-[16/11] sm:aspect-square rounded-2xl overflow-hidden flex-shrink-0 relative bg-slate-100">
@@ -376,12 +376,12 @@ export default function NewsMedia() {
                 <div className="flex-1 flex flex-col justify-between space-y-3">
                   <div className="space-y-1.5">
                     {/* Category Label */}
-                    <span className="text-[11px] font-bold text-[#EA580C] uppercase tracking-wider block">
+                    <span className="text-[11px] font-bold text-[#A8771F] uppercase tracking-wider block">
                       {article.category}
                     </span>
 
                     {/* Title */}
-                    <h3 className="text-sm sm:text-base font-heading font-bold text-brand-navy group-hover:text-[#FF5722] transition-colors line-clamp-2 leading-snug">
+                    <h3 className="text-sm sm:text-base font-heading font-bold text-brand-navy group-hover:text-brand-orange transition-colors line-clamp-2 leading-snug">
                       {article.title}
                     </h3>
                   </div>
@@ -389,7 +389,7 @@ export default function NewsMedia() {
                   {/* Author & Date Footer */}
                   <div className="pt-2 border-t border-slate-100/80 flex items-center justify-between text-[11px] text-slate-400">
                     <div className="flex items-center space-x-2">
-                      <div className="w-5 h-5 rounded-full bg-slate-100 text-[#0A192F] font-bold text-[9px] flex items-center justify-center">
+                      <div className="w-5 h-5 rounded-full bg-slate-100 text-[#240046] font-bold text-[9px] flex items-center justify-center">
                         N
                       </div>
                       <span className="font-semibold text-slate-600">{article.author}</span>
@@ -412,7 +412,7 @@ export default function NewsMedia() {
               type="button"
               onClick={() => setCurrentPage(1)}
               className={`w-9 h-9 rounded-full flex items-center justify-center text-xs font-bold transition-all cursor-pointer ${currentPage === 1
-                  ? 'bg-[#FF5722] text-white shadow-md shadow-orange-500/25'
+                  ? 'bg-brand-orange text-white shadow-md shadow-amber-500/25'
                   : 'bg-white border border-slate-200 text-slate-700 hover:bg-slate-50'
                 }`}
             >
@@ -425,7 +425,7 @@ export default function NewsMedia() {
                 type="button"
                 onClick={() => setCurrentPage(2)}
                 className={`w-9 h-9 rounded-full flex items-center justify-center text-xs font-bold transition-all cursor-pointer ${currentPage === 2
-                    ? 'bg-[#FF5722] text-white shadow-md shadow-orange-500/25'
+                    ? 'bg-brand-orange text-white shadow-md shadow-amber-500/25'
                     : 'bg-white border border-slate-200 text-slate-700 hover:bg-slate-50'
                   }`}
               >
@@ -439,7 +439,7 @@ export default function NewsMedia() {
                 type="button"
                 onClick={() => setCurrentPage(3)}
                 className={`w-9 h-9 rounded-full flex items-center justify-center text-xs font-bold transition-all cursor-pointer ${currentPage === 3
-                    ? 'bg-[#FF5722] text-white shadow-md shadow-orange-500/25'
+                    ? 'bg-brand-orange text-white shadow-md shadow-amber-500/25'
                     : 'bg-white border border-slate-200 text-slate-700 hover:bg-slate-50'
                   }`}
               >
@@ -485,7 +485,7 @@ export default function NewsMedia() {
 
             <div className="p-6 sm:p-8 space-y-5">
               <div className="flex items-center justify-between text-xs text-slate-400">
-                <span className="px-3 py-1 rounded-full bg-orange-100 text-[#EA580C] font-bold uppercase tracking-wider">
+                <span className="px-3 py-1 rounded-full bg-amber-100 text-[#A8771F] font-bold uppercase tracking-wider">
                   {selectedArticle.category}
                 </span>
                 <span>{selectedArticle.date}</span>
@@ -501,7 +501,7 @@ export default function NewsMedia() {
 
               <div className="pt-4 border-t border-slate-100 flex items-center justify-between">
                 <div className="flex items-center space-x-2">
-                  <div className="w-7 h-7 rounded-full bg-slate-100 text-[#0A192F] font-bold text-xs flex items-center justify-center">
+                  <div className="w-7 h-7 rounded-full bg-slate-100 text-[#240046] font-bold text-xs flex items-center justify-center">
                     N
                   </div>
                   <div>
@@ -532,7 +532,7 @@ export default function NewsMedia() {
                   <button
                     type="button"
                     onClick={() => setSelectedArticle(null)}
-                    className="px-5 py-1.5 rounded-full bg-[#FF5722] text-white text-xs font-bold uppercase tracking-wider hover:bg-[#D8232A] transition-colors cursor-pointer"
+                    className="px-5 py-1.5 rounded-full bg-brand-orange text-white text-xs font-bold uppercase tracking-wider hover:bg-brand-orange transition-colors cursor-pointer"
                   >
                     Close
                   </button>

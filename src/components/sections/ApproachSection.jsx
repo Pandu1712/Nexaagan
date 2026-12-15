@@ -60,13 +60,13 @@ export default function ApproachSection() {
 
       <div className="container-custom relative">
         {/* Header */}
-        <div className="max-w-3xl mb-12 sm:mb-16">
+        <div className="mb-12 sm:mb-16">
           <div className="space-y-4">
             <div className="inline-flex items-center gap-2 rounded-full border border-[#E5C158]/40 bg-white/[0.04] px-3.5 py-1.5">
               <span className="w-1.5 h-1.5 rounded-full bg-[#E5C158] shadow-[0_0_10px_#E5C158]" />
               <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#E5C158]">Our Approach</span>
             </div>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-heading font-bold text-white tracking-tight leading-[1.1]">
+            <h2 className="text-3xl sm:text-4xl lg:text-[38px] xl:text-5xl lg:whitespace-nowrap font-heading font-bold text-white tracking-tight leading-[1.1]">
               Bridging the gap between{" "}
               <span className="bg-gradient-to-r from-[#F7E7B4] via-[#E5C158] to-[#C99B3B] bg-clip-text text-transparent">
                 talent and industry.

@@ -107,7 +107,7 @@ export default function QHSE() {
           <div className="lg:col-span-5">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100">
               <img 
-                src="https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?auto=format&fit=crop&w=1200&q=80" 
+                src="/assets/library/photo-1576765608535-5f04d1e3f289.jpg" 
                 alt="Physical and Mental Health and Wellbeing Specialist" 
                 className="w-full h-full object-cover object-top"
               />
@@ -161,7 +161,7 @@ export default function QHSE() {
           <div className="lg:col-span-5">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100">
               <img 
-                src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=1200&q=80" 
+                src="/assets/library/photo-1524178232363-1fb2b075b655.jpg" 
                 alt="Professional Training and Quality Development Workshop" 
                 className="w-full h-full object-cover object-center"
               />

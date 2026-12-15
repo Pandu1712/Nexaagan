@@ -46,7 +46,7 @@ Key initiatives born from colleague survey feedback include:
       excerpt: 'NEXAAGEN launches the globally recognized sunflower initiative across major transport hubs and shopping destinations.',
       author: 'DE&I Team',
       date: '04 Jan, 2024',
-      image: 'https://images.unsplash.com/photo-1597848212624-a19eb35e2651?auto=format&fit=crop&w=800&q=80',
+      image: '/assets/library/photo-1597848212624-a19eb35e2651.jpg',
       content: `NEXAAGEN has proudly partnered with the Hidden Disabilities Sunflower network to roll out comprehensive accessibility and empathy training across all managed transport hubs, corporate campuses, and retail complexes.
 
 Frontline customer care ambassadors and security officers now undergo specialized de-escalation and assistance training to recognize and support visitors who may need extra time, quiet spaces, or discrete assistance.

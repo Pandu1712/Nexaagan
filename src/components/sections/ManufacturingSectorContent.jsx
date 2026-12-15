@@ -34,7 +34,7 @@ export default function ManufacturingSectorContent() {
       id: 'ifm',
       label: 'Integrated Facilities Management',
       title: 'Integrated Facilities Management',
-      image: 'https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=1200&q=80',
+      image: '/assets/library/photo-1553413077-190dd305871c.jpg',
       imageAlt: 'NEXAAGEN Manufacturing Integrated Facilities Engineers',
       intro:
         'Complexity and cost rise when multiple vendors overlap. Our integrated FM delivery reduces overheads, embeds compliance, and supports sustainability targets across all services.',
@@ -53,7 +53,7 @@ export default function ManufacturingSectorContent() {
       id: 'hard-services',
       label: 'Hard Services',
       title: 'Hard Services & Critical Plant Maintenance',
-      image: 'https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=1200&q=80',
+      image: '/assets/library/photo-1581092580497-e0d23cbdf1dc.jpg',
       imageAlt: 'NEXAAGEN Industrial Hard Services Maintenance Engineer',
       intro:
         'Unscheduled equipment failure halts production lines instantly. Our on-site mechanical and electrical engineers manage boilers, compressed air, chillers, and substations to guarantee continuous plant uptime.',
@@ -72,7 +72,7 @@ export default function ManufacturingSectorContent() {
       id: 'cleaning',
       label: 'Cleaning',
       title: 'Industrial Cleaning & Decontamination',
-      image: 'https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1200&q=80',
+      image: '/assets/library/photo-1532187863486-abf9dbad1b69.jpg',
       imageAlt: 'NEXAAGEN Specialist Cleanroom Decontamination Technician',
       intro:
         'From heavy manufacturing grease extraction to ISO-certified cleanroom decontamination, our industrial cleaning teams maintain immaculate, audit-ready facilities without slowing down production shifts.',
@@ -91,7 +91,7 @@ export default function ManufacturingSectorContent() {
       id: 'security',
       label: 'Security',
       title: 'Industrial Security & Access Control',
-      image: 'https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=1200&q=80',
+      image: '/assets/library/photo-1557597774-9d273605dfa9.jpg',
       imageAlt: 'NEXAAGEN Manufacturing Plant Security Access',
       intro:
         'Securing multi-acre manufacturing compounds, intellectual property, and high-value cargo requires vigilant, tech-enabled physical security. We safeguard your perimeter, inventory, and personnel 24/7.',
@@ -110,7 +110,7 @@ export default function ManufacturingSectorContent() {
       id: 'pest-control',
       label: 'Pest Control',
       title: 'Commercial Pest Elimination & Food-Grade Auditing',
-      image: 'https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?auto=format&fit=crop&w=1200&q=80',
+      image: '/assets/library/photo-1628177142898-93e36e4e3a50.jpg',
       imageAlt: 'NEXAAGEN Sterile Industrial Pest Control Inspection',
       intro:
         'For food & beverage, pharmaceutical, and electronics manufacturing, zero pest tolerance is mandatory. We provide non-toxic, digital monitoring and exclusion systems that satisfy FDA, BRCGS, and ISO standards.',
@@ -142,7 +142,7 @@ export default function ManufacturingSectorContent() {
       id: 'cs-semiconductor',
       category: 'Manufacturing',
       title: 'Semiconductor Manufacturing Facility and NEXAAGEN: Integrated FM for a High-Precision Environment',
-      image: 'https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?auto=format&fit=crop&w=1200&q=80',
+      image: '/assets/library/photo-1565043589221-1a6fd9ae45c7.jpg',
       imageAlt: 'High-Tech Semiconductor Cleanroom Manufacturing Robotics',
       link: '/case-studies?sector=Manufacturing&story=semiconductor-manufacturing-precision',
     },
@@ -150,7 +150,7 @@ export default function ManufacturingSectorContent() {
       id: 'cs-fmcg',
       category: 'Manufacturing',
       title: 'FMCG Food Processing Facility: Zero-Disruption Hygiene & Cold-Chain HVAC',
-      image: 'https://images.unsplash.com/photo-1587293852726-70cdb56c2866?auto=format&fit=crop&w=1200&q=80',
+      image: '/assets/library/photo-1587293852726-70cdb56c2866.jpg',
       imageAlt: 'Food & Beverage Processing Production Line',
       link: '/case-studies?sector=Manufacturing&story=manufacturing-fmcg-hygiene',
     },
@@ -158,7 +158,7 @@ export default function ManufacturingSectorContent() {
       id: 'cs-automotive',
       category: 'Manufacturing',
       title: 'Automotive Assembly Campus: 48-Hour Shutdown Turnaround & Plant Engineering',
-      image: 'https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=1200&q=80',
+      image: '/assets/library/photo-1617788138017-80ad40651399.jpg',
       imageAlt: 'Automotive Manufacturing Plant Robotics',
       link: '/case-studies?sector=Manufacturing&story=manufacturing-automotive-shutdown',
     },
@@ -255,7 +255,7 @@ export default function ManufacturingSectorContent() {
           <div className="lg:col-span-6">
             <div className="relative rounded-3xl sm:rounded-[36px] overflow-hidden shadow-xl border border-slate-100 aspect-[4/3] sm:aspect-[4/3.4] group">
               <img
-                src="https://images.unsplash.com/photo-1586528116493-a029325540fa?auto=format&fit=crop&w=1200&q=80"
+                src="/assets/library/photo-1586528116493-a029325540fa.jpg"
                 alt="A Partner on Your Floor Manufacturing Plant Engineer"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                 loading="lazy"
@@ -718,7 +718,7 @@ export default function ManufacturingSectorContent() {
           {/* Right Column: Equal Height Industrial Mechanic Wrench Photo */}
           <div className="relative min-h-[260px] sm:min-h-[320px] h-full overflow-hidden bg-slate-900 group">
             <img
-              src="https://images.unsplash.com/photo-1616401784845-180882ba9ba8?auto=format&fit=crop&w=1200&q=80"
+              src="/assets/library/photo-1616401784845-180882ba9ba8.jpg"
               alt="Industrial Plant Maintenance Mechanic"
               className="absolute inset-0 w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
             />

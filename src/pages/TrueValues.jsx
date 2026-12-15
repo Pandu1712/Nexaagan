@@ -124,7 +124,7 @@ NEXAAGEN introduced fully electric mowing fleets, solar-powered waste compactors
       category: 'Catering',
       title: "Hospital food transformation that's having a positive environmental impact in Hyderabad",
       excerpt: 'Locally sourced nutritional meals, zero single-use plastics, and biodigester technology reducing hospital catering food waste.',
-      image: 'https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=800&q=80',
+      image: '/assets/library/photo-1498837167922-ddd27525d352.jpg',
       client: 'National Healthcare Trusts',
       impact: '92% patient satisfaction score, 35% reduction in food waste via on-site biodigesters.',
       content: `Hospital nutrition plays a pivotal role in patient recovery and healthcare worker well-being. NEXAAGEN revamped patient culinary services by partnering with local regional organic farms within a 50-mile radius.

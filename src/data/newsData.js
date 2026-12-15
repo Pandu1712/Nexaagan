@@ -141,7 +141,7 @@ export const newsData = [
     date: "20 Jan, 2026",
     readTime: "3 min read",
     author: "NEXAAGEN Team",
-    image: "https://images.unsplash.com/photo-1578269174936-2709b6aeb913?auto=format&fit=crop&w=800&q=80",
+    image: "/assets/library/photo-1578269174936-2709b6aeb913.jpg",
     content: "NEXAAGEN Group India has been recognised at the national FM Leadership Summit for its circular sustainability model, chemical-free sanitization, and energy reduction programmes."
   },
   {
@@ -220,7 +220,7 @@ export const newsData = [
     date: "26 Oct, 2025",
     readTime: "4 min read",
     author: "NEXAAGEN Team",
-    image: "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=800&q=80",
+    image: "/assets/library/photo-1532996122724-e3c354a0b15b.jpg",
     content: "Waste management in Indian manufacturing clusters requires disciplined source segregation, hazardous scrap protocols, and zero-waste-to-landfill circular partnerships."
   },
   {
@@ -370,7 +370,7 @@ export const newsData = [
     date: "05 Jun, 2025",
     readTime: "4 min read",
     author: "NEXAAGEN Team",
-    image: "https://images.unsplash.com/photo-1519567241046-7f570eee3ce6?auto=format&fit=crop&w=800&q=80",
+    image: "/assets/library/photo-1519567241046-7f570eee3ce6.jpg",
     content: "Discover how expert retail facility management drives customer satisfaction, immaculate hygiene, and seamless tenant operations across flagship commercial centres."
   },
 

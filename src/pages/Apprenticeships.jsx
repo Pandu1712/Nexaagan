@@ -89,7 +89,7 @@ export default function Apprenticeships() {
           <div className="lg:col-span-5">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100 group">
               <img
-                src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1200&q=80"
+                src="/assets/library/photo-1531482615713-2afd69097998.jpg"
                 alt="NEXAAGEN Colleague thriving through apprenticeship and career growth"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />

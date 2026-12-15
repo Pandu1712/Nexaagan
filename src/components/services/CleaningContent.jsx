@@ -115,21 +115,21 @@ export default function CleaningContent({ service }) {
       id: 'biopharma-iso',
       tag: 'Biopharmaceutical • Healthcare',
       title: 'Best practices and resilience – Adherence to ISO 10,000 Grade B for Biopharma customer',
-      image: 'https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=1200&q=80',
+      image: '/assets/library/photo-1584308666744-24d5c474f2ae.jpg',
       summary: 'Delivering sterile cleanroom validation, microbiological environmental monitoring, and zero contamination incidents across 12 consecutive regulatory audits.'
     },
     {
       id: 'nec-spring-fair',
       tag: 'Venues and events',
       title: 'Creating custom solutions for the NEC Spring Fair – delivering best experience and outcomes',
-      image: 'https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=80',
+      image: '/assets/library/photo-1511578314322-379afb476865.jpg',
       summary: 'Mobilising 35+ event sanitization operatives, handling over 5,000 daily visitors, and diverting 94% of exhibition waste from landfill through smart recycling.'
     },
     {
       id: 'multi-site-logistics',
       tag: 'Business & Industry • Logistics',
       title: 'Raising cleaning standards across our customers multi-site contract',
-      image: 'https://images.unsplash.com/photo-1563453392212-326f5e854473?auto=format&fit=crop&w=800&q=80',
+      image: '/assets/library/photo-1563453392212-326f5e854473.jpg',
       summary: 'Standardising janitorial workflows across 45 logistics hubs with autonomous scrubber robots and digital quality audits, reducing downtime by 28%.'
     }
   ];
@@ -146,7 +146,7 @@ export default function CleaningContent({ service }) {
     {
       id: 'pest-control',
       title: 'Pest Control',
-      image: 'https://images.unsplash.com/photo-1588854337221-4cf9fa96059c?auto=format&fit=crop&w=800&q=80',
+      image: '/assets/library/photo-1588854337221-4cf9fa96059c.jpg',
       description: 'Keep unwanted visitors at bay, protecting your facilities and your reputation.',
       link: '/services/pest-control'
     },
@@ -160,21 +160,21 @@ export default function CleaningContent({ service }) {
     {
       id: 'hard-services',
       title: 'Hard Services',
-      image: 'https://images.unsplash.com/photo-1584634731339-252c581abfc5?auto=format&fit=crop&w=800&q=80',
+      image: '/assets/library/photo-1584634731339-252c581abfc5.jpg',
       description: 'Planned and preventative maintenance (PPM), minor works and capital projects.',
       link: '/services/hard-services'
     },
     {
       id: 'landscaping',
       title: 'Landscaping',
-      image: 'https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1200&q=80',
+      image: '/assets/library/photo-1571896349842-33c89424de2d.jpg',
       description: 'Commercial grounds maintenance, interior plants and biodiversity enhancements.',
       link: '/services/landscaping'
     },
     {
       id: 'front-of-house',
       title: 'Front-of-house & Concierge',
-      image: 'https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1200&q=80',
+      image: '/assets/library/photo-1590490360182-c33d57733427.jpg',
       description: 'Professionally trained individuals with friendly faces for lasting impressions.',
       link: '/services/front-of-house-concierge'
     }
@@ -241,7 +241,7 @@ export default function CleaningContent({ service }) {
           {/* Background Photography with modern atrium colonnade */}
           <div className="absolute inset-0 z-0">
             <img
-              src="https://images.unsplash.com/photo-1585421514738-01798e348b17?auto=format&fit=crop&w=1200&q=80"
+              src="/assets/library/photo-1585421514738-01798e348b17.jpg"
               alt="NEXAAGEN Commercial Cleaning and Housekeeping Services"
               className="w-full h-full object-cover object-center"
             />
@@ -330,7 +330,7 @@ export default function CleaningContent({ service }) {
           <div className="lg:col-span-5 flex">
             <div className="relative w-full h-full min-h-[300px] rounded-3xl overflow-hidden shadow-2xl border border-slate-100">
               <img
-                src="https://images.unsplash.com/photo-1583947215259-38e31be8751f?auto=format&fit=crop&w=800&q=80"
+                src="/assets/library/photo-1583947215259-38e31be8751f.jpg"
                 alt="NEXAAGEN Cleaning Professional"
                 className="lg:absolute lg:inset-0 w-full h-full object-cover object-center"
               />
@@ -440,7 +440,7 @@ export default function CleaningContent({ service }) {
           <div className="lg:col-span-6">
             <div className="relative rounded-3xl overflow-hidden shadow-xl border border-slate-200/80">
               <img
-                src="https://images.unsplash.com/photo-1585421514284-efb74c2b69ba?auto=format&fit=crop&w=1200&q=80"
+                src="/assets/library/photo-1585421514284-efb74c2b69ba.jpg"
                 alt="NEXAAGEN Sector Specialist Cleaning Colleagues"
                 className="w-full h-full object-cover object-center max-h-[440px]"
               />
@@ -456,7 +456,7 @@ export default function CleaningContent({ service }) {
           <div className="lg:col-span-5 order-2 lg:order-1">
             <div className="relative rounded-3xl overflow-hidden shadow-xl border border-slate-100 max-h-[500px]">
               <img
-                src="https://images.unsplash.com/photo-1580894732444-8ecded7900cd?auto=format&fit=crop&w=800&q=80"
+                src="/assets/library/photo-1580894732444-8ecded7900cd.jpg"
                 alt="NEXAAGEN Dedicated Cleaning Colleague"
                 className="w-full h-full object-cover object-center"
               />
@@ -614,7 +614,7 @@ export default function CleaningContent({ service }) {
           <div className="lg:col-span-5">
             <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100 max-h-[500px]">
               <img
-                src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1000&q=80"
+                src="/assets/library/photo-1518837695005-2083093ee35b.jpg"
                 alt="Environmental Sustainability at NEXAAGEN"
                 className="w-full h-full object-cover object-center"
               />
@@ -630,7 +630,7 @@ export default function CleaningContent({ service }) {
           <div className="lg:col-span-5 order-2 lg:order-1">
             <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100 max-h-[500px]">
               <img
-                src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?auto=format&fit=crop&w=1200&q=80"
+                src="/assets/library/photo-1582750433449-648ed127bb54.jpg"
                 alt="NEXAAGEN Technology & Smart Audits"
                 className="w-full h-full object-cover object-center"
               />

@@ -35,28 +35,28 @@ export default function FacilitiesManagementContent({ service }) {
     {
       id: 'data-centres',
       title: 'Data Centres',
-      image: 'https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80',
+      image: '/assets/library/photo-1504384308090-c894fdcc538d.jpg',
       description: 'Maintaining business continuity and the avoidance of interruption.',
       link: '/sectors/data-centres'
     },
     {
       id: 'commercial',
       title: 'Commercial',
-      image: 'https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=80',
+      image: '/assets/library/photo-1524758631624-e2822e304c36.jpg',
       description: 'Enhanced workplace experiences for increased productivity and retention.',
       link: '/sectors/commercial'
     },
     {
       id: 'manufacturing',
       title: 'Manufacturing',
-      image: 'https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80',
+      image: '/assets/library/photo-1498050108023-c5249f4df085.jpg',
       description: 'Maintaining efficient plants and product lines for the manufacturing industry.',
       link: '/sectors/manufacturing'
     },
     {
       id: 'aviation',
       title: 'Aviation',
-      image: 'https://images.unsplash.com/photo-1542296332-2e4473faf563?auto=format&fit=crop&w=800&q=80',
+      image: '/assets/library/photo-1542296332-2e4473faf563.jpg',
       description: 'Aviation sector-specialist services including Passengers with Reduced Mobility (PRM).',
       link: '/sectors/aviation'
     }
@@ -67,14 +67,14 @@ export default function FacilitiesManagementContent({ service }) {
     {
       id: 'education',
       title: 'Education',
-      image: 'https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=800&q=80',
+      image: '/assets/library/photo-1580582932707-520aed937b7b.jpg',
       description: 'Inspiring the environments where learning and development thrive.',
       link: '/sectors/education'
     },
     {
       id: 'healthcare',
       title: 'Healthcare',
-      image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80',
+      image: '/assets/library/photo-1460925895917-afdab827c52f.jpg',
       description: 'Supporting those teams responsible for mental and physical wellness.',
       link: '/sectors/healthcare'
     }
@@ -85,42 +85,42 @@ export default function FacilitiesManagementContent({ service }) {
     {
       id: 'cleaning',
       title: 'Cleaning',
-      image: 'https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=800&q=80',
+      image: '/assets/library/photo-1557804506-669a67965ba0.jpg',
       description: 'Cleaning services that deliver optimum health and hygiene for the best experiences and outcomes.',
       link: '/services/cleaning'
     },
     {
       id: 'hard-services',
       title: 'Hard Services',
-      image: 'https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=80',
+      image: '/assets/library/photo-1497366754035-f200968a6e72.jpg',
       description: 'Planned and preventative maintenance (PPM), minor works and capital projects.',
       link: '/services/hard-services'
     },
     {
       id: 'pest-control',
       title: 'Pest Control',
-      image: 'https://images.unsplash.com/photo-1497366412874-3415097a27e7?auto=format&fit=crop&w=800&q=80',
+      image: '/assets/library/photo-1497366412874-3415097a27e7.jpg',
       description: 'Keep unwanted visitors at bay, protecting your facilities and your reputation.',
       link: '/services/pest-control'
     },
     {
       id: 'carbon-energy',
       title: 'Carbon & Energy',
-      image: 'https://images.unsplash.com/photo-1517502884422-41eaead166d4?auto=format&fit=crop&w=800&q=80',
+      image: '/assets/library/photo-1517502884422-41eaead166d4.jpg',
       description: 'Working with you towards Net Zero and your broader ESG goals and commitments.',
       link: '/services/carbon-energy-management'
     },
     {
       id: 'front-of-house',
       title: 'Front-of-house',
-      image: 'https://images.unsplash.com/photo-1497215842964-222b430dc094?auto=format&fit=crop&w=800&q=80',
+      image: '/assets/library/photo-1497215842964-222b430dc094.jpg',
       description: 'Professionally trained individuals with friendly faces for lasting impressions.',
       link: '/services/front-of-house-concierge'
     },
     {
       id: 'landscaping',
       title: 'Landscaping',
-      image: 'https://images.unsplash.com/photo-1531973576160-7125cd663d86?auto=format&fit=crop&w=800&q=80',
+      image: '/assets/library/photo-1531973576160-7125cd663d86.jpg',
       description: 'Grounds maintenance, indoor biophilic plant styling, and sustainable water irrigation.',
       link: '/services/landscaping'
     }
@@ -173,7 +173,7 @@ export default function FacilitiesManagementContent({ service }) {
             {/* Background Image: Spiral Staircase with Motion Blur (Screenshot 1) */}
             <div className="absolute inset-0 z-0">
               <img
-                src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=2400&q=85"
+                src="/assets/library/photo-1506157786151-b8491531f063.jpg"
                 alt="Modern Atrium Architecture with Illuminated Spiral Stairs"
                 className="w-full h-full object-cover object-center scale-[1.02]"
               />
@@ -222,7 +222,7 @@ export default function FacilitiesManagementContent({ service }) {
             <div className="lg:col-span-5 flex flex-col">
               <div className="relative rounded-3xl overflow-hidden shadow-xl w-full h-full flex-1 min-h-[320px] sm:min-h-[360px] group">
                 <img
-                  src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=85"
+                  src="/assets/library/photo-1519389950473-47ba0277781c.jpg"
                   alt="NEXAAGEN Senior Facilities Operations Director"
                   className="absolute inset-0 w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
                 />
@@ -325,7 +325,7 @@ export default function FacilitiesManagementContent({ service }) {
             <div className="lg:col-span-5 order-1 lg:order-2">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100 aspect-[4/3] max-w-md mx-auto group">
                 <img
-                  src="https://images.unsplash.com/photo-1503899036084-c55cdd92da26?auto=format&fit=crop&w=1200&q=85"
+                  src="/assets/library/photo-1503899036084-c55cdd92da26.jpg"
                   alt="NEXAAGEN Colleague Facilities Specialist"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
                 />
@@ -585,7 +585,7 @@ export default function FacilitiesManagementContent({ service }) {
             <div className="lg:col-span-5">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100 aspect-square max-w-md mx-auto group">
                 <img
-                  src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=85"
+                  src="/assets/library/photo-1513694203232-719a280e022f.jpg"
                   alt="Pristine Ocean Waters and Sustainable Environmental Management"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
@@ -605,7 +605,7 @@ export default function FacilitiesManagementContent({ service }) {
             <div className="lg:col-span-5">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100 aspect-[4/3] max-w-md mx-auto group">
                 <img
-                  src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=1200&q=85"
+                  src="/assets/library/photo-1570129477492-45c003edd2be.jpg"
                   alt="Modern Glass Atrium with Smart Building Infrastructure"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />

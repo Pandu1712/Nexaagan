@@ -813,7 +813,7 @@ export default function Accreditations() {
     {
       id: 'india-airport-terminal-fm',
       title: "Inside India's Airport Transformation: Why FM is...",
-      image: 'https://images.unsplash.com/photo-1530521954074-e64f6810b32d?auto=format&fit=crop&w=800&q=80',
+      image: '/assets/library/photo-1530521954074-e64f6810b32d.jpg',
       author: 'NEXAAGEN Team',
       date: '09 Jul, 2026',
       link: '/news'

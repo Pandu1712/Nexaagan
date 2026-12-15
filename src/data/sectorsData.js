@@ -546,7 +546,7 @@ export const sectorsData = [
     hiringLinkUrl: "/careers",
     tagline: "We empower secondary schools, colleges, and universities to unlock their potential through our innovative approach to creating energy-efficient environments for students and staff.",
     heroImage: "/assets/sectors/sector-education.jpg",
-    introImage: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1000&q=80",
+    introImage: "/assets/library/photo-1523240795612-9a054b0db644.jpg",
     stats: [
       { value: "40+", label: "Colleges & University Campuses" },
       { value: "250,000+", label: "Students & Faculty Supported" },

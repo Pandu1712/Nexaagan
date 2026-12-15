@@ -74,7 +74,7 @@ export default function CarbonEnergyManagementContent({ service }) {
       id: 'greenham-park',
       tag: 'Commercial Estates',
       title: 'Improving sustainability at Greenham Business Park by focusing on CO2 reduction',
-      image: 'https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=800&q=80',
+      image: '/assets/library/photo-1542601906990-b4d3fb778b09.jpg',
       summary: 'Achieving a 38% reduction in annual scope 1 & 2 carbon emissions through heat pump retrofits and smart sub-metering.'
     },
     {
@@ -215,7 +215,7 @@ export default function CarbonEnergyManagementContent({ service }) {
             <div className="lg:col-span-5">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100 aspect-[4/3] sm:aspect-[16/11] max-w-md mx-auto group">
                 <img
-                  src="https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=1200&q=85"
+                  src="/assets/library/photo-1593941707882-a5bba14938c7.jpg"
                   alt="NEXAAGEN Zero Emissions Sustainable Electric Fleet Vehicle"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />

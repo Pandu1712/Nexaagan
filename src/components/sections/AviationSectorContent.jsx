@@ -131,7 +131,7 @@ export default function AviationSectorContent() {
       title: 'Safeguarding international airport terminals & technology assets',
       description:
         'Delivering 24/7 integrated hard facilities management, biometric Digi Yatra gate maintenance, and rapid turn-around sanitisation across a premier international hub serving 40M+ passengers annually.',
-      image: 'https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1200&q=80',
+      image: '/assets/library/photo-1541872703-74c5e44368f9.jpg',
       link: '/case-studies?sector=Aviation&story=aviation-airport-terminals',
     },
     {
@@ -140,7 +140,7 @@ export default function AviationSectorContent() {
       title: 'Elevating passenger lounge hospitality & continuous hygiene',
       description:
         'Transforming premium airline lounge experiences with five-star hospitality services, sensory cleanliness, and allergen-compliant catering management for over 1.2M annual business travelers.',
-      image: 'https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1200&q=80',
+      image: '/assets/library/photo-1555396273-367ea4eb4db5.jpg',
       link: '/case-studies?sector=Aviation&story=aviation-passenger-lounges',
     },
     {
@@ -149,7 +149,7 @@ export default function AviationSectorContent() {
       title: 'Achieving 28% energy reduction across regional airport hangars',
       description:
         'Deploying smart IoT lighting controls, variable frequency drives (VFD) on ventilation systems, and predictive MEP maintenance to achieve substantial carbon reduction and cost savings.',
-      image: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80',
+      image: '/assets/library/photo-1581092160607-ee22621dd758.jpg',
       link: '/case-studies?sector=Aviation&story=aviation-hangar-decarbonisation',
     },
   ];
@@ -207,7 +207,7 @@ export default function AviationSectorContent() {
           <div className="lg:col-span-6">
             <div className="relative rounded-3xl sm:rounded-[36px] overflow-hidden shadow-xl border border-slate-100 aspect-[4/3] sm:aspect-[4/3.4] group">
               <img
-                src="https://images.unsplash.com/photo-1540339832862-474599807836?auto=format&fit=crop&w=1200&q=80"
+                src="/assets/library/photo-1540339832862-474599807836.jpg"
                 alt="Aviation Sector Services Runway at Sunset"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                 loading="lazy"
@@ -356,7 +356,7 @@ export default function AviationSectorContent() {
           <div className="lg:col-span-6">
             <div className="relative rounded-3xl sm:rounded-[36px] overflow-hidden shadow-xl border border-slate-100 aspect-[4/3] sm:aspect-[4/3.4] group">
               <img
-                src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&q=80"
+                src="/assets/library/photo-1586528116311-ad8dd3c8310d.jpg"
                 alt="Aviation Infrastructure Resilience Gate Aircraft"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                 loading="lazy"
@@ -420,7 +420,7 @@ export default function AviationSectorContent() {
           <div className="lg:col-span-6">
             <div className="relative rounded-3xl sm:rounded-[36px] overflow-hidden shadow-xl border border-slate-100 aspect-[4/3] sm:aspect-[4/3.4] group">
               <img
-                src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=1200&q=80"
+                src="/assets/library/photo-1544197150-b99a580bb7a8.jpg"
                 alt="Integrated Facilities Seamless Operations Airport Concourse"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                 loading="lazy"
@@ -439,7 +439,7 @@ export default function AviationSectorContent() {
           <div className="lg:col-span-6">
             <div className="relative rounded-3xl sm:rounded-[36px] overflow-hidden shadow-xl border border-slate-100 aspect-[4/3] sm:aspect-[4/3.4] group">
               <img
-                src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=1200&q=80"
+                src="/assets/library/photo-1573496359142-b8d87734a5a2.jpg"
                 alt="Using Technology for Aviation Passenger Ambassador"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                 loading="lazy"
@@ -611,7 +611,7 @@ export default function AviationSectorContent() {
             <div className="bg-[#F8F9FA] rounded-3xl sm:rounded-[36px] overflow-hidden border border-slate-200/60 shadow-md flex flex-col group hover:shadow-xl transition-all duration-300">
               <div className="relative aspect-[16/10] overflow-hidden">
                 <img
-                  src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1200&q=80"
+                  src="/assets/library/photo-1448375240586-882707db888b.jpg"
                   alt="Environmental Stewardship Lush Forest"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                   loading="lazy"
@@ -645,7 +645,7 @@ export default function AviationSectorContent() {
             <div className="bg-[#F8F9FA] rounded-3xl sm:rounded-[36px] overflow-hidden border border-slate-200/60 shadow-md flex flex-col group hover:shadow-xl transition-all duration-300">
               <div className="relative aspect-[16/10] overflow-hidden">
                 <img
-                  src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80"
+                  src="/assets/library/photo-1486406146926-c627a92ad1ab.jpg"
                   alt="Governance & Airport Safety Compliance Architecture"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                   loading="lazy"

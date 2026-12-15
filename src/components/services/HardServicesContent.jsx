@@ -112,37 +112,37 @@ export default function HardServicesContent({ service }) {
     {
       id: 'ppm',
       title: 'Planned & Preventative Maintenance',
-      image: 'https://images.unsplash.com/photo-1743343852416-e5eec987a627?auto=format&fit=crop&w=800&q=80',
+      image: '/assets/library/photo-1743343852416-e5eec987a627.jpg',
       description: 'Planned, preventative and corrective maintenance to keep assets safe, compliant, online.'
     },
     {
       id: 'upgrades',
       title: 'Engineering Projects & Upgrades',
-      image: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80',
+      image: '/assets/library/photo-1504307651254-35680f356dfd.jpg',
       description: 'Refurbishments, fit-outs and upgrades modernise assets without operational disruption.'
     },
     {
       id: 'critical-systems',
       title: 'Specialist & Critical Systems',
-      image: 'https://images.unsplash.com/photo-1513828583688-c52646db42da?auto=format&fit=crop&w=800&q=80',
+      image: '/assets/library/photo-1513828583688-c52646db42da.jpg',
       description: 'Certified expertise in HVAC, BMS, refrigeration, fire & life safety, critical power.'
     },
     {
       id: 'compliance',
       title: 'Asset Compliance & Assurance',
-      image: 'https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=800&q=80',
+      image: '/assets/library/photo-1621905251189-08b45d6a269e.jpg',
       description: 'Statutory compliance management, facility condition assessments and lifecycle planning.'
     },
     {
       id: 'mobile-teams',
       title: 'On-Site & Mobile Engineering',
-      image: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=800&q=80',
+      image: '/assets/library/photo-1581094794329-c8112a89af12.jpg',
       description: 'Dedicated on site engineers and mobile teams with 24/7 response and escalation.'
     },
     {
       id: 'tech-enabled',
       title: 'Technology-Enabled Performance',
-      image: 'https://images.unsplash.com/photo-1744686959591-eaaec00c999c?auto=format&fit=crop&w=800&q=80',
+      image: '/assets/library/photo-1744686959591-eaaec00c999c.jpg',
       description: 'Integrated CAFM/BMS, real time monitoring and reporting for performance and compliance.'
     }
   ];
@@ -214,7 +214,7 @@ export default function HardServicesContent({ service }) {
       title: 'Facility Management in AI-Empowered Data Centres',
       date: '22 May, 2025',
       author: 'NEXAAGEN Team',
-      image: 'https://images.unsplash.com/photo-1742198865450-cf9ce4335a33?auto=format&fit=crop&w=800&q=80',
+      image: '/assets/library/photo-1742198865450-cf9ce4335a33.jpg',
       summary: 'Exploring precision liquid cooling, high-density AI rack thermal engineering, and 100% continuous uptime governance.'
     },
     {
@@ -223,7 +223,7 @@ export default function HardServicesContent({ service }) {
       title: '2025 Engineering, Procurement and Asset Excellence Award',
       date: '15 April, 2025',
       author: 'NEXAAGEN Awards',
-      image: 'https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=800&q=80',
+      image: '/assets/library/photo-1551836022-d5d88e9218df.jpg',
       summary: 'Recognized by industry leaders for exceptional uptime SLAs, self-delivered MEP innovation, and predictive IoT telemetry.'
     }
   ];
@@ -240,7 +240,7 @@ export default function HardServicesContent({ service }) {
             {/* Background Industrial MEP Infrastructure with Blue Cyan Overlay */}
             <div className="absolute inset-0 z-0">
               <img
-                src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=1200&q=80"
+                src="/assets/library/photo-1511632765486-a01980e01a18.jpg"
                 alt="Heavy Industrial MEP Chiller Infrastructure"
                 className="w-full h-full object-cover object-center scale-[1.03]"
               />
@@ -373,7 +373,7 @@ export default function HardServicesContent({ service }) {
             <div className="lg:col-span-5">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100 aspect-[4/3] max-w-md mx-auto group">
                 <img
-                  src="https://images.unsplash.com/photo-1745910020846-3d4d0088d24d?auto=format&fit=crop&w=1200&q=85"
+                  src="/assets/library/photo-1745910020846-3d4d0088d24d.jpg"
                   alt="NEXAAGEN Certified Hard Services Lead Engineer"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
                 />
@@ -538,7 +538,7 @@ export default function HardServicesContent({ service }) {
             <div className="lg:col-span-5">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100 aspect-[4/3] sm:aspect-[16/11] max-w-lg mx-auto group">
                 <img
-                  src="https://images.unsplash.com/photo-1743315712961-9826ef203c1e?auto=format&fit=crop&w=1200&q=85"
+                  src="/assets/library/photo-1743315712961-9826ef203c1e.jpg"
                   alt="Engineer inspecting mechanical equipment with digital twin tablet"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />

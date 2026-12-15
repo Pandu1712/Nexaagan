@@ -91,7 +91,7 @@ export default function HealthcareSectorContent() {
       id: 'integrated-delivery',
       label: 'Integrated Facilities Delivery',
       title: 'Integrated Facilities Delivery',
-      image: 'https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=1200&q=80',
+      image: '/assets/library/photo-1516549655169-df83a0774514.jpg',
       imageAlt: 'NEXAAGEN Healthcare Integrated Engineering Technicians',
       intro:
         'Integrated services improve performance. NEXAAGEN bundles cleaning, engineering, portering, waste, pest control, and support services under one accountable FM team; reducing delays, overlaps, and misalignment across your site.',
@@ -134,14 +134,14 @@ export default function HealthcareSectorContent() {
       id: 'story-robotics',
       tag: 'Healthcare',
       title: 'Redefining Healthcare FM Through Robotics and Ozone-Based Cleaning',
-      image: 'https://images.unsplash.com/photo-1538108149393-fbbd81895907?auto=format&fit=crop&w=1200&q=80',
+      image: '/assets/library/photo-1538108149393-fbbd81895907.jpg',
       link: '/case-studies?sector=Healthcare&story=healthcare-robotics-ozone',
     },
     {
       id: 'story-jci',
       tag: 'Healthcare',
       title: 'Building JCI-Ready Facilities Through Integrated FM',
-      image: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1000&q=80',
+      image: '/assets/library/photo-1519494026892-80bbd2d6fd0d.jpg',
       link: '/case-studies?sector=Healthcare&story=jci-ready-facilities',
     },
     {
@@ -155,7 +155,7 @@ export default function HealthcareSectorContent() {
       id: 'story-ripple',
       tag: 'Healthcare',
       title: 'Reducing carbon at the Ripple Retreat – Positive customer impact and legacy',
-      image: 'https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=80',
+      image: '/assets/library/photo-1629909613654-28e377c37b09.jpg',
       link: '/case-studies?sector=Healthcare&story=reducing-carbon-ripple-retreat',
     },
   ];
@@ -248,7 +248,7 @@ export default function HealthcareSectorContent() {
             <div className="lg:col-span-5 flex justify-center">
               <div className="rounded-3xl overflow-hidden shadow-lg border border-[#E5E7EB] max-w-md w-full">
                 <img
-                  src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=1200&q=80"
+                  src="/assets/library/photo-1505751172876-fa1923c5c528.jpg"
                   alt="NEXAAGEN Clinical Healthcare Nursing Staff"
                   className="w-full h-auto object-cover rounded-3xl"
                 />
@@ -697,7 +697,7 @@ export default function HealthcareSectorContent() {
             <div className="w-full flex flex-col">
               <div className="relative rounded-2xl overflow-hidden shadow-md w-full h-full flex-1 min-h-[260px] sm:min-h-[320px] group">
                 <img
-                  src="https://images.unsplash.com/photo-1512678080530-7760d81faba6?auto=format&fit=crop&w=1200&q=80"
+                  src="/assets/library/photo-1512678080530-7760d81faba6.jpg"
                   alt="NEXAAGEN Healthcare Clinical Support and Nursing Staff"
                   className="absolute inset-0 w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
                   loading="lazy"

@@ -2,12 +2,12 @@ export const techData = {
   hero: {
     title: "Intelligent Technology & Digital Transformation",
     subtitle: "Harnessing IoT sensor telemetry, artificial intelligence, and autonomous robotics to transform traditional facilities into agile, self-optimizing environments.",
-    heroImage: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1920&q=80"
+    heroImage: "/assets/library/photo-1550751827-4bd374c3f58b.jpg"
   },
   platform: {
     name: "NEXA-Pulse™",
     description: "An enterprise IoT and telemetry operating system that aggregates millions of real-time datapoints across chillers, power meters, air quality sensors, and work orders into one unified actionable cockpit.",
-    image: "https://images.unsplash.com/photo-1535378917042-10a22c95931a?auto=format&fit=crop&w=1000&q=80",
+    image: "/assets/library/photo-1535378917042-10a22c95931a.jpg",
     stats: [
       { value: "2.4M+", label: "Connected IoT Sensors Globally" },
       { value: "48%", label: "Faster Work Order Resolution" },

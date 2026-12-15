@@ -11,3 +11,8 @@ barista.jpg | CC0 | stocksnap | https://stocksnap.io/photo/barista-coffee-ZCW5B7
 chef-line.jpg | CC0 | stocksnap | https://stocksnap.io/photo/restaurant-kitchen-0HCMIT272C
 dust-mop.jpg | CC0 | stocksnap | https://stocksnap.io/photo/mop-sweeping-J4C1WJDMMU
 disinfection.jpg | CC0 | rawpixel | https://www.rawpixel.com/image/9658878/image-person-public-domain-man
+
+
+public/assets/library/photo-<id>.jpg
+  Local copies of Unsplash photos (https://unsplash.com/photos/<id>, Unsplash License),
+  resized to 1200px and re-encoded so the site no longer loads them from images.unsplash.com.

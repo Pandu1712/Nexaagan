@@ -44,8 +44,7 @@ import chefLine from '../assets/library/chef-line.jpg';
 import dustMop from '../assets/library/dust-mop.jpg';
 import disinfection from '../assets/library/disinfection.jpg';
 
-const unsplash = (id) =>
-  `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=1600&q=80`;
+const unsplash = (id) => `/assets/library/photo-${id}.jpg`;
 
 export const img = {
   // Used where a named person has no supplied portrait

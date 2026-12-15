@@ -331,7 +331,7 @@ export default function AwardsRecognition() {
             <div className="lg:col-span-5 flex justify-center lg:justify-start">
               <div className="relative rounded-[24px] sm:rounded-[32px] overflow-hidden shadow-lg aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 bg-white group">
                 <img
-                  src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=1200&q=80"
+                  src="/assets/library/photo-1577896851231-70ef18881754.jpg"
                   alt="CSR Educational and Community Support in India"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
                 />

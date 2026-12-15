@@ -59,7 +59,7 @@ export default function CaseStudies() {
       excerpt: 'Comprehensive turnkey biomedical engineering, sterile cleanroom maintenance, and five-star patient dining for a state-of-the-art medical centre in Abu Dhabi.',
       sector: 'Healthcare',
       service: 'Integrated FM',
-      image: 'https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=1000&q=80',
+      image: '/assets/library/photo-1586773860418-d37222d8fce3.jpg',
       challenge: 'Managing zero-downtime medical gas lines, operating theatre ventilation, and luxury patient hospitality under NABH & Telangana Healthcare mandates.',
       solution: 'Integrated FM contract delivering 24/7 dedicated mechanical engineers, ISO 14644 cleanroom monitoring, and bespoke nutritional culinary services.',
       metrics: [
@@ -144,7 +144,7 @@ export default function CaseStudies() {
       excerpt: 'Achieving gold-standard international accreditation through rigorous environmental infection control and continuous physical plant compliance.',
       sector: 'Healthcare',
       service: 'Integrated FM',
-      image: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1000&q=80',
+      image: '/assets/library/photo-1519494026892-80bbd2d6fd0d.jpg',
       challenge: 'Rigorous Joint Commission International (JCI) environment of care standards requiring traceable records for water filtration, backup power, and pathogen containment.',
       solution: 'Digital logbooks, automated water stagnation flushing, HEPA filter integrity pressure checks, and emergency generator live load testing.',
       metrics: [
@@ -195,7 +195,7 @@ export default function CaseStudies() {
       excerpt: 'Pioneering autonomous floor disinfection robots and stabilized aqueous ozone to reduce chemical footprint while exceeding hospital hygiene standards.',
       sector: 'Healthcare',
       service: 'Cleaning',
-      image: 'https://images.unsplash.com/photo-1538108149393-fbbd81895907?auto=format&fit=crop&w=1200&q=80',
+      image: '/assets/library/photo-1538108149393-fbbd81895907.jpg',
       challenge: 'Reducing chemical irritants and water consumption in high-traffic pediatric and respiratory wards without compromising pathogen kill rates.',
       solution: 'LiDAR-guided robotic scrubbers navigating hallways safely alongside human teams, paired with on-site aqueous ozone generation.',
       metrics: [
@@ -246,7 +246,7 @@ export default function CaseStudies() {
       excerpt: 'Delivering HACCP-aligned factory sanitation, automated CIP washdowns, and sub-zero cold-chain HVAC resilience for high-volume food manufacturing.',
       sector: 'Manufacturing',
       service: 'Cleaning',
-      image: 'https://images.unsplash.com/photo-1587293852726-70cdb56c2866?auto=format&fit=crop&w=1200&q=80',
+      image: '/assets/library/photo-1587293852726-70cdb56c2866.jpg',
       challenge: 'Maintaining uninterrupted production throughput while meeting unannounced BRCGS and FSSC 22000 food hygiene and cold-storage temperature tolerances.',
       solution: 'Deployed night-shift specialist food-grade sanitation squads, real-time thermal monitoring on refrigeration racks, and ATP hygiene verification.',
       metrics: [

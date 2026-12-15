@@ -260,7 +260,7 @@ export default function LandscapingContent({ service }) {
             <div className="lg:col-span-5 order-1 lg:order-2">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100 aspect-[4/3] max-w-md mx-auto group">
                 <img
-                  src="https://images.unsplash.com/photo-1485955900006-10f4d324d411?auto=format&fit=crop&w=1200&q=85"
+                  src="/assets/library/photo-1485955900006-10f4d324d411.jpg"
                   alt="Specialist Care for Indoor Biophilic Plants"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />

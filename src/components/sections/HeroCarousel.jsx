@@ -4,6 +4,7 @@ import { motion, useReducedMotion } from 'framer-motion';
 import {
   ArrowRight,
   ArrowUpRight,
+  Sparkle,
   GraduationCap,
   Users,
   Building2,
@@ -13,115 +14,22 @@ import { heroSlides } from '../../data/heroSlides';
 import { companyData } from '../../data/companyData';
 import AnimatedCounter from '../common/AnimatedCounter';
 
+import collageManufacturing from '../../assets/workforce/workforce-manufacturing.jpg';
+import collageHospitality from '../../assets/workforce/workforce-hospitality.jpg';
+import collageInspection from '../../assets/qhse/qhse-safety-audit.jpg';
+import collageDataCentre from '../../assets/workforce/workforce-data-centres.jpg';
+
 const GOLD = '#E5C158';
-const VIOLET = '#8B5CF6';
-
-/* ---------- Network background geometry (viewBox 1440 x 820) ---------- */
-const nodes = [
-  { x: 250, y: 120, c: VIOLET, r: 7 },
-  { x: 430, y: 330, c: GOLD, r: 9 },
-  { x: 380, y: 560, c: VIOLET, r: 8 },
-  { x: 470, y: 760, c: GOLD, r: 8 },
-  { x: 720, y: 60, c: VIOLET, r: 5 },
-  { x: 720, y: 480, c: GOLD, r: 10 },
-  { x: 1010, y: 330, c: GOLD, r: 9 },
-  { x: 1070, y: 560, c: VIOLET, r: 8 },
-  { x: 980, y: 760, c: GOLD, r: 8 },
-  { x: 1190, y: 120, c: VIOLET, r: 7 },
-  { x: 90, y: 380, c: VIOLET, r: 4 },
-  { x: 1350, y: 400, c: VIOLET, r: 4 },
-  { x: 160, y: 700, c: VIOLET, r: 4 },
-  { x: 1290, y: 700, c: VIOLET, r: 4 },
-];
-
-const edges = [
-  [0, 1], [1, 2], [2, 3], [1, 5], [2, 5], [5, 3], [0, 4], [4, 9],
-  [4, 5], [5, 6], [5, 7], [5, 8], [6, 7], [7, 8], [9, 6], [6, 11],
-  [1, 10], [2, 12], [7, 13], [1, 6],
-];
-
-function NetworkBackground({ reduceMotion }) {
-  return (
-    <svg
-      aria-hidden="true"
-      viewBox="0 0 1440 820"
-      preserveAspectRatio="xMidYMid slice"
-      className="absolute inset-0 w-full h-full"
-    >
-      <defs>
-        <radialGradient id="hero-node-gold">
-          <stop offset="0%" stopColor={GOLD} stopOpacity="0.55" />
-          <stop offset="100%" stopColor={GOLD} stopOpacity="0" />
-        </radialGradient>
-        <radialGradient id="hero-node-violet">
-          <stop offset="0%" stopColor={VIOLET} stopOpacity="0.6" />
-          <stop offset="100%" stopColor={VIOLET} stopOpacity="0" />
-        </radialGradient>
-        <radialGradient id="hero-vignette" cx="50%" cy="45%" r="60%">
-          <stop offset="0%" stopColor="#2A0B52" stopOpacity="0.55" />
-          <stop offset="100%" stopColor="#05010B" stopOpacity="0" />
-        </radialGradient>
-      </defs>
-
-      <rect width="1440" height="820" fill="url(#hero-vignette)" />
-
-      {/* Orbit rings */}
-      <circle cx="720" cy="440" r="430" fill="none" stroke="#ffffff" strokeOpacity="0.05" />
-      <circle cx="720" cy="440" r="300" fill="none" stroke="#ffffff" strokeOpacity="0.04" />
-      <line x1="720" y1="0" x2="720" y2="820" stroke="#ffffff" strokeOpacity="0.05" />
-
-      {/* Edges */}
-      {edges.map(([a, b], i) => {
-        const p = nodes[a];
-        const q = nodes[b];
-        return (
-          <g key={`e-${i}`}>
-            <line x1={p.x} y1={p.y} x2={q.x} y2={q.y} stroke="#A78BFA" strokeOpacity="0.16" strokeWidth="1.2" />
-            {!reduceMotion && (
-              <line
-                x1={p.x}
-                y1={p.y}
-                x2={q.x}
-                y2={q.y}
-                stroke={i % 3 === 0 ? GOLD : '#A78BFA'}
-                strokeOpacity="0.85"
-                strokeWidth="2.4"
-                strokeLinecap="round"
-                className="hero-packet"
-                style={{ animationDelay: `${(i * 0.7) % 6}s`, animationDuration: `${5 + (i % 4)}s` }}
-              />
-            )}
-          </g>
-        );
-      })}
-
-      {/* Nodes */}
-      {nodes.map((n, i) => (
-        <g key={`n-${i}`}>
-          <circle
-            cx={n.x}
-            cy={n.y}
-            r={n.r * 5}
-            fill={`url(#hero-node-${n.c === GOLD ? 'gold' : 'violet'})`}
-            className="hero-node-glow"
-            style={{ animationDelay: `${(i * 0.6) % 4.5}s` }}
-          />
-          <circle cx={n.x} cy={n.y} r={n.r} fill={n.c} fillOpacity="0.35" />
-          <circle cx={n.x} cy={n.y} r={n.r * 0.45} fill="#F5F3FF" fillOpacity="0.9" />
-        </g>
-      ))}
-    </svg>
-  );
-}
 
 /* ---------- Content ---------- */
 const findStat = (label) => companyData?.stats?.find((s) => s.label === label)?.value;
 
+const citiesStat = findStat('Indian Cities Served') || '12+';
+
 const heroStats = [
-  { value: findStat('Indian Cities Served') || '12+', label: 'Cities served' },
+  { value: citiesStat, label: 'Cities served' },
   { value: findStat('Specialist Colleagues') || '150+', label: 'Specialist colleagues' },
   { value: findStat('Managed Sites') || '25+', label: 'Managed sites' },
-  { value: `${heroSlides.length}`, label: 'Industries staffed' },
 ];
 
 const trustHighlights = [
@@ -137,14 +45,146 @@ const fadeUp = (delay = 0) => ({
   transition: { duration: 0.7, delay, ease: [0.22, 1, 0.36, 1] },
 });
 
-/* ---------- 9-service photo strip ---------- */
-function ServiceCard({ slide, hidden = false }) {
+const GoldText = ({ children }) => (
+  <span className="bg-gradient-to-r from-[#F7E7B4] via-[#E5C158] to-[#C99B3B] bg-clip-text text-transparent">
+    {children}
+  </span>
+);
+
+/* ---------- Right-hand photo collage ---------- */
+// Positions are percentages of the square collage box.
+const collageCards = [
+  { img: collageManufacturing, alt: 'Nexaagen plant team in a pharmaceutical manufacturing facility', pos: 'left-[6%] top-[12%]', tilt: 'rotateY(18deg) rotateZ(-4deg)', float: 0 },
+  { img: collageHospitality, alt: 'Nexaagen hospitality team in a luxury hotel lobby', pos: 'right-[4%] top-[2%]', tilt: 'rotateY(-18deg) rotateZ(5deg)', float: 1.2 },
+  { img: collageInspection, alt: 'Safety inspectors reviewing an industrial facility', pos: 'left-[14%] bottom-[2%]', tilt: 'rotateY(16deg) rotateZ(4deg)', float: 2.1 },
+  { img: collageDataCentre, alt: 'Nexaagen technicians in a data centre server hall', pos: 'right-[8%] bottom-[12%]', tilt: 'rotateY(-16deg) rotateZ(-5deg)', float: 0.6 },
+];
+
+const netNodes = [
+  [60, 120], [140, 40], [300, 20], [470, 30], [560, 110], [590, 260], [570, 420],
+  [520, 560], [380, 600], [220, 590], [70, 520], [20, 360], [30, 220],
+];
+
+function CollageNetwork({ reduceMotion }) {
+  return (
+    <svg aria-hidden="true" viewBox="0 0 620 620" className="absolute inset-0 w-full h-full overflow-visible">
+      <defs>
+        <radialGradient id="hero-core" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stopColor="#F7E7B4" stopOpacity="0.5" />
+          <stop offset="45%" stopColor="#8B5CF6" stopOpacity="0.3" />
+          <stop offset="100%" stopColor="#8B5CF6" stopOpacity="0" />
+        </radialGradient>
+        <linearGradient id="hero-wave" x1="0" x2="1">
+          <stop offset="0%" stopColor={GOLD} stopOpacity="0" />
+          <stop offset="50%" stopColor={GOLD} stopOpacity="0.9" />
+          <stop offset="100%" stopColor={GOLD} stopOpacity="0" />
+        </linearGradient>
+      </defs>
+
+      {/* Outer network */}
+      {netNodes.map(([x, y], i) => {
+        const [nx, ny] = netNodes[(i + 1) % netNodes.length];
+        const [cx, cy] = netNodes[(i + 4) % netNodes.length];
+        return (
+          <g key={i}>
+            <line x1={x} y1={y} x2={nx} y2={ny} stroke={GOLD} strokeOpacity="0.22" />
+            <line x1={x} y1={y} x2={cx} y2={cy} stroke={GOLD} strokeOpacity="0.08" />
+            <circle cx={x} cy={y} r="3" fill={GOLD} fillOpacity="0.7" className="hero-node-glow" style={{ animationDelay: `${(i * 0.4) % 4}s` }} />
+          </g>
+        );
+      })}
+
+      {/* Glowing core + rings */}
+      <circle cx="310" cy="310" r="150" fill="url(#hero-core)" />
+      <circle cx="310" cy="310" r="120" fill="none" stroke={GOLD} strokeOpacity="0.35" strokeWidth="1.5" />
+      <ellipse cx="310" cy="310" rx="170" ry="70" fill="none" stroke={GOLD} strokeOpacity="0.25" transform="rotate(-25 310 310)" />
+
+      {/* Flowing gold waves through the collage */}
+      {[0, 1, 2].map((k) => (
+        <path
+          key={k}
+          d={`M -120 ${360 + k * 18} C 120 ${250 - k * 20}, 260 ${470 + k * 10}, 420 ${330 - k * 12} S 640 ${260 + k * 16}, 760 ${300 + k * 10}`}
+          fill="none"
+          stroke="url(#hero-wave)"
+          strokeWidth={k === 0 ? 2 : 1}
+          strokeOpacity={k === 0 ? 1 : 0.6}
+          className={reduceMotion ? undefined : 'hero-packet'}
+          style={reduceMotion ? undefined : { strokeDasharray: '160 420', animationDuration: `${7 + k * 2}s` }}
+        />
+      ))}
+    </svg>
+  );
+}
+
+function GlassBadge({ className = '', children }) {
+  return (
+    <div
+      className={`absolute z-20 rounded-xl border border-white/15 bg-white/[0.08] backdrop-blur-md px-3.5 py-2.5 shadow-[0_12px_30px_-10px_rgba(0,0,0,0.6)] ${className}`}
+    >
+      {children}
+    </div>
+  );
+}
+
+function HeroCollage({ reduceMotion }) {
+  return (
+    <div className="relative w-full max-w-[380px] sm:max-w-[600px] aspect-square mx-auto [perspective:1200px]">
+      <CollageNetwork reduceMotion={reduceMotion} />
+
+      {collageCards.map((card, i) => (
+        <motion.div
+          key={i}
+          className={`absolute ${card.pos} w-[46%] aspect-[4/3]`}
+          initial={{ opacity: 0, scale: 0.92 }}
+          animate={
+            reduceMotion
+              ? { opacity: 1, scale: 1 }
+              : { opacity: 1, scale: 1, y: [0, -8, 0] }
+          }
+          transition={{
+            opacity: { duration: 0.8, delay: 0.3 + i * 0.12 },
+            scale: { duration: 0.8, delay: 0.3 + i * 0.12 },
+            y: { duration: 6, repeat: Infinity, ease: 'easeInOut', delay: card.float },
+          }}
+        >
+          <div
+            className="w-full h-full rounded-2xl overflow-hidden ring-1 ring-[#E5C158]/60 shadow-[0_0_0_4px_rgba(229,193,88,0.08),0_25px_50px_-15px_rgba(0,0,0,0.85)]"
+            style={{ transform: card.tilt }}
+          >
+            <img src={card.img} alt={card.alt} loading="eager" decoding="async" className="w-full h-full object-cover" />
+          </div>
+        </motion.div>
+      ))}
+
+      <GlassBadge className="right-[-2%] top-[8%] rotate-[8deg]">
+        <div className="text-[11px] sm:text-xs text-white/80 leading-tight">Deployed across</div>
+        <div className="text-lg sm:text-2xl font-bold text-[#E5C158] leading-tight">{citiesStat} Cities</div>
+      </GlassBadge>
+
+      <GlassBadge className="left-[2%] bottom-[14%] rotate-[10deg]">
+        <div className="text-[11px] sm:text-xs text-white/80 leading-tight">Audit Ready</div>
+        <div className="text-lg sm:text-2xl font-bold text-[#E5C158] leading-tight">24/7</div>
+      </GlassBadge>
+
+      <GlassBadge className="right-[0%] bottom-[6%]">
+        <div className="text-[11px] sm:text-xs text-white/85 leading-snug">
+          Certified Training
+          <br />
+          Programs
+        </div>
+      </GlassBadge>
+    </div>
+  );
+}
+
+/* ---------- Sector cards row ---------- */
+function SectorCard({ slide, hidden = false }) {
   return (
     <Link
       to={slide.primaryCta.url}
       aria-hidden={hidden || undefined}
       tabIndex={hidden ? -1 : undefined}
-      className="group relative flex-shrink-0 w-[210px] sm:w-[240px] h-[150px] sm:h-[168px] rounded-2xl overflow-hidden ring-1 ring-white/10 hover:ring-[#D4AF37]/70 shadow-[0_18px_40px_-18px_rgba(0,0,0,0.8)] transition-all duration-300 text-left"
+      className="group relative flex-shrink-0 w-[230px] sm:w-[270px] lg:w-[290px] h-[160px] sm:h-[180px] rounded-2xl overflow-hidden border border-[#E5C158]/35 hover:border-[#E5C158]/90 shadow-[0_18px_40px_-18px_rgba(0,0,0,0.85)] transition-all duration-300 text-left"
     >
       <img
         src={slide.image}
@@ -153,18 +193,18 @@ function ServiceCard({ slide, hidden = false }) {
         decoding="async"
         className="absolute inset-0 w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-110"
       />
-      <span className="absolute inset-0 bg-gradient-to-t from-[#14002A]/95 via-[#14002A]/60 via-45% to-transparent to-80%" />
-      <span className="absolute top-3 left-3 font-mono text-[10px] font-bold tracking-widest text-[#E5C158] bg-black/35 backdrop-blur-sm rounded-full px-2 py-0.5">
+      <span className="absolute inset-0 bg-gradient-to-t from-[#1A0B2E] via-[#1A0B2E]/55 via-40% to-transparent to-75%" />
+      <span className="absolute top-3 left-3 text-[11px] font-semibold text-[#E5C158] border border-[#E5C158]/60 bg-black/30 backdrop-blur-sm rounded-full px-2.5 py-0.5">
         {slide.number}
       </span>
       <span className="absolute top-3 right-3 w-7 h-7 rounded-full bg-white/10 backdrop-blur-sm text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
         <ArrowUpRight className="w-3.5 h-3.5" />
       </span>
-      <span className="absolute bottom-0 inset-x-0 p-3.5 [text-shadow:0_1px_10px_rgba(0,0,0,0.65)]">
-        <span className="block text-[10px] font-bold uppercase tracking-[0.14em] text-[#E5C158] truncate">
+      <span className="absolute bottom-0 inset-x-0 p-4 [text-shadow:0_1px_10px_rgba(0,0,0,0.65)]">
+        <span className="block text-[11px] font-bold uppercase tracking-[0.08em] text-[#E5C158] truncate">
           {slide.badge}
         </span>
-        <span className="mt-0.5 block text-[13px] sm:text-sm font-semibold text-white leading-snug line-clamp-2">
+        <span className="mt-0.5 block text-sm font-medium text-white leading-snug line-clamp-2">
           {slide.service}
         </span>
       </span>
@@ -172,133 +212,131 @@ function ServiceCard({ slide, hidden = false }) {
   );
 }
 
-function HeroServiceStrip({ reduceMotion }) {
+function SectorRow({ reduceMotion }) {
   const fade = {
-    maskImage: 'linear-gradient(90deg, transparent 0, black 6%, black 94%, transparent 100%)',
-    WebkitMaskImage: 'linear-gradient(90deg, transparent 0, black 6%, black 94%, transparent 100%)',
+    maskImage: 'linear-gradient(90deg, black 0, black 92%, transparent 100%)',
+    WebkitMaskImage: 'linear-gradient(90deg, black 0, black 92%, transparent 100%)',
   };
   if (reduceMotion) {
-    // Static, swipeable row when motion is reduced
     return (
-      <div className="flex gap-3 sm:gap-4 overflow-x-auto pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden" style={fade}>
-        {heroSlides.map((slide) => <ServiceCard key={slide.id} slide={slide} />)}
+      <div className="flex gap-4 overflow-x-auto pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden" style={fade}>
+        {heroSlides.map((slide) => <SectorCard key={slide.id} slide={slide} />)}
       </div>
     );
   }
   return (
     <div className="overflow-hidden" style={fade}>
-      <div className="animate-marquee hero-service-marquee [&>*]:mr-3 sm:[&>*]:mr-4">
-        {heroSlides.map((slide) => <ServiceCard key={slide.id} slide={slide} />)}
-        {heroSlides.map((slide) => <ServiceCard key={`${slide.id}-copy`} slide={slide} hidden />)}
+      <div className="animate-marquee hero-service-marquee [&>*]:mr-4 sm:[&>*]:mr-5">
+        {heroSlides.map((slide) => <SectorCard key={slide.id} slide={slide} />)}
+        {heroSlides.map((slide) => <SectorCard key={`${slide.id}-copy`} slide={slide} hidden />)}
       </div>
     </div>
   );
 }
 
+/* ---------- Hero ---------- */
 export default function HeroCarousel() {
   const reduceMotion = useReducedMotion();
 
   return (
     <section className="hero-flush relative w-full bg-white pb-8 sm:pb-10" aria-label="NEXAAGEN Hero Section">
-      <div className="relative w-full overflow-hidden bg-[#05010B]">
-        <NetworkBackground reduceMotion={reduceMotion} />
-
-        {/* Readability scrim behind the headline */}
-        <div
-          aria-hidden="true"
-          className="absolute inset-0"
-          style={{
-            background:
-              'radial-gradient(ellipse 55% 45% at 50% 48%, rgba(5,1,11,0.72) 0%, rgba(5,1,11,0.25) 60%, transparent 100%)',
-          }}
-        />
-        <div
-          aria-hidden="true"
-          className="absolute bottom-0 inset-x-0 h-40 bg-gradient-to-t from-[#05010B] to-transparent"
-        />
-
-        <div className="container-custom relative z-10 flex flex-col items-center text-center pt-12 sm:pt-14 lg:pt-16 pb-20 sm:pb-24 lg:pb-24 min-h-[520px] lg:min-h-[600px] justify-center">
-          {/* Eyebrow */}
-          <motion.p
-            {...fadeUp(0)}
-            className="inline-flex items-center justify-center gap-2 sm:gap-2.5 font-mono text-[10px] sm:text-xs uppercase tracking-[0.16em] sm:tracking-[0.28em] text-white/60 text-center"
-          >
-            <span className="w-1.5 h-1.5 rounded-full bg-[#E5C158] shadow-[0_0_12px_#E5C158]" />
-            Talent &middot; Training &middot; Workforce Deployment
-          </motion.p>
-
-          {/* Headline */}
-          <motion.h1
-            {...fadeUp(0.1)}
-            className="!text-center mt-5 sm:mt-6 font-heading font-medium text-[#ECEAF2] tracking-[-0.035em] leading-[0.98] text-[36px] sm:text-[52px] lg:text-[68px] xl:text-[76px]"
-          >
-            We source talent,
-            <br />
-            build skills &amp;{' '}
-            <span className="bg-gradient-to-r from-[#F7E7B4] via-[#E5C158] to-[#C99B3B] bg-clip-text text-transparent">
-              deliver
-            </span>
-            <br />
-            workforce.
-          </motion.h1>
-
-          {/* Sub copy */}
-          <motion.p
-            {...fadeUp(0.2)}
-            className="!text-center mt-5 sm:mt-6 max-w-2xl text-sm sm:text-base text-white/65 leading-relaxed"
-          >
-            Bridging educational institutions and industry through structured talent sourcing,
-            industry-focused training and accountable workforce deployment.
-          </motion.p>
-
-          {/* CTAs */}
-          <motion.div {...fadeUp(0.3)} className="mt-7 sm:mt-8 flex flex-wrap items-center justify-center gap-3 sm:gap-4">
-            <a
-              href="#contact-form"
-              className="group inline-flex items-center gap-2 px-6 sm:px-8 py-3 rounded-md bg-gradient-to-r from-[#F3E2B8] via-[#E5C158] to-[#D4AF37] text-[#1A0033] font-mono font-bold text-xs sm:text-sm uppercase tracking-[0.16em] shadow-[0_12px_40px_-10px_rgba(229,193,88,0.7)] hover:shadow-[0_16px_48px_-8px_rgba(229,193,88,0.9)] transition-all duration-300 active:scale-[0.98]"
-            >
-              Request Workforce
-              <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
-            </a>
-            <a
-              href="#our-approach"
-              className="inline-flex items-center gap-2 px-6 sm:px-8 py-3 rounded-md border border-white/25 bg-white/[0.03] hover:bg-white/[0.08] hover:border-white/45 text-white font-mono font-semibold text-xs sm:text-sm uppercase tracking-[0.16em] backdrop-blur-sm transition-all duration-300"
-            >
-              Explore Our Model
-            </a>
-          </motion.div>
-
-          {/* 9 service areas, each with a photo that matches it */}
-          <motion.div {...fadeUp(0.4)} className="mt-10 sm:mt-12 w-full">
-            <div className="flex items-center justify-center gap-3 mb-4">
-              <span className="h-px w-8 bg-gradient-to-r from-transparent to-[#D4AF37]/70" />
-              <span className="font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.24em] text-white/55">
-                {heroSlides.length} industries we staff
-              </span>
-              <span className="h-px w-8 bg-gradient-to-l from-transparent to-[#D4AF37]/70" />
-            </div>
-            <HeroServiceStrip reduceMotion={reduceMotion} />
-          </motion.div>
-
-          {/* Stats strip */}
-          <motion.dl
-            {...fadeUp(0.5)}
-            className="mt-9 sm:mt-10 w-full max-w-3xl grid grid-cols-2 sm:grid-cols-4 border-t border-white/10"
-          >
-            {heroStats.map((stat, i) => (
-              <div
-                key={stat.label}
-                className={`flex flex-col pt-5 px-4 ${i % 2 === 1 ? 'border-l border-white/10' : ''} ${i === 2 ? 'sm:border-l sm:border-white/10' : ''}`}
+      <div
+        className="relative w-full overflow-hidden"
+        style={{
+          background:
+            'radial-gradient(ellipse 60% 55% at 78% 45%, rgba(91,26,154,0.45) 0%, transparent 70%), radial-gradient(ellipse 45% 40% at 5% 95%, rgba(197,155,39,0.18) 0%, transparent 70%), linear-gradient(160deg, #0E0A1C 0%, #160C2A 55%, #1E0F35 100%)',
+        }}
+      >
+        <div className="container-custom relative z-10 pt-10 sm:pt-12 lg:pt-14 pb-20 sm:pb-24">
+          <div className="grid grid-cols-1 lg:grid-cols-[1.05fr_1fr] gap-10 lg:gap-6 items-center">
+            {/* Left: copy */}
+            <div className="text-left">
+              <motion.div
+                {...fadeUp(0)}
+                className="inline-flex flex-wrap items-center gap-x-2 sm:gap-x-3 gap-y-1 rounded-full border border-[#E5C158]/45 bg-white/[0.03] px-4 py-2 shadow-[0_0_24px_-6px_rgba(229,193,88,0.45)] text-[10px] sm:text-sm font-semibold uppercase tracking-[0.06em] sm:tracking-[0.1em] text-[#E5C158]"
               >
-                <dt className="order-2 mt-1.5 font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.2em] text-white/45">
-                  {stat.label}
-                </dt>
-                <dd className="text-2xl sm:text-3xl font-medium text-white tracking-tight">
-                  <AnimatedCounter value={stat.value} />
-                </dd>
-              </div>
-            ))}
-          </motion.dl>
+                <Sparkle className="w-3.5 h-3.5 fill-current" />
+                Talent
+                <span className="w-1 h-1 rounded-full bg-[#E5C158]/70" />
+                Training
+                <span className="w-1 h-1 rounded-full bg-[#E5C158]/70" />
+                Workforce Deployment
+              </motion.div>
+
+              <motion.h1
+                {...fadeUp(0.1)}
+                className="!text-left mt-6 sm:mt-7 font-heading font-bold text-white tracking-[-0.03em] leading-[1.02] text-[40px] sm:text-[56px] lg:text-[60px] xl:text-[72px]"
+              >
+                We source <GoldText>talent,</GoldText>
+                <br />
+                build skills &amp; <GoldText>deliver</GoldText>
+                <br />
+                <GoldText>workforce</GoldText>.
+              </motion.h1>
+
+              <motion.p
+                {...fadeUp(0.2)}
+                className="!text-left mt-6 max-w-xl text-base sm:text-lg text-white/75 leading-relaxed"
+              >
+                Bridging educational institutions and industry through structured talent sourcing,
+                industry-focused training, and accountable workforce deployment.
+              </motion.p>
+
+              <motion.div {...fadeUp(0.3)} className="mt-8 flex flex-wrap items-center gap-3 sm:gap-4">
+                <a
+                  href="#contact-form"
+                  className="group inline-flex items-center gap-2 px-6 sm:px-8 py-3.5 rounded-lg bg-gradient-to-r from-[#F3E2B8] via-[#E5C158] to-[#D4AF37] text-[#1A0033] font-bold text-sm uppercase tracking-[0.06em] shadow-[0_12px_40px_-10px_rgba(229,193,88,0.7)] hover:shadow-[0_16px_48px_-8px_rgba(229,193,88,0.9)] transition-all duration-300 active:scale-[0.98]"
+                >
+                  Request Workforce
+                  <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
+                </a>
+                <a
+                  href="#our-approach"
+                  className="inline-flex items-center gap-2 px-6 sm:px-8 py-3.5 rounded-lg border border-white/30 bg-white/[0.04] hover:bg-white/[0.1] hover:border-white/50 text-white font-bold text-sm uppercase tracking-[0.06em] backdrop-blur-sm transition-all duration-300"
+                >
+                  Explore Our Model
+                </a>
+              </motion.div>
+
+              <motion.div
+                {...fadeUp(0.4)}
+                className="mt-9 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm sm:text-[15px]"
+              >
+                <Sparkle className="w-4 h-4 text-[#E5C158] fill-current" aria-hidden="true" />
+                {heroStats.map((stat, i) => (
+                  <React.Fragment key={stat.label}>
+                    {i > 0 && <span aria-hidden="true" className="w-1 h-1 rounded-full bg-white/35" />}
+                    <div className="flex items-baseline gap-1.5">
+                      <span className="font-bold text-[#E5C158]">
+                        <AnimatedCounter value={stat.value} />
+                      </span>
+                      <span className="text-white/70">{stat.label}</span>
+                    </div>
+                  </React.Fragment>
+                ))}
+              </motion.div>
+            </div>
+
+            {/* Right: photo collage */}
+            <motion.div {...fadeUp(0.2)} className="relative px-2 sm:px-8 lg:px-0">
+              <HeroCollage reduceMotion={reduceMotion} />
+            </motion.div>
+          </div>
+
+          {/* Industries we staff */}
+          <motion.div {...fadeUp(0.5)} className="mt-12 lg:mt-10">
+            <div className="flex items-center gap-4 mb-5">
+              <Sparkle className="w-4 h-4 text-[#E5C158] fill-current flex-shrink-0" aria-hidden="true" />
+              <Link
+                to="/sectors"
+                className="flex-shrink-0 text-xs sm:text-sm font-semibold uppercase tracking-[0.12em] text-white/70 hover:text-[#E5C158] transition-colors"
+              >
+                Industries we staff &mdash; <span className="text-[#E5C158]">Explore sectors</span>
+              </Link>
+              <span className="h-px flex-1 bg-gradient-to-r from-[#E5C158]/50 to-transparent" />
+            </div>
+            <SectorRow reduceMotion={reduceMotion} />
+          </motion.div>
         </div>
       </div>
 

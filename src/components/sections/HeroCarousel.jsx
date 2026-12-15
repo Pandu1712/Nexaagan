@@ -147,10 +147,10 @@ const GoldText = ({ children }) => (
 /* ---------- Right-hand photo collage ---------- */
 // Positions are percentages of the square collage box.
 const collageCards = [
-  { img: collageManufacturing, alt: 'Nexaagen plant team in a pharmaceutical manufacturing facility', pos: 'left-[6%] top-[12%]', tilt: 'rotateY(18deg) rotateZ(-4deg)', float: 0 },
-  { img: collageHospitality, alt: 'Nexaagen hospitality team in a luxury hotel lobby', pos: 'right-[4%] top-[2%]', tilt: 'rotateY(-18deg) rotateZ(5deg)', float: 1.2 },
-  { img: collageInspection, alt: 'Safety inspectors reviewing an industrial facility', pos: 'left-[14%] bottom-[2%]', tilt: 'rotateY(16deg) rotateZ(4deg)', float: 2.1 },
-  { img: collageDataCentre, alt: 'Nexaagen technicians in a data centre server hall', pos: 'right-[8%] bottom-[12%]', tilt: 'rotateY(-16deg) rotateZ(-5deg)', float: 0.6 },
+  { img: collageManufacturing, alt: 'Nexaagen plant team in a pharmaceutical manufacturing facility', pos: 'left-[4%] top-[12%]', tilt: 'rotateY(10deg) rotateZ(-3deg)', float: 0 },
+  { img: collageHospitality, alt: 'Nexaagen hospitality team in a luxury hotel lobby', pos: 'right-[4%] top-[3%]', tilt: 'rotateY(-10deg) rotateZ(3deg)', float: 1.2 },
+  { img: collageInspection, alt: 'Safety inspectors reviewing an industrial facility', pos: 'left-[8%] bottom-[7%]', tilt: 'rotateY(10deg) rotateZ(3deg)', float: 2.1 },
+  { img: collageDataCentre, alt: 'Nexaagen technicians in a data centre server hall', pos: 'right-[2%] bottom-[17%]', tilt: 'rotateY(-10deg) rotateZ(-3deg)', float: 0.6 },
 ];
 
 const netNodes = [
@@ -227,7 +227,7 @@ function HeroCollage({ reduceMotion }) {
       {collageCards.map((card, i) => (
         <motion.div
           key={i}
-          className={`absolute ${card.pos} w-[46%] aspect-[4/3]`}
+          className={`absolute ${card.pos} w-[41%] aspect-[4/3]`}
           initial={{ opacity: 0, scale: 0.92 }}
           animate={
             reduceMotion
@@ -249,17 +249,17 @@ function HeroCollage({ reduceMotion }) {
         </motion.div>
       ))}
 
-      <GlassBadge className="right-[-2%] top-[8%] rotate-[8deg]">
+      <GlassBadge className="right-[2%] top-[37%]">
         <div className="text-[11px] sm:text-xs text-white/80 leading-tight">Deployed across</div>
         <div className="text-lg sm:text-2xl font-bold text-[#E5C158] leading-tight">{citiesStat} Cities</div>
       </GlassBadge>
 
-      <GlassBadge className="left-[2%] bottom-[14%] rotate-[10deg]">
+      <GlassBadge className="left-[2%] top-[46%]">
         <div className="text-[11px] sm:text-xs text-white/80 leading-tight">Audit Ready</div>
         <div className="text-lg sm:text-2xl font-bold text-[#E5C158] leading-tight">24/7</div>
       </GlassBadge>
 
-      <GlassBadge className="right-[0%] bottom-[6%]">
+      <GlassBadge className="right-[4%] bottom-[3%]">
         <div className="text-[11px] sm:text-xs text-white/85 leading-snug">
           Certified Training
           <br />

@@ -126,9 +126,9 @@ export default function Navbar({ showTopBar = true }) {
   };
 
   const navItemClass = ({ isActive }) =>
-    `inline-flex items-center text-sm font-semibold transition-colors duration-200 py-2 px-1 relative ${isActive
-      ? 'text-brand-orange'
-      : 'text-slate-800 hover:text-brand-orange'
+    `inline-flex items-center whitespace-nowrap text-[13px] xl:text-sm font-semibold tracking-wide transition-colors duration-200 py-2 relative after:absolute after:left-0 after:right-0 after:-bottom-0.5 after:h-[2px] after:rounded-full after:bg-gradient-to-r after:from-[#F3E2B8] after:to-[#D4AF37] after:origin-left after:transition-transform after:duration-300 ${isActive
+      ? 'text-[#E5C158] after:scale-x-100'
+      : 'text-white/80 hover:text-white after:scale-x-0 hover:after:scale-x-100'
     }`;
 
   return (
@@ -150,9 +150,9 @@ export default function Navbar({ showTopBar = true }) {
 
         {/* Main Navigation Header */}
         <header
-          className={`w-full transition-all duration-300 ${isScrolled
-            ? 'bg-[#F3EAF3]/95 backdrop-blur-md shadow-md py-1.5'
-            : 'bg-[#F3EAF3] py-2'
+          className={`relative w-full transition-all duration-300 after:absolute after:inset-x-0 after:bottom-0 after:h-px after:bg-gradient-to-r after:from-transparent after:via-[#D4AF37]/60 after:to-transparent ${isScrolled
+            ? 'bg-[#0B0414]/90 backdrop-blur-xl shadow-[0_10px_40px_-12px_rgba(0,0,0,0.7)] py-1.5'
+            : 'bg-[#0B0414] py-2.5'
             }`}
         >
           <div className="w-full">
@@ -162,7 +162,7 @@ export default function Navbar({ showTopBar = true }) {
                 <img
                   src="/assets/logo/nexaagen-logo-banner.jpg"
                   alt="Nexaagen Integrated Facility Management"
-                  className="h-14 sm:h-14 md:h-16 lg:h-[68px] xl:h-[76px] w-auto aspect-[3/1] object-cover rounded-xl shadow-md group-hover:shadow-lg group-hover:scale-[1.03] transition-all duration-200"
+                  className="h-14 sm:h-14 md:h-16 lg:h-[68px] xl:h-[76px] w-auto aspect-[3/1] object-cover rounded-xl ring-1 ring-[#D4AF37]/35 shadow-[0_6px_24px_-6px_rgba(212,175,55,0.35)] group-hover:ring-[#D4AF37]/70 group-hover:scale-[1.03] transition-all duration-200"
                 />
               </Link>
 
@@ -175,21 +175,21 @@ export default function Navbar({ showTopBar = true }) {
                   onMouseLeave={() => setActiveDropdown(null)}
                 >
                   <button
-                    className={`flex items-center whitespace-nowrap text-[13px] xl:text-sm font-semibold py-2 transition-colors ${location.pathname.startsWith('/sectors')
-                      ? 'text-brand-orange'
-                      : 'text-slate-800 hover:text-brand-orange'
+                    className={`flex items-center whitespace-nowrap text-[13px] xl:text-sm font-semibold tracking-wide py-2 transition-colors relative after:absolute after:left-0 after:right-0 after:-bottom-0.5 after:h-[2px] after:rounded-full after:bg-gradient-to-r after:from-[#F3E2B8] after:to-[#D4AF37] after:origin-left after:transition-transform after:duration-300 ${location.pathname.startsWith('/sectors')
+                      ? 'text-[#E5C158] after:scale-x-100'
+                      : 'text-white/80 hover:text-white after:scale-x-0 hover:after:scale-x-100'
                       }`}
                   >
                     <span>Our Sectors</span>
                     <ChevronDown
-                      className={`ml-1 w-4 h-4 transition-transform duration-200 ${activeDropdown === 'sectors' ? 'rotate-180 text-brand-orange' : 'text-slate-400'
+                      className={`ml-1 w-4 h-4 transition-transform duration-200 ${activeDropdown === 'sectors' ? 'rotate-180 text-[#E5C158]' : 'text-white/45'
                         }`}
                     />
                   </button>
 
                   {/* Dropdown Menu */}
                   {activeDropdown === 'sectors' && (
-                    <div className="absolute top-full -left-16 w-[600px] pt-3 z-50 animate-in fade-in slide-in-from-top-2 duration-200">
+                    <div className="absolute top-full -left-16 w-[600px] pt-4 z-50 animate-in fade-in slide-in-from-top-2 duration-200">
                       <div className="bg-white rounded-2xl shadow-dropdown border border-slate-200/80 p-5 overflow-hidden">
                         <div className="flex items-start justify-between gap-4 pb-3.5 border-b border-slate-100 mb-3.5">
                           <div className="space-y-1">
@@ -251,21 +251,21 @@ export default function Navbar({ showTopBar = true }) {
                   onMouseLeave={() => setActiveDropdown(null)}
                 >
                   <button
-                    className={`flex items-center whitespace-nowrap text-[13px] xl:text-sm font-semibold py-2 transition-colors ${location.pathname.startsWith('/services')
-                      ? 'text-brand-orange'
-                      : 'text-slate-800 hover:text-brand-orange'
+                    className={`flex items-center whitespace-nowrap text-[13px] xl:text-sm font-semibold tracking-wide py-2 transition-colors relative after:absolute after:left-0 after:right-0 after:-bottom-0.5 after:h-[2px] after:rounded-full after:bg-gradient-to-r after:from-[#F3E2B8] after:to-[#D4AF37] after:origin-left after:transition-transform after:duration-300 ${location.pathname.startsWith('/services')
+                      ? 'text-[#E5C158] after:scale-x-100'
+                      : 'text-white/80 hover:text-white after:scale-x-0 hover:after:scale-x-100'
                       }`}
                   >
                     <span>Our Services</span>
                     <ChevronDown
-                      className={`ml-1 w-4 h-4 transition-transform duration-200 ${activeDropdown === 'services' ? 'rotate-180 text-brand-orange' : 'text-slate-400'
+                      className={`ml-1 w-4 h-4 transition-transform duration-200 ${activeDropdown === 'services' ? 'rotate-180 text-[#E5C158]' : 'text-white/45'
                         }`}
                     />
                   </button>
 
                   {/* Services Dropdown Menu - Signature Mega-Menu */}
                   {activeDropdown === 'services' && (
-                    <div className="absolute top-full -left-52 xl:-left-32 w-[860px] xl:w-[940px] pt-3 z-50 animate-in fade-in slide-in-from-top-2 duration-200">
+                    <div className="absolute top-full -left-52 xl:-left-32 w-[860px] xl:w-[940px] pt-4 z-50 animate-in fade-in slide-in-from-top-2 duration-200">
                       <div className="bg-white rounded-3xl shadow-dropdown border border-slate-100 p-6 overflow-hidden">
                         <div className="flex items-stretch gap-6">
                           {/* Left Feature Card (with photo of FM & Engineering team & Our Services callout) */}
@@ -484,20 +484,20 @@ export default function Navbar({ showTopBar = true }) {
                 >
                   <NavLink
                     to="/esg"
-                    className={`flex items-center whitespace-nowrap text-[13px] xl:text-sm font-semibold py-2 transition-colors ${location.pathname === '/esg'
-                      ? 'text-brand-orange'
-                      : 'text-slate-800 hover:text-brand-orange'
+                    className={`flex items-center whitespace-nowrap text-[13px] xl:text-sm font-semibold tracking-wide py-2 transition-colors relative after:absolute after:left-0 after:right-0 after:-bottom-0.5 after:h-[2px] after:rounded-full after:bg-gradient-to-r after:from-[#F3E2B8] after:to-[#D4AF37] after:origin-left after:transition-transform after:duration-300 ${location.pathname === '/esg'
+                      ? 'text-[#E5C158] after:scale-x-100'
+                      : 'text-white/80 hover:text-white after:scale-x-0 hover:after:scale-x-100'
                       }`}
                   >
                     <span>ESG</span>
                     <ChevronDown
-                      className={`ml-1 w-4 h-4 transition-transform duration-200 ${activeDropdown === 'esg' ? 'rotate-180 text-brand-orange' : 'text-slate-400'
+                      className={`ml-1 w-4 h-4 transition-transform duration-200 ${activeDropdown === 'esg' ? 'rotate-180 text-[#E5C158]' : 'text-white/45'
                         }`}
                     />
                   </NavLink>
 
                   {activeDropdown === 'esg' && (
-                    <div className="absolute top-full -left-72 xl:-left-64 w-[780px] xl:w-[840px] pt-3 z-50 animate-in fade-in slide-in-from-top-2 duration-200">
+                    <div className="absolute top-full -left-72 xl:-left-64 w-[780px] xl:w-[840px] pt-4 z-50 animate-in fade-in slide-in-from-top-2 duration-200">
                       <div className="bg-white rounded-3xl shadow-dropdown border border-slate-100 p-6 overflow-hidden">
                         <div className="flex items-stretch gap-6">
                           {/* Left Feature Card */}
@@ -668,20 +668,20 @@ export default function Navbar({ showTopBar = true }) {
                 >
                   <NavLink
                     to="/about"
-                    className={`flex items-center whitespace-nowrap text-[13px] xl:text-sm font-semibold py-2 transition-colors ${location.pathname === '/about' || location.pathname === '/vision-mission' || location.pathname === '/our-colleagues' || location.pathname === '/our-frontline-colleagues' || location.pathname === '/leadership-teams' || location.pathname === '/leadership' || location.pathname === '/true-values' || location.pathname === '/values' || location.pathname === '/awards-recognition' || location.pathname === '/awards' || location.pathname === '/service-awards' || location.pathname === '/careers' || location.pathname === '/jobs' || location.pathname === '/india-office-locations' || location.pathname === '/office-locations' || location.pathname === '/history-and-heritage' || location.pathname === '/history' || location.pathname.startsWith('/about')
-                      ? 'text-brand-orange'
-                      : 'text-slate-800 hover:text-brand-orange'
+                    className={`flex items-center whitespace-nowrap text-[13px] xl:text-sm font-semibold tracking-wide py-2 transition-colors relative after:absolute after:left-0 after:right-0 after:-bottom-0.5 after:h-[2px] after:rounded-full after:bg-gradient-to-r after:from-[#F3E2B8] after:to-[#D4AF37] after:origin-left after:transition-transform after:duration-300 ${location.pathname === '/about' || location.pathname === '/vision-mission' || location.pathname === '/our-colleagues' || location.pathname === '/our-frontline-colleagues' || location.pathname === '/leadership-teams' || location.pathname === '/leadership' || location.pathname === '/true-values' || location.pathname === '/values' || location.pathname === '/awards-recognition' || location.pathname === '/awards' || location.pathname === '/service-awards' || location.pathname === '/careers' || location.pathname === '/jobs' || location.pathname === '/india-office-locations' || location.pathname === '/office-locations' || location.pathname === '/history-and-heritage' || location.pathname === '/history' || location.pathname.startsWith('/about')
+                      ? 'text-[#E5C158] after:scale-x-100'
+                      : 'text-white/80 hover:text-white after:scale-x-0 hover:after:scale-x-100'
                       }`}
                   >
                     <span>About Us</span>
                     <ChevronDown
-                      className={`ml-1 w-4 h-4 transition-transform duration-200 ${activeDropdown === 'about' ? 'rotate-180 text-brand-orange' : 'text-slate-400'
+                      className={`ml-1 w-4 h-4 transition-transform duration-200 ${activeDropdown === 'about' ? 'rotate-180 text-[#E5C158]' : 'text-white/45'
                         }`}
                     />
                   </NavLink>
 
                   {activeDropdown === 'about' && (
-                    <div className="absolute top-full -right-24 xl:-right-12 w-[790px] xl:w-[850px] pt-3 z-50 animate-in fade-in slide-in-from-top-2 duration-200">
+                    <div className="absolute top-full -right-24 xl:-right-12 w-[790px] xl:w-[850px] pt-4 z-50 animate-in fade-in slide-in-from-top-2 duration-200">
                       <div className="bg-white rounded-3xl shadow-dropdown border border-slate-100 p-6 overflow-hidden">
                         <div className="flex items-stretch gap-6">
                           {/* Left Feature Card */}
@@ -872,10 +872,10 @@ export default function Navbar({ showTopBar = true }) {
                 {/* Contact Us CTA Button (Orange-to-red gradient) */}
                 <Link
                   to="/contact"
-                  className="btn-gradient text-xs xl:text-sm py-2 xl:py-2.5 px-3.5 xl:px-5 shadow-sm hover:shadow-brand-orange/20 whitespace-nowrap"
+                  className="group inline-flex items-center rounded-full bg-gradient-to-r from-[#F3E2B8] via-[#E5C158] to-[#D4AF37] text-[#1A0033] font-bold text-xs xl:text-sm py-2 xl:py-2.5 px-4 xl:px-6 shadow-[0_8px_24px_-8px_rgba(229,193,88,0.7)] hover:shadow-[0_10px_30px_-6px_rgba(229,193,88,0.9)] transition-all duration-300 whitespace-nowrap"
                 >
                   <span>Contact Us</span>
-                  <ArrowRight className="w-4 h-4 ml-1.5" />
+                  <ArrowRight className="w-4 h-4 ml-1.5 transition-transform duration-300 group-hover:translate-x-0.5" />
                 </Link>
               </div>
 
@@ -887,8 +887,8 @@ export default function Navbar({ showTopBar = true }) {
                     if (mobileMenuOpen) setMobileMenuOpen(false);
                   }}
                   className={`p-2 rounded-lg transition-colors ${searchOpen
-                      ? 'text-brand-orange bg-orange-50'
-                      : 'text-slate-600 hover:text-brand-navy'
+                      ? 'text-[#E5C158] bg-white/10'
+                      : 'text-white/85 hover:text-white hover:bg-white/10'
                     }`}
                   aria-label="Search"
                 >
@@ -900,7 +900,7 @@ export default function Navbar({ showTopBar = true }) {
                     setMobileMenuOpen(!mobileMenuOpen);
                     if (searchOpen) setSearchOpen(false);
                   }}
-                  className="p-2 text-brand-navy hover:text-brand-orange rounded-lg focus:outline-none"
+                  className="p-2 text-white hover:text-[#E5C158] hover:bg-white/10 rounded-lg transition-colors focus:outline-none"
                   aria-label="Toggle mobile menu"
                 >
                   {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}

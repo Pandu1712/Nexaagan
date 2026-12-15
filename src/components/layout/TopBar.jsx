@@ -6,7 +6,7 @@ export default function TopBar({ visible = true }) {
   if (!visible) return null;
 
   return (
-    <div className="bg-[#3B0764] text-[#F3EAF3] text-xs py-1.5 transition-all hidden md:block">
+    <div className="bg-gradient-to-r from-[#14002A] via-[#240046] to-[#14002A] text-[#F3EAF3] text-xs py-1.5 border-b border-white/5 transition-all hidden md:block">
       <div className="container-custom flex items-center justify-between gap-4">
         <div className="flex items-center space-x-2 text-[11px] font-medium text-[#F5E7C6]">
           <span className="w-1.5 h-1.5 rounded-full bg-[#D4AF37] inline-block" />

@@ -519,8 +519,8 @@ export default function NavbarSearch({ isOpen, onToggle, onClose, isMobile = fal
         onClick={onToggle}
         className={`p-2 xl:p-2.5 rounded-xl transition-all ${
           isOpen
-            ? 'bg-brand-orange text-white shadow-sm'
-            : 'text-slate-600 hover:text-brand-navy hover:bg-slate-100'
+            ? 'bg-white/15 text-[#E5C158] ring-1 ring-[#D4AF37]/50'
+            : 'text-white/80 hover:text-white hover:bg-white/10'
         }`}
         title="Search website"
         aria-label="Search"

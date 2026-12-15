@@ -43,7 +43,6 @@ import TopBar from './TopBar';
 import NavbarSearch from './NavbarSearch';
 import { sectorsData } from '../../data/sectorsData';
 import { servicesData } from '../../data/servicesData';
-import ourServicesFeatureImg from '../../assets/hero/hero-slide-1.jpg';
 import esgFeatureImg from '../../assets/esg/esg-solar-installation.jpg';
 import aboutUsFeatureImg from '../../assets/sectors/sector-commercial.jpg';
 
@@ -265,59 +264,10 @@ export default function Navbar({ showTopBar = true }) {
 
                   {/* Services Dropdown Menu - Signature Mega-Menu */}
                   {activeDropdown === 'services' && (
-                    <div className="absolute top-full -left-52 xl:-left-32 w-[860px] xl:w-[940px] pt-4 z-50 animate-in fade-in slide-in-from-top-2 duration-200">
-                      <div className="bg-white rounded-3xl shadow-dropdown border border-slate-100 p-6 overflow-hidden">
+                    <div className="absolute top-full -left-40 w-[660px] pt-4 z-50 animate-in fade-in slide-in-from-top-2 duration-200">
+                      <div className="bg-white rounded-2xl shadow-dropdown border border-slate-200/80 p-5 overflow-hidden">
                         <div className="flex items-stretch gap-6">
-                          {/* Left Feature Card (with photo of FM & Engineering team & Our Services callout) */}
-                          <Link
-                            to="/services"
-                            onClick={() => setActiveDropdown(null)}
-                            className="w-[260px] flex-shrink-0 bg-gradient-to-br from-[#3B0764] via-[#4C0D85] to-[#5B1A9A] rounded-2xl overflow-hidden border border-[#3B0764]/20 flex flex-col justify-between group shadow-lg hover:shadow-xl transition-all"
-                          >
-                            <div className="relative aspect-[4/3] overflow-hidden">
-                              <img
-                                src={ourServicesFeatureImg}
-                                alt="Our Services - NEXAAGEN Integrated Facility Management"
-                                className="w-full h-full object-cover object-[70%_25%] group-hover:scale-105 transition-transform duration-300"
-                              />
-                            </div>
-                            <div className="p-4 bg-white/95 backdrop-blur-sm -mt-3 rounded-2xl relative shadow-md border border-slate-100/90 mx-2 mb-2">
-                              <div className="flex items-center justify-between">
-                                <h4 className="text-base font-bold text-brand-navy group-hover:text-brand-orange transition-colors">
-                                  Our Services
-                                </h4>
-                                <div className="w-7 h-7 rounded-full bg-brand-orange text-white flex items-center justify-center shadow-sm group-hover:scale-110 transition-transform">
-                                  <ArrowUpRight className="w-4 h-4" />
-                                </div>
-                              </div>
-                              <p className="text-xs text-slate-500 leading-snug mt-1.5">
-                                Explore all 10 specialized facility management and technical engineering practices.
-                              </p>
-                            </div>
-                          </Link>
-
-                          {/* Right Area (Header + 2 Columns of Services) */}
                           <div className="flex-1 flex flex-col justify-center">
-                            {/* Highlighted Top Heading (Clear WHAT WE DO distinction) */}
-                            <div className="p-3.5 rounded-2xl bg-gradient-to-r from-[#F4F7FB] via-[#F8FAFC] to-[#FFFFFF] border border-slate-200/80 border-l-4 border-l-brand-orange mb-2.5">
-                              <div className="flex items-center justify-between gap-2 flex-wrap">
-                                <h4 className="text-sm sm:text-base font-heading font-extrabold uppercase tracking-wide text-brand-navy">
-                                  OUR SERVICES &mdash; WHAT WE DO
-                                </h4>
-                                <span className="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-brand-navy text-white">
-                                  Solutions
-                                </span>
-                              </div>
-                              <p className="text-xs font-semibold text-brand-navy/80 mt-0.5 text-left">
-                                Facility Management, Housekeeping, HVAC, Engineering, Cleaning &amp; more.
-                              </p>
-                              <p className="text-[11px] text-slate-600 mt-0.5 leading-relaxed text-left">
-                                Discover the professional services Nexaagen provides to support facilities, people and day-to-day business operations.
-                              </p>
-                            </div>
-
-                            <div className="h-px bg-slate-100 my-1.5" />
-
                             {/* 2-Column Services Grid (5 services in Column 1, 5 in Column 2) */}
                             <div className="grid grid-cols-2 gap-x-4 gap-y-1 pt-1">
                               {/* Column 1 */}

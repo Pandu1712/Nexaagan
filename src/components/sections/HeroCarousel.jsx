@@ -1,6 +1,6 @@
-import React, { useState, useEffect } from 'react';
+import React from 'react';
 import { Link } from 'react-router-dom';
-import { motion, AnimatePresence, useReducedMotion } from 'framer-motion';
+import { motion, useReducedMotion } from 'framer-motion';
 import {
   ArrowRight,
   ArrowUpRight,
@@ -13,7 +13,6 @@ import { heroSlides } from '../../data/heroSlides';
 import { companyData } from '../../data/companyData';
 import AnimatedCounter from '../common/AnimatedCounter';
 
-const ROTATE_MS = 3200;
 const GOLD = '#E5C158';
 const VIOLET = '#8B5CF6';
 
@@ -138,17 +137,66 @@ const fadeUp = (delay = 0) => ({
   transition: { duration: 0.7, delay, ease: [0.22, 1, 0.36, 1] },
 });
 
+/* ---------- 9-service photo strip ---------- */
+function ServiceCard({ slide, hidden = false }) {
+  return (
+    <Link
+      to={slide.primaryCta.url}
+      aria-hidden={hidden || undefined}
+      tabIndex={hidden ? -1 : undefined}
+      className="group relative flex-shrink-0 w-[210px] sm:w-[240px] h-[150px] sm:h-[168px] rounded-2xl overflow-hidden ring-1 ring-white/10 hover:ring-[#D4AF37]/70 shadow-[0_18px_40px_-18px_rgba(0,0,0,0.8)] transition-all duration-300 text-left"
+    >
+      <img
+        src={slide.image}
+        alt={hidden ? '' : slide.imageAlt}
+        loading={hidden ? 'lazy' : 'eager'}
+        decoding="async"
+        className="absolute inset-0 w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-110"
+      />
+      <span className="absolute inset-0 bg-gradient-to-t from-[#14002A]/95 via-[#14002A]/60 via-45% to-transparent to-80%" />
+      <span className="absolute top-3 left-3 font-mono text-[10px] font-bold tracking-widest text-[#E5C158] bg-black/35 backdrop-blur-sm rounded-full px-2 py-0.5">
+        {slide.number}
+      </span>
+      <span className="absolute top-3 right-3 w-7 h-7 rounded-full bg-white/10 backdrop-blur-sm text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+        <ArrowUpRight className="w-3.5 h-3.5" />
+      </span>
+      <span className="absolute bottom-0 inset-x-0 p-3.5 [text-shadow:0_1px_10px_rgba(0,0,0,0.65)]">
+        <span className="block text-[10px] font-bold uppercase tracking-[0.14em] text-[#E5C158] truncate">
+          {slide.badge}
+        </span>
+        <span className="mt-0.5 block text-[13px] sm:text-sm font-semibold text-white leading-snug line-clamp-2">
+          {slide.service}
+        </span>
+      </span>
+    </Link>
+  );
+}
+
+function HeroServiceStrip({ reduceMotion }) {
+  const fade = {
+    maskImage: 'linear-gradient(90deg, transparent 0, black 6%, black 94%, transparent 100%)',
+    WebkitMaskImage: 'linear-gradient(90deg, transparent 0, black 6%, black 94%, transparent 100%)',
+  };
+  if (reduceMotion) {
+    // Static, swipeable row when motion is reduced
+    return (
+      <div className="flex gap-3 sm:gap-4 overflow-x-auto pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden" style={fade}>
+        {heroSlides.map((slide) => <ServiceCard key={slide.id} slide={slide} />)}
+      </div>
+    );
+  }
+  return (
+    <div className="overflow-hidden" style={fade}>
+      <div className="animate-marquee hero-service-marquee [&>*]:mr-3 sm:[&>*]:mr-4">
+        {heroSlides.map((slide) => <ServiceCard key={slide.id} slide={slide} />)}
+        {heroSlides.map((slide) => <ServiceCard key={`${slide.id}-copy`} slide={slide} hidden />)}
+      </div>
+    </div>
+  );
+}
+
 export default function HeroCarousel() {
   const reduceMotion = useReducedMotion();
-  const [sectorIndex, setSectorIndex] = useState(0);
-  const [paused, setPaused] = useState(false);
-  const sector = heroSlides[sectorIndex];
-
-  useEffect(() => {
-    if (paused || reduceMotion) return undefined;
-    const t = setTimeout(() => setSectorIndex((i) => (i + 1) % heroSlides.length), ROTATE_MS);
-    return () => clearTimeout(t);
-  }, [sectorIndex, paused, reduceMotion]);
 
   return (
     <section className="hero-flush relative w-full bg-white pb-8 sm:pb-10" aria-label="NEXAAGEN Hero Section">
@@ -220,36 +268,16 @@ export default function HeroCarousel() {
             </a>
           </motion.div>
 
-          {/* Rotating sector line */}
-          <motion.div
-            {...fadeUp(0.4)}
-            className="mt-7 sm:mt-8 flex flex-col sm:flex-row items-center gap-2 sm:gap-3 text-sm"
-            onMouseEnter={() => setPaused(true)}
-            onMouseLeave={() => setPaused(false)}
-          >
-            <span className="font-mono text-[11px] uppercase tracking-[0.22em] text-white/45">
-              Now deploying in
-            </span>
-            <span className="relative inline-flex h-7 min-w-[260px] items-center justify-center sm:justify-start overflow-hidden">
-              <AnimatePresence mode="wait">
-                <motion.span
-                  key={sector.id}
-                  initial={{ y: 18, opacity: 0 }}
-                  animate={{ y: 0, opacity: 1 }}
-                  exit={{ y: -18, opacity: 0 }}
-                  transition={{ duration: 0.35, ease: 'easeOut' }}
-                  className="absolute"
-                >
-                  <Link
-                    to={sector.primaryCta.url}
-                    className="group inline-flex items-center gap-1.5 font-semibold text-[#E5C158] hover:text-[#F7E7B4] transition-colors"
-                  >
-                    {sector.badge}
-                    <ArrowUpRight className="w-4 h-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-                  </Link>
-                </motion.span>
-              </AnimatePresence>
-            </span>
+          {/* 9 service areas, each with a photo that matches it */}
+          <motion.div {...fadeUp(0.4)} className="mt-10 sm:mt-12 w-full">
+            <div className="flex items-center justify-center gap-3 mb-4">
+              <span className="h-px w-8 bg-gradient-to-r from-transparent to-[#D4AF37]/70" />
+              <span className="font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.24em] text-white/55">
+                {heroSlides.length} industries we staff
+              </span>
+              <span className="h-px w-8 bg-gradient-to-l from-transparent to-[#D4AF37]/70" />
+            </div>
+            <HeroServiceStrip reduceMotion={reduceMotion} />
           </motion.div>
 
           {/* Stats strip */}

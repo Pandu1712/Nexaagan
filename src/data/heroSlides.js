@@ -17,6 +17,7 @@ export const heroSlides = [
     id: 'hospitality',
     number: '01',
     badge: 'Hospitality Services',
+    service: 'Concierge & Guest Service Teams',
     title: 'Trained Bellboys, Concierge & Guest Experience Teams',
     description:
       'Sourced from reputed hospitality institutes and trained from basic to advanced service etiquette — delivering attentive guest care, front-of-house, and housekeeping teams for premier venues.',
@@ -35,6 +36,7 @@ export const heroSlides = [
     id: 'data-centres',
     number: '02',
     badge: 'Data Centres',
+    service: 'Critical Uptime & MEP Technicians',
     title: 'Mission-Critical Uptime & Certified Technical Staff',
     description:
       'Institute-certified MEP engineers, UPS/chiller operators, and contamination-control teams deployed 24/7 to protect Tier III and Tier IV data centre availability.',
@@ -53,6 +55,7 @@ export const heroSlides = [
     id: 'healthcare',
     number: '03',
     badge: 'Healthcare & Hospitals',
+    service: 'Nurses, Ward Support & Clinical Hygiene',
     title: 'Institute-Trained Nurses, Ward Support & Clinical Hygiene',
     description:
       'Recruited from accredited healthcare institutes and trained in clinical protocols, infection prevention, and patient care — delivering dependable 24/7 support for hospitals and clinics.',
@@ -71,6 +74,7 @@ export const heroSlides = [
     id: 'aviation',
     number: '04',
     badge: 'Aviation & Terminals',
+    service: 'Terminal Operations & Passenger Hygiene',
     title: 'High-Footfall Terminal Operations & Passenger Hygiene',
     description:
       'Background-verified terminal housekeeping, lounge hospitality, airside facility support, and MEP technicians keeping airport terminals spotless, safe, and running on schedule.',
@@ -89,6 +93,7 @@ export const heroSlides = [
     id: 'pharma',
     number: '05',
     badge: 'Pharmaceutical Facilities',
+    service: 'cGMP Cleanroom & Plant Staff',
     title: 'cGMP-Trained Cleanroom Staff & Validated Operations',
     description:
       'Specialised personnel sourced from technical institutes and trained from basic to advanced cGMP standards for pharmaceutical plants, biotech labs, and ISO-classified cleanrooms.',
@@ -107,6 +112,7 @@ export const heroSlides = [
     id: 'hotel',
     number: '06',
     badge: 'Hotel Facility Management',
+    service: 'Bell Desk, Housekeeping & Engineering',
     title: 'Immaculate Room Care, Bell Desk & 5-Star Engineering',
     description:
       'Dedicated hotel housekeeping brigades, uniformed bellboys, banquet support, and 24/7 MEP technicians tailored for luxury hotels, resorts, and executive clubs.',
@@ -125,6 +131,7 @@ export const heroSlides = [
     id: 'manufacturing',
     number: '07',
     badge: 'Manufacturing & Industrial',
+    service: 'Plant Maintenance & Industrial Safety',
     title: 'Plant Maintenance, Industrial Safety & Skilled Workforce',
     description:
       'ITI-certified technicians, production-floor housekeeping, and utility maintenance teams trained in industrial safety and audit readiness for factories and industrial parks.',
@@ -143,6 +150,7 @@ export const heroSlides = [
     id: 'retail',
     number: '08',
     badge: 'Retail & Shopping Malls',
+    service: 'Mall Housekeeping & Helpdesk Teams',
     title: 'Spotless Mall Environments & High-Traffic Support Teams',
     description:
       'Trained atrium housekeeping, washroom hygiene teams, concierge desks, and technical maintenance crews creating welcoming retail experiences for shoppers and brands.',
@@ -161,6 +169,7 @@ export const heroSlides = [
     id: 'commercial',
     number: '09',
     badge: 'Commercial & Corporate Campuses',
+    service: 'Integrated Workplace & Front Desk Teams',
     title: 'Integrated Workplace Teams for Modern Enterprises',
     description:
       'From corporate receptionists and housekeeping teams to HVAC engineers and groundskeeping, we supply trained, compliance-ready manpower under one accountable contract.',

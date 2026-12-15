@@ -644,3 +644,11 @@ section.hero-flush {
 main > div > section:first-child {
   padding-top: 0 !important;
 }
+
+/* Hero 9-service strip: slower loop so each photo can be read; pause on hover/focus */
+.hero-service-marquee {
+  animation-duration: 55s;
+}
+.hero-service-marquee:focus-within {
+  animation-play-state: paused;
+}

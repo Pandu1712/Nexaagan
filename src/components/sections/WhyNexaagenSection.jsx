@@ -63,55 +63,64 @@ const trustPillars = [
 export default function WhyNexaagenSection() {
   return (
     <section
-      className="w-full py-10 sm:py-12 bg-white overflow-hidden"
+      className="w-full py-14 sm:py-20 bg-gradient-to-b from-white via-[#FAF7FC] to-white overflow-hidden"
       aria-label="Why NEXAAGEN"
     >
       <div className="container-custom">
         {/* Header */}
-        <div className="space-y-1.5 mb-6 sm:mb-8">
-          <div className="flex items-center gap-2.5">
-            <span className="h-px w-6 bg-[#D4AF37]" />
-            <span className="text-[11px] font-bold uppercase tracking-widest text-[#3B0764]">
-              WHY NEXAAGEN
-            </span>
+        <div className="grid lg:grid-cols-[1fr_minmax(0,460px)] gap-4 lg:gap-12 items-end mb-10 sm:mb-12">
+          <div className="space-y-3">
+            <div className="flex items-center gap-2.5">
+              <span className="h-px w-8 bg-[#D4AF37]" />
+              <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#3B0764]">
+                Why Nexaagen
+              </span>
+            </div>
+            <h2 className="text-3xl sm:text-4xl font-heading font-bold text-[#1E1B4B] tracking-tight leading-tight">
+              Your Trusted <span className="text-[#A8771F]">Workforce Partner</span>
+            </h2>
           </div>
-          <h2 className="text-2xl sm:text-3xl font-heading font-bold text-[#1E1B4B] tracking-tight">
-            Your Trusted Workforce Partner
-          </h2>
+          <p className="!text-left text-sm sm:text-base text-slate-600 leading-relaxed">
+            From the campus to your site, every person we deploy is sourced, screened, trained and
+            supported through one accountable process.
+          </p>
         </div>
 
-        {/* 6 photo cards */}
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3.5 sm:gap-4">
-          {trustPillars.map((pillar) => {
+        {/* 6 cards: photo on top, details below */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-7">
+          {trustPillars.map((pillar, index) => {
             const Icon = pillar.icon;
             return (
-              <div
+              <article
                 key={pillar.title}
-                className="group relative rounded-2xl overflow-hidden aspect-[3/4] sm:aspect-[4/5] lg:aspect-[3/4.4] border border-slate-200/80 shadow-[0_8px_24px_-10px_rgba(30,27,75,0.25)] hover:shadow-[0_18px_36px_-10px_rgba(59,7,100,0.35)] hover:border-[#D4AF37]/80 transition-all duration-300 hover:-translate-y-1"
+                className="group flex flex-col bg-white rounded-2xl border border-slate-200/80 shadow-[0_6px_24px_-12px_rgba(30,27,75,0.18)] hover:shadow-[0_22px_44px_-18px_rgba(59,7,100,0.35)] hover:border-[#D4AF37]/60 transition-all duration-300 hover:-translate-y-1"
               >
-                <img
-                  src={pillar.image}
-                  alt={pillar.alt}
-                  loading="lazy"
-                  decoding="async"
-                  className="absolute inset-0 w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
-                />
-                <span className="absolute inset-0 bg-gradient-to-t from-[#1A0B2E] via-[#1A0B2E]/70 via-40% to-transparent to-70%" />
-
-                <div className="absolute top-3 left-3 w-10 h-10 rounded-xl bg-white/90 backdrop-blur-sm text-[#3B0764] flex items-center justify-center shadow-md transition-colors duration-300 group-hover:bg-[#E5C158] group-hover:text-[#1A0033]">
-                  <Icon className="w-5 h-5" />
+                <div className="relative">
+                  <div className="aspect-[16/9] rounded-t-2xl overflow-hidden">
+                    <img
+                      src={pillar.image}
+                      alt={pillar.alt}
+                      loading="lazy"
+                      decoding="async"
+                      className="w-full h-full object-cover object-[center_30%] transition-transform duration-700 group-hover:scale-105"
+                    />
+                  </div>
+                  <span className="absolute top-3 right-3 text-[11px] font-bold tracking-wider text-white bg-[#1A0B2E]/55 backdrop-blur-sm rounded-full px-2.5 py-1">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                  <div className="absolute -bottom-6 left-6 w-12 h-12 rounded-xl bg-gradient-to-br from-[#3B0764] to-[#5B1A9A] text-[#F3E2B8] flex items-center justify-center ring-4 ring-white shadow-lg transition-colors duration-300 group-hover:from-[#E5C158] group-hover:to-[#C59B27] group-hover:text-[#240046]">
+                    <Icon className="w-5 h-5" />
+                  </div>
                 </div>
 
-                <div className="absolute bottom-0 inset-x-0 p-3.5 sm:p-4 text-left [text-shadow:0_1px_8px_rgba(0,0,0,0.5)]">
-                  <span className="block h-0.5 w-8 bg-[#E5C158] rounded-full mb-2" />
-                  <h3 className="text-[13px] sm:text-sm font-bold text-white leading-snug">
-                    {pillar.title}
-                  </h3>
-                  <p className="!text-left mt-1 text-[11px] sm:text-xs text-white/75 leading-snug">
-                    {pillar.text}
-                  </p>
+                <div className="flex-1 flex flex-col px-6 pt-10 pb-6">
+                  <h3 className="text-lg font-bold text-[#1E1B4B] leading-snug">{pillar.title}</h3>
+                  <p className="!text-left mt-2 text-sm text-slate-600 leading-relaxed">{pillar.text}</p>
+                  <span className="mt-auto pt-5 block">
+                    <span className="block h-0.5 w-10 rounded-full bg-[#D4AF37]/60 transition-all duration-300 group-hover:w-20 group-hover:bg-[#D4AF37]" />
+                  </span>
                 </div>
-              </div>
+              </article>
             );
           })}
         </div>

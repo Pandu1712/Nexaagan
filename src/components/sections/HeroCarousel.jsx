@@ -378,7 +378,7 @@ export default function HeroCarousel() {
                   industry-focused training, and accountable workforce deployment.
               </motion.p>
 
-              <motion.div {...fadeUp(0.3)} className="mt-5 sm:mt-8 flex items-center">
+              <motion.div {...fadeUp(0.3)} className="hidden sm:flex mt-8 items-center">
                 <a
                   href="#contact-form"
                   className="group inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-3.5 rounded-lg whitespace-nowrap bg-gradient-to-r from-[#F3E2B8] via-[#E5C158] to-[#D4AF37] text-[#1A0033] font-bold text-xs sm:text-sm uppercase tracking-[0.06em] shadow-[0_12px_40px_-10px_rgba(229,193,88,0.7)] hover:shadow-[0_16px_48px_-8px_rgba(229,193,88,0.9)] transition-all duration-300 active:scale-[0.98]"
@@ -390,7 +390,7 @@ export default function HeroCarousel() {
 
               <motion.div
                 {...fadeUp(0.4)}
-                className="mt-5 sm:mt-9 flex flex-nowrap sm:flex-wrap items-center whitespace-nowrap gap-x-2 sm:gap-x-4 gap-y-1.5 text-[13px] sm:text-[15px]"
+                className="mt-6 sm:mt-9 flex flex-nowrap sm:flex-wrap items-center whitespace-nowrap gap-x-2 sm:gap-x-4 gap-y-1.5 text-[13px] sm:text-[15px]"
               >
                 <Sparkle className="w-3.5 h-3.5 sm:w-4 sm:h-4 flex-shrink-0 text-[#E5C158] fill-current" aria-hidden="true" />
                 {heroStats.map((stat, i) => (
@@ -410,6 +410,16 @@ export default function HeroCarousel() {
             {/* Right: photo collage */}
             <motion.div {...fadeUp(0.2)} className="relative px-2 sm:px-8 lg:px-0">
               <HeroCollage reduceMotion={reduceMotion} />
+              {/* Phones: button sits below the photos */}
+              <div className="sm:hidden mt-4 flex justify-center">
+                <a
+                  href="#contact-form"
+                  className="group inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-3.5 rounded-lg whitespace-nowrap bg-gradient-to-r from-[#F3E2B8] via-[#E5C158] to-[#D4AF37] text-[#1A0033] font-bold text-xs sm:text-sm uppercase tracking-[0.06em] shadow-[0_12px_40px_-10px_rgba(229,193,88,0.7)] hover:shadow-[0_16px_48px_-8px_rgba(229,193,88,0.9)] transition-all duration-300 active:scale-[0.98]"
+                >
+                  Request Workforce
+                  <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
+                </a>
+              </div>
             </motion.div>
           </div>
 

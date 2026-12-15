@@ -48,7 +48,12 @@ export default function NavbarSearch({ isOpen, onToggle, onClose, isMobile = fal
     if (!isOpen || isMobile) return;
 
     const handleClickOutside = (e) => {
-      if (containerRef.current && !containerRef.current.contains(e.target)) {
+      const el = containerRef.current;
+      // The desktop instance stays mounted (CSS-hidden) on mobile while sharing
+      // the same open state. Ignore clicks when it isn't visible, otherwise every
+      // tap in the mobile search panel would close it.
+      if (!el || el.offsetParent === null) return;
+      if (!el.contains(e.target)) {
         onClose();
       }
     };

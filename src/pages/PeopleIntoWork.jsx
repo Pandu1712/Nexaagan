@@ -149,12 +149,12 @@ export default function PeopleIntoWork() {
       {/* SECTION 1: HERO - PIONEERING 'PEOPLE INTO WORK'                           */}
       {/* ========================================================================= */}
       <section className="py-2 sm:py-3 container-custom">
-        <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden min-h-[260px] sm:min-h-[300px] flex items-center p-4 sm:p-6 shadow-lg bg-[#3B0764]">
+        <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden min-h-[260px] sm:min-h-[320px] lg:min-h-[360px] flex items-center p-4 sm:p-6 shadow-lg bg-[#3B0764]">
           <div className="absolute inset-0 z-0">
             <img
               src={peopleWorkHeroImg}
               alt="NEXAAGEN Pioneering People into Work"
-              className="w-full h-full object-cover object-top"
+              className="w-full h-full object-cover object-[65%_30%]"
             />
             <div className="absolute inset-0 bg-gradient-to-r from-[#240046]/80 via-[#3B0764]/45 to-transparent" />
           </div>

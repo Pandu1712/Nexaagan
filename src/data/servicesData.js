@@ -287,7 +287,7 @@ export const servicesData = [
     shortTitle: "Engineering & Projects",
     category: "Capital Projects & Modernisation",
     tagline: "Turnkey fit-outs, plant retrofits, energy decarbonisation engineering, and precision capital project governance.",
-    heroImage: img.planReview,
+    heroImage: img.technicalDrawings,
     overview: "Delivering engineering advisory, asset retrofits, and facility modernization projects on time, on budget, and to international quality benchmarks. NEXAAGEN manages complex plant replacements, workspace reconfigurations, BMS migrations, and renewable solar installations with complete lifecycle transparency.",
     benefits: [
       "End-to-end PMO governance ensuring zero downtime during live facility renovations",

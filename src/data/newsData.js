@@ -325,7 +325,7 @@ export const newsData = [
     date: "30 Jun, 2025",
     readTime: "5 min read",
     author: "NEXAAGEN Team",
-    image: img.planReview,
+    image: img.documentReview,
     content: "Compliance in Indian manufacturing environments requires daily toolbox talks, certified PPE standards, and zero-tolerance electrical isolation protocols."
   },
   {

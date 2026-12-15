@@ -7,6 +7,14 @@ export default function ScrollToTop() {
   const { pathname, hash } = useLocation();
   const navigate = useNavigate();
 
+  // Stop the browser from restoring an old scroll position on reload/back,
+  // which can leave the page hero tucked under the fixed header.
+  useEffect(() => {
+    if ('scrollRestoration' in window.history) {
+      window.history.scrollRestoration = 'manual';
+    }
+  }, []);
+
   useEffect(() => {
     if (hash) {
       const element = document.getElementById(hash.replace('#', ''));

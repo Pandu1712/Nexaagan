@@ -169,7 +169,7 @@ export default function HeroCarousel() {
           className="absolute bottom-0 inset-x-0 h-40 bg-gradient-to-t from-[#05010B] to-transparent"
         />
 
-        <div className="container-custom relative z-10 flex flex-col items-center text-center pt-16 sm:pt-20 lg:pt-24 pb-24 sm:pb-28 lg:pb-32 min-h-[640px] lg:min-h-[760px] justify-center">
+        <div className="container-custom relative z-10 flex flex-col items-center text-center pt-12 sm:pt-14 lg:pt-16 pb-20 sm:pb-24 lg:pb-24 min-h-[520px] lg:min-h-[600px] justify-center">
           {/* Eyebrow */}
           <motion.p
             {...fadeUp(0)}
@@ -182,7 +182,7 @@ export default function HeroCarousel() {
           {/* Headline */}
           <motion.h1
             {...fadeUp(0.1)}
-            className="!text-center mt-6 sm:mt-8 font-heading font-medium text-[#ECEAF2] tracking-[-0.035em] leading-[0.98] text-[44px] sm:text-[68px] lg:text-[92px] xl:text-[108px]"
+            className="!text-center mt-5 sm:mt-6 font-heading font-medium text-[#ECEAF2] tracking-[-0.035em] leading-[0.98] text-[36px] sm:text-[52px] lg:text-[68px] xl:text-[76px]"
           >
             We source talent,
             <br />
@@ -197,24 +197,24 @@ export default function HeroCarousel() {
           {/* Sub copy */}
           <motion.p
             {...fadeUp(0.2)}
-            className="!text-center mt-7 sm:mt-9 max-w-2xl text-base sm:text-lg text-white/65 leading-relaxed"
+            className="!text-center mt-5 sm:mt-6 max-w-2xl text-sm sm:text-base text-white/65 leading-relaxed"
           >
             Bridging educational institutions and industry through structured talent sourcing,
             industry-focused training and accountable workforce deployment.
           </motion.p>
 
           {/* CTAs */}
-          <motion.div {...fadeUp(0.3)} className="mt-9 sm:mt-10 flex flex-wrap items-center justify-center gap-3 sm:gap-4">
+          <motion.div {...fadeUp(0.3)} className="mt-7 sm:mt-8 flex flex-wrap items-center justify-center gap-3 sm:gap-4">
             <a
               href="#contact-form"
-              className="group inline-flex items-center gap-2 px-8 sm:px-10 py-4 rounded-md bg-gradient-to-r from-[#F3E2B8] via-[#E5C158] to-[#D4AF37] text-[#1A0033] font-mono font-bold text-xs sm:text-sm uppercase tracking-[0.16em] shadow-[0_12px_40px_-10px_rgba(229,193,88,0.7)] hover:shadow-[0_16px_48px_-8px_rgba(229,193,88,0.9)] transition-all duration-300 active:scale-[0.98]"
+              className="group inline-flex items-center gap-2 px-6 sm:px-8 py-3 rounded-md bg-gradient-to-r from-[#F3E2B8] via-[#E5C158] to-[#D4AF37] text-[#1A0033] font-mono font-bold text-xs sm:text-sm uppercase tracking-[0.16em] shadow-[0_12px_40px_-10px_rgba(229,193,88,0.7)] hover:shadow-[0_16px_48px_-8px_rgba(229,193,88,0.9)] transition-all duration-300 active:scale-[0.98]"
             >
               Request Workforce
               <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
             </a>
             <a
               href="#our-approach"
-              className="inline-flex items-center gap-2 px-8 sm:px-10 py-4 rounded-md border border-white/25 bg-white/[0.03] hover:bg-white/[0.08] hover:border-white/45 text-white font-mono font-semibold text-xs sm:text-sm uppercase tracking-[0.16em] backdrop-blur-sm transition-all duration-300"
+              className="inline-flex items-center gap-2 px-6 sm:px-8 py-3 rounded-md border border-white/25 bg-white/[0.03] hover:bg-white/[0.08] hover:border-white/45 text-white font-mono font-semibold text-xs sm:text-sm uppercase tracking-[0.16em] backdrop-blur-sm transition-all duration-300"
             >
               Explore Our Model
             </a>
@@ -223,7 +223,7 @@ export default function HeroCarousel() {
           {/* Rotating sector line */}
           <motion.div
             {...fadeUp(0.4)}
-            className="mt-10 sm:mt-12 flex flex-col sm:flex-row items-center gap-2 sm:gap-3 text-sm"
+            className="mt-7 sm:mt-8 flex flex-col sm:flex-row items-center gap-2 sm:gap-3 text-sm"
             onMouseEnter={() => setPaused(true)}
             onMouseLeave={() => setPaused(false)}
           >
@@ -255,17 +255,17 @@ export default function HeroCarousel() {
           {/* Stats strip */}
           <motion.dl
             {...fadeUp(0.5)}
-            className="mt-12 sm:mt-16 w-full max-w-4xl grid grid-cols-2 sm:grid-cols-4 border-t border-white/10"
+            className="mt-9 sm:mt-10 w-full max-w-3xl grid grid-cols-2 sm:grid-cols-4 border-t border-white/10"
           >
             {heroStats.map((stat, i) => (
               <div
                 key={stat.label}
-                className={`flex flex-col pt-6 px-4 ${i % 2 === 1 ? 'border-l border-white/10' : ''} ${i === 2 ? 'sm:border-l sm:border-white/10' : ''}`}
+                className={`flex flex-col pt-5 px-4 ${i % 2 === 1 ? 'border-l border-white/10' : ''} ${i === 2 ? 'sm:border-l sm:border-white/10' : ''}`}
               >
                 <dt className="order-2 mt-1.5 font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.2em] text-white/45">
                   {stat.label}
                 </dt>
-                <dd className="text-3xl sm:text-4xl font-medium text-white tracking-tight">
+                <dd className="text-2xl sm:text-3xl font-medium text-white tracking-tight">
                   <AnimatedCounter value={stat.value} />
                 </dd>
               </div>

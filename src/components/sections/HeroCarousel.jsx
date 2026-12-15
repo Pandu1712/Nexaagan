@@ -381,19 +381,13 @@ export default function HeroCarousel() {
                 </span>
               </motion.p>
 
-              <motion.div {...fadeUp(0.3)} className="mt-5 sm:mt-8 grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-2.5 sm:gap-4">
+              <motion.div {...fadeUp(0.3)} className="mt-5 sm:mt-8 flex items-center">
                 <a
                   href="#contact-form"
-                  className="group inline-flex items-center justify-center gap-1.5 sm:gap-2 px-3 sm:px-8 py-3 sm:py-3.5 rounded-lg whitespace-nowrap bg-gradient-to-r from-[#F3E2B8] via-[#E5C158] to-[#D4AF37] text-[#1A0033] font-bold text-[11px] sm:text-sm uppercase tracking-[0.04em] sm:tracking-[0.06em] shadow-[0_12px_40px_-10px_rgba(229,193,88,0.7)] hover:shadow-[0_16px_48px_-8px_rgba(229,193,88,0.9)] transition-all duration-300 active:scale-[0.98]"
+                  className="group inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-3.5 rounded-lg whitespace-nowrap bg-gradient-to-r from-[#F3E2B8] via-[#E5C158] to-[#D4AF37] text-[#1A0033] font-bold text-xs sm:text-sm uppercase tracking-[0.06em] shadow-[0_12px_40px_-10px_rgba(229,193,88,0.7)] hover:shadow-[0_16px_48px_-8px_rgba(229,193,88,0.9)] transition-all duration-300 active:scale-[0.98]"
                 >
                   Request Workforce
                   <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
-                </a>
-                <a
-                  href="#our-approach"
-                  className="inline-flex items-center justify-center gap-2 px-3 sm:px-8 py-3 sm:py-3.5 rounded-lg whitespace-nowrap border border-white/30 bg-white/[0.04] hover:bg-white/[0.1] hover:border-white/50 text-white font-bold text-[11px] sm:text-sm uppercase tracking-[0.04em] sm:tracking-[0.06em] backdrop-blur-sm transition-all duration-300"
-                >
-                  Explore Our Model
                 </a>
               </motion.div>
 

@@ -43,7 +43,6 @@ import TopBar from './TopBar';
 import NavbarSearch from './NavbarSearch';
 import { sectorsData } from '../../data/sectorsData';
 import { servicesData } from '../../data/servicesData';
-import aboutUsFeatureImg from '../../assets/sectors/sector-commercial.jpg';
 
 export default function Navbar({ showTopBar = true }) {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -589,51 +588,10 @@ export default function Navbar({ showTopBar = true }) {
                   </NavLink>
 
                   {activeDropdown === 'about' && (
-                    <div className="absolute top-full -right-24 xl:-right-12 w-[790px] xl:w-[850px] pt-4 z-50 animate-in fade-in slide-in-from-top-2 duration-200">
-                      <div className="bg-white rounded-3xl shadow-dropdown border border-slate-100 p-6 overflow-hidden">
+                    <div className="absolute top-full -right-24 xl:-right-12 w-[560px] pt-4 z-50 animate-in fade-in slide-in-from-top-2 duration-200">
+                      <div className="bg-white rounded-2xl shadow-dropdown border border-slate-200/80 p-5 overflow-hidden">
                         <div className="flex items-stretch gap-6">
-                          {/* Left Feature Card */}
-                          <Link
-                            to="/about"
-                            onClick={() => setActiveDropdown(null)}
-                            className="w-[260px] flex-shrink-0 bg-gradient-to-br from-[#3B0764] via-[#4C0D85] to-[#5B1A9A] rounded-2xl overflow-hidden border border-[#3B0764]/20 flex flex-col justify-between group shadow-lg hover:shadow-xl transition-all"
-                          >
-                            <div className="relative aspect-[4/3] overflow-hidden">
-                              <img
-                                src={aboutUsFeatureImg}
-                                alt="About Us - NEXAAGEN"
-                                className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-300"
-                              />
-                            </div>
-                            <div className="p-4 bg-white/95 backdrop-blur-sm -mt-3 rounded-2xl relative shadow-md border border-slate-100/90 mx-2 mb-2">
-                              <div className="flex items-center justify-between">
-                                <h4 className="text-base font-bold text-brand-navy group-hover:text-brand-orange transition-colors">
-                                  About Us
-                                </h4>
-                                <div className="w-7 h-7 rounded-full bg-brand-orange text-white flex items-center justify-center shadow-sm group-hover:scale-110 transition-transform">
-                                  <ArrowUpRight className="w-4 h-4" />
-                                </div>
-                              </div>
-                              <p className="text-xs text-slate-500 leading-snug mt-1.5">
-                                Click here or on the links opposite to find out more about our ethos and approach.
-                              </p>
-                            </div>
-                          </Link>
-
-                          {/* Right Area (Header + 2 Columns of Links) */}
                           <div className="flex-1 flex flex-col justify-center">
-                            {/* Highlighted Top Heading */}
-                            <div className="p-3 rounded-2xl bg-gradient-to-r from-[#EEF2F9] via-[#F4F7FC] to-amber-50/60 border border-slate-200/80 border-l-4 border-l-[#3B0764] mb-2">
-                              <h4 className="text-lg font-heading font-extrabold text-brand-navy">
-                                We're a global facilities services business
-                              </h4>
-                              <p className="text-xs text-slate-600 mt-1">
-                                Join our mission to make people and places the best they can be
-                              </p>
-                            </div>
-
-                            <div className="h-px bg-slate-100 my-2" />
-
                             {/* 2-Column Links Grid */}
                             <div className="grid grid-cols-2 gap-x-4 gap-y-1 pt-1">
                               {/* Column 1 */}

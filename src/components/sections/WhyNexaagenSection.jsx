@@ -51,7 +51,7 @@ export default function WhyNexaagenSection() {
       <div className="container-custom">
         <div className="grid lg:grid-cols-[0.9fr_1.1fr] gap-8 lg:gap-12 items-center">
           {/* Left: campus-to-site visual */}
-          <div className="relative pb-8 sm:pb-10 pr-6 sm:pr-12">
+          <div className="relative pt-4 pl-4 pb-8 sm:pb-10 pr-6 sm:pr-12">
             <div className="relative z-10 rounded-3xl overflow-hidden aspect-[4/3] lg:aspect-[5/4] shadow-[0_30px_60px_-30px_rgba(30,27,75,0.45)]">
               <img
                 src={campusImg}
@@ -60,11 +60,6 @@ export default function WhyNexaagenSection() {
                 decoding="async"
                 className="w-full h-full object-cover object-[center_35%]"
               />
-              <span className="absolute inset-0 bg-gradient-to-b from-[#1A0B2E]/70 via-transparent to-transparent" />
-              <div className="absolute left-5 top-5 sm:left-7 sm:top-7">
-                <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#E5C158]">Step one</span>
-                <p className="!text-left mt-1 text-lg sm:text-xl font-heading font-bold text-white">From the campus&hellip;</p>
-              </div>
             </div>
 
             {/* Inset: on-site deployment */}
@@ -77,15 +72,11 @@ export default function WhyNexaagenSection() {
                   decoding="async"
                   className="w-full h-full object-cover"
                 />
-                <span className="absolute inset-0 bg-gradient-to-t from-[#1A0B2E]/85 via-transparent to-transparent" />
-                <p className="!text-left absolute left-4 bottom-3 text-sm sm:text-base font-heading font-bold text-white">
-                  &hellip;to your site.
-                </p>
               </div>
             </div>
 
             {/* Gold accent */}
-            <span aria-hidden="true" className="absolute -top-4 -left-4 w-24 h-24 rounded-3xl border-2 border-[#D4AF37]/50 z-0" />
+            <span aria-hidden="true" className="absolute top-0 left-0 w-24 h-24 rounded-3xl border-2 border-[#D4AF37]/50 z-0" />
           </div>
 
           {/* Right: header + 6 pillars */}

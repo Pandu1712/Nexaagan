@@ -16,7 +16,7 @@ import AnimatedCounter from '../common/AnimatedCounter';
 
 import collageManufacturing from '../../assets/workforce/workforce-manufacturing.jpg';
 import collageHospitality from '../../assets/workforce/workforce-hospitality.jpg';
-import collageInspection from '../../assets/qhse/qhse-safety-audit.jpg';
+import collageInspection from '../../assets/workforce/workforce-healthcare.jpg';
 import collageDataCentre from '../../assets/workforce/workforce-data-centres.jpg';
 
 const GOLD = '#E5C158';
@@ -149,7 +149,7 @@ const GoldText = ({ children }) => (
 const collageCards = [
   { img: collageManufacturing, alt: 'Nexaagen plant team in a pharmaceutical manufacturing facility', pos: 'left-[4%] top-[12%]', tilt: 'rotateY(10deg) rotateZ(-3deg)', float: 0 },
   { img: collageHospitality, alt: 'Nexaagen hospitality team in a luxury hotel lobby', pos: 'right-[4%] top-[3%]', tilt: 'rotateY(-10deg) rotateZ(3deg)', float: 1.2 },
-  { img: collageInspection, alt: 'Safety inspectors reviewing an industrial facility', pos: 'left-[8%] bottom-[7%]', tilt: 'rotateY(10deg) rotateZ(3deg)', float: 2.1 },
+  { img: collageInspection, alt: 'Nexaagen healthcare support team in a hospital', pos: 'left-[8%] bottom-[7%]', tilt: 'rotateY(10deg) rotateZ(3deg)', float: 2.1 },
   { img: collageDataCentre, alt: 'Nexaagen technicians in a data centre server hall', pos: 'right-[2%] bottom-[17%]', tilt: 'rotateY(-10deg) rotateZ(-3deg)', float: 0.6 },
 ];
 
@@ -212,7 +212,7 @@ function CollageNetwork({ reduceMotion }) {
 function GlassBadge({ className = '', children }) {
   return (
     <div
-      className={`absolute z-20 rounded-xl border border-white/15 bg-white/[0.08] backdrop-blur-md px-3.5 py-2.5 shadow-[0_12px_30px_-10px_rgba(0,0,0,0.6)] ${className}`}
+      className={`hidden sm:block absolute z-20 rounded-xl border border-white/15 bg-white/[0.08] backdrop-blur-md px-3.5 py-2.5 shadow-[0_12px_30px_-10px_rgba(0,0,0,0.6)] ${className}`}
     >
       {children}
     </div>
@@ -221,7 +221,7 @@ function GlassBadge({ className = '', children }) {
 
 function HeroCollage({ reduceMotion }) {
   return (
-    <div className="relative w-full max-w-[380px] sm:max-w-[560px] lg:max-w-[min(100%,calc(100svh-190px))] aspect-square mx-auto [perspective:1200px]">
+    <div className="relative w-full max-w-[330px] sm:max-w-[560px] lg:max-w-[min(100%,calc(100svh-190px))] aspect-square mx-auto [perspective:1200px]">
       <CollageNetwork reduceMotion={reduceMotion} />
 
       {collageCards.map((card, i) => (
@@ -344,12 +344,12 @@ export default function HeroCarousel() {
         <div aria-hidden="true" className="absolute inset-0 bg-[linear-gradient(90deg,rgba(14,10,28,0.85)_0%,rgba(14,10,28,0.45)_45%,transparent_70%)]" />
 
         <div className="container-custom relative z-10 pb-20 sm:pb-24">
-          <div className="grid grid-cols-1 lg:grid-cols-[1.15fr_1fr] gap-8 lg:gap-6 items-center pt-8 sm:pt-10 lg:pt-4 lg:min-h-[calc(100svh-125px)]">
+          <div className="grid grid-cols-1 lg:grid-cols-[1.15fr_1fr] gap-6 lg:gap-6 items-center pt-6 sm:pt-10 lg:pt-4 lg:min-h-[calc(100svh-125px)]">
             {/* Left: copy */}
             <div className="text-left">
               <motion.div
                 {...fadeUp(0)}
-                className="inline-flex flex-wrap items-center gap-x-2 sm:gap-x-3 gap-y-1 rounded-full border border-[#E5C158]/45 bg-white/[0.03] px-4 py-2 shadow-[0_0_24px_-6px_rgba(229,193,88,0.45)] text-[10px] sm:text-sm font-semibold uppercase tracking-[0.06em] sm:tracking-[0.1em] text-[#E5C158]"
+                className="inline-flex items-center whitespace-nowrap gap-x-1.5 sm:gap-x-3 rounded-full border border-[#E5C158]/45 bg-white/[0.03] px-3 py-1.5 sm:px-4 sm:py-2 shadow-[0_0_24px_-6px_rgba(229,193,88,0.45)] text-[9px] min-[380px]:text-[10px] sm:text-sm font-semibold uppercase tracking-[0.04em] sm:tracking-[0.1em] text-[#E5C158]"
               >
                 <Sparkle className="w-3.5 h-3.5 fill-current" />
                 Talent
@@ -361,7 +361,7 @@ export default function HeroCarousel() {
 
               <motion.h1
                 {...fadeUp(0.1)}
-                className="!text-left mt-5 sm:mt-6 font-heading font-bold text-white tracking-[-0.03em] leading-[1.02] text-[38px] sm:text-[54px] lg:text-[50px] xl:text-[58px] 2xl:text-[70px]"
+                className="!text-left mt-4 sm:mt-6 font-heading font-bold text-white tracking-[-0.03em] leading-[1.04] text-[31px] sm:text-[54px] lg:text-[50px] xl:text-[58px] 2xl:text-[70px]"
               >
                 We source <GoldText>talent,</GoldText>
                 <br />
@@ -372,23 +372,26 @@ export default function HeroCarousel() {
 
               <motion.p
                 {...fadeUp(0.2)}
-                className="!text-left mt-6 max-w-xl text-base sm:text-lg text-white/75 leading-relaxed"
+                className="no-justify !text-left mt-4 sm:mt-6 max-w-xl text-sm sm:text-lg text-white/75 leading-relaxed"
               >
-                Bridging educational institutions and industry through structured talent sourcing,
-                industry-focused training, and accountable workforce deployment.
+                <span className="sm:hidden">Structured talent sourcing, industry training and accountable deployment.</span>
+                <span className="hidden sm:inline">
+                  Bridging educational institutions and industry through structured talent sourcing,
+                  industry-focused training, and accountable workforce deployment.
+                </span>
               </motion.p>
 
-              <motion.div {...fadeUp(0.3)} className="mt-8 flex flex-wrap items-center gap-3 sm:gap-4">
+              <motion.div {...fadeUp(0.3)} className="mt-5 sm:mt-8 grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-2.5 sm:gap-4">
                 <a
                   href="#contact-form"
-                  className="group inline-flex items-center gap-2 px-6 sm:px-8 py-3.5 rounded-lg bg-gradient-to-r from-[#F3E2B8] via-[#E5C158] to-[#D4AF37] text-[#1A0033] font-bold text-sm uppercase tracking-[0.06em] shadow-[0_12px_40px_-10px_rgba(229,193,88,0.7)] hover:shadow-[0_16px_48px_-8px_rgba(229,193,88,0.9)] transition-all duration-300 active:scale-[0.98]"
+                  className="group inline-flex items-center justify-center gap-1.5 sm:gap-2 px-3 sm:px-8 py-3 sm:py-3.5 rounded-lg whitespace-nowrap bg-gradient-to-r from-[#F3E2B8] via-[#E5C158] to-[#D4AF37] text-[#1A0033] font-bold text-[11px] sm:text-sm uppercase tracking-[0.04em] sm:tracking-[0.06em] shadow-[0_12px_40px_-10px_rgba(229,193,88,0.7)] hover:shadow-[0_16px_48px_-8px_rgba(229,193,88,0.9)] transition-all duration-300 active:scale-[0.98]"
                 >
                   Request Workforce
                   <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
                 </a>
                 <a
                   href="#our-approach"
-                  className="inline-flex items-center gap-2 px-6 sm:px-8 py-3.5 rounded-lg border border-white/30 bg-white/[0.04] hover:bg-white/[0.1] hover:border-white/50 text-white font-bold text-sm uppercase tracking-[0.06em] backdrop-blur-sm transition-all duration-300"
+                  className="inline-flex items-center justify-center gap-2 px-3 sm:px-8 py-3 sm:py-3.5 rounded-lg whitespace-nowrap border border-white/30 bg-white/[0.04] hover:bg-white/[0.1] hover:border-white/50 text-white font-bold text-[11px] sm:text-sm uppercase tracking-[0.04em] sm:tracking-[0.06em] backdrop-blur-sm transition-all duration-300"
                 >
                   Explore Our Model
                 </a>
@@ -396,7 +399,7 @@ export default function HeroCarousel() {
 
               <motion.div
                 {...fadeUp(0.4)}
-                className="mt-9 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm sm:text-[15px]"
+                className="mt-5 sm:mt-9 flex flex-wrap items-center gap-x-2.5 sm:gap-x-4 gap-y-1.5 text-[12px] sm:text-[15px]"
               >
                 <Sparkle className="w-4 h-4 text-[#E5C158] fill-current" aria-hidden="true" />
                 {heroStats.map((stat, i) => (

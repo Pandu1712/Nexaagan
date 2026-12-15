@@ -655,7 +655,7 @@ main > div > section:first-child {
 
 /* Site-wide justified body copy. Centred / right-aligned text and the header keep
    their own alignment; hyphenation keeps word gaps small on narrow columns. */
-p:not([class*="text-center"]):not([class*="text-right"]):not([class*="text-center"] p):not(header p):not(nav p) {
+p:not(.no-justify):not([class*="text-center"]):not([class*="text-right"]):not([class*="text-center"] p):not(header p):not(nav p) {
   text-align: justify !important;
   text-justify: inter-word;
   hyphens: auto;

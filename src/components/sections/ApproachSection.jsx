@@ -4,8 +4,6 @@ import {
   UserCheck,
   Presentation,
   Users,
-  ArrowRight,
-  ShieldCheck,
 } from 'lucide-react';
 
 const approachSteps = [
@@ -62,7 +60,7 @@ export default function ApproachSection() {
 
       <div className="container-custom relative">
         {/* Header */}
-        <div className="grid lg:grid-cols-[1.1fr_1fr] gap-5 lg:gap-16 items-end mb-12 sm:mb-16">
+        <div className="max-w-3xl mb-12 sm:mb-16">
           <div className="space-y-4">
             <div className="inline-flex items-center gap-2 rounded-full border border-[#E5C158]/40 bg-white/[0.04] px-3.5 py-1.5">
               <span className="w-1.5 h-1.5 rounded-full bg-[#E5C158] shadow-[0_0_10px_#E5C158]" />
@@ -75,10 +73,6 @@ export default function ApproachSection() {
               </span>
             </h2>
           </div>
-          <p className="!text-left text-sm sm:text-base text-white/70 leading-relaxed">
-            From identifying eligible talent across Our Institution Network with candidate consent to preparing
-            professionals for industry requirements, Nexaagen helps organizations build a capable workforce.
-          </p>
         </div>
 
         {/* 4-step timeline */}
@@ -116,21 +110,6 @@ export default function ApproachSection() {
             );
           })}
         </ol>
-
-        {/* Footer strip */}
-        <div className="mt-12 sm:mt-14 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 rounded-2xl border border-white/10 bg-white/[0.03] px-6 py-5">
-          <div className="flex items-center gap-3 text-sm text-white/75">
-            <ShieldCheck className="w-5 h-5 text-[#E5C158] flex-shrink-0" />
-            Every deployment happens only after client approval and commercial confirmation.
-          </div>
-          <a
-            href="#contact-form"
-            className="group inline-flex items-center gap-2 flex-shrink-0 px-6 py-3 rounded-lg bg-gradient-to-r from-[#F3E2B8] via-[#E5C158] to-[#D4AF37] text-[#1A0033] font-bold text-sm uppercase tracking-[0.06em] shadow-[0_12px_30px_-10px_rgba(229,193,88,0.7)] transition-all duration-300"
-          >
-            Start with your requirement
-            <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
-          </a>
-        </div>
       </div>
     </section>
   );

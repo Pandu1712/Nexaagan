@@ -620,3 +620,31 @@ section.pb-10 {
     transform: none !important;
   }
 }
+/* Hero network background: packets travelling along edges + pulsing nodes */
+@keyframes hero-packet {
+  from { stroke-dashoffset: 0; }
+  to { stroke-dashoffset: -240; }
+}
+
+@keyframes hero-node-pulse {
+  0%, 100% { opacity: 0.55; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.35); }
+}
+
+.hero-packet {
+  stroke-dasharray: 10 230;
+  animation: hero-packet 6s linear infinite;
+}
+
+.hero-node-glow {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: hero-node-pulse 4.5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-packet,
+  .hero-node-glow {
+    animation: none;
+  }
+}

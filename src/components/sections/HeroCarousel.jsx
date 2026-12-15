@@ -120,9 +120,9 @@ const findStat = (label) => companyData?.stats?.find((s) => s.label === label)?.
 const citiesStat = findStat('Indian Cities Served') || '12+';
 
 const heroStats = [
-  { value: citiesStat, label: 'Cities served' },
-  { value: findStat('Specialist Colleagues') || '150+', label: 'Specialist colleagues' },
-  { value: findStat('Managed Sites') || '25+', label: 'Managed sites' },
+  { value: citiesStat, label: 'Cities served', short: 'Cities' },
+  { value: findStat('Specialist Colleagues') || '150+', label: 'Specialist colleagues', short: 'Colleagues' },
+  { value: findStat('Managed Sites') || '25+', label: 'Managed sites', short: 'Sites' },
 ];
 
 const trustHighlights = [
@@ -390,9 +390,9 @@ export default function HeroCarousel() {
 
               <motion.div
                 {...fadeUp(0.4)}
-                className="mt-5 sm:mt-9 flex flex-wrap items-center gap-x-2.5 sm:gap-x-4 gap-y-1.5 text-[12px] sm:text-[15px]"
+                className="mt-5 sm:mt-9 flex flex-nowrap sm:flex-wrap items-center whitespace-nowrap gap-x-2 sm:gap-x-4 gap-y-1.5 text-[13px] sm:text-[15px]"
               >
-                <Sparkle className="w-4 h-4 text-[#E5C158] fill-current" aria-hidden="true" />
+                <Sparkle className="w-3.5 h-3.5 sm:w-4 sm:h-4 flex-shrink-0 text-[#E5C158] fill-current" aria-hidden="true" />
                 {heroStats.map((stat, i) => (
                   <React.Fragment key={stat.label}>
                     {i > 0 && <span aria-hidden="true" className="w-1 h-1 rounded-full bg-white/35" />}
@@ -400,7 +400,7 @@ export default function HeroCarousel() {
                       <span className="font-bold text-[#E5C158]">
                         <AnimatedCounter value={stat.value} />
                       </span>
-                      <span className="text-white/70">{stat.label}</span>
+                      <span className="text-white/70"><span className="sm:hidden">{stat.short}</span><span className="hidden sm:inline">{stat.label}</span></span>
                     </div>
                   </React.Fragment>
                 ))}

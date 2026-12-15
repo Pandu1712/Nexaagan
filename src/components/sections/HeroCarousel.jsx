@@ -372,13 +372,10 @@ export default function HeroCarousel() {
 
               <motion.p
                 {...fadeUp(0.2)}
-                className="no-justify !text-left mt-4 sm:mt-6 max-w-xl text-sm sm:text-lg text-white/75 leading-relaxed"
+                className="no-justify hidden sm:block !text-left mt-6 max-w-xl text-lg text-white/75 leading-relaxed"
               >
-                <span className="sm:hidden">Structured talent sourcing, industry training and accountable deployment.</span>
-                <span className="hidden sm:inline">
                   Bridging educational institutions and industry through structured talent sourcing,
                   industry-focused training, and accountable workforce deployment.
-                </span>
               </motion.p>
 
               <motion.div {...fadeUp(0.3)} className="mt-5 sm:mt-8 flex items-center">

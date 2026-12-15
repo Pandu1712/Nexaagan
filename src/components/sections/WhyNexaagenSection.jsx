@@ -47,12 +47,12 @@ const trustPillars = [
 
 export default function WhyNexaagenSection() {
   return (
-    <section className="w-full py-14 sm:py-20 bg-white overflow-hidden" aria-label="Why NEXAAGEN">
+    <section className="w-full py-10 sm:py-14 bg-white overflow-hidden" aria-label="Why NEXAAGEN">
       <div className="container-custom">
-        <div className="grid lg:grid-cols-[0.9fr_1.1fr] gap-10 lg:gap-14 items-center">
+        <div className="grid lg:grid-cols-[0.9fr_1.1fr] gap-8 lg:gap-12 items-center">
           {/* Left: campus-to-site visual */}
-          <div className="relative pb-10 sm:pb-14 pr-6 sm:pr-14">
-            <div className="relative z-10 rounded-3xl overflow-hidden aspect-[4/5] sm:aspect-square lg:aspect-[1/1.05] shadow-[0_30px_60px_-30px_rgba(30,27,75,0.45)]">
+          <div className="relative pb-8 sm:pb-10 pr-6 sm:pr-12">
+            <div className="relative z-10 rounded-3xl overflow-hidden aspect-[4/3] lg:aspect-[5/4] shadow-[0_30px_60px_-30px_rgba(30,27,75,0.45)]">
               <img
                 src={campusImg}
                 alt="Nexaagen recruits on a partner institution campus"
@@ -68,7 +68,7 @@ export default function WhyNexaagenSection() {
             </div>
 
             {/* Inset: on-site deployment */}
-            <div className="absolute z-20 right-0 bottom-0 w-[52%] rounded-2xl overflow-hidden border-4 border-white shadow-[0_24px_50px_-20px_rgba(30,27,75,0.55)]">
+            <div className="absolute z-20 right-0 bottom-0 w-[46%] rounded-2xl overflow-hidden border-4 border-white shadow-[0_24px_50px_-20px_rgba(30,27,75,0.55)]">
               <div className="relative aspect-[4/3]">
                 <img
                   src={onSiteImg}
@@ -101,7 +101,7 @@ export default function WhyNexaagenSection() {
               Every person we deploy is sourced, screened, trained and supported through one accountable process.
             </p>
 
-            <ul className="mt-8 grid sm:grid-cols-2 gap-x-8 gap-y-6">
+            <ul className="mt-6 grid sm:grid-cols-2 gap-x-8 gap-y-3">
               {trustPillars.map((pillar, i) => {
                 const Icon = pillar.icon;
                 return (
@@ -114,7 +114,7 @@ export default function WhyNexaagenSection() {
                         {i + 1}
                       </span>
                     </div>
-                    <div className="min-w-0 border-b border-slate-100 pb-5 flex-1">
+                    <div className="min-w-0 border-b border-slate-100 pb-3 flex-1">
                       <h3 className="text-base font-bold text-[#1E1B4B] leading-snug">{pillar.title}</h3>
                       <p className="!text-left mt-1 text-sm text-slate-600 leading-relaxed">{pillar.text}</p>
                     </div>
@@ -125,7 +125,7 @@ export default function WhyNexaagenSection() {
 
             <a
               href="#contact-form"
-              className="group mt-8 inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-[#3B0764] hover:bg-[#240046] text-white font-semibold text-sm transition-colors"
+              className="group mt-6 inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-[#3B0764] hover:bg-[#240046] text-white font-semibold text-sm transition-colors"
             >
               Talk to our workforce team
               <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />

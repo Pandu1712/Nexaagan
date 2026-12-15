@@ -139,7 +139,7 @@ const fadeUp = (delay = 0) => ({
 });
 
 const GoldText = ({ children }) => (
-  <span className="bg-gradient-to-r from-[#F7E7B4] via-[#E5C158] to-[#C99B3B] bg-clip-text text-transparent">
+  <span className="italic font-extrabold pr-[0.06em] bg-gradient-to-r from-[#F7E7B4] via-[#E5C158] to-[#C99B3B] bg-clip-text text-transparent">
     {children}
   </span>
 );

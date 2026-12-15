@@ -43,7 +43,6 @@ import TopBar from './TopBar';
 import NavbarSearch from './NavbarSearch';
 import { sectorsData } from '../../data/sectorsData';
 import { servicesData } from '../../data/servicesData';
-import esgFeatureImg from '../../assets/esg/esg-solar-installation.jpg';
 import aboutUsFeatureImg from '../../assets/sectors/sector-commercial.jpg';
 
 export default function Navbar({ showTopBar = true }) {
@@ -447,51 +446,10 @@ export default function Navbar({ showTopBar = true }) {
                   </NavLink>
 
                   {activeDropdown === 'esg' && (
-                    <div className="absolute top-full -left-72 xl:-left-64 w-[780px] xl:w-[840px] pt-4 z-50 animate-in fade-in slide-in-from-top-2 duration-200">
-                      <div className="bg-white rounded-3xl shadow-dropdown border border-slate-100 p-6 overflow-hidden">
+                    <div className="absolute top-full -left-56 w-[560px] pt-4 z-50 animate-in fade-in slide-in-from-top-2 duration-200">
+                      <div className="bg-white rounded-2xl shadow-dropdown border border-slate-200/80 p-5 overflow-hidden">
                         <div className="flex items-stretch gap-6">
-                          {/* Left Feature Card */}
-                          <Link
-                            to="/esg"
-                            onClick={() => setActiveDropdown(null)}
-                            className="w-[260px] flex-shrink-0 bg-gradient-to-br from-[#3B0764] via-[#4C0D85] to-emerald-900 rounded-2xl overflow-hidden border border-[#3B0764]/20 flex flex-col justify-between group shadow-lg hover:shadow-xl transition-all"
-                          >
-                            <div className="relative aspect-[4/3] overflow-hidden">
-                              <img
-                                src={esgFeatureImg}
-                                alt="ESG - NEXAAGEN Environmental, Social and Governance"
-                                className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-300"
-                              />
-                            </div>
-                            <div className="p-4 bg-white/95 backdrop-blur-sm -mt-3 rounded-2xl relative shadow-md border border-slate-100/90 mx-2 mb-2">
-                              <div className="flex items-center justify-between">
-                                <h4 className="text-base font-bold text-brand-navy group-hover:text-brand-orange transition-colors">
-                                  ESG
-                                </h4>
-                                <div className="w-7 h-7 rounded-full bg-brand-orange text-white flex items-center justify-center shadow-sm group-hover:scale-110 transition-transform">
-                                  <ArrowUpRight className="w-4 h-4" />
-                                </div>
-                              </div>
-                              <p className="text-xs text-slate-500 leading-snug mt-1.5">
-                                Environmental, Social and Governance (ESG) targets and initiatives align to our vision and mission.
-                              </p>
-                            </div>
-                          </Link>
-
-                          {/* Right Area (Header + 2 Columns of 12 Links) */}
                           <div className="flex-1 flex flex-col justify-center">
-                            {/* Highlighted Top Heading */}
-                            <div className="p-3 rounded-2xl bg-gradient-to-r from-[#EEF2F9] via-emerald-50/50 to-white border border-slate-200/80 border-l-4 border-l-emerald-600 mb-3">
-                              <h4 className="text-lg font-heading font-extrabold text-brand-navy">
-                                Doing the right things in the right way - the NEXAAGEN way
-                              </h4>
-                              <p className="text-xs text-slate-600 mt-1">
-                                Our aim is to make a meaningful and lasting impact for people, planet and purpose.
-                              </p>
-                            </div>
-
-                            <div className="h-px bg-slate-100 my-2" />
-
                             {/* 2-Column Links Grid */}
                             <div className="grid grid-cols-2 gap-x-4 gap-y-1.5 pt-1">
                               {/* Column 1 */}

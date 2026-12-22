@@ -135,7 +135,7 @@ export default function CaseStudies() {
         { value: '98%', label: 'Colleague Training Certification Rate' }
       ],
       quote: 'Standardized operational excellence that allows our medical practitioners to focus solely on patient healing.',
-      quoteAuthor: 'Group Chief Executive'
+      quoteAuthor: 'Chief Executive'
     },
     {
       id: 'jci-ready-facilities',

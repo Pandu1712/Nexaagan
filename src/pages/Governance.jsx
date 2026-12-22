@@ -188,14 +188,14 @@ export default function Governance() {
                   <span className="text-yellow-300">MISSION!</span>
                 </h3>
                 <p className="text-xs sm:text-sm font-bold tracking-wide uppercase text-white/95 max-w-xs">
-                  TO BECOME THE BEST FACILITIES SERVICES BUSINESS IN THE WORLD
+                  TO BECOME THE BEST FACILITIES SERVICES BUSINESS IN INDIA
                 </p>
               </div>
 
               {/* Bottom Brand Bar */}
               <div className="relative z-10 pt-4 border-t border-white/20 flex items-center justify-between text-xs text-white/80">
                 <span>Ethical Leadership</span>
-                <span>Universal Standards</span>
+                <span>Pan-India Ethical Standards</span>
               </div>
             </div>
           </div>
@@ -302,7 +302,7 @@ export default function Governance() {
             </h2>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-              <strong className="text-slate-900 font-bold">Our Vision and Values:</strong> Our Code is rooted in our vision to be the world's best facilities services business and our core values of <span className="font-bold text-slate-900">Trust, Respect, Unity, and Empowerment (TRUE)</span>. These values drive our culture and reflect our dedication to making a positive impact on the people and places we serve.
+              <strong className="text-slate-900 font-bold">Our Vision and Values:</strong> Our Code is rooted in our vision to be India's best facilities services business and our core values of <span className="font-bold text-slate-900">Trust, Respect, Unity, and Empowerment (TRUE)</span>. These values drive our culture and reflect our dedication to making a positive impact on the people and places we serve.
             </p>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">

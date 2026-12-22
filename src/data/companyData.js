@@ -21,7 +21,7 @@ export const companyData = {
   ],
   profileDate: "April 11, 2025",
   description: "NEXAAGEN is a pan-India facility management company based in Hyderabad. Our teams provide housekeeping, technical maintenance and engineering support for workplaces, hospitals, pharmaceutical plants and industrial sites.",
-  aboutUs: "The operating locations and sectors shown cover NEXAAGEN operations across India only.",
+  aboutUs: "The operating locations and sectors shown for Nexagen India cover India operations only. They exclude Nexaagen Group totals.",
   aboutBullets: [
     "Integrated management of facility operations, upkeep and support services",
     "Specialised solutions for pharmaceutical plants, hospitals, hotels and other facilities",

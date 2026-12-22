@@ -1,4 +1,3 @@
-import React from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import {
@@ -50,7 +49,7 @@ export default function Technology() {
               src={TECH_IMAGES.hero}
               alt="Smart Facility Operations and Infrastructure Monitoring"
               loading="eager"
-              fetchPriority="high"
+              fetchpriority="high"
               className="w-full h-full object-cover object-center"
             />
             <div className="absolute inset-0 bg-gradient-to-r from-[#3B0764]/45 via-transparent to-transparent" />
@@ -413,12 +412,12 @@ export default function Technology() {
             </Link>
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-3 sm:gap-3.5">
+          <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 sm:gap-3.5">
             {TECH_SECTOR_CARDS.map((sec) => (
               <Link
                 key={sec.id}
                 to={`/sectors/${sec.id}`}
-                className="group relative rounded-2xl overflow-hidden aspect-[4/5] shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-1 bg-[#1E1B4B]"
+                className="group relative rounded-2xl overflow-hidden aspect-[4/5] sm:aspect-[5/3] shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-1 bg-[#1E1B4B]"
               >
                 <img
                   src={sec.image}

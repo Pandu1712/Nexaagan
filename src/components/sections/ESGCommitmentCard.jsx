@@ -10,14 +10,14 @@ export default function ESGCommitmentCard() {
       id: 'net-zero',
       icon: Leaf,
       title: "Net zero targets and customers' goals",
-      description: "Working towards our 2035 Net Zero target, we help our customers achieve their ESG goals, helping positively impact their initiatives, especially those concerning the environment.",
+      description: "Our 2035–2040 net zero roadmap prioritises clean energy, efficient buildings and lower emissions across the value chain.",
       link: '/esg#environmental',
     },
     {
       id: 'communities',
       icon: Users,
       title: 'Supporting best communities',
-      description: 'With 150+ colleagues across Hyderabad, we have a responsibility to the communities in which we operate and society as a whole. Learn more about our community outreach, DE&I and People into Work scheme.',
+      description: 'Across India, we have a responsibility to the communities in which we operate and society as a whole. Learn more about our community outreach, DE&I and People into Work scheme.',
       link: '/esg#social',
     },
     {

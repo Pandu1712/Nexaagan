@@ -1,3 +1,4 @@
+import { companyData } from '../../data/companyData';
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
@@ -12,7 +13,6 @@ import {
   Building2,
   Cpu,
   Layers,
-  Award,
   Sparkles,
   CheckCircle2,
   Clock,
@@ -78,7 +78,7 @@ export default function HardServicesContent({ service }) {
       formData.message ? `*Message:* ${formData.message}`.trim() : '',
     ];
     const message = lines.filter(Boolean).join('\n');
-    const waUrl = `https://wa.me/919988331575?text=${encodeURIComponent(message)}`;
+    const waUrl = `${companyData.headquarters.whatsappLink}?text=${encodeURIComponent(message)}`;
     setWaLink(waUrl);
     try {
       window.open(waUrl, '_blank', 'noopener,noreferrer');
@@ -87,25 +87,6 @@ export default function HardServicesContent({ service }) {
     setFormSubmitted(true);
   };
 
-  // Section 2: Stat Cards Data (Screenshot 2)
-  const statCards = [
-    {
-      value: '10+ years',
-      label: 'Experience in technical services and innovation'
-    },
-    {
-      value: '2,500+',
-      label: 'Technical inspections globally each year'
-    },
-    {
-      value: '150+',
-      label: 'Technical experts'
-    },
-    {
-      value: '80+',
-      label: 'Trained engineers'
-    }
-  ];
 
   // Section 4: Capabilities Cards Data (Screenshots 4 & 5)
   const capabilities = [
@@ -217,15 +198,6 @@ export default function HardServicesContent({ service }) {
       image: '/assets/library/photo-1742198865450-cf9ce4335a33.jpg',
       summary: 'Exploring precision liquid cooling, high-density AI rack thermal engineering, and 100% continuous uptime governance.'
     },
-    {
-      id: 'engineering-award',
-      tag: 'Awards | Hard Services',
-      title: '2025 Engineering, Procurement and Asset Excellence Award',
-      date: '15 April, 2025',
-      author: 'NEXAAGEN Awards',
-      image: '/assets/library/photo-1551836022-d5d88e9218df.jpg',
-      summary: 'Recognized by industry leaders for exceptional uptime SLAs, self-delivered MEP innovation, and predictive IoT telemetry.'
-    }
   ];
 
   return (
@@ -275,42 +247,6 @@ export default function HardServicesContent({ service }) {
       </section>
 
       {/* ============================================================== */}
-      {/* SECTION 2: POWERED BY PEOPLE, ENABLED BY TECH (Screenshot 2)   */}
-      {/* ============================================================== */}
-      <section className="section-padding bg-transparent">
-        <div className="container-custom">
-          <div className="w-full max-w-4xl text-left mb-5">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-              Powered by people, Enabled by tech.
-            </h2>
-            <p className="mt-2 text-slate-500 text-sm sm:text-base font-medium">
-              Proven technical capability at scale
-            </p>
-          </div>
-
-          {/* 4 Compact Stat Cards */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-            {statCards.map((card, idx) => (
-              <div
-                key={idx}
-                className="card-fx bg-[#F3EAF3] hover:bg-[#FAF5FC] rounded-2xl p-5 shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between group"
-              >
-                <div>
-                  <div className="w-8 h-8 rounded-full bg-[#3B0764] text-[#D4AF37] flex items-center justify-center mb-4 group-hover:scale-110 transition-all shadow-sm">
-                    <ArrowRight className="w-3.5 h-3.5" />
-                  </div>
-                  <div className="text-2xl sm:text-3xl font-heading font-extrabold text-[#3B0764] tracking-tight">
-                    {card.value}
-                  </div>
-                </div>
-                <p className="text-xs text-[#4C2A69] font-medium leading-relaxed mt-2">
-                  {card.label}
-                </p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
 
       {/* ============================================================== */}
       {/* SECTION 3: TRUSTED PARTNER FOR COMPLEX ENVIRONMENTS (Screen 3)  */}
@@ -353,7 +289,7 @@ export default function HardServicesContent({ service }) {
                     <Check className="w-3.5 h-3.5 stroke-[3]" />
                   </div>
                   <span className="text-xs sm:text-sm text-slate-700 leading-relaxed font-medium">
-                    Global engineering frameworks and strong local teams ensure compliant, high-quality and consistent delivery across India and regional hubs.
+                    engineering frameworks and strong local teams ensure compliant, high-quality and consistent delivery across India and regional hubs.
                   </span>
                 </div>
               </div>

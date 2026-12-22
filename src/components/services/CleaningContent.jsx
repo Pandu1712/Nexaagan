@@ -10,7 +10,7 @@ import {
   Minus,
   Sparkles,
   ShieldCheck,
-  Award,
+  ClipboardCheck,
   Users,
   Globe,
   Clock,
@@ -32,29 +32,6 @@ export default function CleaningContent({ service }) {
     setOpenFaq(openFaq === index ? null : index);
   };
 
-  // Section 2: Numbers/Stats (Screenshot 2)
-  const stats = [
-    {
-      value: '10+ Yrs',
-      label: 'Cleaning history and market leadership',
-      icon: Clock
-    },
-    {
-      value: '150+',
-      label: 'Site cleans completed globally every day',
-      icon: Globe
-    },
-    {
-      value: '2,500+',
-      label: 'In-house colleagues in our cleaning team',
-      icon: Users
-    },
-    {
-      value: '25+',
-      label: 'Tonnes of refuse collected for recycling',
-      icon: Recycle
-    }
-  ];
 
   // Section 3: Cleaning Service Capabilities (Screenshot 3)
   const serviceCapabilities = [
@@ -99,7 +76,7 @@ export default function CleaningContent({ service }) {
       num: '05',
       title: 'Washroom Hygiene & Odour Control',
       desc: 'Microbiological descaling, sensor-activated touchless fixtures, automated aerosol odour neutralisation, and continuous replenishment.',
-      icon: Award
+      icon: ClipboardCheck
     },
     {
       num: '06',
@@ -119,11 +96,11 @@ export default function CleaningContent({ service }) {
       summary: 'Delivering sterile cleanroom validation, microbiological environmental monitoring, and zero contamination incidents across 12 consecutive regulatory audits.'
     },
     {
-      id: 'nec-spring-fair',
+      id: 'trade-fair',
       tag: 'Venues and events',
-      title: 'Creating custom solutions for the NEC Spring Fair – delivering best experience and outcomes',
+      title: 'Creating custom solutions for a major trade fair – delivering the best experience and outcomes',
       image: '/assets/library/photo-1511578314322-379afb476865.jpg',
-      summary: 'Mobilising 35+ event sanitization operatives, handling over 5,000 daily visitors, and diverting 94% of exhibition waste from landfill through smart recycling.'
+      summary: 'Coordinating cleaning shifts, visitor-area hygiene and waste segregation during exhibitions.'
     },
     {
       id: 'multi-site-logistics',
@@ -208,7 +185,7 @@ export default function CleaningContent({ service }) {
     },
     {
       q: 'Can you provide examples or case studies of your cleaning work in similar businesses or industries?',
-      a: 'Certainly. We manage enterprise cleaning contracts across pharmaceutical manufacturing cleanrooms adhering to ISO Grade B standards, national event venues handling 5,000+ daily attendees, and pan-India logistics campuses. Case studies and references can be shared upon request.'
+      a: 'Our cleaning services cover pharmaceutical facilities, event venues and logistics campuses. Contact us to discuss your site requirements.'
     },
     {
       q: 'Do you use environmentally friendly cleaning products?',
@@ -288,40 +265,6 @@ export default function CleaningContent({ service }) {
         </div>
       </section>
 
-      {/* SECTION 2: CLEANING OPERATION IN NUMBERS (Screenshot 2) */}
-      <section className="py-4 sm:py-6 container-custom">
-        <div className="text-left max-w-3xl mb-6 sm:mb-8">
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight mb-3">
-            NEXAAGEN Cleaning operation in numbers
-          </h2>
-          <p className="text-base sm:text-lg text-slate-600 leading-relaxed">
-            We're on a mission to make people and places the best they can be and we understand the critical importance of cleaning, hygiene and infection control for your people.
-          </p>
-        </div>
-
-        {/* 4 Compact Stat Cards */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-          {stats.map((stat, idx) => {
-            const Icon = stat.icon;
-            return (
-              <div
-                key={idx}
-                className="card-fx bg-[#F3EAF3] hover:bg-[#FAF5FC] rounded-2xl p-4 sm:p-5 text-center transition-all duration-300 shadow-sm hover:shadow-lg group"
-              >
-                <div className="w-9 h-9 rounded-xl bg-[#3B0764] text-[#D4AF37] flex items-center justify-center mx-auto mb-3 group-hover:scale-110 transition-transform shadow-sm">
-                  <Icon className="w-4 h-4 text-[#D4AF37]" />
-                </div>
-                <div className="text-2xl sm:text-3xl font-heading font-extrabold text-[#3B0764] tracking-tight mb-1">
-                  {stat.value}
-                </div>
-                <p className="text-xs text-[#4C2A69] font-medium leading-snug">
-                  {stat.label}
-                </p>
-              </div>
-            );
-          })}
-        </div>
-      </section>
 
       {/* SECTION 3: OUR CLEANING SERVICES (Screenshot 3) */}
       <section className="py-4 sm:py-6 container-custom">
@@ -344,7 +287,7 @@ export default function CleaningContent({ service }) {
               Our cleaning services
             </h2>
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed mb-3">
-              Our global cleaning teams are responsible for making people and places the best they can be across thousands of locations, multiple times a day, every day of the year. We have 10+ years of history in cleaning innovation and we're looking forward to connecting with you to learn more about how we can help.
+              Our cleaning teams plan daily and periodic work around the surfaces, occupancy and hygiene needs of each facility.
             </p>
             <p className="text-sm sm:text-base font-semibold text-[#0066CC] hover:text-brand-orange transition-colors mb-5 cursor-pointer">
               <a href="#contact-form">Contact our team to find out more detail on any of the service areas below.</a>
@@ -429,7 +372,7 @@ export default function CleaningContent({ service }) {
               Sector-specialist cleaning and hygiene services
             </h2>
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed mb-4 font-normal">
-              Our responsibility is to ensure your environments are clean, fresh, sanitised and ready for whatever the day has ahead of you. Our teams are specialists across multiple sectors, including healthcare, education, manufacturing, retail, distribution, logistics, transport and professional, corporate and public sectors.
+              Our responsibility is to ensure your environments are clean, fresh, sanitised and ready for whatever the day has ahead of you. Our teams clean pharmaceutical facilities, hospitals, hotels, residential communities and other workplaces.
             </p>
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
               We know that a safe, clean, infection-free environment can be the critical and often marginal difference that helps deliver success.
@@ -526,7 +469,7 @@ export default function CleaningContent({ service }) {
             Customer success and outcomes
           </h2>
           <p className="text-base sm:text-lg text-slate-600 leading-relaxed">
-            Discover all that we're doing in helping people and places across the world be the best they can be – supporting colleagues, customers and communities.
+            Discover all that we're doing in helping people and places across India be the best they can be – supporting colleagues, customers and communities.
           </p>
         </div>
 

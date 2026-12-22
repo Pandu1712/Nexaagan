@@ -1,43 +1,65 @@
+const operatingLocations = [
+  { city: 'Delhi', region: 'West & North India', state: 'Delhi' },
+  { city: 'Mumbai', region: 'West & North India', state: 'Maharashtra' },
+  { city: 'Kolkata', region: 'East India', state: 'West Bengal' },
+  { city: 'Hyderabad', region: 'South India', state: 'Telangana', isHQ: true },
+  { city: 'Bangalore', region: 'South India', state: 'Karnataka', alias: 'Bengaluru' },
+  { city: 'Ahmedabad', region: 'West & North India', state: 'Gujarat' },
+  { city: 'Pune', region: 'West & North India', state: 'Maharashtra' },
+];
+
 import { img } from './imageLibrary';
 export const companyData = {
   name: "NEXAAGEN",
   legalName: "Nexaagen Integrated Facility Management Services Private Limited",
   tagline: "Integrated Facility Management Services & Engineering Solutions",
-  description: "Nexaagen Integrated Facility Management Services Private Limited is a multi-sector facility management and engineering services company delivering safe, efficient and dependable facility operations.",
-  aboutUs: "Nexaagen Integrated Facility Management Services Private Limited is a multi-sector facility management and engineering services company.",
+  leadership: [
+    { name: 'Mounu', title: 'CEO' },
+    { name: 'Vamshi Karasu', title: 'Managing Director' },
+    { name: 'Shabana', title: 'Admin' },
+    { name: 'Sandhya', title: 'Business Development' }
+  ],
+  profileDate: "April 11, 2025",
+  description: "NEXAAGEN is a pan-India facility management company based in Hyderabad. Our teams provide housekeeping, technical maintenance and engineering support for workplaces, hospitals, pharmaceutical plants and industrial sites.",
+  aboutUs: "The operating locations and sectors shown cover NEXAAGEN operations across India only.",
   aboutBullets: [
     "Integrated management of facility operations, upkeep and support services",
-    "Specialised solutions for pharmaceutical, healthcare, hospitality, industrial and commercial facilities",
+    "Specialised solutions for pharmaceutical plants, hospitals, hotels and other facilities",
     "Housekeeping, hygiene, technical maintenance and engineering coordination",
     "Consultancy, project management and operational improvement support"
   ],
   vision: "To become a trusted integrated facility management and engineering services partner across key industry sectors.",
   mission: "To deliver safe, efficient and dependable facility operations through skilled teams, structured processes and responsive management.",
-  foundedYear: 2008,
+  operatingLocations,
+  // Single source of truth for contact details — every page reads from here.
+  // Street address intentionally removed until the new office address is confirmed.
   headquarters: {
-    address: "#411, Flat No:201, Shree Nivasam, Mathrusri Nagar, Near Miyapur Metro Station, Miyapur",
-    city: "Hyderabad, 500 049",
+    city: "Hyderabad",
     country: "India",
+    // Mobile number used for both calls and WhatsApp
     phone: "+91 99 88 33 1575",
     whatsapp: "+91 99 88 33 1575",
     whatsappLink: "https://wa.me/919988331575",
+    // Landline — fill in once confirmed (e.g. "+91 40 1234 5678"); hidden while empty
+    landline: "",
     email: "info@nexaagen.com",
     pressEmail: "info@nexaagen.com",
     careersEmail: "info@nexaagen.com"
   },
-  currentLocation: "#411, Flat No:201, Shree Nivasam, Mathrusri Nagar, Near Miyapur Metro Station, Miyapur, Hyderabad, 500 049",
-  stats: [
-    { value: "12+", label: "Indian Cities Served", description: "Operational footprint across key pharma & industrial clusters" },
-    { value: "150+", label: "Specialist Colleagues", description: "Engineers, facility leads, and sector technicians" },
-    { value: "25+", label: "Managed Sites", description: "Pharma plants, hospitals, industrial & commercial campuses" },
-    { value: "99.98%", label: "Critical Asset Uptime", description: "Guaranteed by preventive maintenance & SLA discipline" },
-    { value: "1.2M+", label: "Sq Ft Managed", description: "Clean, compliant environments maintained daily" },
-    { value: "38%", label: "Average Carbon Reduction", description: "Measured across client portfolios over 36 months" }
+  // Official social media profiles — shown in the footer and on the Contact Us page.
+  // TODO: replace each URL with NEXAAGEN's official profile link once confirmed.
+  socialLinks: [
+    { id: 'linkedin', label: 'LinkedIn', url: 'https://www.linkedin.com/' },
+    { id: 'youtube', label: 'YouTube', url: 'https://www.youtube.com/' },
+    { id: 'instagram', label: 'Instagram', url: 'https://www.instagram.com/' },
+    { id: 'x', label: 'X (Twitter)', url: 'https://x.com/' },
+    { id: 'facebook', label: 'Facebook', url: 'https://www.facebook.com/' },
+    { id: 'threads', label: 'Threads', url: 'https://www.threads.net/' }
   ],
   values: [
     {
       title: "Zero-Harm Safety First",
-      desc: "Our unwavering commitment to employee and stakeholder safety, governed by robust international ISO 45001 protocols.",
+      desc: "Our unwavering commitment to employee and stakeholder safety, governed by applicable Indian workplace safety requirements.",
       icon: "ShieldCheck"
     },
     {
@@ -67,34 +89,7 @@ export const companyData = {
     "ISO 45001 (Occupational Health & Safety)",
     "ISO 55001 (Asset Management)",
     "ISO 27001 (Information Security)",
-    "RoSPA Gold Award Winner",
     "Living Wage Accredited Employer"
-  ],
-  leadership: [
-    {
-      name: "Marcus Vance",
-      title: "Group Chief Executive Officer",
-      bio: "Over 25 years leading multinational facility operations, engineering transformation, and global enterprise services.",
-      image: img.emblem
-    },
-    {
-      name: "Elena Rostova",
-      title: "Chief Operating Officer",
-      bio: "Former VP of Critical Infrastructure at global logistics hubs, specialist in large-scale operational standardisation.",
-      image: img.emblem
-    },
-    {
-      name: "Dr. Tariq Al-Mansoor",
-      title: "Chief Technology & ESG Officer",
-      bio: "Pioneer in smart building IoT systems, building telemetry, and net-zero decarbonisation pathways.",
-      image: img.emblem
-    },
-    {
-      name: "Sarah Jenkins",
-      title: "Group General Counsel & Head of Governance",
-      bio: "Leading legal compliance, regulatory risk management, and rigorous transparent governance protocols.",
-      image: img.emblem
-    }
   ]
 };
 

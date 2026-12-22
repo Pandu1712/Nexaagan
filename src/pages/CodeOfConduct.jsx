@@ -29,7 +29,7 @@ export default function CodeOfConduct() {
         items={[
           { label: 'ESG', link: '/esg' },
           { label: 'Governance', link: '/governance' },
-          { label: 'Global Code of Conduct' }
+          { label: 'Pan-India Code of Conduct' }
         ]}
       />
 
@@ -40,7 +40,7 @@ export default function CodeOfConduct() {
           <div className="absolute inset-0 z-0">
             <img
               src={codeHeroImg}
-              alt="NEXAAGEN Global Code of Conduct & Governance"
+              alt="NEXAAGEN Pan-India Code of Conduct & Governance"
               className="w-full h-full object-cover object-center"
             />
             <div className="absolute inset-0 bg-gradient-to-r from-[#240046]/80 via-[#3B0764]/45 to-transparent" />
@@ -50,15 +50,15 @@ export default function CodeOfConduct() {
           <div className="relative z-10 bg-white/95 backdrop-blur-md rounded-2xl p-5 sm:p-6 max-w-lg shadow-xl space-y-3 text-left">
             <span className="inline-flex items-center space-x-1.5 px-3 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-[#F5E7C6] text-[#3B0764]">
               <ShieldCheck className="w-3.5 h-3.5" />
-              <span>Universal Ethical Standard</span>
+              <span>One ethical standard across India</span>
             </span>
 
             <h1 className="text-xl sm:text-2xl lg:text-3xl font-heading font-extrabold text-[#3B0764] tracking-tight leading-tight">
-              Global Code of Conduct
+              Pan-India Code of Conduct
             </h1>
 
             <p className="text-xs sm:text-sm text-[#4C2A69] leading-relaxed font-normal">
-              Our Code of Conduct stands as a cornerstone alongside our TRUE Values and Commitments, offering a clear framework to guide our business.
+              Our Pan-India Code of Conduct stands as a cornerstone alongside our TRUE Values and Commitments, offering a clear framework to guide our business.
             </p>
 
             <div className="pt-1">
@@ -76,39 +76,10 @@ export default function CodeOfConduct() {
       {/* MAIN DOCUMENT CONTAINER */}
       <div className="py-6 sm:py-8 container-custom space-y-8 sm:space-y-10">
 
-        {/* SECTION 2: INTRODUCTION FROM ROB LEGGE, GROUP CEO (Reference Image 2) */}
-        <section id="introduction" className="space-y-6 pb-14">
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-            Introduction from Rob Legge, Group CEO
-          </h2>
-
-          <div className="space-y-5 text-base sm:text-lg text-slate-700 leading-relaxed font-normal">
-            <p>
-              As we follow our Vision and Mission to become the best facilities services business in the world, making people and places the best they can be, we want to achieve it by doing business in the right way. Our colleagues, customers, suppliers, and other stakeholders will also look to us to do business the “right way”.
-            </p>
-
-            <p>
-              Guided by our TRUE Values (Trust, Respect, Unity and Empowerment), we are creating a workplace that inspires, motivates, and supports each of us. We also foster a culture built on solid principles that guide our actions and shape success for our customers and colleagues. We're proud to be measured on what we do and how we do it.
-            </p>
-
-            <p>
-              We have developed this Code of Conduct (“Code”) to help guide us in “how” we should go about our business in the right way every day and in every part of the world. The Code refers to conduct which is required (ethical conduct) and also to prohibited actions and behaviours, and how we should behave towards one another, our customers, suppliers, and all stakeholders.
-            </p>
-
-            <p>
-              By continuing to uphold our TRUE values and doing business the right way, our business will prosper, as we positively impact the lives of our colleagues, customers, and the communities we serve.
-            </p>
-
-            <div className="pt-2 font-bold text-slate-900">
-              Rob Legge, Group CEO
-            </div>
-          </div>
-        </section>
-
         {/* SECTION 3: NEXAAGEN CODE OF CONDUCT (Reference Images 3 & 4) */}
         <section className="space-y-8 pb-14">
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-            NEXAAGEN Code of Conduct
+            NEXAAGEN Pan-India Code of Conduct
           </h2>
 
           {/* Q1 */}
@@ -124,10 +95,10 @@ export default function CodeOfConduct() {
           {/* Q2 */}
           <div className="space-y-2">
             <h3 className="text-lg sm:text-xl font-heading font-bold text-[#A8771F]">
-              What about different country laws?
+              How does the Code apply across Indian states?
             </h3>
             <p className="text-base sm:text-lg text-slate-700 leading-relaxed font-normal">
-              Our Code establishes our principles and guidance on common legal or ethical issues across our business. It's not meant to cover every law and policy that might apply to you. As a global group, our Code is the highest standard and will always apply even if it goes further than local country laws.
+              The same standards of dignity, fairness and integrity apply in every state and union territory where we work. Site teams must also follow applicable central, state and local requirements.
             </p>
           </div>
 
@@ -137,7 +108,7 @@ export default function CodeOfConduct() {
               Does our Code include all the policies I need to know?
             </h3>
             <p className="text-base sm:text-lg text-slate-700 leading-relaxed font-normal">
-              Our Code and Group policies tell you what you need to know to do your job ethically. Our Code doesn't replace our detailed policies but clearly states our principles and the policy framework. As an NEXAAGEN colleague, you're responsible for knowing and complying with the policies that apply specifically to your work and the individual decisions you make.
+              Our Code and company policies tell you what you need to know to do your job ethically. Our Code doesn't replace our detailed policies but clearly states our principles and the policy framework. As an NEXAAGEN colleague, you're responsible for knowing and complying with the policies that apply specifically to your work and the individual decisions you make.
             </p>
           </div>
 
@@ -191,15 +162,15 @@ export default function CodeOfConduct() {
             </h2>
 
             <p className="text-base sm:text-lg text-slate-700 leading-relaxed font-normal">
-              Our vision and mission is to become the best facilities services business globally, making people and places the best they can be. Our TRUE Values, Trust, Respect, Unity and Empowerment guide everything we do and everything that we don’t do. Our NEXAAGEN Values are us at our best and are the foundation for success.
+              Our vision and mission is to become the best facilities services business, making people and places the best they can be. Our TRUE Values, Trust, Respect, Unity and Empowerment guide everything we do and everything that we don’t do. Our NEXAAGEN Values are us at our best and are the foundation for success.
             </p>
 
             <p className="text-base sm:text-lg text-slate-700 leading-relaxed font-normal">
-              The NEXAAGEN culture is built on solid principles that guide our actions and shape success for our customers and colleagues, resulting in us being a trustworthy global business which respects the communities and environment in which we operate.
+              The NEXAAGEN culture is built on solid principles that guide our actions and shape success for our customers and colleagues, resulting in us being a trustworthy pan-India business which respects the communities and environment in which we operate.
             </p>
 
             <p className="text-base sm:text-lg text-slate-700 leading-relaxed font-normal">
-              We celebrate those who place our Values at the heart of their everyday roles through our internal recognition schemes and on our external communication channels, recognising and inspiring our colleagues, customers and all those connected to the NEXAAGEN world.
+              Our values guide how we work with colleagues, respond to customers and resolve concerns at each site.
             </p>
           </div>
 
@@ -399,7 +370,7 @@ export default function CodeOfConduct() {
               At NEXAAGEN, we care for one another. We must all play our part in putting safety first and building a zero-harm incident culture.
             </p>
             <p className="text-base sm:text-lg text-[#A8771F] font-medium italic">
-              Our health and safety ethics and policies are the same in every country we work in.
+              Our health and safety principles apply in every state where we work.
             </p>
           </div>
 
@@ -540,34 +511,47 @@ export default function CodeOfConduct() {
         </section>
 
         {/* SECTION 8: COMPLIANCE WITH LAWS (Reference Image 13) */}
-        <section className="space-y-6 pb-14">
+        <section id="laws-and-regulations" className="scroll-mt-32 space-y-6 pb-14">
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-            Compliance with laws
+            ESG laws and regulations in India
           </h2>
 
           <h3 className="text-lg sm:text-xl font-heading font-bold text-slate-900">
-            NEXAAGEN is a global business with one common standard.
+            NEXAAGEN is a pan-India facility management business.
           </h3>
 
           <div className="space-y-4 text-base sm:text-lg text-slate-700 leading-relaxed font-normal">
             <p>
-              We are headquartered with international operations. Many principles and guidance on common legal or ethical issues in our business are derived from international best practices and regulations.
+              Our Code applies to operations across India. Each site must identify the central, state or union territory and local requirements that apply to its activities, workforce and equipment.
             </p>
 
             <p>
-              NEXAAGEN is committed to upholding the highest standard of ethics and integrity when carrying out its business.
+              Treat colleagues fairly, protect confidential information and disclose conflicts of interest. Never offer or accept bribes.
             </p>
 
             <p>
-              Our Code applies to all parts of the business anywhere in the world. In some cases, our Code may impose higher requirements than the local laws in the country where you operate. In such cases, you are still required to adhere to the requirements of our Code.
+              If a site instruction appears to conflict with the Code or applicable law, seek guidance from a supervisor or the compliance team before proceeding.
             </p>
 
-            <div className="pt-2 space-y-1">
-              <h4 className="font-bold text-slate-900">Laws and regulations</h4>
-              <p>
-                NEXAAGEN respects and abides by all applicable supra-national and international laws, regulations, and standards.
-              </p>
+            <div className="grid gap-5 md:grid-cols-2">
+              <div className="rounded-2xl bg-slate-50 p-5">
+                <h4 className="font-bold text-[#3B0764]">Environment and waste</h4>
+                <p>Check the Environment (Protection) Act, 1986, applicable waste management rules and site-specific pollution control approvals. Identify who is responsible for segregation, authorised disposal and maintaining handover records.</p>
+              </div>
+              <div className="rounded-2xl bg-slate-50 p-5">
+                <h4 className="font-bold text-[#3B0764]">Wages, safety and working conditions</h4>
+                <p>Review the Code on Wages, 2019, the Industrial Relations Code, 2020, the Code on Social Security, 2020 and the Occupational Safety, Health and Working Conditions Code, 2020. Check applicable rules, notifications and coverage thresholds for each establishment.</p>
+              </div>
+              <div className="rounded-2xl bg-slate-50 p-5">
+                <h4 className="font-bold text-[#3B0764]">Governance and personal data</h4>
+                <p>Apply relevant provisions of the Companies Act, 2013 and the Prevention of Corruption Act, 1988. When handling personal data, check which provisions of the Digital Personal Data Protection Act, 2023 and related rules are in force.</p>
+              </div>
+              <div className="rounded-2xl bg-slate-50 p-5">
+                <h4 className="font-bold text-[#3B0764]">Indian standards and site approvals</h4>
+                <p>Check applicable fire, building and electrical safety requirements. For equipment and materials, check whether a Quality Control Order mandates a Bureau of Indian Standards (BIS) standard. Record any additional standards agreed with the client separately.</p>
+              </div>
             </div>
+            <p>Before work begins, confirm the responsible person, required permits and renewal dates. Review these records when the law or the scope of work changes.</p>
           </div>
         </section>
 
@@ -587,14 +571,14 @@ export default function CodeOfConduct() {
               At NEXAAGEN, we respect the privacy of all our colleagues and other individuals and the confidentiality of personal data. We routinely hold and deal with information about individuals, such as employees (past and present), job applicants, customers, suppliers, and other business partners, including names, telephone numbers, email addresses, employment contracts, and employment records.
             </p>
             <p className="text-base sm:text-lg text-slate-700 leading-relaxed font-normal">
-              We're an international business, and most countries have laws covering the collection, use, retention, and transfer of personal data. Although these vary, our policies require that we:
+              Our policies govern how we collect, use, retain and transfer personal data. They require that we:
             </p>
           </div>
 
           <ul className="space-y-2.5 pl-4 text-base sm:text-lg text-slate-700">
             <li className="flex items-start space-x-3">
               <span className="w-2 h-2 rounded-full bg-slate-400 mt-2.5 flex-shrink-0" />
-              <span>Obtain consent from the individual concerned, as required by local laws</span>
+              <span>Obtain consent from the individual concerned, where required by applicable Indian law</span>
             </li>
             <li className="flex items-start space-x-3">
               <span className="w-2 h-2 rounded-full bg-slate-400 mt-2.5 flex-shrink-0" />
@@ -627,7 +611,7 @@ export default function CodeOfConduct() {
           </ul>
 
           <p className="text-base sm:text-lg text-slate-700 leading-relaxed font-normal">
-            We must always keep personal information secure. Failure to comply with data protection laws can lead to criminal and financial sanctions for both NEXAAGEN as a business and for us as colleagues.
+            Protect personal information and promptly report suspected loss, misuse or unauthorised access through the site reporting process.
           </p>
 
           <div className="space-y-3 pt-4 border-t border-slate-100">
@@ -644,10 +628,10 @@ export default function CodeOfConduct() {
         <div className="p-8 sm:p-10 rounded-3xl bg-slate-50 border border-slate-200/80 shadow-sm flex flex-col sm:flex-row items-center justify-between gap-6">
           <div className="space-y-1 text-center sm:text-left">
             <h4 className="text-lg font-heading font-bold text-slate-900">
-              Questions regarding the NEXAAGEN Code of Conduct?
+              Questions regarding the NEXAAGEN Pan-India Code of Conduct?
             </h4>
             <p className="text-xs sm:text-sm text-slate-600">
-              Contact our confidential Global Ethics & Compliance Office.
+              Contact our confidential Ethics & Compliance Office.
             </p>
           </div>
 

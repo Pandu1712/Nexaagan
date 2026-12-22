@@ -1,3 +1,4 @@
+import IndiaPresence from '../components/sections/IndiaPresence';
 import React from 'react';
 import HeroCarousel from '../components/sections/HeroCarousel';
 import ApproachSection from '../components/sections/ApproachSection';
@@ -26,6 +27,8 @@ export default function Home() {
       <HomeSectorsStrip />
 
       {/* 3. OUR APPROACH: 4-STEP TALENT TO WORKFORCE MODEL */}
+      <IndiaPresence />
+
       <ApproachSection />
 
       {/* 4. TALENT SOURCING & TRAINING CHANNELS */}

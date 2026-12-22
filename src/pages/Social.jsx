@@ -1,3 +1,4 @@
+import inclusionPhoto from '../assets/industry/inclusion.webp';
 import { img } from '../data/imageLibrary';
 import React from 'react';
 import { Link } from 'react-router-dom';
@@ -5,7 +6,7 @@ import {
   Users, 
   HeartHandshake, 
   Sparkles, 
-  Award, 
+  ClipboardCheck,
   ShieldCheck, 
   ArrowRight, 
   MapPin, 
@@ -14,42 +15,22 @@ import {
   GraduationCap,
   Globe2,
   Building2,
-  Heart
+  Heart,
+  Mail
 } from 'lucide-react';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
+import ContactNumbers from '../components/common/ContactNumbers';
+import { companyData } from '../data/companyData';
 
 export default function Social() {
+  // Our inclusion commitment areas (not third-party certifications)
   const accreditations = [
-    {
-      name: 'Race at Work Charter',
-      desc: 'Commitment to improving equality of opportunity in the workplace.',
-      category: 'Equality & Race'
-    },
-    {
-      name: 'National Autistic Society',
-      desc: 'Autism-friendly employer certification and workplace adjustments.',
-      category: 'Neurodiversity'
-    },
-    {
-      name: 'Dementia Friendly Society',
-      desc: 'Creating supportive environments for people affected by dementia.',
-      category: 'Community Care'
-    },
-    {
-      name: 'Disability Confident Employer',
-      desc: 'Certified level 2 employer active in recruitment accessibility.',
-      category: 'Inclusion'
-    },
-    {
-      name: 'Highfield Qualifications',
-      desc: 'Approved training centre for industry-accredited qualifications.',
-      category: 'Accreditation'
-    },
-    {
-      name: 'Menopause Friendly Employer',
-      desc: 'Proud to display the badge for workplace wellbeing support.',
-      category: 'Wellbeing'
-    }
+    { name: 'Equal Opportunity Employment', category: 'Fair Hiring' },
+    { name: 'Inclusion of Persons with Disabilities', category: 'RPwD Act, 2016' },
+    { name: 'Safe Workplaces for Women', category: 'POSH Act, 2013' },
+    { name: 'Fair Wages and Benefits', category: 'Statutory Compliance' },
+    { name: 'Skill Development', category: 'Training' },
+    { name: 'Ethical Recruitment', category: 'No Forced Labour' }
   ];
 
   return (
@@ -78,7 +59,7 @@ export default function Social() {
           <div className="relative z-10 bg-white/95 backdrop-blur-md rounded-xl sm:rounded-2xl p-4 sm:p-5 max-w-lg shadow-xl border border-white/60 space-y-2 sm:space-y-2.5">
             <div className="flex items-center space-x-2">
               <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-amber-100 text-brand-orange">
-                View Global Sites
+                View India Sites
               </span>
               <Link to="/contact" className="text-xs font-bold text-slate-700 hover:text-brand-orange transition-colors">
                 NEXAAGEN Careers →
@@ -90,7 +71,7 @@ export default function Social() {
             </h1>
 
             <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
-              With our team of 150+ colleagues we have the opportunity to bring about positive and lasting change within the communities that we operate.
+              Our teams support local employment, workplace inclusion and community projects across India.
             </p>
 
             <div className="pt-1 flex flex-wrap gap-2.5">
@@ -128,7 +109,7 @@ export default function Social() {
             </p>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-              Supporting individuals into work from disadvantaged or marginalised parts of society is a driving force within our HR and recruitment teams. Our foundations have placed hundreds of people into sustainable employment with a proxy social value well into the millions.
+              Our recruitment teams aim to make jobs accessible to people facing barriers to employment. We focus on practical skills, suitable placements and support during onboarding.
             </p>
           </div>
 
@@ -143,7 +124,7 @@ export default function Social() {
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/40 via-transparent to-transparent" />
               <div className="absolute bottom-6 left-6 right-6 p-4 rounded-2xl bg-white/95 backdrop-blur-md shadow-lg border border-white/80">
                 <span className="text-xs font-bold text-slate-800">
-                  Inclusive Hiring Initiatives • Millions in proxy social value generated.
+                  Inclusive recruitment and training across India
                 </span>
               </div>
             </div>
@@ -158,8 +139,8 @@ export default function Social() {
           <div className="lg:col-span-5">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100 group">
               <img
-                src={img.teamRetail}
-                alt="NEXAAGEN Colleagues in team polo shirts"
+                src={inclusionPhoto}
+                alt="A facilities team discusses site plans in an accessible workplace"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/40 via-transparent to-transparent" />
@@ -179,7 +160,7 @@ export default function Social() {
             </p>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-              We provide sustainable career paths, training, and development for recruits joining our global facilities services organisation. All colleagues have access to the correct information and proper training and development. Our online training capability (NEXAAGEN Academy) is available to all colleagues who join NEXAAGEN.
+              We provide sustainable career paths, training, and development for recruits joining our pan-India facilities services organisation. All colleagues have access to the correct information and proper training and development. Our online training capability (NEXAAGEN Academy) is available to all colleagues who join NEXAAGEN.
             </p>
 
             <div className="pt-2">
@@ -205,11 +186,11 @@ export default function Social() {
             </h2>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-              In our global facilities services business, diversity and inclusion are fundamental principles. Our commitment is to provide equal opportunities for all, regardless of cultural, religious, linguistic, or community backgrounds. Embracing this diversity is not just a matter of ethics; it's a strategic advantage.
+              In our pan-India facilities services business, diversity and inclusion are fundamental principles. Our commitment is to provide equal opportunities for all, regardless of cultural, religious, linguistic, or community backgrounds. Embracing this diversity is not just a matter of ethics; it's a strategic advantage.
             </p>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-              By fostering an inclusive environment, we tap into a wide range of perspectives and talents, enhancing our competitiveness in the global market. Our approach ensures every employee can thrive, contributing to our customers and business success worldwide.
+              We want every colleague to have a voice in how work is organised. Accessible training and fair opportunities for advancement help people contribute across our sites.
             </p>
 
             <div className="pt-2">
@@ -237,7 +218,7 @@ export default function Social() {
         </div>
       </section>
 
-      {/* SECTION 5: ACCREDITATION & CERTIFICATION (Reference Image 5) */}
+      {/* SECTION 5: OUR INCLUSION COMMITMENTS */}
       <section className="py-4 sm:py-6 container-custom">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           {/* Left Column: 6 Partner Badges Grid */}
@@ -248,7 +229,7 @@ export default function Social() {
                 className="p-5 rounded-2xl bg-slate-50 border border-slate-200/80 shadow-sm flex flex-col justify-between space-y-2 hover:border-slate-300 transition-colors"
               >
                 <div className="w-8 h-8 rounded-xl bg-amber-100 text-brand-orange flex items-center justify-center font-bold text-xs">
-                  <Award className="w-4 h-4" />
+                  <ClipboardCheck className="w-4 h-4" />
                 </div>
                 <div className="font-heading font-bold text-xs sm:text-sm text-slate-900 leading-snug">
                   {item.name}
@@ -263,11 +244,11 @@ export default function Social() {
           {/* Right Column: Accreditation Description */}
           <div className="lg:col-span-6 space-y-5">
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-              Accreditation & Certification
+              Our inclusion commitments
             </h2>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-              We’re partner with organisations carrying out influential and often critical work that helps towards fairer and inclusive societies throughout the globe.
+              We follow Indian labour and workplace laws, and we hold ourselves to clear principles on fair hiring, safe workplaces and equal opportunity across every site we serve in India.
             </p>
 
             <div className="pt-2">
@@ -275,7 +256,7 @@ export default function Social() {
                 to="/diversity-equality-and-inclusion"
                 className="inline-flex items-center space-x-2 text-sm font-bold text-brand-orange hover:text-brand-orange group"
               >
-                <span>View all verified certifications & standards</span>
+                <span>Read our DE&I framework</span>
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </Link>
             </div>
@@ -305,7 +286,7 @@ export default function Social() {
             </h2>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-              Positively impacting communities is an integral part and defining characteristic of our organisation. Our global teams actively engage in community programs, volunteer individually, and support charitable initiatives and foundation work.
+              Positively impacting communities is an integral part and defining characteristic of our organisation. Our pan-India teams actively engage in community programs, volunteer individually, and support charitable initiatives and foundation work.
             </p>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
@@ -325,11 +306,11 @@ export default function Social() {
             </h2>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-              Upholding the principles of the Modern Slavery Act across our global operations spanning over 26 countries is not just our legal obligation but central to our approach and ethics. Ethical business practices and social responsibility are reflected in our rigorous efforts to eradicate all modern slavery within our extensive supply chains and operations.
+              We oppose forced labour, bonded labour and human trafficking in every state where we operate. Workers must be free to accept employment, keep their identity documents and raise concerns without retaliation.
             </p>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-              We recognise our legal and moral obligation to combat forced labour and human trafficking, ensuring compliance through transparent annual reporting and proactive measures. We won't compromise in creating an ethical, responsible, and inclusive business environment, demonstrating our global leadership role and championing human rights and fair labour practices.
+              Our priorities are to check recruitment practices, review supplier risks and follow up on reported concerns. We expect suppliers to address issues and document corrective action.
             </p>
 
             <div className="pt-2">
@@ -337,7 +318,7 @@ export default function Social() {
                 to="/modern-slavery-act"
                 className="inline-flex items-center px-7 py-3.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/25 transition-all duration-300 group"
               >
-                <span>Modern Slavery Act</span>
+                <span>Read our modern slavery statement</span>
                 <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
               </Link>
             </div>
@@ -357,7 +338,7 @@ export default function Social() {
         </div>
       </section>
 
-      {/* SECTION 8: CONTACT YOUR GLOBAL PEOPLE TEAM TODAY BANNER (Reference Image 8) */}
+      {/* SECTION 8: PAN-INDIA CAREERS CONTACT BANNER */}
       <section className="py-3 sm:py-5 container-custom">
         <div className="relative rounded-3xl overflow-hidden bg-[#240046] text-white p-6 sm:p-10 lg:p-12 text-center shadow-2xl">
           {/* Subtle Dot Grid Pattern */}
@@ -370,20 +351,56 @@ export default function Social() {
           />
 
           <div className="relative z-10 max-w-3xl mx-auto space-y-5">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-              Contact your global people team today
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-white tracking-tight leading-tight">
+              Contact our Pan-India careers team
             </h2>
 
             <p className="text-slate-300 text-sm sm:text-base lg:text-lg font-normal max-w-2xl mx-auto leading-relaxed">
-              Visit your country location for information on regional community and people programmes.
+              Looking for a role with NEXAAGEN? Our Hyderabad head office handles career enquiries for all our operating locations across India.
             </p>
 
-            <div className="pt-4">
+            {/* Career contact details */}
+            <div className="flex flex-col sm:flex-row items-center justify-center gap-x-8 gap-y-2 text-sm text-[#F3E2B8]">
+              <ContactNumbers
+                className="flex flex-wrap items-center justify-center gap-x-5 gap-y-1.5"
+                linkClassName="font-semibold text-white hover:text-[#E5C158] transition-colors"
+                iconClassName="w-4 h-4 text-[#E5C158]"
+                labelClassName="text-slate-300"
+              />
+              <a
+                href={`mailto:${companyData.headquarters.careersEmail}`}
+                className="inline-flex items-center gap-1.5 font-semibold text-white hover:text-[#E5C158] transition-colors"
+              >
+                <Mail className="w-4 h-4 text-[#E5C158]" />
+                <span>{companyData.headquarters.careersEmail}</span>
+              </a>
+            </div>
+
+            {/* Indian operating locations */}
+            <div className="flex flex-wrap items-center justify-center gap-2 pt-1">
+              {companyData.operatingLocations.map(({ city, isHQ }) => (
+                <span
+                  key={city}
+                  className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-xs font-semibold text-slate-100"
+                >
+                  <MapPin className="w-3 h-3 text-[#E5C158]" />
+                  {city}{isHQ && ' (Head office)'}
+                </span>
+              ))}
+            </div>
+
+            <div className="pt-4 flex flex-wrap items-center justify-center gap-3">
               <Link
-                to="/a-z-of-spaces-and-places"
+                to="/careers"
                 className="inline-flex items-center justify-center px-8 py-3.5 rounded-full font-heading font-bold text-sm text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/30 hover:scale-105 transition-all duration-300"
               >
-                <span>View Global Locations</span>
+                <span>View Career Opportunities</span>
+              </Link>
+              <Link
+                to="/about/india-office-locations"
+                className="inline-flex items-center justify-center px-8 py-3.5 rounded-full font-heading font-bold text-sm text-white border border-white/30 bg-white/10 hover:bg-white/20 transition-all duration-300"
+              >
+                <span>View India Locations</span>
               </Link>
             </div>
           </div>

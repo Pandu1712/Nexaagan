@@ -44,7 +44,7 @@ const PLACES_WE_SERVICE = [
     category: 'Life Sciences & Research',
     description: 'NABH-certified sterile environments, biosafety fume hoods, medical gas monitoring, and strictly segregated hazardous waste disposal.',
     servicesManaged: ['Cleaning', 'Hard Services', 'Pest Control'],
-    sectorLink: '/sectors/healthcare'
+    sectorLink: '/sectors/hospitals'
   },
 
   // C
@@ -67,10 +67,10 @@ const PLACES_WE_SERVICE = [
   {
     letter: 'C',
     name: 'Convention & Exhibition Centres',
-    category: 'Hospitality & Events',
+    category: 'Hotel Industry',
     description: 'Massive exhibition halls, high-capacity HVAC climate balancing, rapid overnight turnaround janitorial services, and public security.',
     servicesManaged: ['Cleaning', 'Hard Services', 'Front of House & Concierge'],
-    sectorLink: '/sectors/hospitality'
+    sectorLink: '/sectors/hotel-industry'
   },
 
   // D
@@ -123,18 +123,18 @@ const PLACES_WE_SERVICE = [
   {
     letter: 'H',
     name: 'Hospitals & Acute Care Health Cities',
-    category: 'Critical Healthcare',
+    category: 'Hospitals',
     description: 'Surgical suites, ICUs, patient wards, bio-medical waste compliance, HEPA air filtration, and emergency generator reliability.',
     servicesManaged: ['Cleaning', 'Hard Services', 'Facilities Management', 'Pest Control'],
-    sectorLink: '/sectors/healthcare'
+    sectorLink: '/sectors/hospitals'
   },
   {
     letter: 'H',
     name: 'Hotels, Luxury Resorts & Banquets',
-    category: '5-Star Hospitality',
+    category: 'Hotel Industry',
     description: 'Guestroom housekeeping, front-of-house concierge, fine-dining kitchen hygiene, crystal chandelier care, and infinity pool mechanics.',
     servicesManaged: ['Front of House & Concierge', 'Cleaning', 'Landscaping', 'Hard Services'],
-    sectorLink: '/sectors/hospitality'
+    sectorLink: '/sectors/hotel-industry'
   },
 
   // I
@@ -147,27 +147,26 @@ const PLACES_WE_SERVICE = [
     sectorLink: '/sectors/manufacturing'
   },
 
-  // M
-  {
-    letter: 'M',
-    name: 'Malls, Retail Villages & Hypermarkets',
-    category: 'High-Footfall Retail',
-    description: 'Escalator and travelator safety audits, continuous mall concourse scrubbing, food court hygiene, and tenant fitout coordination.',
-    servicesManaged: ['Cleaning', 'Hard Services', 'Pest Control', 'Facilities Management'],
-    sectorLink: '/sectors/retail'
-  },
 
   // P
   {
     letter: 'P',
     name: 'Pharmaceutical & API Manufacturing Facilities',
-    category: 'Regulated Healthcare & Pharma',
-    description: 'FDA-audit-ready manufacturing environments, pure water for injection (WFI) loops, clean-in-place (CIP) monitoring, and insect exclusion.',
+    category: 'Pharma',
+    description: 'Manufacturing areas prepared for Indian regulatory inspections, pure water for injection (WFI) loops, clean-in-place (CIP) monitoring, and insect exclusion.',
     servicesManaged: ['Cleaning', 'Hard Services', 'Pest Control', 'Facilities Management'],
-    sectorLink: '/sectors/healthcare'
+    sectorLink: '/sectors/pharma'
   },
 
   // R
+  {
+    letter: 'R',
+    name: 'Residential Gated Communities',
+    category: 'Residential Gated Communities',
+    description: 'Common area housekeeping, building maintenance, garden care and resident support.',
+    servicesManaged: ['Cleaning', 'Hard Services', 'Facilities Management'],
+    sectorLink: '/sectors/residential-gated-communities'
+  },
   {
     letter: 'R',
     name: 'Research Parks & Innovation Incubators',

@@ -1,3 +1,4 @@
+import { companyData } from '../../data/companyData';
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -154,7 +155,7 @@ export default function HealthcareSectorContent() {
     {
       id: 'story-ripple',
       tag: 'Healthcare',
-      title: 'Reducing carbon at the Ripple Retreat – Positive customer impact and legacy',
+      title: 'Reducing carbon at a wellness retreat – positive customer impact and legacy',
       image: '/assets/library/photo-1629909613654-28e377c37b09.jpg',
       link: '/case-studies?sector=Healthcare&story=reducing-carbon-ripple-retreat',
     },
@@ -194,7 +195,7 @@ export default function HealthcareSectorContent() {
       lines.push(`*Further Details:* ${formData.details}`);
     }
     const message = lines.filter(Boolean).join('\n');
-    const waUrl = `https://wa.me/919988331575?text=${encodeURIComponent(message)}`;
+    const waUrl = `${companyData.headquarters.whatsappLink}?text=${encodeURIComponent(message)}`;
     setWaLink(waUrl);
     try {
       window.open(waUrl, '_blank', 'noopener,noreferrer');
@@ -229,7 +230,7 @@ export default function HealthcareSectorContent() {
               <div className="space-y-3">
                 {[
                   'Top-tier hygiene and safety standards.',
-                  'Global expertise, locally executed.',
+                  'Pan-India expertise, local teams.',
                   'Real-time performance tracking.',
                 ].map((item, idx) => (
                   <div key={idx} className="flex items-center space-x-3">
@@ -422,7 +423,7 @@ export default function HealthcareSectorContent() {
                 {
                   id: 'env',
                   title: 'Environmental Responsibility',
-                  desc: 'We lower your ecological footprint with energy-saving systems, waste reduction, and eco-friendly cleaning meeting global standards.',
+                  desc: 'We lower your ecological footprint with energy-saving systems, waste reduction, and eco-friendly cleaning meeting applicable Indian standards.',
                   icon: Leaf,
                 },
                 {
@@ -509,7 +510,7 @@ export default function HealthcareSectorContent() {
                     Thank you for reaching out!
                   </h4>
                   <p className="text-xs sm:text-sm text-emerald-700">
-                    Your details have been forwarded to our WhatsApp operations team (+91 99 88 33 1575).
+                    Your details have been forwarded to our WhatsApp operations team ({companyData.headquarters.whatsapp}).
                   </p>
                   {waLink && (
                     <div className="pt-1">

@@ -119,7 +119,7 @@ export default function CommercialSectorContent() {
       id: 'comm-faq-6',
       question: 'Can you share case studies showcasing successful projects in the commercial sector?',
       answer:
-        'Yes. Our commercial case studies include managing premier 50-storey Grade-A commercial towers achieving 99.98% MEP uptime, reducing corporate utility bills by 32% across business parks, and winning national sustainability accolades for carbon emission reductions.',
+        'Yes. Our commercial case studies include managing premier 50-storey Grade-A commercial towers achieving 99.98% MEP uptime and reducing corporate utility bills by 32% across business parks.',
     },
     {
       id: 'comm-faq-7',
@@ -143,7 +143,7 @@ export default function CommercialSectorContent() {
       id: 'comm-faq-10',
       question: 'What measures are taken to maintain confidentiality, privacy, and compliance within the commercial sector?',
       answer:
-        'All NEXAAGEN commercial personnel undergo strict background security vetting, non-disclosure agreements (NDAs), and GDPR data privacy training. Clean-desk enforcement, encrypted radio channels, and secure document disposal ensure complete peace of mind.',
+        'All NEXAAGEN commercial personnel undergo strict background security vetting, non-disclosure agreements (NDAs), and training on applicable Indian data protection requirements. Clean-desk enforcement, encrypted radio channels, and secure document disposal ensure complete peace of mind.',
     },
   ];
 
@@ -189,7 +189,7 @@ export default function CommercialSectorContent() {
     {
       id: 'story-3',
       tag: 'CO2 Reduction',
-      title: 'Improving sustainability at Greenham Business Park by focusing on CO2 reduction',
+      title: 'Improving sustainability at a commercial business park by focusing on CO2 reduction',
       image: '/assets/library/photo-1497435334941-8c899ee9e8e9.jpg',
       link: '/contact',
     },
@@ -420,7 +420,7 @@ export default function CommercialSectorContent() {
               </p>
             </div>
 
-            {/* Right: 6 Partner / Accreditation Badges */}
+            {/* Right: Partner and accreditation badges */}
             <div className="lg:col-span-6 grid grid-cols-2 sm:grid-cols-3 gap-6 sm:gap-8 items-center justify-items-center">
               {/* Badge 1: BSA */}
               <div className="h-20 w-36 bg-[#FAFAFA] rounded-xl border border-[#EAEAEA] flex flex-col items-center justify-center p-3 text-center shadow-xs hover:border-[#A8771F] transition-colors">
@@ -442,18 +442,12 @@ export default function CommercialSectorContent() {
                 <span className="text-[10px] font-semibold text-[#1E293B]">ISO Certified</span>
               </div>
 
-              {/* Badge 4: RoSPA */}
-              <div className="h-20 w-36 bg-[#FAFAFA] rounded-xl border border-[#EAEAEA] flex flex-col items-center justify-center p-3 text-center shadow-xs hover:border-[#A8771F] transition-colors">
-                <span className="text-sm font-black text-[#006699] tracking-wider">RoSPA</span>
-                <span className="text-[9px] text-slate-600">Accredited Safety</span>
-              </div>
-
-              {/* Badge 5: BSI */}
+              {/* Badge 4: BSI */}
               <div className="h-20 w-36 bg-[#FAFAFA] rounded-xl border border-[#EAEAEA] flex items-center justify-center p-3 text-center shadow-xs hover:border-[#A8771F] transition-colors">
                 <span className="text-xl font-bold text-black tracking-tight">bsi.</span>
               </div>
 
-              {/* Badge 6: IWFM */}
+              {/* Badge 5: IWFM */}
               <div className="h-20 w-36 bg-[#FAFAFA] rounded-xl border border-[#EAEAEA] flex flex-col items-center justify-center p-3 text-center shadow-xs hover:border-[#A8771F] transition-colors">
                 <span className="text-sm font-extrabold text-[#008080] tracking-wider">iwfm</span>
                 <span className="text-[8px] text-slate-600 leading-tight mt-0.5">Workplace &amp; FM</span>

@@ -9,7 +9,6 @@ import {
   Plus, 
   Minus,
   ShieldCheck,
-  Award,
   Sparkles,
   Zap,
   Building2,
@@ -73,10 +72,10 @@ export default function FacilitiesManagementContent({ service }) {
     },
     {
       id: 'healthcare',
-      title: 'Healthcare',
+      title: 'Hospitals',
       image: '/assets/library/photo-1460925895917-afdab827c52f.jpg',
       description: 'Supporting those teams responsible for mental and physical wellness.',
-      link: '/sectors/healthcare'
+      link: '/sectors/hospitals'
     }
   ];
 
@@ -154,11 +153,11 @@ export default function FacilitiesManagementContent({ service }) {
     },
     {
       q: 'Can you provide support for compliance with industry regulations and standards?',
-      a: 'Absolutely. Our certified engineers and QHSE auditors ensure complete statutory compliance with National Building Codes, Central Electricity Authority regulations, OSHA safety standards, NABH hospital infection norms, and ISO 9001/14001/45001 frameworks with automated digital audit trails.'
+      a: 'Our engineers help site teams identify applicable Indian building, electrical and workplace safety requirements, review local approvals and track corrective actions.'
     },
     {
       q: 'Can you share case studies showcasing successful facilities management projects you\'ve undertaken?',
-      a: 'Certainly. We manage over 25 facilities across Hyderabad, including 99.999% uptime delivery for hyperscale data centres, 40% energy reduction for commercial towers in Hyderabad, and sterile infection control across multi-city hospital networks. Detailed case studies are available upon request.'
+      a: 'Our teams support facilities across India. Contact our Hyderabad office to discuss your site requirements and relevant project experience.'
     }
   ];
 

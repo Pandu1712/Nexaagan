@@ -7,14 +7,6 @@ import smartInfraImg from '../assets/hero/hero-slide-5.jpg';
 import workforceTechImg from '../assets/sectors/commercial-receptionist.jpg';
 import ctaTechImg from '../assets/qhse/qhse-safety-audit.jpg';
 
-import manufacturingImg from '../assets/sectors/sector-manufacturing.jpg';
-import healthcareImg from '../assets/hero/hero-healthcare-active.jpg';
-import aviationImg from '../assets/news/aviation-global-services.jpg';
-import commercialImg from '../assets/sectors/sector-commercial.jpg';
-import educationImg from '../assets/sectors/sector-education.jpg';
-import retailImg from '../assets/hero/hero-retail-active.jpg';
-import hospitalityImg from '../assets/hero/hero-hotel-active.jpg';
-import dataCentresImg from '../assets/sectors/sector-data-centres.jpg';
 
 export const TECH_IMAGES = {
   hero: heroTechImg,
@@ -119,13 +111,4 @@ export const DATA_REPORTING_CARDS = [
   },
 ];
 
-export const TECH_SECTOR_CARDS = [
-  { id: 'healthcare', title: 'Healthcare', image: healthcareImg },
-  { id: 'manufacturing', title: 'Manufacturing', image: manufacturingImg },
-  { id: 'aviation', title: 'Aviation', image: aviationImg },
-  { id: 'commercial', title: 'Commercial', image: commercialImg },
-  { id: 'education', title: 'Education', image: educationImg },
-  { id: 'retail', title: 'Retail', image: retailImg },
-  { id: 'hospitality', title: 'Hospitality', image: hospitalityImg },
-  { id: 'data-centres', title: 'Data Centres', image: dataCentresImg },
-];
+export { sectorCards as TECH_SECTOR_CARDS } from './sectorsData';

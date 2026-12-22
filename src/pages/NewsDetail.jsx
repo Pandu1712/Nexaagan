@@ -91,7 +91,7 @@ export default function NewsDetail() {
             <div className="flex items-center space-x-3">
               <span className="text-xs font-bold uppercase tracking-wider text-slate-400">Share this article:</span>
               <a
-                href="https://linkedin.com"
+                href={`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(typeof window !== 'undefined' ? window.location.href : '')}`}
                 target="_blank"
                 rel="noreferrer"
                 className="p-2 rounded-xl bg-slate-100 hover:bg-brand-navy hover:text-white text-slate-600 transition-colors"
@@ -100,11 +100,11 @@ export default function NewsDetail() {
                 <Linkedin className="w-4 h-4" />
               </a>
               <a
-                href="https://twitter.com"
+                href={`https://x.com/intent/post?url=${encodeURIComponent(typeof window !== 'undefined' ? window.location.href : '')}`}
                 target="_blank"
                 rel="noreferrer"
                 className="p-2 rounded-xl bg-slate-100 hover:bg-brand-navy hover:text-white text-slate-600 transition-colors"
-                title="Share on Twitter"
+                title="Share on X"
               >
                 <Twitter className="w-4 h-4" />
               </a>

@@ -16,6 +16,7 @@ import {
 import { sectorsData } from '../../data/sectorsData';
 import { servicesData } from '../../data/servicesData';
 import { companyData } from '../../data/companyData';
+import ContactNumbers from '../common/ContactNumbers';
 import hqOperationsImg from '../../assets/sectors/esg-governance-architecture.jpg';
 
 export default function ContactForm({
@@ -108,7 +109,7 @@ export default function ContactForm({
     }
 
     const messageText = lines.join('\n');
-    const waNumber = (companyData.headquarters.whatsapp || '+91 99 88 33 1575').replace(/[^0-9]/g, '');
+    const waNumber = companyData.headquarters.whatsapp.replace(/[^0-9]/g, '');
     const waUrl = `https://wa.me/${waNumber}?text=${encodeURIComponent(messageText)}`;
     setWhatsappUrl(waUrl);
 
@@ -174,7 +175,7 @@ export default function ContactForm({
                 </h3>
                 <p className="text-slate-600 text-xs sm:text-sm max-w-md mx-auto leading-relaxed">
                   Thank you, <span className="font-semibold text-brand-navy">{formData.firstName}</span>. Your consultation request for{' '}
-                  <span className="font-semibold text-brand-navy">{formData.company}</span> has been forwarded to our WhatsApp desk (+91 99 88 33 1575).
+                  <span className="font-semibold text-brand-navy">{formData.company}</span> has been forwarded to our WhatsApp desk ({companyData.headquarters.whatsapp}).
                 </p>
                 <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3">
                   {whatsappUrl && (
@@ -257,7 +258,7 @@ export default function ContactForm({
                       name="company"
                       value={formData.company}
                       onChange={handleChange}
-                      placeholder="e.g. Global Logistics"
+                      placeholder="e.g. ABC Logistics Pvt Ltd"
                       className={`${inputBaseClass} ${
                         errors.company
                           ? 'border-red-500 bg-red-50/30 focus:border-red-500'
@@ -474,7 +475,7 @@ export default function ContactForm({
               <div className="absolute inset-0 bg-gradient-to-t from-brand-navy-dark/95 via-brand-navy/65 to-brand-navy/5 pointer-events-none" />
               <div className="absolute bottom-4 left-5 right-5 text-white">
                 <span className="text-[11px] uppercase tracking-widest font-bold text-brand-orange block mb-0.5">
-                  Global Operations Desk
+                  India Operations Desk
                 </span>
                 <h4 className="text-base sm:text-lg font-heading font-bold text-white leading-snug">
                   Direct Enterprise Advisory & Tenders
@@ -504,31 +505,22 @@ export default function ContactForm({
                   </div>
                   <div className="flex-1 min-w-0">
                     <span className="text-[10px] uppercase tracking-widest font-bold text-[#F3E2B8] block mb-0.5">
-                      Registered Headquarters
+                      Head Office
                     </span>
                     <span className="font-semibold text-[#FDF8EC] leading-relaxed block">
-                      #411, Flat No:201, Shree Nivasam, Mathrusri Nagar, Near Miyapur Metro Station, Miyapur, Hyderabad, 500 049
+                      {companyData.headquarters.city}, {companyData.headquarters.country}
                     </span>
-                    <a
-                      href="https://www.google.com/maps/search/?api=1&query=Shree+Nivasam+Mathrusri+Nagar+Miyapur+Hyderabad+500049"
-                      target="_blank"
-                      rel="noreferrer"
-                      className="inline-flex items-center gap-1 mt-2 text-[11px] font-bold text-[#F3E2B8] hover:text-white transition-colors"
-                    >
-                      <span>View on Google Maps</span>
-                      <ArrowUpRight className="w-3.5 h-3.5" />
-                    </a>
                   </div>
                 </div>
 
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-0.5">
-                  <div className="flex items-center space-x-2">
-                    <Phone className="w-4 h-4 text-brand-orange flex-shrink-0" />
-                    <a href={`tel:${companyData.headquarters.phone.replace(/\s+/g, '')}`} className="font-semibold text-brand-navy hover:text-brand-orange transition-colors truncate">
-                      {companyData.headquarters.phone}
-                    </a>
-                  </div>
+                <ContactNumbers
+                  className="flex flex-col gap-y-2 pt-0.5"
+                  linkClassName="font-semibold text-brand-navy hover:text-brand-orange transition-colors"
+                  iconClassName="w-4 h-4 text-brand-orange flex-shrink-0"
+                  labelClassName="text-slate-500"
+                />
 
+                <div className="grid grid-cols-1 gap-2.5">
                   <div className="flex items-center space-x-2">
                     <Clock className="w-4 h-4 text-brand-orange flex-shrink-0" />
                     <span className="font-semibold text-brand-navy truncate">

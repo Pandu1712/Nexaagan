@@ -11,8 +11,7 @@ import {
   ShieldCheck,
 } from 'lucide-react';
 import { heroSlides } from '../../data/heroSlides';
-import { companyData } from '../../data/companyData';
-import AnimatedCounter from '../common/AnimatedCounter';
+import { indiaMetrics } from '../../data/visionMetricsData';
 
 import collageManufacturing from '../../assets/workforce/workforce-manufacturing.jpg';
 import collageHospitality from '../../assets/workforce/workforce-hospitality.jpg';
@@ -115,20 +114,10 @@ function NetworkBackground({ reduceMotion }) {
 }
 
 /* ---------- Content ---------- */
-const findStat = (label) => companyData?.stats?.find((s) => s.label === label)?.value;
-
-const citiesStat = findStat('Indian Cities Served') || '12+';
-
-const heroStats = [
-  { value: citiesStat, label: 'Cities served', short: 'Cities' },
-  { value: findStat('Specialist Colleagues') || '150+', label: 'Specialist colleagues', short: 'Colleagues' },
-  { value: findStat('Managed Sites') || '25+', label: 'Managed sites', short: 'Sites' },
-];
-
 const trustHighlights = [
   { icon: GraduationCap, title: 'Our Institution Network', subtitle: 'Academic, Technical & Skill Sources' },
   { icon: Users, title: 'Trained Talent', subtitle: 'Industry-Ready Professionals' },
-  { icon: Building2, title: 'Multiple Industries', subtitle: 'Healthcare, Pharma, Manufacturing & More' },
+  { icon: Building2, title: 'Multiple Industries', subtitle: 'Pharma, Hospitals, Hotel Industry & More' },
   { icon: ShieldCheck, title: 'Reliable Deployment', subtitle: 'Right Talent, Right Time' },
 ];
 
@@ -250,18 +239,18 @@ function HeroCollage({ reduceMotion }) {
       ))}
 
       <GlassBadge className="right-[2%] top-[37%]">
-        <div className="text-[11px] sm:text-xs text-white/80 leading-tight">Deployed across</div>
-        <div className="text-lg sm:text-2xl font-bold text-[#E5C158] leading-tight">{citiesStat} Cities</div>
+        <div className="text-[11px] sm:text-xs text-white/80 leading-tight">Head office</div>
+        <div className="text-lg sm:text-2xl font-bold text-[#E5C158] leading-tight">Hyderabad</div>
       </GlassBadge>
 
       <GlassBadge className="left-[2%] top-[46%]">
-        <div className="text-[11px] sm:text-xs text-white/80 leading-tight">Audit Ready</div>
-        <div className="text-lg sm:text-2xl font-bold text-[#E5C158] leading-tight">24/7</div>
+        <div className="text-[11px] sm:text-xs text-white/80 leading-tight">Service area</div>
+        <div className="text-lg sm:text-2xl font-bold text-[#E5C158] leading-tight">Pan-India</div>
       </GlassBadge>
 
       <GlassBadge className="right-[4%] bottom-[3%]">
         <div className="text-[11px] sm:text-xs text-white/85 leading-snug">
-          Certified Training
+          Workplace Training
           <br />
           Programs
         </div>
@@ -393,12 +382,12 @@ export default function HeroCarousel() {
                 className="mt-6 sm:mt-9 flex flex-nowrap sm:flex-wrap items-center whitespace-nowrap gap-x-2 sm:gap-x-4 gap-y-1.5 text-[13px] sm:text-[15px]"
               >
                 <Sparkle className="w-3.5 h-3.5 sm:w-4 sm:h-4 flex-shrink-0 text-[#E5C158] fill-current" aria-hidden="true" />
-                {heroStats.map((stat, i) => (
+                {indiaMetrics.map((stat, i) => (
                   <React.Fragment key={stat.label}>
                     {i > 0 && <span aria-hidden="true" className="w-1 h-1 rounded-full bg-white/35" />}
                     <div className="flex items-baseline gap-1.5">
                       <span className="font-bold text-[#E5C158]">
-                        <AnimatedCounter value={stat.value} />
+                        {stat.value}
                       </span>
                       <span className="text-white/70"><span className="sm:hidden">{stat.short}</span><span className="hidden sm:inline">{stat.label}</span></span>
                     </div>

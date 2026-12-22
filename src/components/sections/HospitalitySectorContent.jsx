@@ -45,7 +45,7 @@ export default function HospitalitySectorContent() {
     {
       title: 'Sector-specific FM to ensure Best Practice',
       content:
-        'Implementing verified bio-hygiene standards, certified kitchen exhaust and grease trap maintenance, and rigorous food safety protocols compliant with HACCP and international tourism standards.',
+        'Implementing verified bio-hygiene standards, certified kitchen exhaust and grease trap maintenance, and rigorous food safety protocols based on applicable Indian food safety requirements and hotel hygiene procedures.',
     },
     {
       title: 'Sector-specific FM to implement Best Resilience',
@@ -97,7 +97,7 @@ export default function HospitalitySectorContent() {
       id: 'hosp-faq-1',
       question: 'Do you have case studies showcasing successful facilities management projects in the hospitality industry?',
       answer:
-        'Yes, we partner with premier luxury hotel chains, boutique resorts, and serviced apartments globally. Our case studies demonstrate how integrated engineering, housekeeping, and energy optimization have cut operating costs by 22% while elevating guest satisfaction scores to over 96%.',
+        'Yes, we partner with premier luxury hotel chains, boutique resorts, and serviced apartments. Our case studies demonstrate how integrated engineering, housekeeping, and energy optimization have cut operating costs by 22% while elevating guest satisfaction scores to over 96%.',
     },
     {
       id: 'hosp-faq-2',
@@ -513,7 +513,7 @@ export default function HospitalitySectorContent() {
                     Governance
                   </h3>
                   <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
-                    Upholds robust governance, ensuring transparency, accountability, and ethical integrity across all global business operations.
+                    Upholds robust governance, ensuring transparency, accountability, and ethical integrity across all pan-India business operations.
                   </p>
                 </div>
                 <div className="pt-2 flex justify-end">

@@ -12,7 +12,7 @@ import {
   ShieldCheck,
   Users,
   UserCheck,
-  Award,
+  ClipboardCheck,
   Sparkles,
   PhoneCall,
   Bell,
@@ -30,29 +30,6 @@ export default function FrontOfHouseContent({ service }) {
     setOpenFaq(openFaq === index ? null : index);
   };
 
-  // Section 2: Numbers/Stats (Screenshot 2)
-  const stats = [
-    {
-      value: '10+ Yrs',
-      label: 'Experience in front of house guest services',
-      icon: ShieldCheck
-    },
-    {
-      value: '50,000+',
-      label: 'Guests greeted and guided every year',
-      icon: Users
-    },
-    {
-      value: '85%',
-      label: 'Front of house colleague retention rate',
-      icon: UserCheck
-    },
-    {
-      value: '150+',
-      label: 'Hospitality trained professionals on board',
-      icon: Award
-    }
-  ];
 
   // Section 4: Front of House Services Capabilities (Screenshots 4 & 5)
   const fohCapabilities = [
@@ -81,19 +58,6 @@ export default function FrontOfHouseContent({ service }) {
 
   // Section 7: Accreditations & Certifications (Screenshot 8)
   const accreditations = [
-    {
-      id: 'rospa',
-      name: 'RoSPA Gold Award',
-      badge: (
-        <div className="flex flex-col items-center justify-center text-center">
-          <div className="w-16 h-16 flex flex-col items-center justify-center text-[#3B0764]">
-            <div className="text-[10px] font-bold text-slate-400">2022</div>
-            <span className="text-[14px] font-black tracking-tight leading-none text-[#3B0764]">RoSPA</span>
-            <span className="text-[8px] font-semibold tracking-wider text-amber-500 uppercase mt-0.5">Gold Award</span>
-          </div>
-        </div>
-      )
-    },
     {
       id: 'race-at-work',
       name: 'Race at Work Charter',
@@ -304,42 +268,6 @@ export default function FrontOfHouseContent({ service }) {
         </div>
       </section>
 
-      {/* SECTION 2: NUMBERS / STATS (Screenshot 2) */}
-      <section className="py-4 sm:py-6 container-custom">
-        <div className="text-left max-w-3xl mb-6 sm:mb-8">
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight mb-3">
-            Front of house in numbers
-          </h2>
-          <p className="text-base sm:text-lg text-slate-600 leading-relaxed">
-            We're on a mission to make people and places the best they can be and we understand the importance of maintaining the best places for people to work, relax and play.
-          </p>
-        </div>
-
-        {/* 4 Compact Stat Cards */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-          {stats.map((stat, idx) => {
-            const Icon = stat.icon;
-            return (
-              <div
-                key={idx}
-                className="card-fx bg-[#F3EAF3] hover:bg-[#FAF5FC] rounded-2xl p-4 sm:p-5 transition-all duration-300 shadow-sm hover:shadow-lg flex flex-col justify-between group"
-              >
-                <div>
-                  <div className="w-9 h-9 rounded-xl bg-[#3B0764] flex items-center justify-center text-[#D4AF37] mb-3 group-hover:scale-110 transition-transform shadow-sm">
-                    <Icon className="w-4 h-4" />
-                  </div>
-                  <div className="text-2xl sm:text-3xl font-heading font-extrabold text-[#3B0764] tracking-tight mb-1">
-                    {stat.value}
-                  </div>
-                  <p className="text-xs text-[#4C2A69] font-medium leading-relaxed">
-                    {stat.label}
-                  </p>
-                </div>
-              </div>
-            );
-          })}
-        </div>
-      </section>
 
       {/* SECTION 3: FIRST AND LASTING IMPRESSIONS (Screenshot 3) */}
       <section className="py-4 sm:py-6 container-custom">

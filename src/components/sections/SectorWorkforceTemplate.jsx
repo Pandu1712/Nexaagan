@@ -17,8 +17,10 @@ import {
 import housekeepingCleanerImg from '../../assets/hero/hero-retail-active.jpg';
 import {
   SECTOR_PAGE_MODELS,
-  OTHER_SECTOR_CARDS,
+
 } from '../../data/sectorPageModelData';
+
+import { sectorCards } from '../../data/sectorsData';
 
 const PILLAR_ICONS = [GraduationCap, Presentation, Users, ShieldCheck];
 
@@ -85,13 +87,13 @@ const AT_A_GLANCE_STEPS = [
 ];
 
 const SECTOR_CLEANING_SCOPE = {
-  healthcare: [
+  hospitals: [
     'OT, ICU, OPD & general ward infection-control housekeeping',
     'Colour-coded sanitisation & high-touchpoint disinfection',
     'Hospital washroom, corridor & waiting-area hygiene upkeep',
     'Bio-medical waste segregation & scheduled deep cleaning',
   ],
-  hospitality: [
+  'hotel-industry': [
     'Guest-room housekeeping, turndown service & linen care',
     'Lobby, lounge, banquet & corridor spotless upkeep',
     'Restroom, spa, poolside & back-of-house sanitisation',
@@ -127,11 +129,17 @@ const SECTOR_CLEANING_SCOPE = {
     'Hostel room, common-area & dining-hall cleaning support',
     'Laboratory upkeep & campus-wide periodic deep cleaning',
   ],
-  retail: [
-    'Continuous mall atrium sweeping, scrubbing & polishing',
-    'Storefront glass, escalator-rail & display-zone cleaning',
-    'Food-court table clearing & peak-hour washroom hygiene',
-    'Loading-bay, back-of-house & perimeter waste upkeep',
+  pharma: [
+    'Production support areas and changing rooms',
+    'Dedicated cleaning equipment for each designated area',
+    'Scheduled laboratory and utility corridor cleaning',
+    'Cleaning records and shift handovers',
+  ],
+  'residential-gated-communities': [
+    'Lift interiors, entrance lobbies and staircases',
+    'Clubhouses, shared washrooms and recreation spaces',
+    'Parking areas, walkways and building entrances',
+    'Waste collection points and bin storage areas',
   ],
 };
 
@@ -146,9 +154,9 @@ export default function SectorWorkforceTemplate({ sector }) {
   const model =
     SECTOR_PAGE_MODELS[normalizedKey] || SECTOR_PAGE_MODELS.commercial;
 
-  const otherSectors = OTHER_SECTOR_CARDS.filter(
+  const otherSectors = sectorCards.filter(
     (s) => s.id !== normalizedKey
-  ).slice(0, 6);
+  );
 
   return (
     <div className="w-full flex flex-col flex-1 bg-white">
@@ -161,7 +169,7 @@ export default function SectorWorkforceTemplate({ sector }) {
               src={model.heroImage}
               alt={model.heroTitle}
               loading="eager"
-              fetchPriority="high"
+              fetchpriority="high"
               className="w-full h-full object-cover object-[center_22%]"
             />
             <div className="absolute inset-0 bg-gradient-to-r from-[#3B0764]/45 via-transparent to-transparent" />
@@ -539,12 +547,12 @@ export default function SectorWorkforceTemplate({ sector }) {
             ))}
           </div>
 
-          {normalizedKey === 'healthcare' && (
+          {normalizedKey === 'hospitals' && (
             <div className="rounded-2xl bg-white border border-[#D4AF37]/60 px-5 py-3.5 flex items-start gap-3 shadow-sm">
               <ShieldCheck className="w-5 h-5 text-[#3B0764] flex-shrink-0 mt-0.5" />
               <p className="text-xs sm:text-sm text-slate-700 leading-relaxed text-left">
                 <span className="font-bold text-[#3B0764]">Mandatory Nursing &amp; Clinical Licensing Compliance:</span>{' '}
-                For healthcare nurses and clinical personnel, recognized qualifications, applicable registration, and clinical competency verification are strictly mandatory. Training alone cannot replace professional licensing.
+                For hospital nurses and clinical personnel, recognized qualifications, applicable registration, and clinical competency verification are strictly mandatory. Training alone cannot replace professional licensing.
               </p>
             </div>
           )}

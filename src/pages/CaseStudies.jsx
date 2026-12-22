@@ -10,7 +10,6 @@ import {
   Check,
   Share2,
   Sparkles,
-  Award,
   TrendingUp,
   ShieldCheck,
   Clock
@@ -19,7 +18,7 @@ import Breadcrumbs from '../components/layout/Breadcrumbs';
 
 export default function CaseStudies() {
   const [searchParams, setSearchParams] = useSearchParams();
-  const sectorOptions = ['Showing All', 'Healthcare', 'Manufacturing', 'Commercial', 'Data Centres', 'Aviation'];
+  const sectorOptions = ['Showing All', 'Pharma', 'Hospitals', 'Manufacturing', 'Commercial', 'Data Centres', 'Aviation'];
   const serviceOptions = ['Showing All', 'Integrated FM', 'Soft Services', 'Cleaning', 'Hard Services'];
   const sortOptions = ['Latest', 'Oldest', 'A-Z'];
 
@@ -39,7 +38,7 @@ export default function CaseStudies() {
       id: 'northern-malaysia-hospital',
       title: 'Leading Northern Malaysia Hospital & NEXAAGEN: Sustaining Accreditation-Ready Operations Through Integrated Soft Services',
       excerpt: 'NEXAAGEN supports a leading Northern Malaysia hospital with integrated soft services that enhance safety, efficiency, and accreditation readiness.',
-      sector: 'Healthcare',
+      sector: 'Hospitals',
       service: 'Soft Services',
       isFeatured: true,
       image: '/assets/sectors/sector-healthcare.jpg',
@@ -57,7 +56,7 @@ export default function CaseStudies() {
       id: 'tertiary-hospital-hyderabad',
       title: 'Integrated FM for a Leading Tertiary Hospital in Hyderabad',
       excerpt: 'Comprehensive turnkey biomedical engineering, sterile cleanroom maintenance, and five-star patient dining for a state-of-the-art medical centre in Abu Dhabi.',
-      sector: 'Healthcare',
+      sector: 'Hospitals',
       service: 'Integrated FM',
       image: '/assets/library/photo-1586773860418-d37222d8fce3.jpg',
       challenge: 'Managing zero-downtime medical gas lines, operating theatre ventilation, and luxury patient hospitality under NABH & Telangana Healthcare mandates.',
@@ -72,7 +71,7 @@ export default function CaseStudies() {
     },
     {
       id: 'global-food-beverage-manufacturer',
-      title: 'Delivering Nationwide Service Consistency for a Global Food and Beverage Manufacturer',
+      title: 'Delivering Nationwide Service Consistency for a Leading Food and Beverage Manufacturer',
       excerpt: 'Harmonising factory hygiene, ISO 22000 food safety sanitization, and packaging plant facility operations across multiple production facilities.',
       sector: 'Manufacturing',
       service: 'Cleaning',
@@ -89,7 +88,7 @@ export default function CaseStudies() {
     },
     {
       id: 'global-electronics-manufacturer',
-      title: 'Driving Compliance and Efficiency for a Global Electronics Manufacturer Through Integrated Facilities Management',
+      title: 'Driving Compliance and Efficiency for a Leading Electronics Manufacturer Through Integrated Facilities Management',
       excerpt: 'Sub-micron cleanroom air balancing, ESD-safe floor maintenance, and 11kV electrical switchgear servicing for smart device assembly lines.',
       sector: 'Manufacturing',
       service: 'Integrated FM',
@@ -125,7 +124,7 @@ export default function CaseStudies() {
       id: 'indonesia-healthcare-group',
       title: 'Indonesia Healthcare Group – Integrated FM for Premium Environments',
       excerpt: 'Delivering end-to-end facilities management across 12 tertiary hospitals in Jakarta, Surabaya, and Bandung with standardized clinical hygiene.',
-      sector: 'Healthcare',
+      sector: 'Hospitals',
       service: 'Integrated FM',
       image: '/assets/nurses/nurses-hospital-station.jpg',
       challenge: 'Managing fragmented vendor contracts, disparate maintenance logs, and hospital-acquired infection (HAI) prevention across a private hospital chain.',
@@ -142,7 +141,7 @@ export default function CaseStudies() {
       id: 'jci-ready-facilities',
       title: 'Building JCI-Ready Facilities Through Integrated FM',
       excerpt: 'Achieving gold-standard international accreditation through rigorous environmental infection control and continuous physical plant compliance.',
-      sector: 'Healthcare',
+      sector: 'Hospitals',
       service: 'Integrated FM',
       image: '/assets/library/photo-1519494026892-80bbd2d6fd0d.jpg',
       challenge: 'Rigorous Joint Commission International (JCI) environment of care standards requiring traceable records for water filtration, backup power, and pathogen containment.',
@@ -170,7 +169,7 @@ export default function CaseStudies() {
         { value: '0', label: 'Safety Incidents Across 2M Hours' }
       ],
       quote: 'In our business, downtime is measured in millions. NEXAAGEN delivers absolute peace of mind.',
-      quoteAuthor: 'VP of Global Infrastructure'
+      quoteAuthor: 'Head of Infrastructure'
     },
     {
       id: 'data-centre-launch-22500sqm',
@@ -193,7 +192,7 @@ export default function CaseStudies() {
       id: 'healthcare-robotics-ozone',
       title: 'Redefining Healthcare FM Through Robotics and Ozone-Based Cleaning',
       excerpt: 'Pioneering autonomous floor disinfection robots and stabilized aqueous ozone to reduce chemical footprint while exceeding hospital hygiene standards.',
-      sector: 'Healthcare',
+      sector: 'Hospitals',
       service: 'Cleaning',
       image: '/assets/library/photo-1538108149393-fbbd81895907.jpg',
       challenge: 'Reducing chemical irritants and water consumption in high-traffic pediatric and respiratory wards without compromising pathogen kill rates.',
@@ -225,7 +224,7 @@ export default function CaseStudies() {
     },
     {
       id: 'global-pharmaceutical-hq',
-      title: 'Global Pharmaceutical HQ – Integrated FM for a Corporate Workplace',
+      title: 'Pharmaceutical HQ – Integrated FM for a Corporate Workplace',
       excerpt: 'Integrated facilities management supporting 3,500 research scientists and corporate executives across state-of-the-art laboratory and campus facilities.',
       sector: 'Manufacturing',
       service: 'Integrated FM',
@@ -238,7 +237,7 @@ export default function CaseStudies() {
         { value: '25%', label: 'Utility Cost Optimization' }
       ],
       quote: 'Seamless operational excellence from the research bench to the executive boardroom.',
-      quoteAuthor: 'Head of Global Real Estate'
+      quoteAuthor: 'Head of Real Estate'
     },
     {
       id: 'manufacturing-fmcg-hygiene',
@@ -278,7 +277,7 @@ export default function CaseStudies() {
       id: 'iso-10000-grade-b-biopharma',
       title: 'Best practices and resilience – Adherence to ISO 10,000 Grade B for Biopharma customer',
       excerpt: 'Sterile cleanroom validation, particulate monitoring, and regulatory audit readiness for a high-containment biopharmaceutical manufacturing campus.',
-      sector: 'Healthcare',
+      sector: 'Pharma',
       service: 'Cleaning',
       image: img.pharmaCleanroom,
       challenge: 'Maintaining ISO Grade B cleanroom particulate limits and microbial sterility across sterile fill-finish suites under continuous regulatory inspection.',
@@ -293,9 +292,9 @@ export default function CaseStudies() {
     },
     {
       id: 'reducing-carbon-ripple-retreat',
-      title: 'Reducing carbon at the Ripple Retreat – Positive customer impact and legacy',
+      title: 'Reducing carbon at a wellness retreat – positive customer impact and legacy',
       excerpt: 'Transforming healthcare facility sustainability through solar integration, energy optimization, and eco-conscious clinical support operations.',
-      sector: 'Healthcare',
+      sector: 'Hospitals',
       service: 'Integrated FM',
       image: img.solarPanels,
       challenge: 'Reducing Scope 1 and Scope 2 emissions at a specialised care retreat while improving indoor air quality and therapeutic comfort for families.',
@@ -685,7 +684,7 @@ export default function CaseStudies() {
             </div>
           </div>
 
-          {/* Card 2: Local heart, global reach, community impact */}
+          {/* Card 2: Local heart, pan-India reach, community impact */}
           <div className="relative rounded-[28px] sm:rounded-[32px] overflow-hidden bg-[#240046] text-white p-6 sm:p-8 lg:p-10 text-center shadow-xl flex flex-col justify-between min-h-[260px] sm:min-h-[290px]">
             {/* Subtle matrix dots */}
             <div
@@ -698,17 +697,17 @@ export default function CaseStudies() {
 
             <div className="relative z-10 space-y-3 my-auto">
               <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-white tracking-tight leading-tight">
-                Local heart, global reach, community impact
+                Local heart, pan-India reach, community impact
               </h2>
 
               <p className="text-xs sm:text-sm text-slate-200 leading-relaxed font-normal max-w-md mx-auto">
-                Across the world, we create employment and opportunities for local people – and prioritise local suppliers, too.
+                Across India, we create employment and opportunities for local people – and prioritise local suppliers, too.
               </p>
             </div>
 
             <div className="relative z-10 pt-3">
               <Link
-                to="/about/global-locations"
+                to="/about/india-office-locations"
                 className="inline-flex items-center justify-center px-7 py-2.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/25 transition-all duration-300"
               >
                 <span>Our Locations</span>

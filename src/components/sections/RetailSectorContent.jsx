@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
+import { img } from '../../data/imageLibrary';
 import { Plus, Minus, ArrowUpRight, Check, ArrowRight, ShieldCheck, Sparkles, Building2, Store } from 'lucide-react';
 
 /**
@@ -126,27 +127,27 @@ export default function RetailSectorContent() {
   const customerStories = [
     {
       id: 'ret-story-1',
-      badge: 'Healthcare & Commercial',
-      title: 'Reducing carbon at the Ripple Retreat – Positive customer impact and legacy',
+      badge: 'Shopping Malls',
+      title: 'Keeping a busy shopping mall clean, safe and welcoming through peak footfall',
       description:
-        'Implementing high-efficiency heat pump systems, automated thermal controls, and 100% sustainable cleaning consumables to deliver zero-carbon operations.',
-      image: '/assets/sectors/sector-retail.jpg',
+        'Scheduled day and night cleaning, washroom hygiene checks and waste segregation, adjusted to weekend and festival-season footfall.',
+      image: img.mallCleaning,
     },
     {
       id: 'ret-story-2',
       badge: 'Sustainability',
-      title: 'Improving sustainability at Greenham Business Park by focusing on CO2 reduction',
+      title: 'Reducing energy use across a multi-store retail portfolio',
       description:
-        'Installing smart IoT LED lighting networks and centralized chiller staging across a 150-acre mixed-use commercial and retail business park.',
-      image: '/assets/sectors/retail-operations-team.jpg',
+        'Planned maintenance of HVAC and lighting systems, with energy monitoring to help store teams cut waste without affecting the shopping experience.',
+      image: img.teamRetail,
     },
     {
       id: 'ret-story-3',
       badge: 'Venues and events',
-      title: 'Creating custom solutions for the NEC Spring Fair – delivering best experience and outcomes',
+      title: 'Supporting retail exhibitions and trade events with flexible facility teams',
       description:
-        'Providing rapid overnight deep cleaning, continuous crowd hygiene, and event waste segregation for over 65,000 retail exhibitors and trade visitors.',
-      image: '/assets/sectors/retail-plaza-exterior.jpg',
+        'Overnight deep cleaning, continuous visitor-area hygiene and event waste segregation, staffed to match each event schedule.',
+      image: img.conferenceHall,
     },
   ];
 
@@ -601,7 +602,7 @@ export default function RetailSectorContent() {
             <Link to="/esg/social" className="card-fx bg-[#F8F9FA] rounded-3xl overflow-hidden border border-slate-200/60 shadow-sm flex flex-col group hover:shadow-xl transition-all duration-300 cursor-pointer">
               <div className="relative aspect-[16/10] overflow-hidden">
                 <img
-                  src="/assets/sectors/retail-operations-team.jpg"
+                  src={img.planting}
                   alt="Social Responsibility"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                   loading="lazy"
@@ -628,7 +629,7 @@ export default function RetailSectorContent() {
             <Link to="/esg/governance" className="card-fx bg-[#F8F9FA] rounded-3xl overflow-hidden border border-slate-200/60 shadow-sm flex flex-col group hover:shadow-xl transition-all duration-300 cursor-pointer">
               <div className="relative aspect-[16/10] overflow-hidden">
                 <img
-                  src="/assets/sectors/sector-retail.jpg"
+                  src={img.documentReview}
                   alt="Governance & Transparency"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                   loading="lazy"
@@ -640,7 +641,7 @@ export default function RetailSectorContent() {
                     Governance
                   </h3>
                   <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
-                    Upholds robust governance, ensuring transparency, accountability, and ethical integrity across all global business operations.
+                    Upholds robust governance, ensuring transparency, accountability, and ethical integrity across all pan-India business operations.
                   </p>
                 </div>
                 <div className="pt-2 flex justify-end">

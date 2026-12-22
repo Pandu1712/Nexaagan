@@ -1,65 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import {
-  ArrowRight,
-  Building2,
-  ShieldCheck,
-  HeartHandshake,
-  Bell,
-  Layers,
-  Sparkles,
-  Wrench,
-  ClipboardCheck,
-  Droplets,
-} from 'lucide-react';
-
-const showcaseServices = [
-  {
-    title: 'Integrated Facility Management Services',
-    to: '/services/integrated-facility-management',
-    icon: Building2,
-  },
-  {
-    title: 'Pharmaceutical Facility Management',
-    to: '/services/pharmaceutical-facility-management',
-    icon: ShieldCheck,
-  },
-  {
-    title: 'Hospital Facility Management',
-    to: '/services/hospital-facility-management',
-    icon: HeartHandshake,
-  },
-  {
-    title: 'Hotel Facility Management',
-    to: '/services/hotel-facility-management',
-    icon: Bell,
-  },
-  {
-    title: 'Industrial & Commercial Facility Management',
-    to: '/services/industrial-commercial-facility-management',
-    icon: Layers,
-  },
-  {
-    title: 'Housekeeping & Technical Maintenance',
-    to: '/services/housekeeping-technical-maintenance',
-    icon: Sparkles,
-  },
-  {
-    title: 'HVAC, Electrical & Mechanical Maintenance',
-    to: '/services/hvac-electrical-mechanical-maintenance',
-    icon: Wrench,
-  },
-  {
-    title: 'Engineering Services & Project Management',
-    to: '/services/engineering-services-project-management',
-    icon: ClipboardCheck,
-  },
-  {
-    title: 'Cleaning, Sanitisation & Hygiene Services',
-    to: '/services/cleaning-sanitisation-hygiene',
-    icon: Droplets,
-  },
-];
+import { ArrowRight } from 'lucide-react';
+import { servicesData } from '../../data/servicesData';
 
 export default function HomeServicesShowcase() {
   return (
@@ -84,7 +26,7 @@ export default function HomeServicesShowcase() {
               </h2>
 
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed text-left">
-                A comprehensive range of services to support people, operations and workplace environments.
+                Explore NEXAAGEN services across India, from daily housekeeping to building maintenance and project management.
               </p>
 
               <div className="pt-1">
@@ -98,19 +40,16 @@ export default function HomeServicesShowcase() {
               </div>
             </div>
 
-            {/* Right 3x3 Clean Icon Grid */}
-            <div className="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-3.5">
-              {showcaseServices.map((svc) => {
-                const Icon = svc.icon;
+            {/* Service directory */}
+            <div className="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+              {servicesData.map((svc) => {
                 return (
                   <Link
-                    key={svc.to}
-                    to={svc.to}
+                    key={svc.id}
+                    to={'/services/' + svc.id}
                     className="flex items-center gap-3 p-3.5 rounded-2xl bg-white/90 hover:bg-white border border-slate-200/70 hover:border-[#D4AF37] shadow-sm hover:shadow-md transition-all duration-200 group"
                   >
-                    <div className="w-10 h-10 rounded-xl bg-[#F4F7FB] group-hover:bg-[#3B0764] text-[#3B0764] group-hover:text-white flex items-center justify-center flex-shrink-0 transition-colors">
-                      <Icon className="w-5 h-5" />
-                    </div>
+                    <img src={svc.heroImage} alt="" loading="lazy" className="h-14 w-16 shrink-0 rounded-xl object-cover" />
                     <span className="text-xs sm:text-[13px] font-bold text-[#1E1B4B] group-hover:text-[#3B0764] leading-snug">
                       {svc.title}
                     </span>

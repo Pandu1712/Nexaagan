@@ -1,3 +1,4 @@
+import { companyData } from './companyData';
 export const privacyPolicyData = {
   title: "Privacy Policy",
   lastUpdated: "December 1, 2026",
@@ -12,7 +13,7 @@ export const privacyPolicyData = {
     },
     {
       heading: "3. How We Use Your Information",
-      text: "We process personal data lawfully in accordance with India's Digital Personal Data Protection Act, 2023 (DPDPA) and the Information Technology Act, 2000. We use your information strictly to respond to consultation and tender inquiries, deliver integrated facility management and engineering services, manage vendor and client relationships, maintain site security, and comply with statutory obligations."
+      text: "We process personal data under applicable Indian law, including the provisions of the Digital Personal Data Protection Act, 2023, the Information Technology Act, 2000 and related rules that are in force and apply to the processing. We use your information strictly to respond to consultation and tender inquiries, deliver integrated facility management and engineering services, manage vendor and client relationships, maintain site security, and comply with statutory obligations."
     },
     {
       heading: "4. Data Sharing & Confidentiality",
@@ -24,7 +25,7 @@ export const privacyPolicyData = {
     },
     {
       heading: "6. Your Rights & Contact",
-      text: "You have the right to request access to, correction of, or erasure of your personal data, and to withdraw consent for non-essential communications at any time. To exercise these rights, please write to our Grievance & Data Protection Desk at info@nexaagen.com or call +91 99 88 33 1575."
+      text: "You have the right to request access to, correction of, or erasure of your personal data, and to withdraw consent for non-essential communications at any time. To exercise these rights, please write to our Grievance & Data Protection Desk at info@nexaagen.com or call/WhatsApp " + companyData.headquarters.phone + (companyData.headquarters.landline ? " (landline " + companyData.headquarters.landline + ")" : "") + "."
     }
   ]
 };
@@ -39,7 +40,7 @@ export const termsConditionsData = {
     },
     {
       heading: "2. Intellectual Property Rights",
-      text: "All content on this website—including text, graphics, NEXAAGEN logos, icons, photographs, service documentation, and interface designs—is the exclusive intellectual property of NEXAAGEN or its licensors and is protected under Indian and international copyright and trademark laws. Unauthorized reproduction, redistribution, or commercial exploitation is prohibited."
+      text: "All content on this website—including text, graphics, NEXAAGEN logos, icons, photographs, service documentation, and interface designs—is the exclusive intellectual property of NEXAAGEN or its licensors and is protected under applicable Indian copyright and trademark laws. Unauthorized reproduction, redistribution, or commercial exploitation is prohibited."
     },
     {
       heading: "3. Permitted Website Use",

@@ -11,13 +11,11 @@ import {
   ArrowRight,
   Building2,
   Heart,
-  Quote,
   MapPin,
   Search,
   ExternalLink,
   ChevronRight,
   TrendingUp,
-  Award,
   Users
 } from 'lucide-react';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
@@ -33,7 +31,7 @@ export default function VisionMission() {
       title: 'Best practices and resilience – Adherence to ISO 10,000 Grade 8 for Biopharma customer',
       image: img.pharmaCleanroom,
       excerpt: 'Delivering spotless sterile cleanroom environments, strict HVAC air handling, and microscopic particulate decontamination for critical vaccine manufacturing.',
-      fullContent: 'Our specialized life sciences team implemented rigorous ISO 14644 and Grade 8 cleanroom sanitation protocols for a global biopharmaceutical manufacturer. With zero downtime and 100% audit pass rates across 18 consecutive regulatory cycles, we ensured life-saving therapies reached patients without delay.'
+      fullContent: 'Our specialized life sciences team implemented rigorous ISO 14644 and Grade 8 cleanroom sanitation protocols for a leading biopharmaceutical manufacturer. With zero downtime and 100% audit pass rates across 18 consecutive regulatory cycles, we ensured life-saving therapies reached patients without delay.'
     },
     {
       id: 'story-2',
@@ -80,12 +78,12 @@ export default function VisionMission() {
   const newsItems = [
     {
       id: 'news-1',
-      title: 'Sixty Years of Global Aviation Services: One Standard, Uncompromising Excellence',
+      title: 'Aviation Services Across India',
       author: 'NEXAAGEN Team',
       date: '24 Aug, 2026',
       image: img.airportApron,
       tag: 'Aviation',
-      excerpt: 'Celebrating decades of world-class terminal operations, PRM mobility assistance, and ground handling across premier international gateways.'
+      excerpt: 'Supporting terminal operations, PRM mobility assistance, and ground handling across premier international gateways.'
     },
     {
       id: 'news-2',
@@ -170,14 +168,7 @@ export default function VisionMission() {
               </div>
             </div>
 
-            <div className="pt-4 space-y-1 border-t border-slate-100">
-              <h4 className="text-base font-heading font-bold text-slate-900">
-                NEXAAGEN Leadership
-              </h4>
-              <p className="text-xs text-slate-500 font-medium">
-                Executive Leadership &amp; Operations Directorate
-              </p>
-            </div>
+            <Link to="/leadership" className="block pt-4 font-semibold text-[#3B0764] underline">Meet our leadership team</Link>
           </div>
         </div>
       </section>
@@ -357,12 +348,12 @@ export default function VisionMission() {
             </h2>
 
             <p className="text-base sm:text-lg font-medium text-slate-800 leading-snug">
-              <span className="font-bold text-slate-900">Best Practices</span> are built on a foundation of good governance and over a century of experience, training, and innovation.
+              <span className="font-bold text-slate-900">Best Practices</span> are built on a foundation of good governance, experienced teams, continuous training and innovation.
             </p>
 
             <div className="space-y-4 text-slate-600 text-sm sm:text-base leading-relaxed font-normal">
               <p>
-                Best Practices are rooted in a ‘safety-first’ approach, adhering to our Code of Conduct and Global Quality, Health, Safety, and Environment (QHSE) policies. This commitment ensures compliance and excellence in practice standards and prioritises colleague and customer wellbeing.
+                Best Practices are rooted in a ‘safety-first’ approach, adhering to our Code of Conduct and Quality, Health, Safety, and Environment (QHSE) policies. This commitment ensures compliance and excellence in practice standards and prioritises colleague and customer wellbeing.
               </p>
               <p>
                 By embedding these values in all projects, focusing on safety, quality, and ethics, we are able to provide consistent and continued services that benefit our customers.
@@ -451,57 +442,14 @@ export default function VisionMission() {
                 Through the delivery of exceptional facilities services, we help our customers achieve outcomes that matter to their people and their organisations.
               </p>
               <p>
-                We help build resilience, optimise productivity and implement best practices that have been evolved and refined over decades – working with you to produce meaningful, measurable outcomes that deliver on KPIs and positively impact your people, places and communities.
+                We help build resilience, optimise productivity and implement best practices – working with you to produce meaningful, measurable outcomes that deliver on KPIs and positively impact your people, places and communities.
               </p>
             </div>
 
             <div className="pt-2">
-              <Link
-                to="/about"
-                className="inline-flex items-center justify-center px-8 py-3.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/25 transition-all duration-300"
-              >
-                <span>Read More on Group CEO’s Best Approach</span>
+              <Link to="/leadership" className="inline-flex items-center justify-center px-8 py-3.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/25 transition-all duration-300">
+                <span>Meet our leadership team</span>
               </Link>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ========================================================================= */}
-      {/* SECTION 10: EXECUTIVE QUOTE WITH HEALTHCARE HAND-WASHING PHOTO (Image 10)  */}
-      {/* ========================================================================= */}
-      <section className="py-3 sm:py-5 container-custom">
-        <div className="relative rounded-3xl overflow-hidden shadow-2xl min-h-[320px] sm:min-h-[360px] flex items-center p-5 sm:p-8 lg:p-10">
-          {/* Background: Healthcare Hand Hygiene Photo */}
-          <img
-            src={img.healthcareWard}
-            alt="Clinical staff working on a hospital ward"
-            className="absolute inset-0 w-full h-full object-cover"
-          />
-          <div className="absolute inset-0 bg-slate-950/40 backdrop-brightness-95 pointer-events-none" />
-
-          {/* Floating White Quote Card on Left */}
-          <div className="relative z-10 max-w-xl bg-white/95 backdrop-blur-md rounded-3xl p-5 sm:p-8 shadow-2xl border border-white/40 space-y-4">
-            <Quote className="w-8 h-8 text-brand-orange opacity-80" />
-
-            <p className="text-slate-800 text-sm sm:text-base lg:text-lg leading-relaxed font-normal">
-              “We’re in the business of outcomes, and the services we provide help deliver the best outcomes for people. That’s our purpose. We make people and places the best they can be, and we do it because we want the people in those places to thrive.”
-            </p>
-
-            <div className="flex items-center space-x-3.5 pt-2 border-t border-slate-100">
-              <img
-                src={img.emblem}
-                alt="Rob Legge"
-                className="w-12 h-12 rounded-full object-cover border-2 border-[#C59B27]"
-              />
-              <div>
-                <h4 className="text-sm font-heading font-bold text-slate-900">
-                  Rob Legge
-                </h4>
-                <p className="text-xs text-slate-500 font-medium">
-                  Group CEO, NEXAAGEN
-                </p>
-              </div>
             </div>
           </div>
         </div>

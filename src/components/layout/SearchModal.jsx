@@ -419,7 +419,7 @@ export default function SearchModal({ isOpen, onClose }) {
     'HVAC & Mechanical',
     'Cleaning & Sanitisation',
     'Commercial',
-    'Net Zero 2035'
+    'Net Zero 2035–2040'
   ];
 
   return (
@@ -616,7 +616,7 @@ export default function SearchModal({ isOpen, onClose }) {
                       </div>
                       <div>
                         <div className="text-xs font-bold text-brand-navy group-hover:text-blue-700">
-                          Explore 8 Sectors
+                          Explore {sectorsData.length} Sectors
                         </div>
                         <div className="text-[11px] text-slate-500">Aviation, Data Centres, Hospitals...</div>
                       </div>

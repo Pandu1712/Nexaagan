@@ -150,7 +150,6 @@ export const img = {
   graduation: unsplash('1541339907198-e08756dedf3f'),
   classroom: unsplash('1577896851231-70ef18881754'),
   emptyClassroom: unsplash('1580582932707-520aed937b7b'),
-  trophy: unsplash('1578269174936-2709b6aeb913'),
   documentReview: unsplash('1454165804606-c3d57bc86b40'),
   foodDonation: unsplash('1593113598332-cd288d649433'),
   conferenceHall: unsplash('1511578314322-379afb476865'),

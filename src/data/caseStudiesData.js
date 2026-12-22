@@ -1,13 +1,13 @@
 import { img } from './imageLibrary';
 export const caseStudiesData = [
   {
-    id: "cs-heathrow-t5",
-    title: "Terminal 5 Airside Facilities & Critical Baggage Engineering",
+    id: "cs-airport-terminal",
+    title: "Airport Terminal Airside Facilities & Critical Baggage Engineering",
     client: "Metropolitan International Airport Hub",
     sector: "Aviation & Transport Hubs",
     sectorId: "aviation",
     image: img.aircraftSunset,
-    summary: "Consolidating 14 fragmented service contracts into a single integrated facility management framework across a 350,000 m² global transit hub.",
+    summary: "Consolidating 14 fragmented service contracts into a single integrated facility management framework across a 350,000 m² major transit hub.",
     challenge: "Managing over 30 million annual passengers while contending with aging baggage conveyor drives, peak-hour restroom bottlenecks, and stringent civil aviation security clearances across 1,200 on-site personnel.",
     solution: "NEXAAGEN deployed a 24/7 dedicated engineering and hygiene command centre, integrated wireless IoT washroom footfall sensors, and introduced autonomous robotic floor scrubbers operating safely amidst crowded concourses.",
     metrics: [
@@ -41,7 +41,7 @@ export const caseStudiesData = [
   {
     id: "cs-equicloud-dc",
     title: "Tier IV 80MW Hyperscale Data Centre Critical Operations",
-    client: "EquiCloud Global Infrastructure",
+    client: "EquiCloud Infrastructure",
     sector: "Mission Critical Data Centres",
     sectorId: "data-centres",
     image: img.serverRacks,
@@ -51,11 +51,10 @@ export const caseStudiesData = [
     metrics: [
       { value: "100.00%", label: "SLA Electrical & Thermal Uptime" },
       { value: "1.18", label: "Power Usage Effectiveness (PUE)" },
-      { value: "0", label: "Safety Incidents Across 750k Hours" },
-      { value: "Tier IV", label: "Gold Operations Award Retained" }
+      { value: "0", label: "Safety Incidents Across 750k Hours" }
     ],
     quote: "In our industry, downtime costs millions per minute. NEXAAGEN has executed without a single flaw for five straight years.",
-    quoteAuthor: "VP of Global Data Centre Operations"
+    quoteAuthor: "Head of Data Centre Operations"
   },
   {
     id: "cs-metropolitan-health",
@@ -69,7 +68,7 @@ export const caseStudiesData = [
     solution: "Introduction of hydrogen peroxide vapor terminal decontamination between surgeries, dedicated Authorised Persons (AP) for medical gases, and dietician-approved patient culinary carts.",
     metrics: [
       { value: "58%", label: "Drop in Environmental Infection Vectors" },
-      { value: "100%", label: "Care Quality Commission Hygiene Pass" },
+      { value: "100%", label: "Hospital Infection Control Audit Pass" },
       { value: "<25 min", label: "Emergency Operating Theatre Turnaround" },
       { value: "94%", label: "Patient Dining Experience Rating" }
     ],
@@ -93,7 +92,7 @@ export const caseStudiesData = [
       { value: "18%", label: "Reduction in Tooling Changeover Times" }
     ],
     quote: "NEXAAGEN’s engineers understand the precision manufacturing realities of next-generation battery technologies.",
-    quoteAuthor: "VP of Global Manufacturing"
+    quoteAuthor: "Head of Manufacturing Operations"
   }
 ];
 

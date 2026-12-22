@@ -1,3 +1,4 @@
+import { indiaMetrics } from '../data/visionMetricsData';
 import React, { useState, useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Building2, CheckCircle2, ShieldCheck, Search, X } from 'lucide-react';
@@ -5,7 +6,6 @@ import { sectorsData } from '../data/sectorsData';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
 import PageHero from '../components/layout/PageHero';
 import SectionTitle from '../components/common/SectionTitle';
-import AnimatedCounter from '../components/common/AnimatedCounter';
 import MarketShiftSection from '../components/sections/MarketShiftSection';
 import sectorCommercialImg from '../assets/hero/hero-slide-1.jpg';
 
@@ -36,17 +36,13 @@ export default function Sectors() {
       {/* Signature Enterprise Hero with Premium Photography & Floating Card */}
       <PageHero
         badge="Specialized Industry Practices"
-        badgeLinkText="Explore 8 sectors"
+        badgeLinkText={`Explore ${sectorsData.length} sectors`}
         badgeLinkUrl="#sectors-grid"
         title="Tailored Facilities Management Across Mission-Critical Sectors"
-        description="From international aviation terminals and acute healthcare hospitals to Tier IV data centres and Grade-A commercial towers, NEXAAGEN delivers specialized compliance, vetted engineering, and operational resilience."
+        description="Our priority sectors are Pharma, Hospitals and Hotel Industry. Explore facility management and workforce support for each industry."
         image={sectorCommercialImg}
-        imageAlt="International Enterprise Sector Commercial Infrastructure"
-        stats={[
-          { value: "8+", label: "Specialist Sectors" },
-          { value: "25+", label: "Managed Sites" },
-          { value: "99.98%", label: "SLA Adherence" }
-        ]}
+        imageAlt="Commercial facilities in India"
+        stats={indiaMetrics}
         primaryCta={{
           text: "Consult Sector Specialists",
           url: "#contact-form",
@@ -58,7 +54,7 @@ export default function Sectors() {
       <section id="sectors-grid" className="section-padding bg-transparent">
         <div className="container-custom">
           <SectionTitle
-            badge="Global Verticals"
+            badge="Industries in India"
             title="Explore Our Core Sector Capabilities"
             subtitle="Select a sector below to explore tailored engineering solutions, specialized hygiene protocols, ESG roadmaps, and verified case studies."
             align="left"
@@ -70,13 +66,13 @@ export default function Sectors() {
                 No sectors found matching "{searchQuery}"
               </p>
               <p className="text-xs text-slate-500 mb-4">
-                Try searching for "Aviation", "Data Centres", "Hospitality", "Manufacturing", or "Healthcare".
+                Try searching for "Aviation", "Data Centres", "Hotel Industry", "Manufacturing", or "Healthcare".
               </p>
               <button
                 onClick={() => setSearchQuery('')}
                 className="text-xs bg-brand-orange text-white px-4 py-2 rounded-xl font-bold hover:bg-brand-orange-light transition-all shadow-sm"
               >
-                Reset filter to view all 8 sectors
+                Reset filter to view all {sectorsData.length} sectors
               </button>
             </div>
           ) : (
@@ -114,19 +110,6 @@ export default function Sectors() {
                         {sector.overview}
                       </p>
 
-                      {/* Stats or Benefits */}
-                      {sector.stats && (
-                        <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 py-2 border-y border-slate-200/60">
-                          {sector.stats.map((st, sIdx) => (
-                            <div key={sIdx}>
-                              <div className="text-xl font-heading font-bold text-brand-orange">
-                                <AnimatedCounter value={st.value} />
-                              </div>
-                              <div className="text-[11px] text-slate-500 line-clamp-1">{st.label}</div>
-                            </div>
-                          ))}
-                        </div>
-                      )}
 
                       <div className="pt-2 flex flex-wrap gap-4">
                         <Link

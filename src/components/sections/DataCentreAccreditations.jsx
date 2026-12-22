@@ -76,7 +76,7 @@ export default function DataCentreAccreditations() {
             Proven, Trusted, Accredited
           </h2>
           <p className="text-slate-600 text-xs sm:text-sm lg:text-base font-normal leading-relaxed max-w-4xl">
-            Certified to the highest international standards, our teams deliver consistent, safe, and compliant operations across all data centre environments. Every process is verified through independent audits and governed by accredited management systems.
+            Our teams follow site procedures and applicable Indian safety and operating requirements for data centres.
           </p>
         </div>
       </div>

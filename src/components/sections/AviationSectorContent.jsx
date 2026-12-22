@@ -48,7 +48,7 @@ export default function AviationSectorContent() {
     {
       title: 'Best Practices for Aviation',
       content:
-        'Enforcing uncompromising global aviation compliance aligned with ICAO, DGCA, FAA, and BCAS security standards. Every team member undergoes exhaustive background checks and certified airside safety drills, ensuring strict regulatory adherence.',
+        'Enforcing uncompromising pan-India aviation compliance aligned with ICAO, DGCA, FAA, and BCAS security standards. Every team member undergoes exhaustive background checks and certified airside safety drills, ensuring strict regulatory adherence.',
     },
     {
       title: 'Best Resilience for Aviation',
@@ -120,7 +120,7 @@ export default function AviationSectorContent() {
       id: 'av-faq-6',
       question: 'How does NEXAAGEN maintain consistent service standards across different airports and regions?',
       answer:
-        'Through our global standard operating procedures, ISO 9001 quality management systems, digital audit apps, and centralized KPI performance dashboards, we deliver consistent, audited world-class service across every aviation hub we serve.',
+        'Through our standard operating procedures, ISO 9001 quality management systems, digital audit apps, and centralized KPI performance dashboards, we deliver consistent, audited, high-quality service across every aviation hub we serve.',
     },
   ];
 
@@ -169,7 +169,7 @@ export default function AviationSectorContent() {
             </h2>
 
             <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
-              NEXAAGEN provides facilities services for airlines and airports, including engineering services, cleaning, project management, energy management, airfield marking solutions, operations and maintenance of baggage belt systems and scanning systems and concierge support. Our services ensure a seamless, secure, and comfortable experience for passengers and colleagues, from check-in to boarding, across global aviation hubs.
+              NEXAAGEN provides facilities services for airlines and airports, including engineering services, cleaning, project management, energy management, airfield marking solutions, operations and maintenance of baggage belt systems and scanning systems and concierge support. Our services ensure a seamless, secure, and comfortable experience for passengers and colleagues, from check-in to boarding, across pan-India aviation hubs.
             </p>
 
             {/* 5 Bullet Points with Signature Red/Orange Checkmark Badges */}
@@ -538,7 +538,7 @@ export default function AviationSectorContent() {
               NEXAAGEN customer stories
             </h2>
             <p className="text-slate-500 text-sm sm:text-base">
-              Discover how our integrated aviation and infrastructure services deliver proven operational excellence worldwide.
+              Discover how our integrated aviation and infrastructure services deliver proven operational excellence.
             </p>
           </div>
 

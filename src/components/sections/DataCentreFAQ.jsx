@@ -32,8 +32,8 @@ export default function DataCentreFAQ() {
     },
     {
       id: 'faq-4',
-      question: 'How many data centres does NEXAAGEN support globally?',
-      answer: 'NEXAAGEN currently manages facilities and critical engineering across more than 100 data centres worldwide. Our portfolio spans hyperscale cloud campuses, colocation provider facilities, and enterprise edge sites, maintaining an unblemished 100.000% operational uptime record across more than 3 million square feet of technical white space.',
+      question: 'How many data centres does NEXAAGEN support?',
+      answer: 'NEXAAGEN currently manages facilities and critical engineering across more than 100 data centres. Our portfolio spans hyperscale cloud campuses, colocation provider facilities, and enterprise edge sites, maintaining an unblemished 100.000% operational uptime record across more than 3 million square feet of technical white space.',
     },
   ];
 
@@ -56,7 +56,7 @@ export default function DataCentreFAQ() {
     {
       id: 'faq-8',
       question: 'How does NEXAAGEN maintain consistent standards across data centres in different regions?',
-      answer: 'We enforce a unified Global Operating Framework governed by ISO 9001, ISO 14001, ISO 45001, and ISO 27001 certified management systems. Centralized compliance dashboards, standardized Standard Operating Procedures (SOPs), and regular third-party audits ensure identical engineering excellence, governance, and safety benchmarks across every geography.',
+      answer: 'We enforce a unified Operating Framework governed by ISO 9001, ISO 14001, ISO 45001, and ISO 27001 certified management systems. Centralized compliance dashboards, standardized Standard Operating Procedures (SOPs), and regular third-party audits ensure identical engineering excellence, governance, and safety benchmarks across every geography.',
     },
   ];
 

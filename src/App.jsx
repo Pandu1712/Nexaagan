@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react';
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import Navbar from './components/layout/Navbar';
 import Footer from './components/layout/Footer';
 import BackToTop from './components/layout/BackToTop';
@@ -34,13 +34,10 @@ import Policies from './pages/Policies';
 import Foundation from './pages/Foundation';
 import PeopleIntoWork from './pages/PeopleIntoWork';
 import VisionMission from './pages/VisionMission';
-import OurColleagues from './pages/OurColleagues';
 import LeadershipTeams from './pages/LeadershipTeams';
 import TrueValues from './pages/TrueValues';
-import AwardsRecognition from './pages/AwardsRecognition';
 import Careers from './pages/Careers';
 import IndiaOfficeLocations from './pages/IndiaOfficeLocations';
-import GlobalLocations from './pages/GlobalLocations';
 import HistoryHeritage from './pages/HistoryHeritage';
 import OurBrands from './pages/OurBrands';
 import Accreditations from './pages/Accreditations';
@@ -149,10 +146,11 @@ export default function App() {
             <Route path="/esg/vision-mission" element={<VisionMission />} />
             <Route path="/about/vision-mission" element={<VisionMission />} />
             <Route path="/vision-and-mission" element={<VisionMission />} />
-            <Route path="/our-colleagues" element={<OurColleagues />} />
-            <Route path="/our-frontline-colleagues" element={<OurColleagues />} />
-            <Route path="/about/our-colleagues" element={<OurColleagues />} />
-            <Route path="/about/our-frontline-colleagues" element={<OurColleagues />} />
+            <Route path="/career-location" element={<Careers locationFirst />} />
+            <Route path="/our-colleagues" element={<Navigate to="/career-location" replace />} />
+            <Route path="/our-frontline-colleagues" element={<Navigate to="/career-location" replace />} />
+            <Route path="/about/our-colleagues" element={<Navigate to="/career-location" replace />} />
+            <Route path="/about/our-frontline-colleagues" element={<Navigate to="/career-location" replace />} />
             <Route path="/leadership-teams" element={<LeadershipTeams />} />
             <Route path="/leadership" element={<LeadershipTeams />} />
             <Route path="/about/leadership-teams" element={<LeadershipTeams />} />
@@ -161,12 +159,6 @@ export default function App() {
             <Route path="/values" element={<TrueValues />} />
             <Route path="/about/true-values" element={<TrueValues />} />
             <Route path="/about/values" element={<TrueValues />} />
-            <Route path="/awards-recognition" element={<AwardsRecognition />} />
-            <Route path="/awards" element={<AwardsRecognition />} />
-            <Route path="/service-awards" element={<AwardsRecognition />} />
-            <Route path="/about/awards-recognition" element={<AwardsRecognition />} />
-            <Route path="/about/service-awards" element={<AwardsRecognition />} />
-            <Route path="/about/awards" element={<AwardsRecognition />} />
             <Route path="/careers" element={<Careers />} />
             <Route path="/about/careers" element={<Careers />} />
             <Route path="/jobs" element={<Careers />} />
@@ -174,11 +166,11 @@ export default function App() {
             <Route path="/office-locations" element={<IndiaOfficeLocations />} />
             <Route path="/about/india-office-locations" element={<IndiaOfficeLocations />} />
             <Route path="/about/office-locations" element={<IndiaOfficeLocations />} />
-            <Route path="/global-locations" element={<GlobalLocations />} />
-            <Route path="/locations" element={<GlobalLocations />} />
-            <Route path="/about/global-locations" element={<GlobalLocations />} />
-            <Route path="/about/locations" element={<GlobalLocations />} />
-            <Route path="/in/locations" element={<GlobalLocations />} />
+            <Route path="/global-locations" element={<IndiaOfficeLocations />} />
+            <Route path="/locations" element={<IndiaOfficeLocations />} />
+            <Route path="/about/global-locations" element={<IndiaOfficeLocations />} />
+            <Route path="/about/locations" element={<IndiaOfficeLocations />} />
+            <Route path="/in/locations" element={<IndiaOfficeLocations />} />
             <Route path="/history-and-heritage" element={<HistoryHeritage />} />
             <Route path="/history-heritage" element={<HistoryHeritage />} />
             <Route path="/history" element={<HistoryHeritage />} />

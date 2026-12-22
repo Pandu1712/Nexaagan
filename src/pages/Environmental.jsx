@@ -1,3 +1,4 @@
+import ESGMetrics from '../components/sections/ESGMetrics';
 import React from 'react';
 import { Link } from 'react-router-dom';
 import {
@@ -5,7 +6,7 @@ import {
   Leaf,
   Globe2,
   Zap,
-  Award,
+  ClipboardCheck,
   Recycle,
   Droplets,
   Sun,
@@ -22,11 +23,11 @@ import gardenImg from '../assets/sectors/education-garden-sustainable.jpg';
 const netZeroScopes = [
   {
     scope: 'Scope 1',
-    text: 'Direct emissions from site equipment, backup generators, and service vehicles we operate.',
+    text: 'Direct emissions from equipment and vehicles we control, including generator fuel and refrigerant leaks.',
   },
   {
     scope: 'Scope 2',
-    text: 'Indirect emissions from purchased electricity, HVAC cooling, and utility loads.',
+    text: 'Indirect emissions from purchased electricity, heating, steam and cooling.',
   },
   {
     scope: 'Scope 3',
@@ -35,10 +36,10 @@ const netZeroScopes = [
 ];
 
 const milestones = [
-  'Transitioning India regional offices and hubs toward 100% renewable power.',
-  'Phasing in electric and low-emission utility vehicles across urban clusters by 2034.',
-  '70% reduction in direct Scope 1 operational emissions by 2030.',
-  'Aligning key consumables and equipment suppliers with Science-Based Targets (SBTs).',
+  'Baseline phase — define the sites and activities we control, collect utility and fuel records, and assess material supplier emissions.',
+  'By 2030 — set interim reduction targets against the verified base year. Prioritise efficient cooling, LED lighting, refrigerant leak prevention and lower-emission service vehicles.',
+  '2030–2035 — expand rooftop solar and renewable power procurement where feasible. Work with suppliers to reduce packaging, transport emissions and waste.',
+  '2035–2040 — aim for net zero across all three scopes through deep emissions cuts. Plan durable carbon removal for residual emissions only.',
 ];
 
 const resourceSteps = [
@@ -50,24 +51,24 @@ const resourceSteps = [
 
 const outcomes = [
   {
-    icon: Award,
+    icon: ClipboardCheck,
     title: 'Solar-Powered Site Operations',
     text: 'Deploying rooftop solar and energy telemetry to lower grid dependence across managed industrial and commercial campuses.',
   },
   {
     icon: Sun,
-    title: 'Zero-Landfill Waste Audits',
+    title: 'Waste diversion reviews',
     text: 'Structured waste-stream tracking and recycling partnerships helping regulated facilities cut landfill disposal.',
   },
   {
     icon: Recycle,
     title: 'Green Chemical Standardisation',
-    text: 'Replacing harsh solvents with eco-certified, low-VOC formulations across pharma, healthcare, and hospitality sites.',
+    text: 'Replacing harsh solvents with eco-certified, low-VOC formulations at pharmaceutical plants, hospitals and hotels.',
   },
   {
     icon: Building2,
     title: 'HVAC & Water Efficiency',
-    text: 'Preventive MEP tuning and water-saving retrofits delivering measurable kWh and kilolitre reductions.',
+    text: 'Preventive MEP tuning and water-saving retrofits with savings measured in kWh and kilolitres.',
   },
 ];
 
@@ -104,7 +105,7 @@ export default function Environmental() {
             </h1>
 
             <p className="text-xs sm:text-sm text-[#4C2A69] leading-relaxed font-normal">
-              With 150+ colleagues across Hyderabad, we embed energy efficiency, waste reduction, and safer chemistry into every facility we manage.
+              Across India, our teams prioritise energy efficiency, waste reduction, and safer chemistry into every facility we manage.
             </p>
 
             <div className="pt-1 flex flex-wrap gap-2.5">
@@ -112,7 +113,7 @@ export default function Environmental() {
                 href="#net-zero-2040"
                 className="inline-flex items-center px-4 sm:px-5 py-2 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#F3E2B8] to-[#D4AF37] hover:from-[#E5C158] hover:to-[#B8860B] shadow-md transition-all group"
               >
-                <span>2035 / 2040 Net Zero</span>
+                <span>Net Zero 2035–2040</span>
                 <ArrowRight className="w-3.5 h-3.5 ml-1.5 group-hover:translate-x-1 transition-transform" />
               </a>
               <a
@@ -136,11 +137,11 @@ export default function Environmental() {
             </div>
 
             <h2 className="text-2xl sm:text-3xl font-heading font-bold text-[#3B0764] tracking-tight leading-tight">
-              Net Zero 2035–2040 roadmap
+              Net Zero 2035–2040 Roadmap
             </h2>
 
             <p className="text-sm sm:text-base text-[#4C2A69] leading-relaxed font-normal">
-              NEXAAGEN commits to measurable decarbonisation across our Indian operations and client campuses, covering all three emission scopes:
+              Our ambition is to reach net zero between 2035 and 2040. We plan to measure emissions from our operations in India and our value chain, separating our inventory from savings at client sites.
             </p>
 
             <ul className="space-y-2.5">
@@ -193,14 +194,14 @@ export default function Environmental() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#240046]/70 via-transparent to-transparent" />
               <div className="absolute bottom-4 left-4 right-4 p-3.5 rounded-2xl bg-white/95 backdrop-blur-md text-xs text-[#3B0764] font-semibold shadow-md">
-                Expanding clean energy &amp; carbon-reduction discipline aligned with the Paris Agreement.
+                Clean energy expansion and carbon reduction
               </div>
             </div>
           </div>
 
           <div className="lg:col-span-7 order-1 lg:order-2 flex flex-col justify-center space-y-4">
             <h3 className="text-xl sm:text-2xl font-heading font-bold text-[#3B0764]">
-              Key decarbonisation milestones
+              Proposed decarbonisation milestones
             </h3>
 
             <ul className="space-y-2.5">
@@ -213,15 +214,15 @@ export default function Environmental() {
             </ul>
 
             <p className="text-xs sm:text-sm text-[#4C2A69] bg-[#F3EAF3] rounded-2xl p-4 leading-relaxed">
-              Our roadmap aligns with{' '}
-              <span className="font-bold text-[#3B0764] underline decoration-[#D4AF37] decoration-2 underline-offset-2">
-                Science-Based Targets (SBTi)
-              </span>{' '}
-              and Paris Agreement goals—giving clients auditable ESG metrics for regulatory reporting.
+              The <a className="font-semibold underline" href="https://unfccc.int/process-and-meetings/the-paris-agreement">Paris Agreement</a> aims to keep warming well below 2°C and pursue 1.5°C above pre-industrial levels. We use the 1.5°C ambition to guide our reduction plans.
+              <br /><br />
+              We aim to follow the <a className="font-semibold underline" href="https://sciencebasedtargets.org/corporate-net-zero">Science Based Targets initiative (SBTi)</a> by measuring all three scopes, setting near-term and long-term targets and tracking progress annually. SBTi validation is a separate review. NEXAAGEN does not claim validated targets.
             </p>
           </div>
         </div>
       </section>
+
+      <ESGMetrics />
 
       {/* SECTION 4: PROTECTING NATURAL RESOURCES */}
       <section id="natural-resources" className="py-4 sm:py-6 container-custom">
@@ -301,11 +302,11 @@ export default function Environmental() {
         <div className="space-y-5">
           <div className="space-y-1.5">
             <span className="inline-flex items-center space-x-2 text-xs font-bold uppercase tracking-wider text-[#B8860B]">
-              <Award className="w-4 h-4" />
+              <ClipboardCheck className="w-4 h-4" />
               <span>Operational Outcomes</span>
             </span>
             <h2 className="text-2xl sm:text-3xl font-heading font-bold text-[#3B0764] tracking-tight leading-tight">
-              Environmental action and outcomes
+              Planned environmental initiatives
             </h2>
           </div>
 

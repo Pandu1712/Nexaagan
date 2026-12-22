@@ -1,233 +1,78 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { 
-  MapPin, 
-  Phone, 
-  Mail, 
-  Building2, 
-  Search, 
-  Navigation, 
-  Copy, 
-  Check, 
-  ExternalLink,
-  Globe2,
-  ArrowRight
-} from 'lucide-react';
+import { MapPin, Search } from 'lucide-react';
+import { companyData } from '../data/companyData';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
-import indiaLocationsHeroImg from '../assets/sectors/sector-commercial.jpg';
+import PageHero from '../components/layout/PageHero';
+import ContactNumbers from '../components/common/ContactNumbers';
+import workplace from '../assets/sectors/sector-commercial.jpg';
+
+const { operatingLocations, headquarters } = companyData;
 
 export default function IndiaOfficeLocations() {
-  const [searchQuery, setSearchQuery] = useState('');
-  const [copiedId, setCopiedId] = useState(null);
-
-  // Hyderabad Head Office Location
-  const locations = [
-    {
-      id: 'head-office',
-      city: 'Head Office (Hyderabad)',
-      state: 'Telangana',
-      address: '#411, Flat No:201, Shree Nivasam, Mathrusri Nagar, Near Miyapur Metro Station, Miyapur, Hyderabad 500 049',
-      phone: '+91 99 88 33 1575',
-      email: 'info@nexaagen.com',
-      isHQ: true
-    }
-  ];
-
-  const filteredLocations = locations.filter((loc) => {
-    const q = searchQuery.toLowerCase();
-    return (
-      loc.city.toLowerCase().includes(q) ||
-      loc.state.toLowerCase().includes(q) ||
-      loc.address.toLowerCase().includes(q)
-    );
-  });
-
-  const handleCopy = (id, text) => {
-    navigator.clipboard.writeText(text);
-    setCopiedId(id);
-    setTimeout(() => setCopiedId(null), 2000);
-  };
+  const [search, setSearch] = useState('');
+  const query = search.trim().toLowerCase().replace(/[\s-]+/g, '');
+  const matches = operatingLocations.filter(({ city, state, alias, region }) =>
+    [city, state, alias, region, 'Pan-India'].some(value =>
+      value && value.toLowerCase().replace(/[\s-]+/g, '').includes(query)
+    )
+  );
 
   return (
-    <div className="w-full flex flex-col flex-1 bg-transparent text-slate-900 font-sans overflow-hidden">
-      {/* Breadcrumbs */}
-      <Breadcrumbs
-        items={[
-          { label: 'About Us', link: '/about' },
-          { label: 'India Office Locations' }
-        ]}
+    <>
+      <Breadcrumbs items={[{ label: 'About Us', link: '/about' }, { label: 'Pan-India Presence' }]} />
+      <PageHero
+        title="Pan-India Presence"
+        badge={`${operatingLocations.length} operating cities`}
+        description="Our teams deliver facility management services across India. Our Hyderabad head office coordinates enquiries for all operating locations."
+        image={workplace}
+        imageAlt="Commercial workplace"
       />
-
-      {/* ========================================================================= */}
-      {/* SECTION 1: HERO - INDIA LOCATIONS BANNER                                  */}
-      {/* ========================================================================= */}
-      <section className="py-2 sm:py-3 container-custom">
-        <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden min-h-[240px] sm:min-h-[280px] flex items-center p-4 sm:p-6 shadow-lg bg-[#3B0764]">
-          <div className="absolute inset-0 z-0">
-            <img
-              src={indiaLocationsHeroImg}
-              alt="NEXAAGEN India Office Locations"
-              className="w-full h-full object-cover object-center"
-            />
-            <div className="absolute inset-0 bg-gradient-to-r from-[#240046]/80 via-[#3B0764]/45 to-transparent" />
+      <section className="container-custom py-9">
+        <div className="mb-6 flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <h2 className="font-heading text-2xl font-bold text-[#240046]">Operating locations</h2>
+            <p aria-live="polite" className="text-sm text-slate-600">Showing {matches.length} of {operatingLocations.length} cities</p>
           </div>
-
-          <div className="relative z-10 bg-white/95 backdrop-blur-md rounded-2xl p-5 sm:p-6 max-w-lg shadow-xl space-y-2.5 text-left">
-            <span className="inline-flex items-center px-3 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-[#F5E7C6] text-[#3B0764]">
-              Hyderabad Headquarters
-            </span>
-            <h1 className="text-xl sm:text-2xl lg:text-3xl font-heading font-extrabold text-[#3B0764] tracking-tight leading-tight">
-              Hyderabad Location
-            </h1>
-            <p className="text-xs sm:text-sm text-[#4C2A69] leading-relaxed font-normal">
-              Anchored by our Hyderabad corporate headquarters delivering compliant integrated facilities services.
-            </p>
-          </div>
+          <label className="relative w-full sm:w-80">
+            <Search className="absolute left-4 top-3 h-5 w-5 text-slate-500" aria-hidden="true" />
+            <input type="search" value={search} onChange={event => setSearch(event.target.value)}
+              aria-label="Search by city, region or state" placeholder="City, region or state"
+              className="w-full rounded-full border border-slate-300 py-2.5 pl-12 pr-4" />
+          </label>
         </div>
-      </section>
-
-      {/* ========================================================================= */}
-      {/* SECTION 2: 14 LOCATIONS GRID (Screenshots 1, 2, 3, 4)                     */}
-      {/* ========================================================================= */}
-      <section className="py-3 sm:py-5 container-custom">
-        {/* Quick Search & Count Filter */}
-        <div className="flex flex-col sm:flex-row items-center justify-between gap-3 mb-4 sm:mb-6">
-          <div className="relative w-full sm:w-80">
-            <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400" />
-            <input
-              type="text"
-              placeholder="Filter by city, state or PIN..."
-              value={searchQuery}
-              onChange={(e) => setSearchQuery(e.target.value)}
-              className="w-full pl-10 pr-4 py-2 rounded-full border border-slate-200 text-xs sm:text-sm focus:outline-none focus:border-brand-orange focus:ring-1 focus:ring-brand-orange bg-slate-50/50"
-            />
-          </div>
-
-          <div className="text-xs text-slate-500 font-medium">
-            Showing <span className="font-bold text-slate-800">{filteredLocations.length}</span> of {locations.length} Hyderabad office
-          </div>
-        </div>
-
-        {/* 3-Column Grid matching Screenshot exactly */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
-          {filteredLocations.map((loc) => (
-            <div
-              key={loc.id}
-              className="bg-[#FAF8F5] rounded-3xl p-5 sm:p-6 border border-slate-100/90 shadow-sm hover:shadow-md hover:border-amber-200 transition-all duration-300 flex flex-col justify-between space-y-4 group"
-            >
-              <div>
-                {/* Header: City Name */}
-                <div className="flex items-center justify-between mb-4">
-                  <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight group-hover:text-brand-orange transition-colors">
-                    {loc.city}
-                  </h2>
-                  {loc.isHQ && (
-                    <span className="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-brand-orange text-white uppercase tracking-wider shadow-sm">
-                      National HQ
-                    </span>
-                  )}
-                </div>
-
-                {/* 1. Address Block */}
-                <div className="space-y-1.5 mb-4">
-                  <div className="flex items-center space-x-1.5 text-xs font-semibold text-brand-orange">
-                    <MapPin className="w-3.5 h-3.5" />
-                    <span>Address</span>
-                  </div>
-                  <p className="text-xs sm:text-[13px] text-slate-600 leading-relaxed font-normal">
-                    {loc.address}
-                  </p>
-                </div>
-
-                {/* 2. Telephone Number Block */}
-                <div className="space-y-1.5 mb-4">
-                  <div className="flex items-center space-x-1.5 text-xs font-semibold text-brand-orange">
-                    <Phone className="w-3.5 h-3.5" />
-                    <span>Telephone Number</span>
-                  </div>
-                  <a
-                    href={`tel:${loc.phone.replace(/\s+/g, '')}`}
-                    className="text-xs sm:text-[13px] text-slate-700 hover:text-brand-orange font-medium block transition-colors"
-                  >
-                    {loc.phone}
-                  </a>
-                </div>
-
-                {/* 3. Email Block */}
-                <div className="space-y-1.5">
-                  <div className="flex items-center space-x-1.5 text-xs font-semibold text-brand-orange">
-                    <Mail className="w-3.5 h-3.5" />
-                    <span>Email</span>
-                  </div>
-                  <a
-                    href={`mailto:${loc.email}`}
-                    className="text-xs sm:text-[13px] text-slate-700 hover:text-brand-orange font-medium block transition-colors"
-                  >
-                    {loc.email}
-                  </a>
-                </div>
-              </div>
-
-              {/* Action Buttons Bar */}
-              <div className="pt-4 border-t border-slate-200/60 flex items-center justify-between text-xs">
-                <button
-                  onClick={() => handleCopy(loc.id, loc.address)}
-                  className="inline-flex items-center gap-1 text-slate-500 hover:text-slate-800 transition-colors font-medium"
-                  title="Copy address"
-                >
-                  {copiedId === loc.id ? (
-                    <>
-                      <Check className="w-3.5 h-3.5 text-green-600" />
-                      <span className="text-green-600">Copied!</span>
-                    </>
-                  ) : (
-                    <>
-                      <Copy className="w-3.5 h-3.5" />
-                      <span>Copy Address</span>
-                    </>
-                  )}
-                </button>
-
-                <a
-                  href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(loc.address)}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 text-brand-orange hover:underline font-semibold"
-                >
-                  <span>Open Maps</span>
-                  <ExternalLink className="w-3 h-3" />
-                </a>
-              </div>
-            </div>
+        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {matches.map(({ city, state, region, isHQ }) => (
+            <li key={city} className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+              <MapPin className="mb-3 h-5 w-5 text-[#805D12]" aria-hidden="true" />
+              <p className="text-xs font-semibold text-[#805D12]">{region}</p>
+              <h3 className="font-heading text-xl font-bold text-[#3B0764]">{city}</h3>
+              <p className="mt-1 text-sm text-slate-600">{state}{isHQ && ' · Head office'}</p>
+            </li>
           ))}
-        </div>
-      </section>
-
-      {/* ========================================================================= */}
-      {/* SECTION 3: NATIONWIDE OPERATIONS SUPPORT BANNER                           */}
-      {/* ========================================================================= */}
-      <section className="py-3 sm:py-5 container-custom">
-        <div className="relative rounded-[32px] sm:rounded-[36px] bg-gradient-to-r from-slate-900 to-[#240046] p-6 sm:p-8 lg:p-10 text-white flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl">
-          <div className="space-y-2 max-w-xl">
-            <h3 className="text-xl sm:text-2xl lg:text-3xl font-heading font-extrabold tracking-tight">
-              Looking for facilities services for your facility?
-            </h3>
-            <p className="text-slate-300 text-xs sm:text-sm leading-relaxed font-normal">
-              Whether you need integrated facilities management, critical data centre engineering, technical cleaning, or manned security across multiple states in India, our national delivery engine is ready to assist.
-            </p>
+        </ul>
+        {!matches.length && <p>No matching city found. <button className="underline" onClick={() => setSearch('')}>Show all locations</button></p>}
+        <div className="mt-8 grid gap-6 rounded-3xl bg-[#240046] p-7 text-white md:grid-cols-2">
+          <div>
+            <h2 className="font-heading text-2xl font-bold">Hyderabad head office</h2>
+            <p className="my-3 max-w-md">{headquarters.city}, {headquarters.country}</p>
           </div>
-
-          <div className="shrink-0 flex flex-col sm:flex-row items-center gap-3">
-            <Link
-              to="/contact"
-              className="inline-flex items-center justify-center px-7 py-2.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/30 hover:scale-105 transition-all duration-300"
-            >
-              <span>Contact Us Today</span>
-            </Link>
+          <div className="flex flex-col items-start gap-3">
+            <h3 className="text-lg font-bold">Enquiries for all cities</h3>
+            <ContactNumbers
+              className="flex flex-col gap-y-2"
+              linkClassName="hover:text-[#F3E2B8] transition-colors"
+              iconClassName="w-4 h-4 text-[#F3E2B8]"
+              labelClassName="text-white/70"
+            />
+            <a href={`mailto:${headquarters.email}`}>{headquarters.email}</a>
+            <div className="flex flex-wrap gap-5 text-[#F3E2B8]">
+              <Link className="underline" to="/contact">Request services</Link>
+              <Link className="underline" to="/career-location">Career enquiries</Link>
+            </div>
           </div>
         </div>
       </section>
-    </div>
+    </>
   );
 }
-

@@ -21,7 +21,7 @@ export default function DataCentreSolutionsTabs() {
         },
         {
           label: 'Proven Experience',
-          text: 'Supporting more than 100 data centres globally with Tier III/IV operational standards.',
+          text: 'Supporting more than 100 data centres with Tier III/IV operational standards.',
         },
         {
           label: 'In-House Expertise',
@@ -156,7 +156,7 @@ export default function DataCentreSolutionsTabs() {
       line1: 'Energy',
       line2: 'Management',
       title: 'Decarbonisation, Heat Recovery & Energy Efficiency',
-      subtitle: 'Empowering data center operators to hit aggressive Net Zero 2035 targets through renewable microgrids and circular waste-heat recovery.',
+      subtitle: 'Empowering data center operators to hit aggressive Net Zero 2035–2040 targets through renewable microgrids and circular waste-heat recovery.',
       image: '/assets/library/photo-1451187580459-43490279c0fa.jpg',
       bullets: [
         {

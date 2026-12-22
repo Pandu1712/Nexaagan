@@ -1,4 +1,4 @@
-// NEXAAGEN International B2B Corporate Design System Tokens
+// NEXAAGEN Pan-India B2B Corporate Design System Tokens
 // Palette: Royal Purple (#3B0764), Pure White (#FFFFFF), Antique Gold Accent (#A8771F)
 
 export const COLORS = {

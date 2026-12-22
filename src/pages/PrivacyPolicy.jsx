@@ -1,3 +1,4 @@
+import { companyData } from '../data/companyData';
 import React from 'react';
 import { ShieldCheck, Calendar, Lock } from 'lucide-react';
 import { privacyPolicyData } from '../data/legalData';
@@ -52,7 +53,7 @@ export default function PrivacyPolicy() {
             <ShieldCheck className="w-6 h-6 text-[#3B0764] flex-shrink-0 mt-0.5" />
             <div className="text-xs sm:text-sm text-[#2E1047] space-y-1">
               <span className="font-bold text-[#3B0764] block">Data Protection Officer Contact</span>
-              <p>For data access requests, rectification, or privacy inquiries, contact our Data Protection Office at <span className="font-semibold text-[#3B0764] underline">info@nexaagen.com</span> or call <span className="font-semibold text-[#3B0764]">+91 99 88 33 1575</span>.</p>
+              <p>For data access requests, rectification, or privacy inquiries, contact our Data Protection Office at <span className="font-semibold text-[#3B0764] underline">info@nexaagen.com</span> or call/WhatsApp <span className="font-semibold text-[#3B0764]">{companyData.headquarters.phone}</span>{companyData.headquarters.landline && <> (landline <span className="font-semibold text-[#3B0764]">{companyData.headquarters.landline}</span>)</>}.</p>
             </div>
           </div>
         </div>

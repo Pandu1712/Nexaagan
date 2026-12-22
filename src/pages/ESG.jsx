@@ -1,3 +1,5 @@
+import ESGMetrics from '../components/sections/ESGMetrics';
+import communityPhoto from '../assets/industry/community.webp';
 import { img } from '../data/imageLibrary';
 import React, { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
@@ -12,7 +14,6 @@ import {
   FileText,
   X,
   Download,
-  Award,
   Globe2
 } from 'lucide-react';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
@@ -32,48 +33,7 @@ export default function ESG() {
       { label: 'ESG' }
     ];
 
-  const esgActions = [
-    {
-      id: 'esg-director-appointment',
-      category: 'Leadership & Strategy',
-      title: 'NEXAAGEN Expands India ESG & Net Zero 2035 Leadership Desk',
-      excerpt: 'Jacky So has been appointed as ESG Director to lead regional sustainability initiatives and net-zero roadmaps across commercial operations...',
-      image: img.windTurbines,
-      author: 'ESG Team',
-      date: '25 Oct, 2026',
-      link: '/news'
-    },
-    {
-      id: 'environmental-awards',
-      category: 'Environmental',
-      title: 'NEXAAGEN Wins Top Awards for Environmental Best Practice and Sustainability',
-      excerpt: 'Recognised for ground-breaking carbon footprint reductions, chemical-free cleaning innovations, and renewable energy deployment...',
-      image: img.trophy,
-      author: 'ESG Team',
-      date: '30 Nov, 2026',
-      link: '/news'
-    },
-    {
-      id: 'social-value-leadership',
-      category: 'Social Value',
-      title: 'Ann-Marie Conlon-Taylor – helping NEXAAGEN deliver genuine social value',
-      excerpt: "NEXAAGEN's Public Sector Social Value framework creates meaningful community impact, youth apprenticeships, and local supplier partnerships...",
-      image: img.foodDonation,
-      author: 'DE&I Team',
-      date: '03 Nov, 2026',
-      link: '/news'
-    },
-    {
-      id: 'ersa-commendation',
-      category: 'Social Value',
-      title: 'NEXAAGEN receive social value commendation at ERSA employability awards',
-      excerpt: 'NEXAAGEN were honoured to receive a social value commendation for career mobility pathways and inclusive employment programs across 26 countries...',
-      image: img.oneToOne,
-      author: 'DE&I Team',
-      date: '28 Nov, 2026',
-      link: '/news'
-    }
-  ];
+
 
   return (
     <div className="w-full flex flex-col flex-1 bg-transparent text-slate-900 font-sans overflow-hidden">
@@ -155,7 +115,7 @@ export default function ESG() {
                   Scope of the policy
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
-                  Our policy extends to all NEXAAGEN employees, global locations, relevant business partners, and suppliers. It serves as the overarching framework above any specific environmental, social, governance, and local ESG policies.
+                  Our policy extends to all NEXAAGEN employees, office locations, relevant business partners, and suppliers. It serves as the overarching framework above any specific environmental, social, governance, and local ESG policies.
                 </p>
               </div>
 
@@ -185,6 +145,8 @@ export default function ESG() {
         </div>
       </section>
 
+      <ESGMetrics />
+
       {/* SECTION 3: NEXAAGEN ENVIRONMENTAL COMMITMENTS (Reference Image 3) */}
       <section className="py-3 sm:py-5 container-custom">
         <div className="rounded-[32px] sm:rounded-[40px] bg-[#FAF9F6] border border-slate-200/60 p-5 sm:p-7 lg:p-8">
@@ -208,17 +170,17 @@ export default function ESG() {
               </h2>
 
               <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-                We prioritise environmental sustainability, pledging to reduce resource usage through technology, promote responsible procurement with like-minded suppliers, educate and motivate our colleagues to adopt sustainable practices and collaborate with NGOs, governments, and customers to drive positive change in the communities where we operate.
+                Our Net Zero 2035–2040 Roadmap covers direct emissions, purchased energy and our value chain. We aim to expand renewable electricity, improve cooling efficiency and reduce fuel use.
               </p>
 
               <div className="pt-0.5">
                 <p className="text-xs sm:text-sm text-slate-700 font-normal">
-                  View all environmental commitments{' '}
+                  Read about our{' '}
                   <Link
                     to="/environmental"
                     className="font-semibold text-slate-900 underline decoration-[#C59B27] decoration-2 underline-offset-2 hover:text-brand-orange transition-colors"
                   >
-                    here
+                    decarbonisation roadmap
                   </Link>
                   .
                 </p>
@@ -269,7 +231,7 @@ export default function ESG() {
               </h2>
 
               <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-                We have a strong focus on social value and mobility, as well as fostering inclusion throughout our organisation. Our commitment extends to proactively seeking talent from diverse backgrounds at all levels, from the frontline to the boardroom. We uphold our Code of Conduct to ensure inclusivity and collaborate with government programs and partners to diversify our recruitment efforts.
+                We have a strong focus on social value and mobility, as well as fostering inclusion throughout our organisation. Our commitment extends to proactively seeking talent from diverse backgrounds at all levels, from the frontline to the boardroom. We uphold our Pan-India Code of Conduct to ensure inclusivity and collaborate with government programs and partners to diversify our recruitment efforts.
               </p>
 
               <div className="pt-0.5">
@@ -320,9 +282,9 @@ export default function ESG() {
             <div className="lg:col-span-5 flex justify-center lg:justify-end">
               <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-200/60 group">
                 <img
-                  src={img.classroom}
-                  alt="NEXAAGEN Social Commitments & Community"
-                  className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                  src={communityPhoto}
+                  alt="Volunteers and residents planting a sapling together"
+                  className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/20 via-transparent to-transparent pointer-events-none" />
               </div>
@@ -354,17 +316,18 @@ export default function ESG() {
               </h2>
 
               <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-                Our governance commitments include maintaining high ethical standards guided by our Code of Conduct and values, establishing transparent and accountable governance structures, nurturing a culture of continuous improvement by monitoring and reporting on our ESG performance, and ensuring compliance with all laws and industry standards through well-defined policies and independent external oversight.
+                Our Pan-India Code of Conduct guides our operations across India. Site teams must check applicable Indian laws, regulations and standards for environmental protection, labour practices, safety and ethical conduct.
               </p>
 
               <div className="pt-0.5">
                 <p className="text-xs sm:text-sm text-slate-700 font-normal">
-                  View all governance commitments{' '}
+                  <Link to="/code-of-conduct#laws-and-regulations" className="font-semibold text-[#3B0764] underline">ESG laws and regulations in India</Link>
+                  {' | '}
                   <Link
                     to="/governance"
                     className="font-semibold text-slate-900 underline decoration-[#C59B27] decoration-2 underline-offset-2 hover:text-brand-orange transition-colors"
                   >
-                    here
+                    Governance commitments
                   </Link>
                   .
                 </p>
@@ -377,7 +340,7 @@ export default function ESG() {
                     <CheckCircle2 className="w-3 h-3 text-white" />
                   </div>
                   <span className="text-xs sm:text-sm text-slate-700 font-medium">
-                    Ethical standards outlined in our Code of Conduct
+                    Ethical standards outlined in our Pan-India Code of Conduct
                   </span>
                 </div>
 
@@ -415,7 +378,7 @@ export default function ESG() {
                 </div>
                 <div>
                   <h3 className="text-xl font-heading font-bold text-slate-900">
-                    NEXAAGEN Global ESG Policy
+                    NEXAAGEN ESG Policy
                   </h3>
                   <p className="text-xs text-slate-500">Environmental, Social & Governance Overarching Charter</p>
                 </div>
@@ -436,7 +399,7 @@ export default function ESG() {
                   <span>Environmental Stewardship</span>
                 </div>
                 <p className="text-xs text-slate-600">
-                  Targeting Net Zero operational emissions by 2035, transitioning 100% of service fleet to electric vehicles, implementing closed-loop chemical-free sanitisation, and eliminating landfill waste.
+                  Our 2035–2040 net zero roadmap covers direct emissions, purchased energy and our value chain. Priorities include cleaner electricity, efficient equipment and lower-emission transport.
                 </p>
               </div>
 
@@ -446,7 +409,7 @@ export default function ESG() {
                   <span>Social Value & Wellbeing</span>
                 </div>
                 <p className="text-xs text-slate-600">
-                  Championing living wage standards, psychological health first-aid coverage, career apprenticeships, disability-confident practices, and measurable local community investments.
+                  We focus on fair recruitment, accessible workplaces and training opportunities across India.
                 </p>
               </div>
 
@@ -456,7 +419,7 @@ export default function ESG() {
                   <span>Corporate Governance & Ethics</span>
                 </div>
                 <p className="text-xs text-slate-600">
-                  Zero tolerance for modern slavery and bribery, transparent executive compliance, independent annual auditing, whistleblower protection, and stringent data security governance.
+                  We reject forced labour and bribery. Our priorities include supplier reviews, safe reporting channels and follow-up on concerns.
                 </p>
               </div>
             </div>

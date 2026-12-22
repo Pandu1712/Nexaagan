@@ -1,3 +1,4 @@
+import { companyData } from '../../data/companyData';
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -113,7 +114,7 @@ export default function ManufacturingSectorContent() {
       image: '/assets/library/photo-1628177142898-93e36e4e3a50.jpg',
       imageAlt: 'NEXAAGEN Sterile Industrial Pest Control Inspection',
       intro:
-        'For food & beverage, pharmaceutical, and electronics manufacturing, zero pest tolerance is mandatory. We provide non-toxic, digital monitoring and exclusion systems that satisfy FDA, BRCGS, and ISO standards.',
+        'For food & beverage, pharmaceutical, and electronics manufacturing, zero pest tolerance is mandatory. We provide non-toxic, digital monitoring and exclusion systems that satisfy applicable Indian food safety and hygiene requirements.',
       whyList: [
         'HACCP-trained and IPM-certified pest prevention specialists',
         'Smart IoT electronic rodent traps with real-time alerts',
@@ -133,7 +134,7 @@ export default function ManufacturingSectorContent() {
     {
       id: 'cs-pharma',
       category: 'Manufacturing',
-      title: 'Global Pharmaceutical HQ – Integrated FM for a Corporate Workplace',
+      title: 'Pharmaceutical HQ – Integrated FM for a Corporate Workplace',
       image: '/assets/pharma/pharma-manufacturing-capsules.jpg',
       imageAlt: 'Pharmaceutical Manufacturing Tablets and Blister Packs',
       link: '/case-studies?sector=Manufacturing&story=global-pharmaceutical-hq',
@@ -191,7 +192,7 @@ export default function ManufacturingSectorContent() {
       lines.push(`*Further Details:* ${formData.furtherDetails}`);
     }
     const message = lines.filter(Boolean).join('\n');
-    const waUrl = `https://wa.me/919988331575?text=${encodeURIComponent(message)}`;
+    const waUrl = `${companyData.headquarters.whatsappLink}?text=${encodeURIComponent(message)}`;
     setWaLink(waUrl);
     try {
       window.open(waUrl, '_blank', 'noopener,noreferrer');
@@ -222,7 +223,7 @@ export default function ManufacturingSectorContent() {
                 That's why we don't deliver from a distance. NEXAAGEN teams are based inside your plants and factories, working alongside production staff to manage the conditions that keep lines running smoothly.
               </p>
               <p>
-                What makes us different is our ability to combine local delivery with global standards. With directly employed staff, structured processes, and sector-specific expertise, we act as an extension of your team to ensure stability, compliance, and sustainable performance across every shift.
+                What makes us different is our ability to combine local delivery with applicable Indian standards. With directly employed staff, structured processes, and sector-specific expertise, we act as an extension of your team to ensure stability, compliance, and sustainable performance across every shift.
               </p>
             </div>
 
@@ -236,7 +237,7 @@ export default function ManufacturingSectorContent() {
                 {[
                   'Reliable execution in regulated environments through our self-delivery model',
                   'Safeguarding operational continuity built on manufacturing-specific FM expertise',
-                  'Regionally consistent FM delivery with global governance and local expertise',
+                  'Regionally consistent FM delivery with pan-India governance and local expertise',
                 ].map((item, idx) => (
                   <div key={idx} className="flex items-start space-x-3.5">
                     <span className="w-5 h-5 rounded-full bg-gradient-to-r from-[#E5C158] to-[#C59B27] flex items-center justify-center text-[#240046] flex-shrink-0 mt-0.5 shadow-sm">
@@ -435,7 +436,7 @@ export default function ManufacturingSectorContent() {
                 {
                   id: 'social',
                   title: 'Social Impact',
-                  desc: 'Safe and ethical workplaces are non-negotiable. Our services are overseen by Safety Officer-certified supervisors and aligned to global codes of conduct such as RBA and SMETA, ensuring labour, health, and safety standards are consistently upheld.',
+                  desc: 'Safe and ethical workplaces are non-negotiable. Our services are overseen by Safety Officer-certified supervisors and aligned to our Pan-India Code of Conduct, ensuring labour, health, and safety standards are consistently upheld.',
                   icon: Users,
                 },
                 {
@@ -532,7 +533,7 @@ export default function ManufacturingSectorContent() {
                 </div>
                 <h3 className="text-lg font-bold text-emerald-900">Thank You!</h3>
                 <p className="text-emerald-700 text-xs sm:text-sm">
-                  Your request has been forwarded to our WhatsApp operations team (+91 99 88 33 1575).
+                  Your request has been forwarded to our WhatsApp operations team ({companyData.headquarters.whatsapp}).
                 </p>
                 {waLink && (
                   <div className="pt-1">

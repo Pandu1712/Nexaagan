@@ -1,3 +1,4 @@
+import inclusionPhoto from '../assets/industry/inclusion.webp';
 import { img } from '../data/imageLibrary';
 import React, { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
@@ -6,7 +7,7 @@ import {
   ArrowUpRight,
   CheckCircle2,
   Users,
-  Award,
+  ClipboardCheck,
   ShieldCheck,
   ChevronLeft,
   ChevronRight,
@@ -81,19 +82,17 @@ export default function DiversityInclusion() {
 
       {/* SECTION 1: HERO BANNER */}
       <section className="py-2 sm:py-3 container-custom">
-        <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden min-h-[260px] sm:min-h-[310px] lg:min-h-[330px] flex items-center p-4 sm:p-6 shadow-lg bg-[#3B0764]">
-          {/* Background Image */}
-          <div className="absolute inset-0 z-0">
+        <div className="grid items-center overflow-hidden rounded-3xl bg-[#3B0764] shadow-lg md:grid-cols-2">
+          <div className="aspect-[3/2] w-full md:order-last">
             <img
-              src={esgSocialImg}
-              alt="NEXAAGEN Diversity, Equity and Inclusion Colleagues"
-              className="w-full h-full object-cover object-top"
+              src={inclusionPhoto}
+              alt="A colleague using a wheelchair leads a facilities planning discussion"
+              className="w-full h-full object-cover object-center"
             />
-            <div className="absolute inset-0 bg-gradient-to-r from-[#240046]/80 via-[#3B0764]/45 to-transparent" />
           </div>
 
           {/* Left-Side Floating Card */}
-          <div className="relative z-10 bg-white/95 backdrop-blur-md rounded-2xl p-5 sm:p-6 max-w-lg shadow-xl space-y-2.5 text-left">
+          <div className="m-4 rounded-2xl bg-white p-5 sm:m-6 sm:p-6 shadow-xl space-y-2.5 text-left">
             <span className="inline-flex items-center px-3 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-[#F5E7C6] text-[#3B0764]">
               People &amp; Culture
             </span>
@@ -103,7 +102,7 @@ export default function DiversityInclusion() {
             </h1>
 
             <p className="text-xs sm:text-sm text-[#4C2A69] leading-relaxed font-normal">
-              Our 1,500+ colleagues represent diverse backgrounds, languages, and cultures — this diversity fuels our organisation and everyday excellence.
+              Our colleagues represent diverse backgrounds, languages, and cultures — this diversity fuels our organisation and everyday excellence.
             </p>
           </div>
         </div>
@@ -124,11 +123,11 @@ export default function DiversityInclusion() {
                 <Link to="/true-values" className="font-semibold text-slate-900 underline decoration-[#C59B27] decoration-2 underline-offset-2 hover:text-brand-orange transition-colors">
                   TRUE Values
                 </Link>
-                , ethos and approach. We’re a global facilities services business that employs over 1,500 individuals speaking multiple languages and representing many cultures, religions and beliefs. The importance of an inclusive, non-discriminatory approach cannot be overstated. It’s a minimum expectation for a global enterprise striving to become the best in its field.
+                , ethos and approach. We’re a pan-India facilities services business that employs people speaking multiple languages and representing many cultures, religions and beliefs. The importance of an inclusive, non-discriminatory approach cannot be overstated. It’s a minimum expectation for a pan-India enterprise striving to become the best in its field.
               </p>
 
               <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-                We have a unique opportunity and responsibility to acknowledge, respect, and leverage the richness of human differences and perspectives of our extensive team, operating across different countries and cultures. We’re taking a thorough but straightforward approach to DE&I, rooted in our commitment to respecting and including everyone as we continue to listen, learn, and lead in creating an inclusive and respectful work environment for all.
+                We have a unique opportunity and responsibility to acknowledge, respect, and leverage the richness of human differences and perspectives of our extensive team, operating across Indian regions and cultures. We’re taking a thorough but straightforward approach to DE&I, rooted in our commitment to respecting and including everyone as we continue to listen, learn, and lead in creating an inclusive and respectful work environment for all.
               </p>
             </div>
 
@@ -156,7 +155,7 @@ export default function DiversityInclusion() {
               DE&I Commitments
             </h2>
             <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
-              Our global teams are responsible for creating culturally aligned initiatives and programmes that support our DE&I commitments.
+              Our pan-India teams are responsible for creating culturally aligned initiatives and programmes that support our DE&I commitments.
             </p>
           </div>
 
@@ -238,7 +237,7 @@ export default function DiversityInclusion() {
                     <CheckCircle2 className="w-3 h-3 text-white" />
                   </div>
                   <span className="text-xs sm:text-sm text-slate-700 font-medium">
-                    Part of the Mental Health at Work Commitment
+                    Committed to mental health support at work
                   </span>
                 </div>
 
@@ -247,7 +246,7 @@ export default function DiversityInclusion() {
                     <CheckCircle2 className="w-3 h-3 text-white" />
                   </div>
                   <span className="text-xs sm:text-sm text-slate-700 font-medium">
-                    We are a Menopause Friendly Employer
+                    We support colleagues through menopause
                   </span>
                 </div>
 
@@ -427,7 +426,7 @@ export default function DiversityInclusion() {
             <div className="flex items-center justify-between pb-4 border-b border-slate-100">
               <div className="flex items-center space-x-3">
                 <div className="w-10 h-10 rounded-xl bg-amber-100 text-brand-orange flex items-center justify-center font-bold">
-                  <Award className="w-5 h-5" />
+                  <ClipboardCheck className="w-5 h-5" />
                 </div>
                 <div>
                   <h3 className="text-xl font-heading font-bold text-slate-900">
@@ -452,7 +451,7 @@ export default function DiversityInclusion() {
                   <span>Disability Confident Level 2 Employer</span>
                 </div>
                 <p className="text-xs text-slate-600">
-                  Active recruitment, retention, and workplace accessibility adjustments for colleagues with disabilities worldwide.
+                  Active recruitment, retention, and workplace accessibility adjustments for colleagues with disabilities.
                 </p>
               </div>
 
@@ -469,7 +468,7 @@ export default function DiversityInclusion() {
               <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200/70 space-y-1">
                 <div className="font-bold text-slate-900 flex items-center space-x-2">
                   <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                  <span>Menopause Friendly Employer</span>
+                  <span>Menopause Support</span>
                 </div>
                 <p className="text-xs text-slate-600">
                   Providing flexible workplace arrangements, thermal comfort adaptations, and supportive health resources.

@@ -1,31 +1,21 @@
-import { Award, Users, Building2, Compass } from 'lucide-react';
+import { Building2, MapPin } from 'lucide-react';
+import { companyData } from './companyData';
+import { sectorsData } from './sectorsData';
 
-export const visionMetricsData = [
+// Only count entries in the approved India directories. Group totals are outside this scope.
+export const indiaMetrics = [
   {
-    id: 'heritage',
-    icon: Award,
-    value: '10+ yrs',
-    label: 'History and experience in facilities services',
+    id: 'cities',
+    icon: MapPin,
+    value: String(companyData.operatingLocations.length),
+    label: 'Operating cities in India',
+    short: 'Cities',
   },
   {
-    id: 'colleagues',
-    icon: Users,
-    value: '150+',
-    label: 'Specialist colleagues deployed across India',
-  },
-  {
-    id: 'customers',
+    id: 'sectors',
     icon: Building2,
-    value: '25+',
-    label: 'Client sites supported across multiple sectors',
-  },
-  {
-    id: 'vision',
-    icon: Compass,
-    value: '1',
-    label: 'Group-wide shared vision and mission',
+    value: String(sectorsData.length),
+    label: 'Industry sectors',
+    short: 'Sectors',
   },
 ];
-
-export default visionMetricsData;
-

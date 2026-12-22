@@ -1,4 +1,4 @@
-import React from 'react';
+import { SectorGrid } from '../components/sections/HomeSectorsStrip';
 import { Link } from 'react-router-dom';
 import {
   ArrowRight,
@@ -18,71 +18,46 @@ import {
   BarChart3,
   RefreshCw,
   Download,
-  Factory,
-  HeartPulse,
-  Plane,
-  GraduationCap,
-  ShoppingBag,
-  Utensils,
-  Server,
 } from 'lucide-react';
 import { servicesData } from '../data/servicesData';
 
 import servicesHeroImg from '../assets/hero/hero-slide-1.jpg';
-import ifmImg from '../assets/news/world-fm-day-2026.jpg';
-import pharmaImg from '../assets/hero/hero-pharma-active.jpg';
-import hospitalImg from '../assets/sectors/sector-healthcare.jpg';
-import hotelImg from '../assets/hotel/hotel-reception-lounge.jpg';
-import industrialImg from '../assets/workforce/workforce-manufacturing.jpg';
-import housekeepingImg from '../assets/library/dust-mop.jpg';
-import hvacImg from '../assets/hero/hero-slide-5.jpg';
-import engineeringImg from '../assets/qhse/qhse-safety-audit.jpg';
-import cleaningImg from '../assets/library/retail-cleaning.jpg';
-import consultancyImg from '../assets/sectors/commercial-receptionist.jpg';
 import advisoryTeamImg from '../assets/workforce/workforce-commercial.jpg';
 
-import manufacturingImg from '../assets/sectors/sector-manufacturing.jpg';
-import healthcareImg from '../assets/hero/hero-healthcare-active.jpg';
-import aviationImg from '../assets/news/aviation-global-services.jpg';
-import commercialImg from '../assets/sectors/sector-commercial.jpg';
-import educationImg from '../assets/sectors/sector-education.jpg';
-import retailImg from '../assets/hero/hero-retail-active.jpg';
-import hospitalityImg from '../assets/hero/hero-hotel-active.jpg';
-import dataCentresImg from '../assets/sectors/sector-data-centres.jpg';
 
-const SERVICE_CARD_MEDIA = {
-  'integrated-facility-management': { icon: Building2, image: ifmImg },
-  'pharmaceutical-facility-management': { icon: ShieldCheck, image: pharmaImg },
-  'hospital-facility-management': { icon: HeartHandshake, image: hospitalImg },
-  'hotel-facility-management': { icon: Bell, image: hotelImg },
-  'industrial-commercial-facility-management': { icon: Layers, image: industrialImg },
-  'housekeeping-technical-maintenance': { icon: Sparkles, image: housekeepingImg },
-  'hvac-electrical-mechanical-maintenance': { icon: Wrench, image: hvacImg },
-  'engineering-services-project-management': { icon: ClipboardCheck, image: engineeringImg },
-  'cleaning-sanitisation-hygiene': { icon: Droplets, image: cleaningImg },
-  'consultancy-facility-operations': { icon: FileText, image: consultancyImg },
+const SERVICE_ICONS = {
+  'integrated-facility-management': Building2,
+  'pharmaceutical-facility-management': ShieldCheck,
+  'hospital-facility-management': HeartHandshake,
+  'hotel-facility-management': Bell,
+  'industrial-commercial-facility-management': Layers,
+  'housekeeping-technical-maintenance': Sparkles,
+  'hvac-electrical-mechanical-maintenance': Wrench,
+  'engineering-services-project-management': ClipboardCheck,
+  'cleaning-sanitisation-hygiene': Droplets,
+  'consultancy-facility-operations': FileText,
 };
 
 const trustPillars = [
   {
     icon: Settings,
-    title: 'Single-Window Support',
-    subtitle: 'Multiple facility needs, one partner',
+    title: 'One point of contact',
+    subtitle: 'Coordinate cleaning, repairs and site requests',
   },
   {
     icon: Building2,
-    title: 'Trained & Compliant Teams',
-    subtitle: 'Skilled, verified and job-ready workforce',
+    title: 'Staff preparation',
+    subtitle: 'Role checks and site-specific training',
   },
   {
     icon: ShieldCheck,
-    title: 'Sector-Specific Solutions',
-    subtitle: 'Tailored for your industry',
+    title: 'Sector-specific routines',
+    subtitle: 'Schedules based on how each facility operates',
   },
   {
     icon: Users,
-    title: 'Reliable & Scalable',
-    subtitle: 'From single sites to multi-location operations',
+    title: 'Multi-site support',
+    subtitle: 'Plan work across one building or several sites',
   },
 ];
 
@@ -95,16 +70,7 @@ const deliverySteps = [
   { title: 'Continuous Improvement', icon: RefreshCw },
 ];
 
-const sectorCards = [
-  { id: 'manufacturing', title: 'Manufacturing', image: manufacturingImg, icon: Factory },
-  { id: 'healthcare', title: 'Healthcare', image: healthcareImg, icon: HeartPulse },
-  { id: 'aviation', title: 'Aviation', image: aviationImg, icon: Plane },
-  { id: 'commercial', title: 'Commercial', image: commercialImg, icon: Building2 },
-  { id: 'education', title: 'Education', image: educationImg, icon: GraduationCap },
-  { id: 'retail', title: 'Retail', image: retailImg, icon: ShoppingBag },
-  { id: 'hospitality', title: 'Hospitality', image: hospitalityImg, icon: Utensils },
-  { id: 'data-centres', title: 'Data Centres', image: dataCentresImg, icon: Server },
-];
+
 
 export default function Services() {
   return (
@@ -116,9 +82,9 @@ export default function Services() {
           <div className="hidden lg:block absolute top-0 right-0 bottom-0 w-[56%] z-0">
             <img
               src={servicesHeroImg}
-              alt="NEXAAGEN Workforce and Facility Management Teams"
+              alt="Two professionals walking through a commercial atrium"
               loading="eager"
-              fetchPriority="high"
+              fetchpriority="high"
               className="w-full h-full object-cover object-[center_22%]"
             />
             <div className="absolute inset-0 bg-gradient-to-r from-[#3B0764]/45 via-transparent to-transparent" />
@@ -166,7 +132,7 @@ export default function Services() {
               </h1>
 
               <p className="text-slate-100/90 text-xs sm:text-sm lg:text-base leading-relaxed text-left">
-                A comprehensive range of integrated facility management and support services that keep your workplaces safe, efficient and industry-ready.
+                NEXAAGEN coordinates housekeeping, engineering and workplace support for sites across India. Choose a single service or combine several under one site team.
               </p>
 
               <div className="pt-1 flex flex-wrap items-center gap-3">
@@ -234,17 +200,13 @@ export default function Services() {
               Integrated Facility &amp; Support Services
             </h2>
             <p className="text-xs sm:text-sm lg:text-base text-slate-600 text-left">
-              End-to-end services to manage people, places and critical operations efficiently.
+              Explore the tasks each team handles, the people involved and how we prepare them for your site.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-5">
             {servicesData.map((svc) => {
-              const media = SERVICE_CARD_MEDIA[svc.id] || {
-                icon: Building2,
-                image: ifmImg,
-              };
-              const Icon = media.icon;
+              const Icon = SERVICE_ICONS[svc.id] || Building2;
               return (
                 <Link
                   key={svc.id}
@@ -254,8 +216,8 @@ export default function Services() {
                   <div>
                     <div className="relative aspect-[16/10] w-full overflow-hidden bg-slate-100">
                       <img
-                        src={media.image}
-                        alt={svc.title}
+                        src={svc.heroImage}
+                        alt={svc.imageAlt}
                         loading="lazy"
                         className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
                       />
@@ -270,7 +232,7 @@ export default function Services() {
                         {svc.title}
                       </h3>
 
-                      <p className="mt-1.5 text-xs text-slate-600 leading-relaxed text-left line-clamp-3">
+                      <p className="mt-1.5 text-sm text-slate-600 leading-relaxed text-left">
                         {svc.tagline || svc.overview}
                       </p>
                     </div>
@@ -359,34 +321,7 @@ export default function Services() {
             </Link>
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-3 sm:gap-3.5">
-            {sectorCards.map((sec) => {
-              const Icon = sec.icon;
-              return (
-                <Link
-                  key={sec.id}
-                  to={`/sectors/${sec.id}`}
-                  className="group relative rounded-2xl overflow-hidden aspect-[4/5] shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-1 bg-[#1E1B4B]"
-                >
-                  <img
-                    src={sec.image}
-                    alt={sec.title}
-                    loading="lazy"
-                    className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#240046]/90 via-[#240046]/25 to-transparent" />
-                  <div className="absolute inset-x-0 bottom-0 p-3 flex flex-col items-center text-center gap-1.5">
-                    <div className="w-7 h-7 rounded-lg bg-white/15 backdrop-blur-sm border border-white/25 text-white flex items-center justify-center group-hover:bg-[#D4AF37] group-hover:text-[#240046] transition-colors">
-                      <Icon className="w-3.5 h-3.5" />
-                    </div>
-                    <span className="text-xs font-bold text-white leading-tight">
-                      {sec.title}
-                    </span>
-                  </div>
-                </Link>
-              );
-            })}
-          </div>
+          <SectorGrid />
         </div>
       </section>
 
@@ -397,7 +332,7 @@ export default function Services() {
             <div className="hidden md:block absolute top-0 left-0 bottom-0 w-[40%] z-0">
               <img
                 src={advisoryTeamImg}
-                alt="NEXAAGEN Advisory and Operations Team"
+                alt="A workplace service team in a commercial lobby"
                 loading="lazy"
                 className="w-full h-full object-cover object-center"
               />

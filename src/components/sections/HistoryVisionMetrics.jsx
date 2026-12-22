@@ -2,16 +2,15 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
-import { visionMetricsData } from '../../data/visionMetricsData';
-import AnimatedCounter from '../common/AnimatedCounter';
+import { indiaMetrics } from '../../data/visionMetricsData';
 
-const cardTags = ['Heritage', 'Colleagues', 'Partnerships', 'Shared Mission'];
+
 
 export default function HistoryVisionMetrics() {
   return (
     <section
       className="w-full py-10 sm:py-14 bg-[#3B0764] text-[#FDF8EC] overflow-hidden relative"
-      aria-label="History, colleagues, customers and vision"
+      aria-label="NEXAAGEN India at a glance"
     >
       {/* Subtle Gold Dotted Matrix Watermark Background */}
       <div
@@ -40,10 +39,10 @@ export default function HistoryVisionMetrics() {
               Heritage &amp; Enterprise Scale
             </span>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-[#FDF8EC] tracking-tight leading-tight">
-              History, colleagues, customers and vision
+              NEXAAGEN India at a glance
             </h2>
             <p className="text-[#F3EAF3] text-xs sm:text-sm lg:text-base leading-relaxed font-normal">
-              We share a group-wide vision and mission to become the best provider of facilities services for colleagues, customers and communities by making people and places the best they can be.
+              Our Hyderabad head office supports facility management teams across India.
             </p>
           </div>
 
@@ -51,16 +50,16 @@ export default function HistoryVisionMetrics() {
             to="/history-and-heritage"
             className="inline-flex items-center space-x-2 px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-gradient-to-r from-[#F3E2B8] to-[#D4AF37] hover:from-[#E5C158] hover:to-[#B8860B] text-[#240046] shadow-lg transition-all self-start lg:self-auto whitespace-nowrap flex-shrink-0 group"
           >
-            <span>Explore Our Heritage</span>
+            <span>Explore NEXAAGEN India</span>
             <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
           </Link>
         </motion.div>
 
-        {/* 4 Premium Metric Cards */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
-          {visionMetricsData.map((item, idx) => {
+        {/* India coverage */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 sm:gap-6">
+          {indiaMetrics.map((item, idx) => {
             const Icon = item.icon;
-            const tagText = cardTags[idx % cardTags.length];
+            const tagText = item.short;
 
             return (
               <motion.div
@@ -93,7 +92,7 @@ export default function HistoryVisionMetrics() {
                   {/* Bold Highlight Number with Scroll Auto-Increment */}
                   <div className="space-y-2 pt-1">
                     <div className="text-3xl sm:text-4xl font-heading font-extrabold bg-gradient-to-r from-[#FDF8EC] via-[#F3E2B8] to-[#D4AF37] bg-clip-text text-transparent tracking-tight group-hover:scale-[1.03] origin-left transition-transform duration-300">
-                      <AnimatedCounter value={item.value} />
+                      {item.value}
                     </div>
                     <div className="h-1 w-10 rounded-full bg-gradient-to-r from-[#D4AF37] to-[#F3E2B8] group-hover:w-20 transition-all duration-300" />
                   </div>

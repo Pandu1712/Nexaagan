@@ -20,7 +20,7 @@ export default function ServiceDetailTemplate({ service }) {
     SERVICE_DETAIL_MODELS[service.id] ||
     SERVICE_DETAIL_MODELS['integrated-facility-management'];
 
-  const heroImage = model.heroImage || service.heroImage;
+  const heroImage = service.heroImage;
 
   return (
     <div className="w-full flex flex-col flex-1 bg-white">
@@ -30,9 +30,9 @@ export default function ServiceDetailTemplate({ service }) {
           <div className="hidden lg:block absolute top-0 right-0 bottom-0 w-[54%] z-0">
             <img
               src={heroImage}
-              alt={service.title}
+              alt={service.imageAlt}
               loading="eager"
-              fetchPriority="high"
+              fetchpriority="high"
               className="w-full h-full object-cover object-[center_22%]"
             />
             <div className="absolute inset-0 bg-gradient-to-r from-[#3B0764]/50 via-transparent to-transparent" />
@@ -57,7 +57,7 @@ export default function ServiceDetailTemplate({ service }) {
           <div className="lg:hidden absolute inset-0 z-0 opacity-25">
             <img
               src={heroImage}
-              alt={service.title}
+              alt={service.imageAlt}
               className="w-full h-full object-cover object-center"
             />
             <div className="absolute inset-0 bg-gradient-to-r from-[#240046] via-[#3B0764]/90 to-[#3B0764]/75" />
@@ -129,7 +129,7 @@ export default function ServiceDetailTemplate({ service }) {
               Overview &amp; Operational Purpose
             </h2>
             <p className="text-xs sm:text-sm lg:text-base text-slate-600 leading-relaxed text-left">
-              {model.overview}
+              {service.overview}
             </p>
           </div>
 

@@ -8,7 +8,6 @@ import {
   Briefcase,
   Users,
   Sparkles,
-  Award,
   MapPin,
   Compass,
   CheckCircle2,

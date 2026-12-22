@@ -19,7 +19,6 @@ import {
   Users, 
   Building2,
   CheckCircle2,
-  Award,
   Sparkles
 } from 'lucide-react';
 
@@ -71,16 +70,16 @@ export default function CarbonEnergyManagementContent({ service }) {
   // Section 4: Customer Stories (Screenshot 4)
   const customerStories = [
     {
-      id: 'greenham-park',
+      id: 'business-park-sustainability',
       tag: 'Commercial Estates',
-      title: 'Improving sustainability at Greenham Business Park by focusing on CO2 reduction',
+      title: 'Improving sustainability at a commercial business park by focusing on CO2 reduction',
       image: '/assets/library/photo-1542601906990-b4d3fb778b09.jpg',
       summary: 'Achieving a 38% reduction in annual scope 1 & 2 carbon emissions through heat pump retrofits and smart sub-metering.'
     },
     {
       id: 'ripple-retreat',
       tag: 'Healthcare & Wellness',
-      title: 'Reducing carbon at the Ripple Retreat – Positive customer impact and legacy',
+      title: 'Reducing carbon at a wellness retreat – positive customer impact and legacy',
       image: img.solarPanels,
       summary: 'Delivering an off-grid solar-thermal architecture with zero fossil fuel dependency for acute wellness facilities.'
     },
@@ -299,7 +298,7 @@ export default function CarbonEnergyManagementContent({ service }) {
               NEXAAGEN Customer Stories
             </h2>
             <p className="mt-3 text-slate-600 text-sm sm:text-base">
-              Discover how we're helping people and places across the world be the best they can be from a carbon and energy management perspective.
+              Discover how we're helping people and places across India be the best they can be from a carbon and energy management perspective.
             </p>
           </div>
 

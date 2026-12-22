@@ -1,3 +1,4 @@
+import { companyData } from '../data/companyData';
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { 
@@ -26,11 +27,11 @@ export default function Policies() {
       fileSize: '1.8 MB',
       updatedDate: 'January 2026',
       relatedPage: '/qhse',
-      description: 'Defines our unified standards for Quality, Health, Safety, and Environmental management across all Hyderabad operations, conforming to ISO 9001, ISO 14001, ISO 45001, and Indian statutory safety norms.',
+      description: 'Sets quality, health, safety and environmental expectations for operations across India.',
       keyPoints: [
         'Zero-harm workplace philosophy with proactive hazard identification',
-        'ISO 9001:2015, ISO 14001:2015, and ISO 45001:2018 certification compliance',
-        'Adherence to the Factories Act, 1948 & Occupational Safety, Health and Working Conditions (OSHWC) Code',
+        'Applicable Indian standards, site permits and agreed management system requirements',
+        'Occupational Safety, Health and Working Conditions Code, 2020 and applicable rules',
         'Continuous colleague training through the NEXAAGEN Training Academy in Hyderabad'
       ]
     },
@@ -41,17 +42,17 @@ export default function Policies() {
       fileSize: '2.4 MB',
       updatedDate: 'February 2026',
       relatedPage: '/esg',
-      description: 'Our foundational roadmap for Environmental, Social, and Governance excellence across India, outlining Net Zero 2035 carbon pathways, BEE & CPCB compliance, local skilling, and transparent corporate governance.',
+      description: 'Our ESG policy covers operations across India, including applicable central, state and local laws, regulations and Indian standards.',
       keyPoints: [
-        'Bureau of Energy Efficiency (BEE) & Net Zero 2035 aligned sustainability roadmap',
-        '100% eco-friendly cleaning chemicals and CPCB-compliant circular waste diversion',
-        'Diversity, equity, and inclusive local employment across Hyderabad',
-        'Independent ESG committee oversight and audited sustainability disclosures'
+        'Net Zero 2035–2040 roadmap and energy efficiency initiatives',
+        'Environment (Protection) Act, 1986, applicable waste rules and pollution control approvals',
+        'Diversity, equity, and inclusive local employment across India',
+        'ESG measures, supporting records and review responsibilities'
       ]
     },
     {
       id: 'code-of-conduct',
-      title: 'NEXAAGEN India Code of Conduct',
+      title: 'NEXAAGEN Pan-India Code of Conduct',
       category: 'Ethics & Compliance',
       fileSize: '3.1 MB',
       updatedDate: 'March 2026',
@@ -73,9 +74,9 @@ export default function Policies() {
       relatedPage: '/modern-slavery-act',
       description: 'Comprehensive protocols detailing our zero-tolerance approach to bonded labour, human trafficking, and child labour across all operations and supply chains in accordance with Indian labour statutes.',
       keyPoints: [
-        'Strict compliance with Bonded Labour System (Abolition) Act, 1976 & Child Labour (Prohibition) Act',
-        'Full adherence to the Contract Labour (Regulation and Abolition) Act, 1970 & Minimum Wages Act',
-        'Direct colleague recruitment in Hyderabad without illegal placement fees',
+        'Applicable Indian prohibitions on bonded labour and child labour',
+        'Code on Wages, 2019 and applicable contract labour and social security provisions',
+        'Recruitment across India without illegal placement fees',
         'Confidential vigil reporting mechanism for any labour rights concerns'
       ]
     },
@@ -118,7 +119,7 @@ export default function Policies() {
       relatedPage: '/privacy-policy',
       description: 'Outlines our practices regarding the lawful collection, processing, storage, sharing, and safeguarding of employee and candidate personal data across NEXAAGEN operations in India.',
       keyPoints: [
-        'Strict compliance with India’s Digital Personal Data Protection (DPDP) Act 2023',
+        'Applicable provisions of the Digital Personal Data Protection Act, 2023 and rules in force',
         'Clear specification of lawful bases for processing employment information',
         'Enterprise-grade cryptographic security and restricted internal access control',
         'Employee rights to review, correct, or request deletion of personal information'
@@ -164,7 +165,7 @@ and supply chain partners in India. Regular audits are conducted by internal
 quality assurance teams and accredited Indian auditors.
 
 Violations of this policy may be reported confidentially 24/7/365 via our
-Vigil Mechanism desk (+91 99 88 33 1575) or by emailing info@nexaagen.com.
+Vigil Mechanism desk (call/WhatsApp ${companyData.headquarters.phone}${companyData.headquarters.landline ? ", landline " + companyData.headquarters.landline : ""}) or by emailing info@nexaagen.com.
 
 ================================================================================
 (c) 2026 Nexaagen Integrated Facility Management Services Private Limited.

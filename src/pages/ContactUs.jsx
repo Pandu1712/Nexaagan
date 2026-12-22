@@ -1,31 +1,27 @@
+import IndiaPresence from '../components/sections/IndiaPresence';
 import React from 'react';
 import { Phone, Mail, MapPin, Clock, Building2, MessageCircle, ClipboardList, ArrowRight } from 'lucide-react';
 import { companyData } from '../data/companyData';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
 import PageHero from '../components/layout/PageHero';
 import SectionTitle from '../components/common/SectionTitle';
+import { telHref, whatsappHref } from '../components/common/ContactNumbers';
+import SocialLinks from '../components/common/SocialLinks';
 import contactHeroImg from '../assets/sectors/commercial-receptionist.jpg';
-
-const MAPS_URL = 'https://www.google.com/maps/search/?api=1&query=Shree+Nivasam+Mathrusri+Nagar+Miyapur+Hyderabad+500049';
 
 export default function ContactUs() {
   const hq = companyData.headquarters;
+  const waHref = whatsappHref('Hello NEXAAGEN Team, I would like to discuss a workforce requirement.');
   const channels = [
-    {
-      icon: Phone,
-      label: 'Call us',
-      value: hq.phone,
-      note: 'Speak directly with our operations desk.',
-      href: `tel:${hq.phone.replace(/[^0-9+]/g, '')}`,
-    },
-    {
-      icon: MessageCircle,
-      label: 'WhatsApp',
-      value: hq.whatsapp,
-      note: 'Message us with your requirement.',
-      href: `${hq.whatsappLink}?text=${encodeURIComponent('Hello NEXAAGEN Team, I would like to discuss a workforce requirement.')}`,
-      external: true,
-    },
+    ...(hq.landline
+      ? [{
+          icon: Phone,
+          label: 'Landline',
+          value: hq.landline,
+          note: 'Reach our head office during business hours.',
+          href: telHref(hq.landline),
+        }]
+      : []),
     {
       icon: Mail,
       label: 'Email',
@@ -48,17 +44,17 @@ export default function ContactUs() {
 
       {/* Enterprise Hero with Photography & Floating Card */}
       <PageHero
-        badge="Global Operations Desk"
+        badge="India Operations Desk"
         badgeLinkText="Rapid 2-hr response"
         badgeLinkUrl="#contact-form"
         title="Connect With Our Enterprise Advisory Team"
-        description="Whether you are preparing a multi-site facility management tender, requesting emergency engineering support, or seeking Net Zero consulting, our global team is ready to assist."
+        description="Whether you are preparing a multi-site facility management tender, requesting emergency engineering support, or seeking Net Zero consulting, our team in India is ready to assist."
         image={contactHeroImg}
-        imageAlt="NEXAAGEN Enterprise Reception and Global Client Service Hub"
+        imageAlt="NEXAAGEN Enterprise Reception and India Client Service Hub"
         stats={[
           { value: "< 2 Hrs", label: "Response SLA" },
           { value: "24/7/365", label: "Operations Desk" },
-          { value: "India", label: "Headquarters" }
+          { value: "Hyderabad", label: "Headquarters" }
         ]}
         primaryCta={{
           text: "Start Inquiry",
@@ -66,11 +62,13 @@ export default function ContactUs() {
           isAnchor: true
         }}
         secondaryCta={{
-          text: "View Regional Hubs",
+          text: "View head office",
           url: "#hubs",
           isAnchor: true
         }}
       />
+
+      <IndiaPresence />
 
       {/* Headquarters + direct contact channels */}
       <section id="hubs" className="section-padding bg-transparent scroll-mt-28">
@@ -94,28 +92,41 @@ export default function ContactUs() {
                   <span className="text-[11px] font-bold uppercase tracking-widest text-[#E5C158]">Registered Headquarters</span>
                   <h3 className="mt-1 text-xl sm:text-2xl font-heading font-bold text-white">Hyderabad, India</h3>
                 </div>
-                <p className="flex items-start gap-2.5 text-sm text-white/80 leading-relaxed">
-                  <MapPin className="w-4 h-4 mt-0.5 text-[#E5C158] flex-shrink-0" />
-                  <span>{hq.address}, {hq.city}, {hq.country}</span>
-                </p>
                 <p className="flex items-center gap-2.5 text-sm text-white/80">
                   <Clock className="w-4 h-4 text-[#E5C158] flex-shrink-0" />
                   <span>Operations desk: 24 hours, 7 days a week</span>
                 </p>
               </div>
-              <a
-                href={MAPS_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="relative inline-flex items-center justify-center gap-2 self-start px-5 py-2.5 rounded-full border border-white/25 bg-white/10 hover:bg-white/20 text-sm font-semibold transition-colors"
-              >
-                <MapPin className="w-4 h-4" />
-                Open in Google Maps
-              </a>
+              <div className="relative space-y-2">
+                <span className="text-[11px] font-bold uppercase tracking-widest text-[#E5C158]">Follow us</span>
+                <SocialLinks />
+              </div>
             </div>
 
             {/* Contact channels */}
             <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+              {/* Call + WhatsApp share one number, shown together */}
+              <div className="card-fx rounded-3xl bg-white border border-slate-200/80 p-6 shadow-card-subtle hover:-translate-y-1 flex flex-col gap-4">
+                <span className="w-11 h-11 rounded-xl bg-[#F3EAF3] text-[#3B0764] flex items-center justify-center">
+                  <Phone className="w-5 h-5" />
+                </span>
+                <span>
+                  <span className="block text-[11px] font-bold uppercase tracking-widest text-brand-orange">Call / WhatsApp</span>
+                  <span className="mt-1 block text-base font-bold text-[#3B0764] break-words">{hq.phone}</span>
+                  <span className="mt-1 block text-xs text-slate-500">Call our operations desk or message us your requirement.</span>
+                </span>
+                <span className="mt-auto flex flex-wrap items-center gap-x-4 gap-y-1">
+                  <a href={telHref(hq.phone)} className="inline-flex items-center gap-1 text-xs font-bold text-[#3B0764] hover:text-brand-orange transition-colors">
+                    <Phone className="w-3.5 h-3.5" />
+                    Call now
+                  </a>
+                  <a href={waHref} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-xs font-bold text-[#3B0764] hover:text-brand-orange transition-colors">
+                    <MessageCircle className="w-3.5 h-3.5" />
+                    WhatsApp
+                  </a>
+                </span>
+              </div>
+
               {channels.map(({ icon: Icon, label, value, href, note, external }) => (
                 <a
                   key={label}

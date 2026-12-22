@@ -13,7 +13,7 @@ import {
   ArrowRight,
   ClipboardCheck,
   Presentation,
-  Award,
+  ListChecks,
   Briefcase,
 } from 'lucide-react';
 
@@ -97,7 +97,7 @@ const trainingProcessSteps = [
     step: '05',
     title: 'Final Assessment',
     desc: 'Role competency & readiness evaluation.',
-    icon: Award,
+    icon: ListChecks,
   },
   {
     step: '06',

@@ -21,7 +21,7 @@ export default function ESGBrief({
     },
     governance: {
       title: "Transparent & Auditable Governance",
-      description: "Full supply-chain transparency, regular third-party ISO audits, and verified reporting aligned with international sustainability standards."
+      description: "Supplier reviews, documented corrective actions and transparent reporting."
     }
   };
 
@@ -54,10 +54,10 @@ export default function ESGBrief({
               <div className="absolute inset-0 bg-gradient-to-t from-brand-navy-dark/90 via-brand-navy/35 to-transparent pointer-events-none" />
               <div className="absolute bottom-6 left-6 right-6 text-white">
                 <span className="text-xs uppercase tracking-widest font-bold text-brand-orange block mb-1">
-                  Net Zero 2035 Commitment
+                  Net Zero 2035–2040 Roadmap
                 </span>
                 <p className="text-sm text-slate-200">
-                  Targeting verified 50% carbon intensity reductions across all partner estates before 2030.
+                  Our plan covers direct emissions, purchased energy and the value chain.
                 </p>
                 <div className="mt-4 pt-3 border-t border-white/20 flex items-center justify-between text-xs font-semibold">
                   <span>ISO 14001 Accredited</span>
@@ -132,7 +132,7 @@ export default function ESGBrief({
                 to="/esg"
                 className="inline-flex items-center text-sm font-bold text-brand-orange hover:text-red-700 transition-colors group"
               >
-                <span>Read our full ESG Strategy & Download Sustainability Reports</span>
+                <span>Explore our ESG commitments and measures</span>
                 <ArrowRight className="w-4 h-4 ml-1.5 group-hover:translate-x-1 transition-transform" />
               </Link>
             </div>

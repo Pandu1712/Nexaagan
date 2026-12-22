@@ -1,3 +1,4 @@
+import { img } from '../data/imageLibrary';
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
@@ -8,7 +9,6 @@ import {
   Users,
   Scale,
   Building2,
-  Award,
   ExternalLink,
   HeartHandshake,
   Quote,
@@ -77,7 +77,7 @@ export default function Governance() {
                 href="#code-of-conduct"
                 className="inline-flex items-center px-4 sm:px-5 py-2 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#3B0764] bg-[#F3EAF3] hover:bg-[#E7D8E7] transition-all"
               >
-                <span>Code of Conduct</span>
+                <span>Pan-India Code of Conduct</span>
               </a>
             </div>
           </div>
@@ -145,7 +145,7 @@ export default function Governance() {
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100 group">
               <img
                 src="/assets/sectors/sector-commercial.jpg"
-                alt="NEXAAGEN Governance and Compliance Executive"
+                alt="Governance and compliance"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/40 via-transparent to-transparent" />
@@ -157,7 +157,7 @@ export default function Governance() {
       {/* REGIONAL INFORMATION NOTICE BANNER (Reference Image 3 Header) */}
       <div className="container-custom py-4 text-center">
         <p className="text-base sm:text-lg text-slate-700 font-medium">
-          Please find our NEXAAGEN Group governance information below – please visit our country-specific websites for regional detail and information.
+          Our governance commitments apply to NEXAAGEN teams and service partners across India.
         </p>
       </div>
 
@@ -176,7 +176,7 @@ export default function Governance() {
               {/* Top Tagline */}
               <div className="relative z-10 flex items-center justify-between">
                 <span className="text-xs font-black tracking-widest uppercase bg-black/20 px-3 py-1 rounded-full backdrop-blur-sm">
-                  NEXAAGEN GLOBAL CULTURE
+                  NEXAAGEN CULTURE
                 </span>
                 <span className="text-xs font-bold text-white/90">TRUE VALUES</span>
               </div>
@@ -200,18 +200,18 @@ export default function Governance() {
             </div>
           </div>
 
-          {/* Right Column: Code of Conduct Copy */}
+          {/* Right Column: Pan-India Code of Conduct Copy */}
           <div className="lg:col-span-7 space-y-6">
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-              Code of Conduct
+              Pan-India Code of Conduct
             </h2>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-              Our Code of Conduct is a foundational document that defines the principles and standards guiding every aspect of our business at NEXAAGEN Group. It provides transparency into our commitment to ethical practices, integrity, and responsible conduct within our organisation and our interactions with the world.
+              Our Pan-India Code of Conduct sets expectations for fair treatment, safe work, responsible procurement and ethical decisions at every site in India.
             </p>
 
             <p className="text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
-              <strong className="text-slate-900 font-bold">Global Commitment:</strong> Wherever we operate, our Code of Conduct sets a universal standard that applies to all NEXAAGEN colleagues worldwide. We prioritise ethical conduct, often going above and beyond local legal requirements.
+              <strong className="text-slate-900 font-bold">Commitment:</strong> We apply the relevant central, state and local requirements to our operations across India. <Link className="underline" to="/code-of-conduct#laws-and-regulations">Review ESG laws and regulations</Link>.
             </p>
 
             <div className="pt-2 flex flex-wrap gap-3">
@@ -219,7 +219,7 @@ export default function Governance() {
                 to="/code-of-conduct"
                 className="inline-flex items-center px-7 py-3.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/25 transition-all duration-300 group"
               >
-                <span>Read Full Code of Conduct</span>
+                <span>Read Full Pan-India Code of Conduct</span>
                 <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
               </Link>
               <button
@@ -243,7 +243,7 @@ export default function Governance() {
             </h2>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-              As outlined in our Group Quality, Health, Safety, and Environment (QHSE) Policy Statement, authored by Rob Legge, Chief Executive Officer, and Mark Incledon, Group QHSE Officer, dated December 01, 2023, NEXAAGEN is dedicated to upholding world-class QHSE standards. This commitment extends to all colleagues across our operating countries and is integral to our mission of delivering quality facility management services.
+              As outlined in our Quality, Health, Safety, and Environment (QHSE) Policy Statement, NEXAAGEN is dedicated to upholding high QHSE standards. This commitment extends to all colleagues across India and is integral to our mission of delivering quality facility management services.
             </p>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
@@ -265,14 +265,14 @@ export default function Governance() {
           <div className="lg:col-span-5">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100 group">
               <img
-                src="/assets/sectors/esg-governance-architecture.jpg"
+                src={img.documentReview}
                 alt="NEXAAGEN Frontline Facilities Engineers upholding QHSE standards"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/40 via-transparent to-transparent" />
               <div className="absolute bottom-6 left-6 right-6 p-4 rounded-2xl bg-white/95 backdrop-blur-md shadow-lg border border-white/80">
                 <span className="text-xs font-bold text-slate-800">
-                  World-Class Standards across 150+ frontline colleagues.
+                  Consistent safety expectations across India.
                 </span>
               </div>
             </div>
@@ -332,28 +332,19 @@ export default function Governance() {
             </h2>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-              NEXAAGEN is an ethical business committed to eradicating forced labour and human trafficking across our operations and supply chains in India – collaborating with compliance auditors, conducting vendor risk assessments, and providing comprehensive colleague training.
+              We reject forced labour, bonded labour and human trafficking across our operations and supply chains in India.
             </p>
 
             <p className="text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
-              We uphold strict ethical procurement standards aligned with{' '}
-              <a
-                href="https://www.cips.org"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-slate-900 font-semibold underline decoration-[#C59B27] decoration-2 underline-offset-2 hover:text-brand-orange"
-              >
-                www.cips.org
-              </a>
-              {' '}and Indian statutory labour codes, ensuring transparent vendor onboarding, fair wages, and auditable supply chain accountability across every site.
-            </p>
+              We expect recruitment partners to explain employment terms, avoid charging workers recruitment fees and cooperate with reviews of wage and hiring records.
+              </p>
 
             <div className="pt-2">
               <Link
                 to="/modern-slavery-act"
                 className="inline-flex items-center px-6 py-3 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/25 transition-all group"
               >
-                <span>Read Full Modern Slavery Act Statement</span>
+                <span>Read our modern slavery statement</span>
                 <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
               </Link>
             </div>
@@ -364,7 +355,7 @@ export default function Governance() {
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
               <img
                 src="/assets/sectors/commercial-receptionist.jpg"
-                alt="NEXAAGEN Procurement & Ethics Leader"
+                alt="Procurement and ethics"
                 className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/40 via-transparent to-transparent" />
@@ -424,15 +415,15 @@ export default function Governance() {
             <Quote className="w-8 h-8 text-brand-orange opacity-80" />
 
             <p className="text-base sm:text-lg text-slate-800 leading-relaxed font-medium">
-              “Unifying our global team means working to the same standards, operating with a single code of conduct and guided by shared principles. Building a modern-day sustainable business is significantly dependent on good governance and compliance.”
+              “Unifying our team in India means working to the same standards, operating with a single code of conduct and guided by shared principles. Building a modern-day sustainable business is significantly dependent on good governance and compliance.”
             </p>
 
             <div className="pt-2 border-t border-slate-200/80">
               <div className="font-heading font-extrabold text-base text-slate-900">
-                Scott Thorn-Davis
+                NEXAAGEN Leadership Team
               </div>
               <div className="text-xs sm:text-sm text-slate-500 font-medium">
-                Group General Counsel
+                Governance & Compliance
               </div>
             </div>
           </div>
@@ -451,9 +442,9 @@ export default function Governance() {
                 </div>
                 <div>
                   <h3 className="text-xl font-heading font-bold text-slate-900">
-                    NEXAAGEN Code of Conduct
+                    NEXAAGEN Pan-India Code of Conduct
                   </h3>
-                  <p className="text-xs text-slate-500">Universal Ethical Standards & Compliance</p>
+                  <p className="text-xs text-slate-500">Ethical conduct across every state</p>
                 </div>
               </div>
               <button
@@ -466,13 +457,13 @@ export default function Governance() {
 
             <div className="space-y-4 text-sm text-slate-600 leading-relaxed">
               <p>
-                The NEXAAGEN Code of Conduct establishes the foundational expectations for all 150+ colleagues, contractors, board members, and business partners worldwide.
+                The NEXAAGEN Pan-India Code of Conduct establishes the foundational expectations for all colleagues, contractors, board members, and business partners.
               </p>
               <h4 className="font-bold text-slate-900">Key Pillars of our Code:</h4>
               <ul className="space-y-2 list-disc pl-5">
-                <li><strong className="text-slate-800">Integrity & Zero Bribery:</strong> Absolute adherence to global anti-corruption laws with zero tolerance for conflicts of interest or improper inducements.</li>
+                <li><strong className="text-slate-800">Integrity & Zero Bribery:</strong> Absolute adherence to applicable anti-corruption laws with zero tolerance for conflicts of interest or improper inducements.</li>
                 <li><strong className="text-slate-800">Dignity & Fair Employment:</strong> Equal opportunity, safe and inclusive work conditions, competitive wages, and zero tolerance for harassment.</li>
-                <li><strong className="text-slate-800">Supply Chain Due Diligence:</strong> Continuous risk assessments under the Modern Slavery Act and CIPS corporate ethics standards.</li>
+                <li><strong className="text-slate-800">Supply Chain Due Diligence:</strong> Review recruitment practices, document concerns and follow up with suppliers.</li>
                 <li><strong className="text-slate-800">Whistleblower Protection:</strong> Independent, confidential 24/7 reporting channels guarantee complete protection from retaliation.</li>
               </ul>
             </div>
@@ -531,7 +522,7 @@ export default function Governance() {
               </div>
               <div className="p-4 rounded-2xl bg-blue-50/50 border border-blue-100 space-y-1">
                 <div className="font-heading font-extrabold text-blue-600">Unity</div>
-                <p className="text-xs text-slate-600">Operating as one global team with synchronized standards, mutual support, and shared ambition.</p>
+                <p className="text-xs text-slate-600">Operating as one team across India with synchronized standards, mutual support, and shared ambition.</p>
               </div>
               <div className="p-4 rounded-2xl bg-purple-50/50 border border-purple-100 space-y-1">
                 <div className="font-heading font-extrabold text-purple-600">Empowerment</div>

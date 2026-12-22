@@ -8,6 +8,8 @@ export default function SectorDetail() {
 
   // Normalize ID (handle data-centres/data_centres, commercial/commercial-real-estate, manufacturing/manufacturing-industry)
   const normalizedId = sectorId ? sectorId.replace(/_/g, '-') : '';
+  if (normalizedId === 'healthcare') return <Navigate to="/sectors/hospitals" replace />;
+  if (normalizedId === 'hospitality') return <Navigate to="/sectors/hotel-industry" replace />;
   const sector = sectorsData.find(
     (s) =>
       s.id === sectorId ||

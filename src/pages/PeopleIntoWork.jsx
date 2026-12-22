@@ -11,7 +11,6 @@ import {
   ArrowRight,
   Sparkles,
   Building2,
-  Award,
   Target,
   ShieldCheck,
   ExternalLink,
@@ -48,59 +47,30 @@ export default function PeopleIntoWork() {
     },
     {
       q: 'Why is the People into Work programme important?',
-      a: 'Beyond addressing skilled labour shortages in a tight employment market, People into Work generates profound social value—delivering an estimated ₹20,00,000 in social return value per participant. It fosters higher colleague retention, enriches workplace diversity, enhances client ESG compliance, and restores personal dignity and financial independence to deserving individuals.'
+      a: 'We focus on access to work, role-specific training and job retention. Placement and follow-up records can show whether people find and keep suitable work.'
     }
   ];
 
+  // Our commitment areas (not third-party certifications)
   const accreditations = [
-    {
-      name: 'Disability Confident Employer',
-      badge: 'DISABILITY CONFIDENT',
-      sub: 'LEADER LEVEL 2',
-      color: 'border-purple-200 bg-purple-50/50 text-purple-900'
-    },
-    {
-      name: 'ilm Approved Centre',
-      badge: 'ilm',
-      sub: 'Approved Centre',
-      color: 'border-slate-200 bg-slate-50 text-slate-800'
-    },
-    {
-      name: 'Armed Forces Covenant',
-      badge: 'ARMED FORCES COVENANT',
-      sub: 'Proudly supporting those who serve',
-      color: 'border-amber-200 bg-amber-50/50 text-amber-900'
-    },
-    {
-      name: 'IWFM',
-      badge: 'iwfm',
-      sub: 'Institute of Workplace and Facilities Management',
-      color: 'border-teal-200 bg-teal-50/50 text-teal-900'
-    },
-    {
-      name: 'Slave-Free Alliance',
-      badge: 'SLAVE-FREE ALLIANCE',
-      sub: 'Working towards a Slave-Free Supply Chain',
-      color: 'border-blue-200 bg-blue-50/50 text-blue-900'
-    },
-    {
-      name: 'Race at Work Charter',
-      badge: 'RACE AT WORK CHARTER',
-      sub: 'Signatory Employer',
-      color: 'border-rose-200 bg-rose-50/50 text-rose-900'
-    }
+    { name: 'Equal Opportunity', badge: 'EQUAL OPPORTUNITY', sub: 'Fair, merit-based hiring', color: 'border-purple-200 bg-purple-50/50 text-purple-900' },
+    { name: 'Disability Inclusion', badge: 'DISABILITY INCLUSION', sub: 'In line with the RPwD Act, 2016', color: 'border-slate-200 bg-slate-50 text-slate-800' },
+    { name: 'Safe Workplaces', badge: 'SAFE WORKPLACES', sub: 'POSH Act, 2013 compliance', color: 'border-amber-200 bg-amber-50/50 text-amber-900' },
+    { name: 'Skill Development', badge: 'SKILL DEVELOPMENT', sub: 'Role-based training for new recruits', color: 'border-teal-200 bg-teal-50/50 text-teal-900' },
+    { name: 'Ethical Recruitment', badge: 'ETHICAL RECRUITMENT', sub: 'No forced or bonded labour', color: 'border-blue-200 bg-blue-50/50 text-blue-900' },
+    { name: 'Fair Wages', badge: 'FAIR WAGES', sub: 'Statutory wages and benefits', color: 'border-rose-200 bg-rose-50/50 text-rose-900' }
   ];
 
   const newsItems = [
     {
       id: 'news-aviation-sixty',
-      title: 'Sixty Years of Global Aviation Services: One Standard, Uncompromising Excellence',
+      title: 'Aviation Services Across India',
       author: 'NEXAAGEN Team',
       date: '24 Aug, 2026',
       image: img.aircraftSunset,
       tag: 'Aviation & Social Value',
-      excerpt: 'Celebrating decades of world-class terminal operations, PRM mobility assistance, and social mobility leadership across international airports.',
-      fullContent: 'Our aviation division has set the benchmark for global airport terminal management. By integrating People into Work candidates across passenger assistance and terminal services, we deliver both operational precision and profound social value.'
+      excerpt: 'Supporting terminal operations, PRM mobility assistance, and social mobility leadership across international airports.',
+      fullContent: 'Our aviation division has set the benchmark for pan-India airport terminal management. By integrating People into Work candidates across passenger assistance and terminal services, we deliver both operational precision and profound social value.'
     },
     {
       id: 'news-data-centre-60-days',
@@ -130,7 +100,7 @@ export default function PeopleIntoWork() {
       image: img.serverAisle,
       tag: 'Technical Hygiene',
       excerpt: 'Post-construction cleaning is a critical milestone before server rack loading and live facility handover.',
-      fullContent: 'Microscopic construction debris can trigger catastrophic hardware failure. NEXAAGEN deploys HEPA-filtered cleanroom extraction, zinc-whisker remediation, and anti-static surface treatments certified to international data centre standards.'
+      fullContent: 'Microscopic construction debris can trigger catastrophic hardware failure. NEXAAGEN deploys HEPA-filtered cleanroom extraction, zinc-whisker remediation, and anti-static surface treatments tailored to site specifications and applicable Indian standards.'
     }
   ];
 
@@ -237,11 +207,11 @@ export default function PeopleIntoWork() {
 
               <div className="space-y-4 text-slate-600 text-sm sm:text-base leading-relaxed font-normal">
                 <p>
-                  The <span className="font-semibold text-slate-800">People into Work</span> business case is compelling, proven and multi-dimensional. In a constrained labour market, the programme offers an innovative approach by tapping into underrepresented talent pools, thus addressing the skilled worker shortage in the facilities management sector. Its social impact is substantial, with the transition of individuals into gainful employment valued at around <span className="font-semibold text-slate-900">₹20 Lakhs per person</span>. This transition benefits not just the individuals and their families but also contributes significantly to broader community welfare.
+                  People into Work connects applicants with training and employment opportunities. To assess its impact, we propose tracking completed training, confirmed placements and retention after 90 days.
                 </p>
 
                 <p>
-                  People into Work encourages loyalty and a more stable and committed team, as indicated by lower colleague turnover rates than industry averages. People into Work aligns with the increasing demand from customers for service providers who can demonstrate community impact and legacy.
+                  We would check these measures against attendance records, joining dates and follow-up confirmations. We do not assign a monetary value to an individual placement.
                 </p>
               </div>
             </div>
@@ -347,15 +317,15 @@ export default function PeopleIntoWork() {
       </section>
 
       {/* ========================================================================= */}
-      {/* SECTION 6: ACCREDITATIONS & CERTIFICATIONS (Screenshot 6)                 */}
+      {/* SECTION 6: OUR COMMITMENTS                                                 */}
       {/* ========================================================================= */}
       <section className="py-4 sm:py-6 bg-transparent">
         <div className="container-custom text-center space-y-3 mb-4 sm:mb-6">
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-            Accreditations & Certifications
+            Our Commitments
           </h2>
           <p className="text-slate-500 text-sm sm:text-base font-normal max-w-2xl mx-auto">
-            Strategic partnerships and alliances that help enable the best outcomes for colleagues, customers and communities.
+            The principles that guide how we recruit, train and support people across India.
           </p>
         </div>
 
@@ -397,7 +367,7 @@ export default function PeopleIntoWork() {
             </h2>
 
             <p className="text-slate-300 text-sm sm:text-base lg:text-lg font-normal leading-relaxed">
-              Joining the NEXAAGEN team means becoming part of a global organisation committed to making a difference. NEXAAGEN careers offer more than just job opportunities; they provide a chance to be part of a purpose-driven journey where your efforts contribute to transforming environments and enriching lives.
+              Joining the NEXAAGEN team means becoming part of a pan-India organisation committed to making a difference. NEXAAGEN careers offer more than just job opportunities; they provide a chance to be part of a purpose-driven journey where your efforts contribute to transforming environments and enriching lives.
             </p>
 
             <p className="text-slate-400 text-xs sm:text-sm font-medium">
@@ -409,7 +379,7 @@ export default function PeopleIntoWork() {
                 to="/a-z-of-spaces-and-places"
                 className="inline-flex items-center justify-center px-8 py-3.5 rounded-full font-heading font-bold text-sm text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/30 hover:scale-105 transition-all duration-300"
               >
-                <span>Global Locations</span>
+                <span>India Locations</span>
               </Link>
             </div>
           </div>

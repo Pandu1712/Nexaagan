@@ -1,3 +1,4 @@
+import BrandLogo from '../common/BrandLogo';
 import React from 'react';
 
 /**
@@ -32,11 +33,7 @@ export default function CompanyOverviewSlide({ showSlideBorders = true }) {
                 An integrated facility management partner for specialised and everyday operating environments.
               </p>
             </div>
-            <img
-              src="/assets/logo/nexaagen-logo-banner.jpg"
-              alt="Nexaagen Integrated Facility Management"
-              className="h-14 sm:h-16 md:h-20 w-auto aspect-[3/1] object-cover rounded-2xl shadow-lg ring-1 ring-purple-950/20 flex-shrink-0"
-            />
+            <BrandLogo />
           </div>
 
           {/* Grid Layout: 2 Columns */}

@@ -1,3 +1,4 @@
+import BrandLogo from '../common/BrandLogo';
 import React, { useState, useEffect, useRef } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import {
@@ -29,17 +30,17 @@ import {
   Eye,
   Heart,
   Files,
-  Trophy,
   Flag,
   MapPin,
   Compass,
   History,
   Layers,
   Globe,
-  Award,
+  ListChecks,
   Contact
 } from 'lucide-react';
 import TopBar from './TopBar';
+import ContactNumbers from '../common/ContactNumbers';
 import NavbarSearch from './NavbarSearch';
 import { sectorsData } from '../../data/sectorsData';
 import { servicesData } from '../../data/servicesData';
@@ -111,16 +112,7 @@ export default function Navbar({ showTopBar = true }) {
     };
   }, []);
 
-  const sectorDropdownDescriptions = {
-    'data-centres': 'Supporting mission-critical server halls with 24/7 technical and hygiene teams.',
-    aviation: 'Supporting airport and aviation environments.',
-    healthcare: 'Supporting healthcare environments with reliable workforce and operational solutions.',
-    commercial: 'Supporting corporate offices and business parks with workplace and facility teams.',
-    manufacturing: 'Supporting factories and industrial operations with skilled workforce and facility services.',
-    education: 'Supporting schools, colleges and educational institutions.',
-    retail: 'Supporting shopping malls and retail spaces with high-traffic facility care.',
-    hospitality: 'Supporting hotels, resorts and guest venues with hospitality and housekeeping staff.',
-  };
+
 
   const navItemClass = ({ isActive }) =>
     `inline-flex items-center whitespace-nowrap text-[13px] xl:text-sm font-semibold tracking-wide transition-colors duration-200 py-2 relative after:absolute after:left-0 after:right-0 after:-bottom-0.5 after:h-[2px] after:rounded-full after:bg-gradient-to-r after:from-[#F3E2B8] after:to-[#D4AF37] after:origin-left after:transition-transform after:duration-300 ${isActive
@@ -155,16 +147,12 @@ export default function Navbar({ showTopBar = true }) {
           <div className="w-full">
             <div className="container-custom flex items-center justify-between gap-4">
               {/* Official Brand Logo */}
-              <Link to="/" className="flex items-center group flex-shrink-0" title="Nexaagen Integrated Facility Management">
-                <img
-                  src="/assets/logo/nexaagen-logo-banner.jpg"
-                  alt="Nexaagen Integrated Facility Management"
-                  className="h-14 sm:h-14 md:h-16 lg:h-[68px] xl:h-[76px] w-auto aspect-[3/1] object-cover rounded-xl ring-1 ring-[#D4AF37]/35 shadow-[0_6px_24px_-6px_rgba(212,175,55,0.35)] group-hover:ring-[#D4AF37]/70 group-hover:scale-[1.03] transition-all duration-200"
-                />
+              <Link to="/" className="flex items-center group flex-shrink-0" title="NEXAAGEN Integrated Facility Management">
+                <BrandLogo />
               </Link>
 
               {/* Desktop Navigation (Responsive spacing for 1024px - 1920px) */}
-              <nav className="hidden lg:flex items-center space-x-4 xl:space-x-7">
+              <nav className="hidden xl:flex items-center space-x-4 2xl:space-x-7">
                 {/* Our Sectors Dropdown */}
                 <div
                   className="relative"
@@ -200,10 +188,10 @@ export default function Navbar({ showTopBar = true }) {
                               </span>
                             </div>
                             <p className="text-xs font-semibold text-brand-navy/80 text-left">
-                              Healthcare, Manufacturing, Aviation, Education, Retail, Hospitality &amp; more.
+                              Pharma, Hospitals and Hotel Industry
                             </p>
                             <p className="text-[11px] text-slate-500 leading-relaxed text-left">
-                              Explore the industries and business sectors where Nexaagen delivers specialized workforce and operational solutions.
+                              Explore the industries and business sectors where NEXAAGEN delivers specialized workforce and operational solutions.
                             </p>
                           </div>
                           <Link
@@ -230,7 +218,7 @@ export default function Navbar({ showTopBar = true }) {
                                   {sector.shortTitle || sector.title}
                                 </div>
                                 <p className="text-[11px] text-slate-500 leading-snug mt-0.5 line-clamp-2 text-left">
-                                  {sectorDropdownDescriptions[sector.id] || sector.tagline}
+                                  {sector.service}
                                 </p>
                               </div>
                             </Link>
@@ -517,7 +505,7 @@ export default function Navbar({ showTopBar = true }) {
                                   className="flex items-center space-x-2.5 p-2 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-brand-orange font-medium transition-all group"
                                 >
                                   <ClipboardCheck className="w-4 h-4 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
-                                  <span className="text-xs sm:text-[13px] font-semibold">Code of Conduct</span>
+                                  <span className="text-xs sm:text-[13px] font-semibold">Pan-India Code of Conduct</span>
                                 </Link>
 
                                 <Link
@@ -567,6 +555,14 @@ export default function Navbar({ showTopBar = true }) {
                   )}
                 </div>
 
+                <NavLink
+                  to="/career-location"
+                  onClick={() => setActiveDropdown(null)}
+                  className={navItemClass}
+                >
+                  Career Location
+                </NavLink>
+
                 {/* About Us Dropdown */}
                 <div
                   className="relative"
@@ -575,7 +571,7 @@ export default function Navbar({ showTopBar = true }) {
                 >
                   <NavLink
                     to="/about"
-                    className={`flex items-center whitespace-nowrap text-[13px] xl:text-sm font-semibold tracking-wide py-2 transition-colors relative after:absolute after:left-0 after:right-0 after:-bottom-0.5 after:h-[2px] after:rounded-full after:bg-gradient-to-r after:from-[#F3E2B8] after:to-[#D4AF37] after:origin-left after:transition-transform after:duration-300 ${location.pathname === '/about' || location.pathname === '/vision-mission' || location.pathname === '/our-colleagues' || location.pathname === '/our-frontline-colleagues' || location.pathname === '/leadership-teams' || location.pathname === '/leadership' || location.pathname === '/true-values' || location.pathname === '/values' || location.pathname === '/awards-recognition' || location.pathname === '/awards' || location.pathname === '/service-awards' || location.pathname === '/careers' || location.pathname === '/jobs' || location.pathname === '/india-office-locations' || location.pathname === '/office-locations' || location.pathname === '/history-and-heritage' || location.pathname === '/history' || location.pathname.startsWith('/about')
+                    className={`flex items-center whitespace-nowrap text-[13px] xl:text-sm font-semibold tracking-wide py-2 transition-colors relative after:absolute after:left-0 after:right-0 after:-bottom-0.5 after:h-[2px] after:rounded-full after:bg-gradient-to-r after:from-[#F3E2B8] after:to-[#D4AF37] after:origin-left after:transition-transform after:duration-300 ${location.pathname === '/about' || location.pathname === '/vision-mission' || location.pathname === '/leadership-teams' || location.pathname === '/leadership' || location.pathname === '/true-values' || location.pathname === '/values' || location.pathname === '/careers' || location.pathname === '/jobs' || location.pathname === '/locations' || location.pathname === '/india-office-locations' || location.pathname === '/office-locations' || location.pathname === '/history-and-heritage' || location.pathname === '/history' || location.pathname.startsWith('/about')
                       ? 'text-[#E5C158] after:scale-x-100'
                       : 'text-white/80 hover:text-white after:scale-x-0 hover:after:scale-x-100'
                       }`}
@@ -605,15 +601,6 @@ export default function Navbar({ showTopBar = true }) {
                                   <span className="text-xs sm:text-[13px] font-semibold">Vision & Mission</span>
                                 </Link>
 
-                                <Link
-                                  to="/our-colleagues"
-                                  onClick={() => setActiveDropdown(null)}
-                                  className={`flex items-center space-x-2.5 p-2 rounded-xl hover:bg-slate-50 font-medium transition-all group ${location.pathname === '/our-colleagues' ? 'text-brand-orange bg-amber-50/50' : 'text-slate-700 hover:text-brand-orange'
-                                    }`}
-                                >
-                                  <Users className="w-4 h-4 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
-                                  <span className="text-xs sm:text-[13px] font-semibold">Our Colleagues</span>
-                                </Link>
 
                                 <Link
                                   to="/leadership-teams"
@@ -631,20 +618,19 @@ export default function Navbar({ showTopBar = true }) {
                                   className={`flex items-center space-x-2.5 p-2 rounded-xl hover:bg-slate-50 font-medium transition-all group ${location.pathname === '/true-values' || location.pathname === '/values' ? 'text-brand-orange bg-amber-50/50' : 'text-slate-700 hover:text-brand-orange'
                                     }`}
                                 >
-                                  <Award className="w-4 h-4 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
+                                  <ListChecks className="w-4 h-4 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
                                   <span className="text-xs sm:text-[13px] font-semibold">TRUE Values</span>
                                 </Link>
 
-                                <Link
-                                  to="/awards-recognition"
-                                  onClick={() => setActiveDropdown(null)}
-                                  className={`flex items-center space-x-2.5 p-2 rounded-xl hover:bg-slate-50 font-medium transition-all group ${location.pathname === '/awards-recognition' || location.pathname === '/awards' || location.pathname === '/service-awards' ? 'text-brand-orange bg-amber-50/50' : 'text-slate-700 hover:text-brand-orange'
-                                    }`}
-                                >
-                                  <Trophy className="w-4 h-4 flex-shrink-0 text-slate-500 group-hover:text-brand-orange transition-colors" />
-                                  <span className="text-xs sm:text-[13px] font-semibold">Awards & Recognition</span>
-                                </Link>
 
+                                <Link
+                                  to="/locations"
+                                  onClick={() => setActiveDropdown(null)}
+                                  className="flex items-center gap-2.5 p-2 rounded-xl hover:bg-slate-50 text-slate-700 hover:text-brand-orange font-medium text-[13px]"
+                                >
+                                  <MapPin className="w-4 h-4 text-slate-500" />
+                                  Pan-India Presence
+                                </Link>
                                 <Link
                                   to="/careers"
                                   onClick={() => setActiveDropdown(null)}
@@ -727,7 +713,7 @@ export default function Navbar({ showTopBar = true }) {
               </nav>
 
               {/* Desktop Right Actions: Search & Contact CTA */}
-              <div className="hidden lg:flex items-center space-x-2 xl:space-x-4 flex-shrink-0">
+              <div className="hidden xl:flex items-center space-x-2 xl:space-x-4 flex-shrink-0">
                 {/* Desktop Search Trigger & Compact Popover (Akkade Chinnaga) */}
                 <NavbarSearch
                   isOpen={searchOpen}
@@ -746,7 +732,7 @@ export default function Navbar({ showTopBar = true }) {
               </div>
 
               {/* Mobile Controls (Search & Hamburger) */}
-              <div className="flex lg:hidden items-center space-x-2 flex-shrink-0">
+              <div className="flex xl:hidden items-center space-x-2 flex-shrink-0">
                 <button
                   onClick={() => {
                     setSearchOpen(!searchOpen);
@@ -776,7 +762,7 @@ export default function Navbar({ showTopBar = true }) {
           </div>
 
           {/* Mobile Inline Search Dropdown (Akkade Chinnaga - No dark popup) */}
-          <div className="lg:hidden">
+          <div className="xl:hidden">
             <NavbarSearch
               isOpen={searchOpen}
               onClose={() => setSearchOpen(false)}
@@ -786,7 +772,7 @@ export default function Navbar({ showTopBar = true }) {
 
           {/* Mobile Slide-down Drawer */}
           {mobileMenuOpen && (
-            <div className="lg:hidden bg-white border-b border-slate-200 shadow-xl max-h-[85vh] overflow-y-auto animate-in slide-in-from-top duration-300">
+            <div className="xl:hidden bg-white border-b border-slate-200 shadow-xl max-h-[85vh] overflow-y-auto animate-in slide-in-from-top duration-300">
               <div className="p-4 space-y-2 divide-y divide-slate-100">
                 <div className="space-y-1 pb-3">
                   <Link
@@ -811,7 +797,7 @@ export default function Navbar({ showTopBar = true }) {
                     {mobileSubmenu === 'sectors' && (
                       <div className="pl-4 pr-2 py-2 space-y-1 bg-slate-50 rounded-xl my-1">
                         <div className="px-3 pt-1 pb-1.5 text-[11px] font-bold uppercase tracking-wider text-brand-navy/80">
-                          WHERE WE WORK — Healthcare, Manufacturing, Aviation, Education, Retail etc.
+                          WHERE WE WORK
                         </div>
                         <div className="flex items-center justify-between px-3 py-1.5 border-b border-slate-200/60 pb-2 mb-1">
                           <Link
@@ -962,7 +948,7 @@ export default function Navbar({ showTopBar = true }) {
                           </Link>
                           <Link to="/code-of-conduct" onClick={() => setMobileMenuOpen(false)} className="flex items-center space-x-2 px-3 py-1.5 text-slate-700 hover:text-brand-orange">
                             <ClipboardCheck className="w-3.5 h-3.5 text-slate-400" />
-                            <span>Code of Conduct</span>
+                            <span>Pan-India Code of Conduct</span>
                           </Link>
                           <Link to="/social" onClick={() => setMobileMenuOpen(false)} className="flex items-center space-x-2 px-3 py-1.5 text-slate-700 hover:text-brand-orange">
                             <Users className="w-3.5 h-3.5 text-slate-400" />
@@ -984,6 +970,14 @@ export default function Navbar({ showTopBar = true }) {
                       </div>
                     )}
                   </div>
+
+                  <NavLink
+                    to="/career-location"
+                    onClick={() => setMobileMenuOpen(false)}
+                    className={({ isActive }) => `block px-3 py-2.5 text-base font-semibold ${isActive ? 'text-brand-orange' : 'text-brand-navy'}`}
+                  >
+                    Career Location
+                  </NavLink>
 
                   {/* About Us Submenu */}
                   <div>
@@ -1008,10 +1002,6 @@ export default function Navbar({ showTopBar = true }) {
                           <Eye className="w-3.5 h-3.5 text-slate-400" />
                           <span>Vision & Mission</span>
                         </Link>
-                        <Link to="/our-colleagues" onClick={() => setMobileMenuOpen(false)} className="flex items-center space-x-2 px-3 py-1.5 text-slate-700 hover:text-brand-orange font-medium">
-                          <Users className="w-3.5 h-3.5 text-slate-400" />
-                          <span>Our Colleagues</span>
-                        </Link>
                         <Link to="/leadership-teams" onClick={() => setMobileMenuOpen(false)} className="flex items-center space-x-2 px-3 py-1.5 text-slate-700 hover:text-brand-orange font-medium">
                           <Building2 className="w-3.5 h-3.5 text-slate-400" />
                           <span>Leadership Team</span>
@@ -1020,9 +1010,9 @@ export default function Navbar({ showTopBar = true }) {
                           <Sparkles className="w-3.5 h-3.5 text-slate-400" />
                           <span>TRUE Values</span>
                         </Link>
-                        <Link to="/awards-recognition" onClick={() => setMobileMenuOpen(false)} className="flex items-center space-x-2 px-3 py-1.5 text-slate-700 hover:text-brand-orange font-medium">
-                          <Trophy className="w-3.5 h-3.5 text-slate-400" />
-                          <span>Awards & Recognition</span>
+                        <Link to="/locations" onClick={() => setMobileMenuOpen(false)} className="flex items-center gap-2 px-3 py-1.5 text-slate-700 hover:text-brand-orange font-medium">
+                          <MapPin className="w-3.5 h-3.5 text-slate-400" />
+                          Pan-India Presence
                         </Link>
                         <Link to="/careers" onClick={() => setMobileMenuOpen(false)} className="flex items-center space-x-2 px-3 py-1.5 text-slate-700 hover:text-brand-orange font-medium">
                           <Flag className="w-3.5 h-3.5 text-slate-400" />
@@ -1062,11 +1052,14 @@ export default function Navbar({ showTopBar = true }) {
                   >
                     Connect With Our Team
                   </Link>
-                  <div className="text-center text-xs text-slate-500">
-                    <span>24/7 Operations Helpdesk: </span>
-                    <a href="tel:+919988331575" className="text-brand-navy font-semibold">
-                      +91 99 88 33 1575
-                    </a>
+                  <div className="text-center text-xs text-slate-500 space-y-1">
+                    <span className="block">24/7 Operations Helpdesk</span>
+                    <ContactNumbers
+                      className="flex flex-col items-center gap-y-1"
+                      linkClassName="text-brand-navy font-semibold"
+                      iconClassName="w-3.5 h-3.5 text-brand-navy"
+                      labelClassName="text-slate-500"
+                    />
                   </div>
                 </div>
               </div>

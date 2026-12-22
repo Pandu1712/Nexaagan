@@ -1,6 +1,7 @@
 import React from 'react';
-import { Phone, Mail } from 'lucide-react';
+import { Mail } from 'lucide-react';
 import { companyData } from '../../data/companyData';
+import ContactNumbers from '../common/ContactNumbers';
 
 export default function TopBar({ visible = true }) {
   if (!visible) return null;
@@ -14,14 +15,13 @@ export default function TopBar({ visible = true }) {
         </div>
 
         <div className="flex items-center space-x-6 flex-shrink-0">
-          {/* Single Contact Number */}
-          <a
-            href={`tel:${companyData.headquarters.phone.replace(/[^0-9+]/g, '')}`}
-            className="flex items-center text-[#F3EAF3] hover:text-[#F3E2B8] transition-colors"
-          >
-            <Phone className="w-3.5 h-3.5 text-[#D4AF37] mr-1.5" />
-            <span>Call us: <span className="font-semibold text-[#FDF8EC]">{companyData.headquarters.phone}</span></span>
-          </a>
+          {/* Call / WhatsApp + Landline */}
+          <ContactNumbers
+            className="flex items-center gap-x-5 text-[#F3EAF3]"
+            linkClassName="font-semibold text-[#FDF8EC] hover:text-[#F3E2B8] transition-colors"
+            iconClassName="w-3.5 h-3.5 text-[#D4AF37]"
+            labelClassName="text-[#F3EAF3]"
+          />
 
           {/* Email */}
           <a

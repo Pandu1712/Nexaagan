@@ -1,526 +1,64 @@
-import { img } from '../data/imageLibrary';
-import React, { useState, useMemo } from 'react';
 import { Link } from 'react-router-dom';
-import {
-  ArrowRight,
-  ArrowUpRight,
-  CheckCircle2,
-  Layers,
-  Globe2,
-  ChevronDown,
-  X,
-  ExternalLink,
-  Building2,
-  Coffee,
-  Utensils,
-  Wrench,
-  Sparkles,
-  Users
-} from 'lucide-react';
+import { ArrowRight, MapPin } from 'lucide-react';
+import BrandLogo from '../components/common/BrandLogo';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
-import sectorCommercialImg from '../assets/sectors/sector-commercial.jpg';
+import { companyData } from '../data/companyData';
+import { servicesData } from '../data/servicesData';
+import operations from '../assets/industry/commercial.webp';
+
+const regions = ['South India', 'West & North India', 'East India'];
 
 export default function OurBrands() {
-  const [selectedRegion, setSelectedRegion] = useState('Showing All');
-  const [selectedService, setSelectedService] = useState('Showing All');
-  const [activeBrandModal, setActiveBrandModal] = useState(null);
-
-  const brandsList = [
-    {
-      id: 'nexaagen-ifm',
-      name: 'NEXAAGEN IFM',
-      tagline: 'To be your best',
-      region: 'Pan-India',
-      service: 'Facilities Management',
-      logoText: 'NEXAAGEN',
-      logoSubtext: 'integrated fm',
-      description: 'NEXAAGEN IFM is our core integrated facilities management division across India with 150+ deployed colleagues.',
-      image: img.fmWorkplace,
-      longBio: 'NEXAAGEN delivers end-to-end integrated facilities services across India, providing cleanroom housekeeping, technical MEP engineering, and audit-ready compliance to pharmaceutical plants, hospitals, and commercial campuses.',
-      keyMetrics: ['150+ Colleagues', 'Pan-India Coverage', 'Audit-Ready FM']
-    },
-    {
-      id: '1m',
-      name: '1M Engineering',
-      tagline: 'Critical HVAC & MEP',
-      region: 'South India',
-      service: 'Hard Services & HVAC',
-      logoText: '1M',
-      logoSubtext: 'MEP & HVAC Services',
-      description: 'Specialized in advanced HVAC design, chillers, and MEP maintenance, ensuring compliant, uninterrupted workspaces across Indian clusters.',
-      image: img.plantEngineers,
-      longBio: 'Provides critical mechanical, electrical, and HVAC maintenance engineering across commercial real estate, pharma facilities, and high-performance industrial spaces in India.',
-      keyMetrics: ['HVAC Specialism', '24/7 Rapid Response', 'Critical Environments']
-    },
-    {
-      id: 'midcity',
-      name: 'Midcity Maintenance',
-      tagline: 'A NEXAAGEN Division',
-      region: 'West & North India',
-      service: 'Hard Services & HVAC',
-      logoText: 'Midcity',
-      logoSubtext: 'A NEXAAGEN Division',
-      description: 'Offers rapid reactive maintenance and building repairs, ensuring swift, expert solutions for Indian commercial and industrial properties.',
-      image: img.electricianPanel,
-      longBio: 'Delivers rapid reactive building maintenance, structural upkeep, and emergency utility repairs across major Indian business corridors.',
-      keyMetrics: ['Pan-India Coverage', 'Rapid Restoration', 'Preventive Upkeep']
-    },
-    {
-      id: 'swc',
-      name: 'SWC Specialist Cleaning',
-      tagline: 'Your specialist cleaning team',
-      region: 'Pan-India',
-      service: 'Specialist Cleaning',
-      logoText: 'SWC',
-      logoSubtext: 'Your specialist cleaning team',
-      description: 'Specialist deep cleaning and cleanroom sanitation services creating safe, high-performing spaces across every regulated sector.',
-      image: img.mallCleaning,
-      longBio: 'Sets the benchmark for complex facade, cleanroom, and post-construction industrial cleaning across India.',
-      keyMetrics: ['Cleanroom Protocols', 'High-Rise Facades', 'Zero-Accident Safety']
-    },
-    {
-      id: 'amika',
-      name: 'Amika Guest Services',
-      tagline: 'Front of House & Hospitality',
-      region: 'South India',
-      service: 'Guest Services',
-      logoText: 'amika',
-      logoSubtext: 'Guest Services',
-      description: 'Amika provides front-of-house and guest services, enhancing your corporate campus with seamless hospitality experiences.',
-      image: img.hotelConcierge,
-      longBio: 'Transforms corporate receptions and visitor experiences across Indian business parks into 5-star hospitality encounters.',
-      keyMetrics: ['5-Star Hospitality', 'Corporate Concierge', 'Executive Front-of-House']
-    },
-    {
-      id: 'groundhouse',
-      name: 'Groundhouse Coffee',
-      tagline: 'Seed • Track • Roast • Relish',
-      region: 'West & North India',
-      service: 'Coffee & Beverage',
-      logoText: 'GROUNDHOUSE',
-      logoSubtext: 'seed track roast relish',
-      description: 'Groundhouse Coffee elevates Indian workplaces with vibrant, quality blends sourced from ethical estates.',
-      image: img.barista,
-      longBio: 'Artisanal, ethically sourced workplace cafe concept featuring Indian specialty estate beans and trained baristas.',
-      keyMetrics: ['Ethically Sourced', 'Indian Estate Blends', 'Workplace Baristas']
-    },
-    {
-      id: 'goodness',
-      name: 'Goodness',
-      tagline: 'Nutrition for Mind & Body',
-      region: 'Pan-India',
-      service: 'Catering & Nutrition',
-      logoText: 'goodness',
-      logoSubtext: 'healthy workplace dining',
-      description: 'Goodness emphasises balanced workplace nutrition through wholesome, freshly prepared meals.',
-      image: img.salad,
-      longBio: 'Health-focused workplace dining concept developed to fuel productivity and wellness with fresh, seasonal menus.',
-      keyMetrics: ['FSSAI Compliant', 'Fresh Menus', 'Workplace Wellness']
-    },
-    {
-      id: 'essential-goodness',
-      name: 'Essential Goodness',
-      tagline: 'Clinical & Patient Dining',
-      region: 'South India',
-      service: 'Catering & Nutrition',
-      logoText: 'essential goodness',
-      logoSubtext: 'healthcare nourishment',
-      description: 'Essential Goodness combines great taste with clinical nutrition to support patient recovery across Indian hospitals.',
-      image: img.saladBar,
-      longBio: 'Provides specialized therapeutic and recovery-focused catering for Indian hospitals and healthcare facilities.',
-      keyMetrics: ['NABH Hygiene', 'Patient Nutrition', 'Fresh Prep Daily']
-    },
-    {
-      id: 'angel-hill',
-      name: 'Fresh Table Catering',
-      tagline: 'Fresh Seasonal Catering',
-      region: 'Pan-India',
-      service: 'Catering & Nutrition',
-      logoText: 'FRESH TABLE',
-      logoSubtext: 'FOOD CO.',
-      description: 'Delivers fresh, seasonal corporate catering with regional Indian and global flavours.',
-      image: img.chefLine,
-      longBio: 'Crafts bespoke corporate catering across premier Indian business campuses with locally sourced ingredients.',
-      keyMetrics: ['Chef-Led Menus', 'Local Sourcing', 'Zero Waste Target']
-    }
-  ];
-
-  const brandNews = [
-    {
-      id: 'profile-security-acquisition',
-      category: 'Acquisition',
-      title: 'NEXAAGEN announces the acquisition of Profile Security Services to strengthen regional security',
-      image: img.cctv,
-      author: 'M&A Team',
-      date: '12 Dec, 2026',
-      link: '/news'
-    },
-    {
-      id: 'angel-hill-chef-win',
-      category: 'Catering',
-      title: "Angel Hill Food Co chef wins 'strEATfood Chef of the Year' at national hospitality awards",
-      image: img.chef,
-      author: 'Catering Team',
-      date: '21 Nov, 2026',
-      link: '/news'
-    },
-    {
-      id: 'nexi-academy-launch',
-      category: 'Learning & Development',
-      title: 'NEXAAGEN Group launches NEXA Academy to offer colleagues funded apprenticeships & career pathways',
-      excerpt: 'NEXAAGEN has invited employees from across regional operating brands to enroll in certified leadership and engineering programs...',
-      image: img.apprentices,
-      author: 'NEXA Academy',
-      date: '03 Nov, 2026',
-      link: '/news'
-    },
-    {
-      id: 'bolt-on-acquisition-healthcare',
-      category: 'Merger',
-      title: 'NEXAAGEN announces its first bolt-on acquisition under the Healthcare Clinical Services portfolio',
-      excerpt: 'NEXAAGEN announces that it has acquired specialist healthcare logistics and decontamination operators to scale medical capabilities...',
-      image: img.hospitalExterior,
-      author: 'M&A Team',
-      date: '17 Oct, 2026',
-      link: '/news'
-    }
-  ];
-
-  const regionOptions = [
-    'Showing All',
-    'Pan-India',
-    'South India',
-    'West & North India'
-  ];
-
-  const serviceOptions = [
-    'Showing All',
-    'Facilities Management',
-    'Hard Services & HVAC',
-    'Specialist Cleaning',
-    'Guest Services',
-    'Catering & Nutrition',
-    'Coffee & Beverage'
-  ];
-
-  const filteredBrands = useMemo(() => {
-    return brandsList.filter((b) => {
-      const matchRegion = selectedRegion === 'Showing All' || b.region === selectedRegion;
-      const matchService = selectedService === 'Showing All' || b.service === selectedService;
-      return matchRegion && matchService;
-    });
-  }, [selectedRegion, selectedService]);
-
   return (
-    <div className="w-full flex flex-col flex-1 bg-transparent text-slate-900 font-sans overflow-hidden">
-      {/* BREADCRUMBS */}
-      <Breadcrumbs
-        items={[
-          { label: 'About Us', link: '/about' },
-          { label: 'Our Brands' }
-        ]}
-      />
-
-      {/* SECTION 1: HERO BANNER */}
-      <section className="py-2 sm:py-3 container-custom">
-        <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden min-h-[260px] sm:min-h-[300px] flex items-center p-4 sm:p-6 shadow-lg bg-[#3B0764]">
-          {/* Background Image */}
-          <div className="absolute inset-0 z-0">
-            <img
-              src={sectorCommercialImg}
-              alt="NEXAAGEN Specialist Brands & Infrastructure"
-              className="w-full h-full object-cover object-center"
-            />
-            <div className="absolute inset-0 bg-gradient-to-r from-[#240046]/80 via-[#3B0764]/45 to-transparent" />
+    <>
+      <Breadcrumbs items={[{ label: 'About Us', link: '/about' }, { label: 'Our Brands' }]} />
+      <div className="container-custom pb-12">
+        <section className="grid items-center overflow-hidden rounded-3xl bg-[#240046] text-white lg:grid-cols-2">
+          <div className="space-y-5 p-6 sm:p-10">
+            <BrandLogo />
+            <h1 className="font-heading text-3xl font-bold sm:text-4xl">Our Brands</h1>
+            <h2 className="text-lg font-semibold text-[#F3E2B8]">NEXAAGEN India</h2>
+            <p className="leading-relaxed">{companyData.legalName} provides facility management services across India. Our Hyderabad head office coordinates enquiries for all operating cities.</p>
+            <Link to="/services" className="inline-flex items-center gap-2 rounded-full bg-[#E5C158] px-5 py-3 font-bold text-[#240046]">
+              Explore our services <ArrowRight size={17} aria-hidden="true" />
+            </Link>
           </div>
+          <img src={operations} alt="A facility manager and technician reviewing a site inspection" className="h-full max-h-[510px] w-full object-cover" />
+        </section>
 
-          {/* Left-Side Floating Card */}
-          <div className="relative z-10 bg-white/95 backdrop-blur-md rounded-2xl p-5 sm:p-6 max-w-lg shadow-xl space-y-2.5 text-left">
-            <span className="inline-flex items-center px-3 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-[#F5E7C6] text-[#3B0764]">
-              Specialist Divisions
-            </span>
-
-            <h1 className="text-xl sm:text-2xl lg:text-3xl font-heading font-extrabold text-[#3B0764] tracking-tight leading-tight">
-              Our Brands
-            </h1>
-
-            <p className="text-xs sm:text-sm text-[#4C2A69] leading-relaxed font-normal">
-              NEXAAGEN brings together specialist service and sector capabilities under unified TRUE Values, Commitments, and a shared Code of Conduct.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* SECTION 3: BRANDS DIRECTORY & FILTERS (Reference Images 3, 4, 5) */}
-      <section className="py-4 sm:py-6 container-custom">
-        <div className="space-y-8">
-          {/* Filter Bar with Region and Service Selectors (Matching Screenshot 3) */}
-          <div className="flex flex-wrap items-center gap-4 sm:gap-6 bg-slate-50/70 p-4 sm:p-6 rounded-2xl border border-slate-200/70">
-            {/* Region Dropdown */}
-            <div className="space-y-1.5 flex-1 min-w-[200px]">
-              <label className="text-xs font-bold uppercase tracking-wider text-slate-500">
-                Region
-              </label>
-              <div className="relative">
-                <select
-                  value={selectedRegion}
-                  onChange={(e) => setSelectedRegion(e.target.value)}
-                  className="w-full appearance-none bg-white border border-slate-300 rounded-xl px-4 py-2.5 text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#C59B27] cursor-pointer shadow-sm pr-10"
-                >
-                  {regionOptions.map((opt) => (
-                    <option key={opt} value={opt}>
-                      {opt}
-                    </option>
+        <section className="py-10">
+          <h2 className="font-heading text-2xl font-bold text-[#3B0764]">Pan-India operations</h2>
+          <p className="mt-2 text-slate-600">NEXAAGEN serves {companyData.operatingLocations.length} cities under the same brand. Contact us to confirm the services available at your site.</p>
+          <div className="mt-6 grid gap-5 md:grid-cols-3">
+            {regions.map(region => (
+              <div key={region} className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+                <h3 className="font-heading text-lg font-bold text-[#3B0764]">{region}</h3>
+                <ul className="mt-3 space-y-3">
+                  {companyData.operatingLocations.filter(site => site.region === region).map(({ city, state, isHQ }) => (
+                    <li key={city} className="flex items-start gap-2 text-sm text-slate-700">
+                      <MapPin aria-hidden="true" size={17} className="shrink-0 text-[#825E12]" />
+                      <span><strong>{city}</strong>{state !== city && ', ' + state}{isHQ && ' (Head office)'}</span>
+                    </li>
                   ))}
-                </select>
-                <ChevronDown className="w-4 h-4 text-slate-400 absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
-              </div>
-            </div>
-
-            {/* Service Dropdown */}
-            <div className="space-y-1.5 flex-1 min-w-[200px]">
-              <label className="text-xs font-bold uppercase tracking-wider text-slate-500">
-                Service
-              </label>
-              <div className="relative">
-                <select
-                  value={selectedService}
-                  onChange={(e) => setSelectedService(e.target.value)}
-                  className="w-full appearance-none bg-white border border-slate-300 rounded-xl px-4 py-2.5 text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#C59B27] cursor-pointer shadow-sm pr-10"
-                >
-                  {serviceOptions.map((opt) => (
-                    <option key={opt} value={opt}>
-                      {opt}
-                    </option>
-                  ))}
-                </select>
-                <ChevronDown className="w-4 h-4 text-slate-400 absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
-              </div>
-            </div>
-
-            {/* Reset Filter Button */}
-            {(selectedRegion !== 'Showing All' || selectedService !== 'Showing All') && (
-              <div className="flex items-end self-end pt-5">
-                <button
-                  type="button"
-                  onClick={() => {
-                    setSelectedRegion('Showing All');
-                    setSelectedService('Showing All');
-                  }}
-                  className="px-4 py-2.5 text-xs font-bold uppercase tracking-wider text-slate-600 bg-white border border-slate-200 rounded-xl hover:bg-slate-100 transition-colors shadow-sm cursor-pointer"
-                >
-                  Reset Filters
-                </button>
-              </div>
-            )}
-          </div>
-
-          {/* Brands 2-Column Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-5 lg:gap-6">
-            {filteredBrands.map((brand) => (
-              <div
-                key={brand.id}
-                className="card-fx group bg-[#F3EAF3] hover:bg-[#FAF5FC] rounded-2xl overflow-hidden shadow-sm hover:-translate-y-1 flex flex-col sm:flex-row justify-between sm:h-52"
-              >
-                {/* Left Card Half: Logo, Text & Find Out More */}
-                <div className="p-4 sm:p-5 sm:w-1/2 flex flex-col justify-between space-y-2">
-                  <div className="space-y-2.5">
-                    {/* Brand Logo Box (White Rounded Badge) */}
-                    <div className="inline-flex items-center justify-center px-3 py-2 rounded-xl bg-white shadow-xs min-h-[44px] min-w-[100px]">
-                      <div className="text-center">
-                        <span className="font-heading font-black text-base sm:text-lg text-[#3B0764] tracking-tight block leading-none">
-                          {brand.logoText}
-                        </span>
-                        {brand.logoSubtext && (
-                          <span className="text-[9px] uppercase tracking-wider text-slate-500 font-semibold block mt-0.5">
-                            {brand.logoSubtext}
-                          </span>
-                        )}
-                      </div>
-                    </div>
-
-                    <p className="text-xs text-[#4C2A69] leading-relaxed line-clamp-3">
-                      {brand.description}
-                    </p>
-                  </div>
-
-                  <div>
-                    <button
-                      type="button"
-                      onClick={() => setActiveBrandModal(brand)}
-                      className="inline-flex items-center text-xs font-bold text-[#3B0764] hover:text-[#B8860B] group/btn cursor-pointer"
-                    >
-                      <span className="underline decoration-[#D4AF37] decoration-2 underline-offset-2">
-                        Find out more
-                      </span>
-                      <ArrowRight className="w-3.5 h-3.5 ml-1.5 group-hover/btn:translate-x-1 transition-transform" />
-                    </button>
-                  </div>
-                </div>
-
-                {/* Right Card Half: Image */}
-                <div className="h-40 sm:h-full sm:w-1/2 overflow-hidden relative flex-shrink-0">
-                  <img
-                    src={brand.image}
-                    alt={brand.name}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-slate-950/20 via-transparent to-transparent pointer-events-none" />
-                </div>
+                </ul>
               </div>
             ))}
           </div>
+          <Link to="/locations" className="mt-5 inline-flex items-center gap-2 font-semibold text-[#3B0764] underline">View head office and contact details <ArrowRight size={16} /></Link>
+        </section>
 
-          {filteredBrands.length === 0 && (
-            <div className="text-center py-6 sm:py-8 bg-slate-50 rounded-2xl border border-slate-200">
-              <p className="text-slate-600 font-medium">No brands match your selected region and service.</p>
-              <button
-                type="button"
-                onClick={() => {
-                  setSelectedRegion('Showing All');
-                  setSelectedService('Showing All');
-                }}
-                className="mt-3 px-5 py-2 rounded-full text-xs font-bold text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27]"
-              >
-                Clear Filters
-              </button>
-            </div>
-          )}
-        </div>
-      </section>
-
-      {/* SECTION 4: NEXAAGEN BRAND NEWS (Reference Image 6) */}
-      <section className="py-4 sm:py-6 container-custom">
-        <div className="space-y-6">
-          {/* Header */}
-          <div className="text-left space-y-1.5 max-w-2xl">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-              NEXAAGEN Brand News
-            </h2>
-            <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
-              Find out more from our brands from across our NEXAAGEN group.
-            </p>
-          </div>
-
-          {/* 4 Cards 2x2 Grid (Matching Screenshot 6) */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 lg:gap-6 pt-1">
-            {brandNews.map((item) => (
-              <Link
-                key={item.id}
-                to={item.link}
-                className="card-fx group flex flex-col sm:flex-row bg-white rounded-2xl overflow-hidden shadow-sm hover:-translate-y-1 sm:h-44"
-              >
-                {/* Thumbnail Image */}
-                <div className="h-40 sm:h-full sm:w-44 overflow-hidden relative flex-shrink-0">
-                  <img
-                    src={item.image}
-                    alt={item.title}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  />
-                </div>
-
-                {/* Content */}
-                <div className="p-4 sm:p-5 flex-1 flex flex-col justify-between space-y-2">
-                  <div className="space-y-1.5">
-                    {item.category && (
-                      <span className="text-[11px] font-bold uppercase tracking-wider text-brand-orange">
-                        {item.category}
-                      </span>
-                    )}
-                    <h3 className="text-sm sm:text-base font-heading font-bold text-slate-900 group-hover:text-brand-orange transition-colors leading-snug line-clamp-2">
-                      {item.title}
-                    </h3>
-                  </div>
-
-                  <div className="flex items-center space-x-2 text-xs text-slate-400 pt-2 border-t border-slate-100">
-                    <div className="w-5 h-5 rounded-full bg-amber-100 text-brand-orange font-black text-[9px] flex items-center justify-center flex-shrink-0">
-                      N
-                    </div>
-                    <span className="font-semibold text-slate-700">{item.author}</span>
-                    <span>•</span>
-                    <span>{item.date}</span>
-                  </div>
-                </div>
+        <section className="rounded-3xl bg-[#FDF8EC] p-6 sm:p-8">
+          <h2 className="font-heading text-2xl font-bold text-[#3B0764]">Services for our priority sectors</h2>
+          <div className="mt-5 grid gap-4 md:grid-cols-3">
+            {servicesData.filter(service => ['pharmaceutical-facility-management', 'hospital-facility-management', 'hotel-facility-management'].includes(service.id)).map(service => (
+              <Link key={service.id} to={'/services/' + service.id} className="overflow-hidden rounded-2xl bg-white shadow-sm hover:shadow-lg">
+                <img src={service.heroImage} alt={service.imageAlt} loading="lazy" className="aspect-[16/10] w-full object-cover" />
+                <h3 className="p-4 font-bold text-[#240046]">{service.title}</h3>
               </Link>
             ))}
           </div>
-        </div>
-      </section>
-
-      {/* BRAND DETAIL MODAL */}
-      {activeBrandModal && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm animate-in fade-in duration-200">
-          <div className="bg-white rounded-3xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl border border-slate-100 max-h-[90vh] overflow-y-auto space-y-6">
-            <div className="flex items-center justify-between pb-4 border-b border-slate-100">
-              <div className="flex items-center space-x-3">
-                <div className="px-3.5 py-2 rounded-xl bg-slate-100 text-slate-900 font-black text-lg border border-slate-200">
-                  {activeBrandModal.logoText}
-                </div>
-                <div>
-                  <h3 className="text-xl font-heading font-bold text-slate-900">
-                    {activeBrandModal.name}
-                  </h3>
-                  <p className="text-xs text-brand-orange font-semibold">{activeBrandModal.tagline}</p>
-                </div>
-              </div>
-              <button
-                type="button"
-                onClick={() => setActiveBrandModal(null)}
-                className="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-slate-500 transition-colors cursor-pointer"
-              >
-                <X className="w-4 h-4" />
-              </button>
-            </div>
-
-            <div className="aspect-[16/9] rounded-2xl overflow-hidden shadow-inner">
-              <img
-                src={activeBrandModal.image}
-                alt={activeBrandModal.name}
-                className="w-full h-full object-cover"
-              />
-            </div>
-
-            <div className="space-y-4 text-sm text-slate-700 leading-relaxed">
-              <p className="text-base text-slate-800 font-medium">
-                {activeBrandModal.longBio}
-              </p>
-
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
-                {activeBrandModal.keyMetrics.map((m, idx) => (
-                  <div key={idx} className="p-3 rounded-xl bg-slate-50 border border-slate-200 text-center font-bold text-xs text-slate-800">
-                    {m}
-                  </div>
-                ))}
-              </div>
-
-              <div className="flex items-center justify-between pt-2 text-xs text-slate-500 border-t border-slate-100">
-                <span><strong>Region:</strong> {activeBrandModal.region}</span>
-                <span><strong>Specialism:</strong> {activeBrandModal.service}</span>
-              </div>
-            </div>
-
-            <div className="pt-4 border-t border-slate-100 flex items-center justify-between">
-              <Link
-                to="/contact"
-                onClick={() => setActiveBrandModal(null)}
-                className="inline-flex items-center px-6 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27]"
-              >
-                <span>Enquire With Brand Team</span>
-                <ArrowRight className="w-3.5 h-3.5 ml-1.5" />
-              </Link>
-
-              <button
-                type="button"
-                onClick={() => setActiveBrandModal(null)}
-                className="px-6 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider bg-slate-100 hover:bg-slate-200 text-slate-700 transition-colors cursor-pointer"
-              >
-                Close
-              </button>
-            </div>
-          </div>
-        </div>
-      )}
-    </div>
+        </section>
+      </div>
+    </>
   );
 }
-

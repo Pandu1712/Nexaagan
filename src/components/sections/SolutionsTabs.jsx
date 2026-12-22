@@ -5,7 +5,7 @@ import SectionTitle from '../common/SectionTitle';
 
 export default function SolutionsTabs({
   title = "Targeted Sector Solutions",
-  subtitle = "Explore our dedicated service capabilities designed to meet the rigorous operational standards of international enterprise estates.",
+  subtitle = "Explore our dedicated service capabilities designed to meet the rigorous operational standards of commercial properties across India.",
   solutions = [],
   sectorName = "this sector"
 }) {

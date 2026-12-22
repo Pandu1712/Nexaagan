@@ -14,7 +14,6 @@ import {
   Droplets,
   Sun,
   ShieldCheck,
-  Award,
   Sparkles,
   MapPin,
   Clock,
@@ -32,23 +31,23 @@ export default function LandscapingContent({ service }) {
   // Section 4: Customer Stories (Screenshot 4)
   const customerStories = [
     {
-      id: 'royal-parks',
+      id: 'corporate-parks',
       tag: 'Public Sector & Heritage',
       title: "Driving sustainability goals to enhance India's corporate park greenery & natural heritage",
       image: img.gardenPath,
-      summary: 'Preserving over 5,000 acres of historic parkland, integrating biodiversity meadows, and establishing closed-loop composting cycles.'
+      summary: 'Maintaining large corporate campus green spaces, integrating biodiversity planting, and establishing closed-loop composting cycles.'
     },
     {
-      id: 'nhs-food',
+      id: 'hospital-food',
       tag: 'Catering',
       title: 'Hospital food transformation that\'s having a positive environmental impact in Hyderabad',
       image: img.communityGarden,
       summary: 'Sustainable on-site herb gardens, community sensory allotments, and nutrient-rich organic waste recovery.'
     },
     {
-      id: 'nec-spring-fair',
+      id: 'exhibition-venues',
       tag: 'Venues and events',
-      title: 'Creating custom solutions for the NEC Spring Fair – delivering best experience and outcomes',
+      title: 'Creating custom landscaping solutions for exhibition and convention venues',
       image: img.conferenceHall,
       summary: 'High-impact indoor botanical staging, biophilic living walls, and seamless multi-acre visitor concourse grounds maintenance.'
     }
@@ -78,11 +77,11 @@ export default function LandscapingContent({ service }) {
     },
     {
       q: 'How do you ensure safety and compliance with local regulations during landscaping projects?',
-      a: 'All tree surgery and machinery operations are executed by certified arborists and trained operators adhering to OSHA, ISO 45001, and local municipal biodiversity guidelines, complete with rigorous risk assessments and cordoned work zones.'
+      a: 'All tree surgery and machinery operations are executed by certified arborists and trained operators following applicable Indian safety requirements and municipal tree protection rules, complete with rigorous risk assessments and cordoned work zones.'
     },
     {
       q: 'Can you provide case studies of successful landscaping projects completed for similar commercial properties?',
-      a: 'Certainly. We manage thousands of acres of premier commercial grounds, shopping park landscapes, and Grade-A office campuses. Detailed photographic case studies and biodiversity impact metrics are available on request.'
+      a: 'We support grounds maintenance and landscape care for commercial, industrial and residential sites in India.'
     }
   ];
 
@@ -280,7 +279,7 @@ export default function LandscapingContent({ service }) {
               NEXAAGEN Customer Stories
             </h2>
             <p className="mt-3 text-slate-600 text-sm sm:text-base">
-              Discover how we're helping people and places across the world be the best they can be.
+              Discover how we're helping people and places across India be the best they can be.
             </p>
           </div>
 

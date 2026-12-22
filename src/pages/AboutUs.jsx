@@ -1,4 +1,5 @@
-import React from 'react';
+import { sectorCards as industrySectors } from '../data/sectorsData';
+import IndiaPresence from '../components/sections/IndiaPresence';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import {
@@ -9,7 +10,7 @@ import {
   Presentation,
   Users,
   ShieldCheck,
-  Award,
+  ListChecks,
   Activity,
   AlertTriangle,
   HeartHandshake,
@@ -33,14 +34,6 @@ import industrialPeopleImg from '../assets/workforce/workforce-manufacturing.jpg
 import trainingPeopleImg from '../assets/sectors/education-classroom-teacher.jpg';
 import whyNexaagenImg from '../assets/qhse/qhse-safety-audit.jpg';
 
-import manufacturingImg from '../assets/sectors/sector-manufacturing.jpg';
-import healthcareImg from '../assets/hero/hero-healthcare-active.jpg';
-import aviationImg from '../assets/news/aviation-global-services.jpg';
-import commercialImg from '../assets/sectors/sector-commercial.jpg';
-import educationImg from '../assets/sectors/sector-education.jpg';
-import retailImg from '../assets/hero/hero-retail-active.jpg';
-import hospitalityImg from '../assets/hero/hero-hotel-active.jpg';
-import dataCentresImg from '../assets/sectors/sector-data-centres.jpg';
 
 const strategicPillars = [
   {
@@ -101,7 +94,7 @@ const coreValues = [
   {
     title: 'Excellence',
     desc: 'Maintaining exemplary professional standards across technical maintenance, hygiene, and service delivery.',
-    icon: Award,
+    icon: ListChecks,
   },
   {
     title: 'Accountability',
@@ -127,7 +120,7 @@ const coreValues = [
 
 const peopleGallery = [
   {
-    title: 'Healthcare Workforce',
+    title: 'Hospital Workforce',
     subtitle: 'Clinical & hospital support teams',
     image: healthcarePeopleImg,
   },
@@ -148,25 +141,6 @@ const peopleGallery = [
   },
 ];
 
-// Configurable leadership placeholders (no invented names or bios)
-const leadershipSlots = [
-  {
-    role: 'Executive Leadership',
-    focus: 'Corporate strategy, client governance, and multi-sector expansion.',
-  },
-  {
-    role: 'Operations & Workforce Delivery',
-    focus: 'Site mobilisation, SLA governance, and pan-India service continuity.',
-  },
-  {
-    role: 'Talent Sourcing & Training',
-    focus: 'Our Institution Network coordination, screening, and readiness programs.',
-  },
-  {
-    role: 'Quality, Safety & Compliance',
-    focus: 'Statutory adherence, workplace safety standards, and operational audits.',
-  },
-];
 
 const whyBenefits = [
   'Institution-Based Talent Sourcing',
@@ -177,16 +151,7 @@ const whyBenefits = [
   'Workforce Deployment Coordination',
 ];
 
-const industrySectors = [
-  { id: 'healthcare', title: 'Healthcare', image: healthcareImg },
-  { id: 'manufacturing', title: 'Manufacturing', image: manufacturingImg },
-  { id: 'data-centres', title: 'Data Centres', image: dataCentresImg },
-  { id: 'aviation', title: 'Aviation', image: aviationImg },
-  { id: 'commercial', title: 'Commercial', image: commercialImg },
-  { id: 'education', title: 'Education', image: educationImg },
-  { id: 'retail', title: 'Retail', image: retailImg },
-  { id: 'hospitality', title: 'Hospitality', image: hospitalityImg },
-];
+
 
 export default function AboutUs() {
   return (
@@ -199,7 +164,7 @@ export default function AboutUs() {
               src={heroImg}
               alt="NEXAAGEN Corporate Workforce and Facility Operations"
               loading="eager"
-              fetchPriority="high"
+              fetchpriority="high"
               className="w-full h-full object-cover object-center"
             />
             <div className="absolute inset-0 bg-gradient-to-r from-[#3B0764]/45 via-transparent to-transparent" />
@@ -256,6 +221,10 @@ export default function AboutUs() {
 
               <p className="text-slate-100/90 text-xs sm:text-sm lg:text-base leading-relaxed text-left">
                 {companyData.description}
+              </p>
+              <p className="text-sm text-white">{companyData.aboutUs}</p>
+              <p className="text-xs text-[#F3E2B8]">
+                {companyData.profileDate}
               </p>
 
               <div className="pt-1 flex flex-wrap items-center gap-3">
@@ -484,14 +453,16 @@ export default function AboutUs() {
         </div>
       </section>
 
-      {/* SECTION 6 – OUR PEOPLE & CONFIGURABLE LEADERSHIP TEAM */}
+      <IndiaPresence />
+
+      {/* SECTION 6 – OUR WORKFORCE & LEADERSHIP TEAM */}
       <section className="w-full py-10 sm:py-12 bg-white space-y-10">
         <div className="container-custom space-y-6">
           <div className="text-left max-w-3xl space-y-2">
             <div className="flex items-center gap-2.5">
               <span className="h-px w-6 bg-[#D4AF37]" />
               <span className="text-[11px] font-bold uppercase tracking-widest text-[#3B0764]">
-                OUR PEOPLE
+                OUR WORKFORCE
               </span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-heading font-bold text-[#1E1B4B] tracking-tight text-left">
@@ -534,7 +505,7 @@ export default function AboutUs() {
                   Leadership &amp; Operational Governance
                 </h3>
                 <p className="text-xs text-slate-600 text-left">
-                  Configurable leadership profiles — official names and photographs are published once finalised.
+                  Meet the team leading NEXAAGEN across India.
                 </p>
               </div>
               <Link
@@ -547,23 +518,20 @@ export default function AboutUs() {
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-              {leadershipSlots.map((slot) => (
+              {companyData.leadership.map((member) => (
                 <div
-                  key={slot.role}
+                  key={member.name}
                   className="bg-white rounded-2xl border border-slate-200/80 p-5 space-y-3"
                 >
                   <div className="w-11 h-11 rounded-full bg-[#F3EAF3] text-[#3B0764] flex items-center justify-center">
                     <User className="w-5 h-5" />
                   </div>
                   <div>
-                    <div className="text-sm font-bold text-[#1E1B4B]">{slot.role}</div>
+                    <div className="text-sm font-bold text-[#1E1B4B]">{member.name}</div>
                     <div className="text-[11px] font-semibold text-[#C99B3B] mt-0.5">
-                      Profile Configurable
+                      {member.title}
                     </div>
                   </div>
-                  <p className="text-xs text-slate-600 leading-relaxed text-left">
-                    {slot.focus}
-                  </p>
                 </div>
               ))}
             </div>
@@ -615,7 +583,7 @@ export default function AboutUs() {
         </div>
       </section>
 
-      {/* SECTION 8 – OUR INDUSTRY PRESENCE (8 SECTORS) */}
+      {/* SECTION 8 – OUR INDUSTRY PRESENCE */}
       <section className="w-full py-10 sm:py-12 bg-white">
         <div className="container-custom space-y-5">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
@@ -640,12 +608,12 @@ export default function AboutUs() {
             </Link>
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-3 sm:gap-3.5">
+          <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 sm:gap-3.5">
             {industrySectors.map((sec) => (
               <Link
                 key={sec.id}
                 to={`/sectors/${sec.id}`}
-                className="group relative rounded-2xl overflow-hidden aspect-[4/5] shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-1 bg-[#1E1B4B]"
+                className="group relative rounded-2xl overflow-hidden aspect-[4/5] sm:aspect-[5/3] shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-1 bg-[#1E1B4B]"
               >
                 <img
                   src={sec.image}

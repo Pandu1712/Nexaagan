@@ -1,14 +1,15 @@
+import { companyData } from '../../data/companyData';
 import React from 'react';
 
 export default function StickyWhatsApp() {
   return (
     <a
-      href="https://wa.me/919988331575?text=Hello%20NEXAAGEN%20Team%2C%20I%20would%20like%20to%20inquire%20about%20your%20facility%20management%20services."
+      href={`${companyData.headquarters.whatsappLink}?text=${encodeURIComponent('Hello NEXAAGEN Team, I would like to inquire about your facility management services.')}`}
       target="_blank"
       rel="noopener noreferrer"
       className="fixed bottom-6 right-6 z-50 flex items-center justify-center w-14 h-14 rounded-full bg-[#25D366] hover:bg-[#20ba5a] text-white shadow-2xl hover:shadow-[#25D366]/50 transition-all duration-300 hover:scale-110 active:scale-95 group focus:outline-none"
       aria-label="Chat with NEXAAGEN on WhatsApp"
-      title="Chat with NEXAAGEN on WhatsApp (+91 99 88 33 1575)"
+      title={`Chat with NEXAAGEN on WhatsApp (${companyData.headquarters.whatsapp})`}
     >
       {/* Subtle pulse ring animation */}
       <span className="absolute -inset-1 rounded-full bg-[#25D366] opacity-35 animate-ping pointer-events-none" />

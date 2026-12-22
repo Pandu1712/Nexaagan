@@ -6,7 +6,6 @@ import {
   CheckCircle2, 
   Heart, 
   Leaf, 
-  Award,
   Users,
   FileCheck2,
   HardHat,
@@ -123,7 +122,7 @@ export default function QHSE() {
             </h2>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-              Globally, we have more than 150 colleagues across the NEXAAGEN business, and it's essential we take a proactive approach to health. After all, part of our mission is to help make people the best they can be, and this applies as much to our own colleagues as our customers, employees, visitors and clients!
+              Our teams across India share responsibility for identifying hazards and reporting unsafe conditions.
             </p>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
@@ -145,16 +144,35 @@ export default function QHSE() {
             <h2 className="text-xl sm:text-2xl lg:text-[28px] xl:text-[34px] font-heading font-bold text-brand-navy tracking-tight leading-snug">
               <span className="block sm:inline sm:whitespace-nowrap">Our consistent approach to quality</span>{' '}
               <br className="hidden sm:inline" />
-              <span className="block sm:inline sm:whitespace-nowrap">through the training and development</span>
+              <span className="block sm:inline sm:whitespace-nowrap">through training and development</span>
             </h2>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-              Each day, we provide a wide range of services for more than 8000 customers globally – and, as a business, those services have to consistently be the best they can possibly be.
+              Clients across India rely on us for housekeeping, technical maintenance, security and support services. Every site should receive the same standard of service, whatever its location, size or shift pattern.
             </p>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-              Through regular training led by our own people who live and breathe service delivery, we create robust systems that enable consistent excellence across all of our service lines, bringing best practices and best productivity to create the very best experiences.
+              Quality starts with clear processes: documented site procedures, scheduled supervisor inspections, regular client feedback reviews and prompt corrective action when a standard is missed. These follow ISO 9001 quality management principles.
             </p>
+
+            <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
+              Well-trained people keep those standards consistent. Our training and development covers every stage of a colleague's time with us:
+            </p>
+
+            <ul className="space-y-2.5">
+              {[
+                'Induction before deployment, covering site orientation, safety rules, PPE and emergency procedures',
+                'Role-specific skills training for housekeeping, technical, security and front-of-house teams',
+                'On-the-job coaching from experienced supervisors during the first weeks on site',
+                'Regular refresher sessions and toolbox talks to keep skills and safety knowledge current',
+                'Supervisor and leadership development to support career progression from within'
+              ].map((point) => (
+                <li key={point} className="flex items-start gap-2.5 text-sm sm:text-base text-slate-600 leading-relaxed">
+                  <CheckCircle2 className="w-5 h-5 text-brand-orange flex-shrink-0 mt-0.5" />
+                  <span>{point}</span>
+                </li>
+              ))}
+            </ul>
           </div>
 
           {/* Right Column: Photo of Hospitality / Service Professional */}
@@ -193,15 +211,30 @@ export default function QHSE() {
             </h2>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-              As a global organisation responsible for 150+ colleagues and over 25 customers, we understand the opportunity we have to impact the world around us positively, from changing approaches to supply chains to using environmentally friendly cleaning products.
+              We aim to reduce the environmental impact of the services we deliver at client sites across India, and to help our clients meet their own sustainability goals.
             </p>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-              Creating a world-class approach to sustainability involves many areas across our service lines – for example, bringing recycling best practices to waste disposal and using electric vehicles where possible.
+              Sustainability is part of everyday work across our service lines:
             </p>
 
+            <ul className="space-y-2.5">
+              {[
+                'Waste segregation and recycling at source, in line with local municipal requirements',
+                'Water-conscious cleaning methods, correct chemical dosing and environmentally preferable products',
+                'Planned maintenance of HVAC, lighting and building systems to reduce energy waste',
+                'Working with clients on renewable energy, energy monitoring and other sustainability initiatives',
+                'Training our teams on their environmental responsibilities on site'
+              ].map((point) => (
+                <li key={point} className="flex items-start gap-2.5 text-sm sm:text-base text-slate-600 leading-relaxed">
+                  <Leaf className="w-5 h-5 text-emerald-600 flex-shrink-0 mt-0.5" />
+                  <span>{point}</span>
+                </li>
+              ))}
+            </ul>
+
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-              We also work in partnership with our customers to make better use of renewable energy, and bring the best sustainability initiatives to the fore.
+              Our environmental management follows ISO 14001 principles, and we review our approach regularly so it keeps improving.
             </p>
 
             {/* CTA Button */}

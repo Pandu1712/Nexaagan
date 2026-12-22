@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import {
   GraduationCap,
-  Award,
+  ClipboardCheck,
   Users,
   ArrowRight,
   Sparkles,
@@ -33,7 +33,7 @@ const pipelineSteps = [
     description:
       'Every recruit completes structured classroom and hands-on training — progressing from foundational basics to advanced site protocols, QHSE safety, and client etiquette.',
     highlights: ['Trade & equipment mastery', 'Safety, hygiene & soft skills'],
-    icon: Award,
+    icon: ClipboardCheck,
   },
   {
     step: '03',

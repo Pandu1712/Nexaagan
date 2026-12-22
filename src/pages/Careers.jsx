@@ -1,404 +1,114 @@
-import { img } from '../data/imageLibrary';
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import {
-  Briefcase,
-  Users,
-  GraduationCap,
-  Heart,
-  Sparkles,
-  ArrowRight,
-  CheckCircle2,
-  MapPin,
-  Calendar,
-  Building2,
-  Compass,
-  X,
-  Award
-} from 'lucide-react';
+import { ArrowRight, MapPin } from 'lucide-react';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
-import careersHeroImg from '../assets/sectors/commercial-receptionist.jpg';
+import PageHero from '../components/layout/PageHero';
+import { companyData } from '../data/companyData';
+import careersHero from '../assets/sectors/commercial-receptionist.jpg';
 
-export default function Careers() {
-  const [selectedStory, setSelectedStory] = useState(null);
+const roles = [
+  ['Housekeeping and hygiene', 'Keep workplaces and patient areas clean, follow hygiene procedures and restock supplies.'],
+  ['Engineering and maintenance', 'Inspect equipment, carry out preventive maintenance and respond to electrical or mechanical faults.'],
+  ['Front office and administration', 'Welcome visitors, manage service requests and coordinate workplace support.'],
+  ['Facility supervision', 'Plan shifts, check service quality and coordinate site teams with client representatives.'],
+];
 
-  // Team stories data (Screenshot 6)
-  const stories = [
-    {
-      id: 'story-india-student',
-      tag: 'Social Value',
-      title: 'NEXAAGEN India: Engineering graduate set to soar with hands-on internship',
-      excerpt: 'A college graduate with a passion for electrical engineering gains hands-on critical facility experience through our sponsored vocational programme.',
-      author: 'NEXAAGEN Foundation',
-      date: '17 Nov, 2025',
-      image: img.apprentices,
-      content: `Through a pioneering partnership between the NEXAAGEN Foundation and technical institutes in Hyderabad, engineering trainee Arjun gained a fully funded 12-month vocational apprenticeship with our critical MEP engineering teams.
+export default function Careers({ locationFirst = false }) {
+  const [role, setRole] = useState(roles[0][0]);
+  const [city, setCity] = useState('');
+  const email = companyData.headquarters.careersEmail;
+  const title = locationFirst ? 'Career Location' : 'Careers at NEXAAGEN';
+  const preference = city.trim() || 'Anywhere in India';
+  const subject = encodeURIComponent(`Career enquiry - ${role} - ${preference}`);
+  const body = encodeURIComponent(`Hello NEXAAGEN,
 
-Starting with HVAC telemetry and campus power diagnostics, Arjun received direct one-on-one mentorship from senior facility managers.
+Are there any openings in ${role}?
+Preferred location: ${preference}
+Name:
+Experience or training:
+Availability:
+`);
 
-"Before this opportunity, getting into regulated facility engineering felt impossible without prior industry connections," says Arjun. "NEXAAGEN not only provided funded certifications and PPE, but trusted me with real-world infrastructure challenges from day one."`
-    },
-    {
-      id: 'story-graduating-style',
-      tag: 'Academy',
-      title: 'Graduating in NEXAAGEN style: Celebrating our apprenticeship cohorts',
-      excerpt: 'Recently, two members of our frontline operations team achieved nationally recognized certifications through the NEXAAGEN Academy.',
-      author: 'NEXAAGEN Academy',
-      date: '01 Nov, 2023',
-      image: img.graduation,
-      content: `Celebrations were in order this month as members of our regional apprenticeship cohorts graduated with Level 3 and Level 4 Facilities Management diplomas, validated by industry accrediting bodies.
+  const locations = (
+    <section key="locations" id="locations" className="scroll-mt-32 rounded-3xl bg-[#240046] p-6 text-white sm:p-9 grid gap-8 lg:grid-cols-2">
+      <div>
+        <MapPin aria-hidden="true" className="mb-4 text-[#E5C158]" />
+        <h2 className="font-heading text-2xl font-bold">Where would you like to work?</h2>
+        <p className="mt-3 leading-relaxed text-white/90">
+          Our head office is in Hyderabad, Telangana. We support client sites across India in healthcare, pharmaceuticals, manufacturing and commercial facilities.
+        </p>
+        <p className="mt-3 text-white/90">
+          Openings depend on the site and shift. Choose an operating city or enter your preferred city and state, or leave the location blank if you can work anywhere in India.
+        </p>
+        <Link to="/india-office-locations" className="mt-5 inline-block text-[#F3E2B8] underline">View operating locations and head office</Link>
+      </div>
+      <div className="space-y-4">
+        <label className="block text-sm font-semibold">
+          Area of interest
+          <select value={role} onChange={event => setRole(event.target.value)} className="mt-2 block w-full rounded-lg p-3 text-slate-900">
+            {roles.map(([name]) => <option key={name}>{name}</option>)}
+          </select>
+        </label>
+        <label className="block text-sm font-semibold">
+          Preferred city and state (optional)
+          <input list="operating-cities" value={city} maxLength={90} onChange={event => setCity(event.target.value)} placeholder="Anywhere in India" className="mt-2 block w-full rounded-lg p-3 text-slate-900" />
+          <datalist id="operating-cities">
+            {companyData.operatingLocations.map(({ city }) => <option key={city} value={city} />)}
+          </datalist>
+        </label>
+        <div className="flex flex-wrap gap-2" role="group" aria-label="Operating cities">
+          {companyData.operatingLocations.map(({ city: name }) => (
+            <button key={name} type="button" onClick={() => setCity(name)} aria-pressed={city === name}
+              className="rounded-full border border-white/40 px-3 py-1 text-sm hover:border-[#E5C158] aria-pressed:bg-[#E5C158] aria-pressed:text-[#240046]">
+              {name}
+            </button>
+          ))}
+        </div>
+        <a href={`mailto:${email}?subject=${subject}&body=${body}`} className="inline-flex items-center gap-2 rounded-full bg-[#E5C158] px-5 py-3 font-bold text-[#240046] hover:bg-[#F3E2B8]">
+          Email a career enquiry <ArrowRight aria-hidden="true" size={18} />
+        </a>
+        <p className="text-sm text-white/90">Your email app will open a draft. Add your details and attach your CV before sending it to {email}.</p>
+      </div>
+    </section>
+  );
 
-The NEXAAGEN Academy fully funds training, study leave, and exam fees for colleagues across cleaning, catering, mechanical maintenance, and pest prevention services.
-
-"Investing in our colleagues is the single most impactful way we deliver on our promise to make people and places the best they can be," noted our Group Learning & Development Director. "Over 82% of our graduates transition into supervisory or managerial positions within 18 months."`
-    },
-    {
-      id: 'story-nex-academy',
-      tag: 'Learning & Development',
-      title: 'NEXAAGEN Group launches NEXA Academy to offer colleagues worldwide accredited qualifications',
-      excerpt: 'NEXAAGEN has invited employees from across all operating regions to participate in digital micro-credentials and language skills workshops.',
-      author: 'NEXAAGEN Academy',
-      date: '03 Nov, 2023',
-      image: img.trainingRoom,
-      content: `NEXAAGEN Group has officially rolled out the NEXA Academy platform across our 18 operating countries, offering on-demand training modules accessible on smartphone devices in 12 languages.
-
-The platform provides bite-sized certifications spanning chemical safety, data centre cleanroom standards, customer hospitality etiquette, and energy decarbonization fundamentals.
-
-By democratizing access to accredited education, the academy ensures that every team member — whether stationed in a pharmaceutical plant in Genome Valley or a corporate tower in HITEC City, Hyderabad — has an equal pathway to develop their career.`
-    },
-    {
-      id: 'story-frontline-leader',
-      tag: 'Operations | Leadership',
-      title: "From Frontline Technician to Operations Director: A NEXAAGEN Career Journey",
-      excerpt: 'Career progression, pathway and authentic frontline leadership: how starting on the floor shapes operational excellence.',
-      author: 'NEXAAGEN Team',
-      date: '22 Dec, 2025',
-      image: img.teamManufacturing,
-      content: `Advancing from a frontline site technician to Operations Director is one of the most inspiring career pathways in facilities management.
-
-Joining our business over two decades ago as an evening site technician, consistent attention to detail, technical curiosity, and a natural ability to support fellow colleagues paved the path to site supervisor, regional contract director, and executive operations leadership in India.
-
-"Knowing the exact challenges our frontline staff face every day shapes every operational and safety decision we make," our leadership team reflects.`
-    }
-  ];
+  const opportunities = (
+    <section key="roles" id="roles" className="scroll-mt-32">
+      <h2 className="font-heading text-2xl font-bold text-[#240046]">Explore career opportunities</h2>
+      <p className="mt-2 text-slate-600">Choose a field to ask about current vacancies. If you are starting your career, include relevant training or coursework in your enquiry.</p>
+      <div className="mt-5 grid gap-4 sm:grid-cols-2">
+        {roles.map(([name, description]) => (
+          <article key={name} className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+            <h3 className="font-heading text-lg font-bold text-[#3B0764]">{name}</h3>
+            <p className="my-3 text-slate-600">{description}</p>
+            <a href="#locations" onClick={() => setRole(name)} className="inline-flex items-center gap-2 font-semibold text-[#3B0764] hover:underline" aria-label={`Enquire about ${name}`}>
+              Enquire about this role <ArrowRight aria-hidden="true" size={16} />
+            </a>
+          </article>
+        ))}
+      </div>
+    </section>
+  );
 
   return (
-    <div className="w-full flex flex-col flex-1 bg-transparent text-slate-900 font-sans overflow-hidden">
-      {/* Breadcrumbs */}
-      <Breadcrumbs
-        items={[
-          { label: 'About Us', link: '/about' },
-          { label: 'Careers' }
-        ]}
+    <>
+      <Breadcrumbs items={locationFirst ? [{ label: 'Careers', link: '/careers' }, { label: title }] : [{ label: 'Careers' }]} />
+      <PageHero
+        badge="Pan-India careers"
+        title={title}
+        description="Help hospitals, factories and offices run smoothly with NEXAAGEN’s facility management teams."
+        image={careersHero}
+        imageAlt="Front office professional at a reception desk"
+        primaryCta={{ text: 'Explore roles', url: '#roles', isAnchor: true }}
+        secondaryCta={{ text: 'Choose a location', url: '#locations', isAnchor: true }}
       />
-
-      {/* ========================================================================= */}
-      {/* SECTION 1: HERO - CAREERS AT NEXAAGEN                                     */}
-      {/* ========================================================================= */}
-      <section className="py-2 sm:py-3 container-custom">
-        <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden min-h-[260px] sm:min-h-[300px] flex items-center p-4 sm:p-6 shadow-lg bg-[#3B0764]">
-          <div className="absolute inset-0 z-0">
-            <img
-              src={careersHeroImg}
-              alt="Careers at NEXAAGEN"
-              className="w-full h-full object-cover object-top"
-            />
-            <div className="absolute inset-0 bg-gradient-to-r from-[#240046]/80 via-[#3B0764]/45 to-transparent" />
-          </div>
-
-          <div className="relative z-10 bg-white/95 backdrop-blur-md rounded-2xl p-5 sm:p-6 max-w-lg shadow-xl space-y-3 text-left">
-            <span className="inline-flex items-center px-3 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-[#F5E7C6] text-[#3B0764]">
-              Join Our Team
-            </span>
-
-            <h1 className="text-xl sm:text-2xl lg:text-3xl font-heading font-extrabold text-[#3B0764] tracking-tight leading-tight">
-              Careers at NEXAAGEN
-            </h1>
-
-            <p className="text-xs sm:text-sm text-[#4C2A69] leading-relaxed font-normal">
-              Ready to join our 150+ colleagues and support our mission to make people and places the best they can be?
-            </p>
-
-            <div className="pt-1">
-              <Link
-                to="/india-office-locations"
-                className="inline-flex items-center justify-center px-5 py-2 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#F3E2B8] to-[#D4AF37] hover:from-[#E5C158] hover:to-[#B8860B] shadow-md transition-all"
-              >
-                <span>Explore India Locations</span>
-              </Link>
-            </div>
-          </div>
+      <div className="container-custom space-y-10 py-10">
+        {locationFirst ? [locations, opportunities] : [opportunities, locations]}
+        <div className="flex flex-wrap gap-6 font-semibold text-[#3B0764] underline">
+          <Link to="/people-into-work">People into Work</Link>
+          <Link to="/apprenticeships-funded-learning">Apprenticeships and funded learning</Link>
         </div>
-      </section>
-
-      {/* ========================================================================= */}
-      {/* SECTION 2: LOOKING FOR THE BEST PEOPLE (Screenshot 2)                     */}
-      {/* ========================================================================= */}
-      <section className="py-3 sm:py-5 container-custom">
-        <div className="bg-[#FAF8F5] rounded-[32px] sm:rounded-[40px] p-5 sm:p-7 lg:p-8 border border-slate-100/80 shadow-sm">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-            {/* Left Column: Young Smiling Barista / Catering Professional */}
-            <div className="lg:col-span-5 flex justify-center lg:justify-start">
-              <div className="relative rounded-[24px] sm:rounded-[32px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 bg-white group">
-                <img
-                  src={img.chef}
-                  alt="NEXAAGEN Hospitality and Catering Colleague"
-                  className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/20 via-transparent to-transparent pointer-events-none" />
-              </div>
-            </div>
-
-            {/* Right Column: Narrative Copy & CTA */}
-            <div className="lg:col-span-7 space-y-4">
-              <h2 className="text-xl sm:text-2xl lg:text-3xl xl:text-[34px] font-heading font-bold text-brand-navy tracking-tight leading-snug">
-                <span className="block sm:inline sm:whitespace-nowrap">We’re looking for the best people</span>{' '}
-                <br className="hidden sm:inline" />
-                <span className="block sm:inline sm:whitespace-nowrap">to join our team</span>
-              </h2>
-
-              <div className="space-y-3.5 text-slate-600 text-xs sm:text-sm lg:text-[15px] leading-relaxed font-normal">
-                <p>
-                  Our mission is to make people and places the best they can be – delivering the best experiences, best practices, best productivity, resilience and outcomes for colleagues, customers and communities.
-                </p>
-
-                <p>
-                  We’re searching for the best people to join our team to give ourselves the best opportunity to achieve our vision and mission. We are searching for individuals whose values reflect the Trust, Respect, Empowerment and Unity (TRUE) values of NEXAAGEN and who want to be part of a team helping others to thrive.
-                </p>
-              </div>
-
-              <div className="pt-1">
-                <Link
-                  to="/a-z-of-spaces-and-places"
-                  className="inline-flex items-center justify-center px-7 py-2.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/25 transition-all duration-300"
-                >
-                  <span>Find Your Career Location</span>
-                </Link>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ========================================================================= */}
-      {/* SECTION 3: PEOPLE INTO WORK PROGRAMME (Screenshot 3)                      */}
-      {/* ========================================================================= */}
-      <section className="py-3 sm:py-5 container-custom">
-        <div className="bg-[#FAF8F5] rounded-[32px] sm:rounded-[40px] p-5 sm:p-7 lg:p-8 border border-slate-100/80 shadow-sm">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-            {/* Left Column: Narrative Copy & CTA */}
-            <div className="lg:col-span-7 space-y-4">
-              <h2 className="text-xl sm:text-2xl lg:text-3xl xl:text-[34px] font-heading font-bold text-brand-navy tracking-tight leading-snug">
-                <span className="block sm:inline sm:whitespace-nowrap">People Into Work programme</span>{' '}
-                <br className="hidden sm:inline" />
-                <span className="block sm:inline sm:whitespace-nowrap">launched by our foundation</span>
-              </h2>
-
-              <div className="space-y-3.5 text-slate-600 text-xs sm:text-sm lg:text-[15px] leading-relaxed font-normal">
-                <p>
-                  People into Work is a programme that was launched by the <Link to="/foundation" className="font-semibold text-slate-900 underline decoration-amber-400 hover:text-brand-orange">NEXAAGEN Foundation</Link> in partnership with NEXAAGEN. Its purpose is to find, connect and enable people into sustainable careers who might otherwise not have access to opportunity.
-                </p>
-
-                <p>
-                  Through a range of partnerships with charities, voluntary sector organisations and social enterprises, we help members of the community who may find it difficult to secure employment – including veterans, ex-offenders, people living with a disability and young people with no qualifications – into work with NEXAAGEN.
-                </p>
-              </div>
-
-              <div className="pt-1">
-                <Link
-                  to="/people-into-work"
-                  className="inline-flex items-center justify-center px-7 py-2.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/25 transition-all duration-300"
-                >
-                  <span>People Into Work Scheme</span>
-                </Link>
-              </div>
-            </div>
-
-            {/* Right Column: Mature Professional with Glasses */}
-            <div className="lg:col-span-5 flex justify-center lg:justify-end">
-              <div className="relative rounded-[24px] sm:rounded-[32px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 bg-white group">
-                <img
-                  src={img.mentoring}
-                  alt="NEXAAGEN Foundation Colleague Beneficiary"
-                  className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/20 via-transparent to-transparent pointer-events-none" />
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ========================================================================= */}
-      {/* SECTION 4: APPRENTICESHIP AND FUNDED LEARNING (Screenshot 4)              */}
-      {/* ========================================================================= */}
-      <section className="py-3 sm:py-5 container-custom">
-        <div className="bg-[#FAF8F5] rounded-[32px] sm:rounded-[40px] p-5 sm:p-7 lg:p-8 border border-slate-100/80 shadow-sm">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-            {/* Left Column: Smiling Frontline Colleague in Navy Polo */}
-            <div className="lg:col-span-5 flex justify-center lg:justify-start">
-              <div className="relative rounded-[24px] sm:rounded-[32px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 bg-white group">
-                <img
-                  src={img.teamCommercial}
-                  alt="NEXAAGEN Frontline Colleague in Bright Atrium"
-                  className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/20 via-transparent to-transparent pointer-events-none" />
-              </div>
-            </div>
-
-            {/* Right Column: Narrative Copy & CTA */}
-            <div className="lg:col-span-7 space-y-4">
-              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-                Apprenticeship and funded learning opportunities
-              </h2>
-
-              <div className="space-y-3.5 text-slate-600 text-xs sm:text-sm lg:text-[15px] leading-relaxed font-normal">
-                <p>
-                  Our diverse array of roles offers exciting apprenticeships and funded learning paths for young enthusiasts. From catering management to mechanical technicians, pest control experts to data analysts, the facilities services industry has a role that suits your passion and ambition.
-                </p>
-
-                <p>
-                  Join us in a mission to make people and places the best they can be. Our structured career paths offer limitless potential for growth and development. Whether you're just starting your journey or seeking new horizons, NEXAAGEN Facilities Services provides the scope and support to achieve your career goals. Discover your path with us and embark on a fulfilling career journey. Engage with us today to explore the exciting opportunities awaiting you.
-                </p>
-              </div>
-
-              <div className="pt-1">
-                <Link
-                  to="/apprenticeships-funded-learning"
-                  className="inline-flex items-center justify-center px-7 py-2.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/25 transition-all duration-300"
-                >
-                  <span>Apprenticeships & Funded Learning</span>
-                </Link>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ========================================================================= */}
-      {/* SECTION 6: NEXAAGEN TEAM STORIES (Screenshot 6)                           */}
-      {/* ========================================================================= */}
-      <section className="py-4 sm:py-6 container-custom">
-        <div className="bg-[#FAF8F5] rounded-[32px] sm:rounded-[40px] p-5 sm:p-8 lg:p-10 border border-slate-100/80 shadow-sm space-y-6 sm:space-y-8">
-          {/* Section Header */}
-          <div className="text-left space-y-2 max-w-3xl">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-              NEXAAGEN team stories
-            </h2>
-            <p className="text-slate-600 text-xs sm:text-sm leading-relaxed font-normal">
-              Many of our regional operations leaders began their careers on the frontline. Discover more inspirational stories from NEXAAGEN India.
-            </p>
-          </div>
-
-          {/* 4 Story Cards in 2x2 Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
-            {stories.map((story) => (
-              <div
-                key={story.id}
-                onClick={() => setSelectedStory(story)}
-                className="bg-white rounded-3xl border border-slate-100 hover:border-amber-200 overflow-hidden shadow-[0_2px_12px_rgba(0,0,0,0.04)] hover:shadow-xl transition-all duration-300 flex flex-col cursor-pointer group"
-              >
-                {/* Image */}
-                <div className="relative aspect-[16/10] w-full overflow-hidden bg-slate-100">
-                  <img
-                    src={story.image}
-                    alt={story.title}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  />
-                  <div className="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-[11px] font-bold text-[#A8771F] uppercase tracking-wider shadow-sm">
-                    {story.tag}
-                  </div>
-                </div>
-
-                {/* Content */}
-                <div className="p-6 sm:p-7 flex-1 flex flex-col justify-between space-y-4">
-                  <div className="space-y-2">
-                    <h3 className="text-base sm:text-lg font-heading font-bold text-slate-900 group-hover:text-brand-orange transition-colors line-clamp-2 leading-snug">
-                      {story.title}
-                    </h3>
-                    <p className="text-xs sm:text-sm text-slate-500 line-clamp-2 leading-relaxed">
-                      {story.excerpt}
-                    </p>
-                  </div>
-
-                  <div className="pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-400">
-                    <div className="flex items-center space-x-2">
-                      <div className="w-6 h-6 rounded-full bg-slate-100 text-[#240046] font-bold text-[10px] flex items-center justify-center">
-                        N
-                      </div>
-                      <span className="font-medium text-slate-600">{story.author}</span>
-                    </div>
-                    <span>{story.date}</span>
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ========================================================================= */}
-      {/* STORY DETAIL MODAL                                                        */}
-      {/* ========================================================================= */}
-      {selectedStory && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/60 backdrop-blur-sm animate-fade-in">
-          <div className="bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-100 flex flex-col">
-            <div className="relative aspect-[16/9] w-full">
-              <img
-                src={selectedStory.image}
-                alt={selectedStory.title}
-                className="w-full h-full object-cover"
-              />
-              <button
-                onClick={() => setSelectedStory(null)}
-                className="absolute top-4 right-4 w-9 h-9 rounded-full bg-white/90 backdrop-blur text-slate-700 hover:text-black flex items-center justify-center transition-colors shadow-md"
-                aria-label="Close modal"
-              >
-                <X className="w-4 h-4" />
-              </button>
-            </div>
-
-            <div className="p-6 sm:p-8 space-y-4">
-              <span className="text-xs font-bold text-[#A8771F] uppercase tracking-wider block">
-                {selectedStory.tag}
-              </span>
-
-              <h2 className="text-xl sm:text-2xl font-heading font-bold text-slate-900 leading-snug">
-                {selectedStory.title}
-              </h2>
-
-              <div className="flex items-center space-x-3 text-xs text-slate-400 py-1 border-y border-slate-100">
-                <span className="font-semibold text-slate-700">{selectedStory.author}</span>
-                <span>•</span>
-                <span>{selectedStory.date}</span>
-              </div>
-
-              <div className="text-sm sm:text-base text-slate-600 leading-relaxed whitespace-pre-line">
-                {selectedStory.content}
-              </div>
-
-              <div className="pt-4 border-t border-slate-100 flex items-center justify-between">
-                <button
-                  onClick={() => setSelectedStory(null)}
-                  className="px-5 py-2 rounded-full text-xs font-semibold text-slate-600 hover:bg-slate-100 border border-slate-200 transition-colors"
-                >
-                  Close
-                </button>
-                <Link
-                  to="/a-z-of-spaces-and-places"
-                  onClick={() => setSelectedStory(null)}
-                  className="text-xs font-bold text-brand-orange hover:underline inline-flex items-center gap-1"
-                >
-                  <span>Explore Open Roles</span>
-                  <ArrowRight className="w-3.5 h-3.5" />
-                </Link>
-              </div>
-            </div>
-          </div>
-        </div>
-      )}
-    </div>
+      </div>
+    </>
   );
 }
-

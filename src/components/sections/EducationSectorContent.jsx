@@ -142,7 +142,7 @@ export default function EducationSectorContent() {
               </h2>
 
               <p className="text-slate-600 text-xs sm:text-sm lg:text-[15px] font-normal leading-relaxed">
-                The quality of the learning environment is incredibly important for both educators and students to succeed, and a stellar student experience is essential to not only attract students but retain them, too. From facilities being clean and tidy to everyone knowing they're safe to the infrastructure working reliably and healthy meals fuelling students and staff every day, we've got decades of experience to help your school, college or university be at its very best, every single day.
+                The quality of the learning environment is incredibly important for both educators and students to succeed, and a stellar student experience is essential to not only attract students but retain them, too. From facilities being clean and tidy to everyone knowing they're safe to the infrastructure working reliably and healthy meals fuelling students and staff every day, we help your school, college or university be at its very best, every single day.
               </p>
 
               <div className="pt-2">
@@ -359,7 +359,7 @@ export default function EducationSectorContent() {
               </h2>
 
               <p className="text-slate-600 text-xs sm:text-sm lg:text-[15px] font-normal leading-relaxed">
-                Making best use of the space available can be a challenge for education establishments. We use best practices from around the globe to design spaces that encourage learning and enhance the student and educator experience – while getting the most out of the available floor space.
+                Making best use of the space available can be a challenge for education establishments. We use best practices from across India to design spaces that encourage learning and enhance the student and educator experience – while getting the most out of the available floor space.
               </p>
 
               <p className="text-slate-600 text-xs sm:text-sm lg:text-[15px] font-normal leading-relaxed">

@@ -33,29 +33,6 @@ export default function PestControlContent({ service }) {
     setOpenFaq(openFaq === index ? null : index);
   };
 
-  // Section 2: Numbers/Stats (Screenshot 2)
-  const stats = [
-    {
-      value: '10+ Yrs',
-      label: 'Experience in technical services and innovation',
-      icon: ShieldCheck
-    },
-    {
-      value: '25+',
-      label: 'Customers rely on our pest control services',
-      icon: Users
-    },
-    {
-      value: '60%',
-      label: 'Detection rate increase through technology',
-      icon: Cpu
-    },
-    {
-      value: '95%',
-      label: 'Average reduction in pest-related issues',
-      icon: ShieldAlert
-    }
-  ];
 
   // Section 3: Pest Control Services Capabilities (Screenshot 3)
   const coreCapabilities = [
@@ -203,7 +180,7 @@ export default function PestControlContent({ service }) {
     },
     {
       q: 'Can you conduct a pest risk assessment and offer tailored pest management plans for our specific industry?',
-      a: 'Yes. Our certified biologists and pest control technicians conduct thorough site surveys and pest risk assessments. We develop tailored Integrated Pest Management (IPM) plans engineered specifically around your industry compliance requirements, whether that is HACCP, BRC, FDA, or healthcare hygiene protocols.'
+      a: 'Yes. Our certified biologists and pest control technicians conduct thorough site surveys and pest risk assessments. We develop tailored Integrated Pest Management (IPM) plans engineered specifically around your industry compliance requirements, including applicable Indian food safety requirements and hospital hygiene procedures.'
     },
     {
       q: 'Do you offer ongoing monitoring and maintenance after pest treatments to prevent future infestations?',
@@ -215,7 +192,7 @@ export default function PestControlContent({ service }) {
     },
     {
       q: 'Are your pest control methods compliant with industry regulations and environmentally conscious practices?',
-      a: 'Absolutely. All our pest control protocols comply strictly with national and international environmental legislation, food safety standards (HACCP, BRCGS, AIB), and BPCA codes of practice, fully supporting your company\'s ESG and sustainability commitments.'
+      a: 'We select pest control methods in line with applicable Indian pesticide, environmental and food safety requirements. Site teams check product labels, permitted uses and handling precautions before treatment.'
     },
     {
       q: 'Can you provide references or examples of successful pest control interventions in similar commercial settings?',
@@ -279,42 +256,6 @@ export default function PestControlContent({ service }) {
         </div>
       </section>
 
-      {/* SECTION 2: NUMBERS / STATS (Screenshot 2) */}
-      <section className="py-4 sm:py-6 container-custom">
-        <div className="text-left max-w-3xl mb-6 sm:mb-8">
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight mb-3">
-            Pest Control division in numbers
-          </h2>
-          <p className="text-base sm:text-lg text-slate-600 leading-relaxed">
-            We're on a mission to make people and places the best they can be and we understand the importance of maintaining the best places for people to work, relax and play.
-          </p>
-        </div>
-
-        {/* 4 Compact Stat Cards */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-          {stats.map((stat, idx) => {
-            const Icon = stat.icon;
-            return (
-              <div
-                key={idx}
-                className="card-fx bg-[#F3EAF3] hover:bg-[#FAF5FC] rounded-2xl p-4 sm:p-5 transition-all duration-300 shadow-sm hover:shadow-lg flex flex-col justify-between group"
-              >
-                <div>
-                  <div className="w-9 h-9 rounded-xl bg-[#3B0764] flex items-center justify-center text-[#D4AF37] mb-3 group-hover:scale-110 transition-transform shadow-sm">
-                    <Icon className="w-4 h-4" />
-                  </div>
-                  <div className="text-2xl sm:text-3xl font-heading font-extrabold text-[#3B0764] tracking-tight mb-1">
-                    {stat.value}
-                  </div>
-                  <p className="text-xs text-[#4C2A69] font-medium leading-relaxed">
-                    {stat.label}
-                  </p>
-                </div>
-              </div>
-            );
-          })}
-        </div>
-      </section>
 
       {/* SECTION 3: PEST CONTROL SERVICES CAPABILITIES (Screenshot 3) */}
       <section className="py-4 sm:py-6 container-custom">
@@ -336,7 +277,7 @@ export default function PestControlContent({ service }) {
               Pest control services
             </h2>
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-              Our global facilities services encompass comprehensive pest control solutions meticulously designed to safeguard your premises from pest-related disruptions. Our team designs and delivers bespoke strategies, ensuring a healthy and safe environment for your business operations.
+              Our pan-India facilities services encompass comprehensive pest control solutions meticulously designed to safeguard your premises from pest-related disruptions. Our team designs and delivers bespoke strategies, ensuring a healthy and safe environment for your business operations.
             </p>
 
             {/* Checklist */}

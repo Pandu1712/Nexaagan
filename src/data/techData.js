@@ -9,7 +9,7 @@ export const techData = {
     description: "An enterprise IoT and telemetry operating system that aggregates millions of real-time datapoints across chillers, power meters, air quality sensors, and work orders into one unified actionable cockpit.",
     image: "/assets/library/photo-1535378917042-10a22c95931a.jpg",
     stats: [
-      { value: "2.4M+", label: "Connected IoT Sensors Globally" },
+      { value: "2.4M+", label: "Connected IoT Sensors" },
       { value: "48%", label: "Faster Work Order Resolution" },
       { value: "99.98%", label: "Predictive Anomaly Detection Rate" },
       { value: "24/7", label: "Automated Telemetry Dispatch" }

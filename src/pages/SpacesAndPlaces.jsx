@@ -31,10 +31,10 @@ export default function SpacesAndPlaces() {
           {/* Floating White Card (Exact replica from Screenshot) */}
           <div className="relative z-10 p-3 sm:p-5 max-w-lg ml-2 sm:ml-4 my-1">
             <div className="bg-white/95 backdrop-blur-md rounded-xl sm:rounded-2xl p-4 sm:p-5 shadow-xl border border-white/40">
-              {/* Badge: "View Global Locations ->" */}
+              {/* Badge: "View India Locations ->" */}
               <div className="inline-flex items-center space-x-2 bg-gradient-to-r from-[#E5C158]/10 to-[#C59B27]/10 border border-[#C59B27]/20 rounded-full px-2.5 py-0.5 mb-2">
                 <span className="bg-gradient-to-r from-[#E5C158] to-[#C59B27] text-[#240046] text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full">
-                  View Global
+                  View India
                 </span>
                 <Link to="/sectors" className="text-xs font-semibold text-slate-800 hover:text-brand-orange transition-colors flex items-center">
                   <span>Locations</span>

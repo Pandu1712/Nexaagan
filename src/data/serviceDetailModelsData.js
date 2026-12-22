@@ -1,16 +1,6 @@
 // Configurable detail-page data for all 10 core services in servicesData.js
 // No invented certifications, fake partnerships, or exaggerated workforce counts.
 
-import ifmImg from '../assets/news/world-fm-day-2026.jpg';
-import pharmaImg from '../assets/hero/hero-pharma-active.jpg';
-import hospitalImg from '../assets/hero/hero-healthcare-active.jpg';
-import hotelImg from '../assets/hero/hero-hotel-active.jpg';
-import industrialImg from '../assets/sectors/sector-manufacturing.jpg';
-import housekeepingImg from '../assets/library/dust-mop.jpg';
-import hvacImg from '../assets/hero/hero-slide-5.jpg';
-import engineeringImg from '../assets/qhse/qhse-safety-audit.jpg';
-import cleaningImg from '../assets/hero/hero-retail-active.jpg';
-import consultancyImg from '../assets/sectors/commercial-receptionist.jpg';
 
 export const SHARED_DELIVERY_METHODOLOGY = [
   {
@@ -47,9 +37,6 @@ export const SHARED_DELIVERY_METHODOLOGY = [
 
 export const SERVICE_DETAIL_MODELS = {
   'integrated-facility-management': {
-    heroImage: ifmImg,
-    overview:
-      'Nexaagen delivers Integrated Facility Management (IFM) under a single accountable operating framework—combining trained manpower, preventive technical maintenance, housekeeping, and workplace support for enterprise and multi-site organisations.',
     scope: [
       'Unified soft services, housekeeping, and workplace support management',
       'Preventive and routine MEP, electrical, and utility maintenance coordination',
@@ -75,9 +62,6 @@ export const SERVICE_DETAIL_MODELS = {
       'Selected personnel undergo site-SOP orientation, workplace safety and hygiene awareness, equipment handling practice, and client-etiquette training before deployment following client approval and Purchase Order confirmation.',
   },
   'pharmaceutical-facility-management': {
-    heroImage: pharmaImg,
-    overview:
-      'Designed for pharmaceutical manufacturing plants, formulation units, and life sciences laboratories, this service provides disciplined facility operations, cleanroom support, and controlled-environment upkeep aligned with client SOPs.',
     scope: [
       'Cleanroom and controlled-area housekeeping and gowning-zone upkeep',
       'Utility, HVAC, and critical environment support operations',
@@ -103,9 +87,6 @@ export const SERVICE_DETAIL_MODELS = {
       'Before site placement, candidates complete controlled-area hygiene orientation, gowning and PPE compliance drills, safety training, and role competency checks. Regulated technical or pharmacy roles remain subject to applicable qualifications and statutory compliance.',
   },
   'hospital-facility-management': {
-    heroImage: hospitalImg,
-    overview:
-      'Supporting hospitals, clinics, and diagnostic centres with dependable clinical support personnel, infection-control housekeeping, and uninterrupted hospital utility operations so medical teams can focus on patient care.',
     scope: [
       '24/7 clinical support, ward assistance, and patient-mobility coordination',
       'OT, ICU, OPD, and general-ward infection-control housekeeping',
@@ -131,9 +112,6 @@ export const SERVICE_DETAIL_MODELS = {
       'Candidates complete hospital infection-control awareness, patient-handling etiquette, workplace safety, and role-readiness assessments prior to deployment. Training alone never replaces mandatory professional nursing licensing or statutory registrations.',
   },
   'hotel-facility-management': {
-    heroImage: hotelImg,
-    overview:
-      'Tailored for hotels, resorts, and hospitality venues, Nexaagen provides well-groomed front-office staff, bellboys, room attendants, and 24/7 engineering teams that elevate guest comfort and property upkeep.',
     scope: [
       'Guest arrival, bell desk, concierge, and front-office support',
       'Guest-room housekeeping, turndown, and public-area upkeep',
@@ -159,9 +137,6 @@ export const SERVICE_DETAIL_MODELS = {
       'Selected staff undergo 5-star guest-etiquette workshops, room-readiness and luggage-handling drills, workplace safety orientation, and communication coaching prior to client approval and deployment.',
   },
   'industrial-commercial-facility-management': {
-    heroImage: industrialImg,
-    overview:
-      'Structured operational, technical, and housekeeping support for manufacturing plants, industrial parks, and commercial office campuses—built for shift reliability, safety discipline, and consistent upkeep.',
     scope: [
       'Shop-floor, warehouse, and corporate office housekeeping routines',
       'Plant utility, electrical, and mechanical maintenance support',
@@ -187,9 +162,6 @@ export const SERVICE_DETAIL_MODELS = {
       'Candidates complete role-specific technical checks, PPE and workplace safety training, 5S/housekeeping SOPs, and final readiness evaluation before mobilisation against a confirmed Purchase Order.',
   },
   'housekeeping-technical-maintenance': {
-    heroImage: housekeepingImg,
-    overview:
-      'Combining daily workplace housekeeping with preventive technical maintenance under one coordinated team—ensuring clean, presentable spaces and reliable building utilities without managing separate vendors.',
     scope: [
       'Daily sweeping, mopping, workstation, and washroom upkeep',
       'Mechanised floor care and scheduled deep-cleaning routines',
@@ -215,9 +187,6 @@ export const SERVICE_DETAIL_MODELS = {
       'Staff complete chemical-dilution safety, equipment handling, electrical/plumbing safety protocols, and workplace etiquette training prior to site deployment.',
   },
   'hvac-electrical-mechanical-maintenance': {
-    heroImage: hvacImg,
-    overview:
-      'Dedicated preventive and corrective maintenance teams for critical building systems—keeping chillers, air-handling units, HT/LT electrical panels, DG sets, and mechanical utilities operating safely and reliably.',
     scope: [
       'HVAC chiller, AHU, FCU, and ventilation system operation and upkeep',
       'LT/HT electrical switchgear, UPS, and backup DG monitoring',
@@ -243,9 +212,6 @@ export const SERVICE_DETAIL_MODELS = {
       'Technicians undergo equipment-specific SOP familiarisation, LOTO and electrical safety training, shift-logging discipline, and final technical evaluation before client approval.',
   },
   'engineering-services-project-management': {
-    heroImage: engineeringImg,
-    overview:
-      'Structured engineering support and project coordination for facility upgrades, utility retrofits, equipment commissioning, and site infrastructure improvements across enterprise properties.',
     scope: [
       'MEP retrofit planning, execution coordination, and vendor supervision',
       'Equipment installation support, testing, and commissioning checklists',
@@ -271,9 +237,6 @@ export const SERVICE_DETAIL_MODELS = {
       'Engineers and coordinators complete safety-permit orientation, project-tracking discipline, and site-execution readiness reviews prior to assignment.',
   },
   'cleaning-sanitisation-hygiene': {
-    heroImage: cleaningImg,
-    overview:
-      'Professional cleaning, deep sanitisation, and hygiene management designed to maintain healthy, audit-ready interiors across offices, hospitals, malls, campuses, and hospitality properties.',
     scope: [
       'Daily surface cleaning, high-touchpoint disinfection, and washroom hygiene',
       'Scheduled deep-cleaning, carpet/upholstery care, and floor scrubbing',
@@ -299,9 +262,6 @@ export const SERVICE_DETAIL_MODELS = {
       'Personnel complete step-by-step SOP drills covering dilution ratios, infection-prevention hygiene, equipment safety, and client-premises conduct prior to deployment.',
   },
   'consultancy-facility-operations': {
-    heroImage: consultancyImg,
-    overview:
-      'Practical advisory and operational management support helping organisations structure their facility SOPs, workforce planning, safety readiness, and multi-site service governance.',
     scope: [
       'Workforce requirement mapping, shift planning, and role structuring',
       'Facility SOP creation, inspection checklists, and SLA frameworks',

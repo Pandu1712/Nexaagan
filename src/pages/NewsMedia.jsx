@@ -53,7 +53,7 @@ export default function NewsMedia() {
 
   // Filter Dropdown Options
   const typeOptions = ['Showing All', 'Article', 'News', 'Thought Leadership'];
-  const sectorOptions = ['Showing All', 'Aviation', 'Data Centers', 'Manufacturing', 'Retail', 'Corporate'];
+  const sectorOptions = ['Showing All', 'Aviation', 'Data Centres', 'Manufacturing', 'Corporate'];
   const serviceOptions = ['Showing All', 'Cleaning', 'Facilities Management', 'Hard Services', 'Health & Safety', 'Sustainability'];
   const countryOptions = ['Showing All', 'India'];
   const sortOptions = ['Latest', 'Oldest', 'A-Z'];

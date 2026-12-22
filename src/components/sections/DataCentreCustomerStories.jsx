@@ -17,7 +17,7 @@ export default function DataCentreCustomerStories() {
       category: 'Data Centres',
       image: '/assets/library/photo-1556761175-b413da4baf72.jpg',
       linkText: 'Read their story',
-      summary: 'Delivering end-to-end critical facility management, predictive mechanical resilience, and automated telemetry across 20 hyperscale facilities globally.',
+      summary: 'Delivering end-to-end critical facility management, predictive mechanical resilience, and automated telemetry across 20 hyperscale facilities.',
     },
     {
       id: 'story-2',

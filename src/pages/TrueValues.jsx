@@ -15,7 +15,6 @@ import {
   Globe2, 
   Leaf, 
   Lock, 
-  Award, 
   Briefcase,
   Utensils,
   Eye
@@ -52,7 +51,7 @@ export default function TrueValues() {
       number: '03',
       title: 'Environmental care',
       subtitle: 'Leaving our planet better than we found it.',
-      description: 'We deploy chemical-free biotechnological cleaning, implement circular waste streams, and assist clients in cutting carbon emissions toward Net Zero 2040.',
+      description: 'We deploy chemical-free biotechnological cleaning, implement circular waste streams, and assist clients in cutting carbon emissions toward Net Zero 2035–2040.',
       image: img.seedling
     },
     {
@@ -99,10 +98,10 @@ NEXAAGEN deployed PSARA-licensed security personnel trained in de-escalation, ra
       id: 'story-2',
       category: 'Security',
       title: 'Women in security and tackling gender disparity in a rapidly-evolving world.',
-      excerpt: 'Promoting gender equity, leadership training, and inclusive career pathways across our global physical guarding and surveillance teams.',
+      excerpt: 'Promoting gender equity, leadership training, and inclusive career pathways across our pan-India physical guarding and surveillance teams.',
       image: img.atriumLeaders,
-      client: 'Global Security Division',
-      impact: '42% increase in female security supervisors within 18 months; industry benchmark recognition.',
+      client: 'Corporate Security Division',
+      impact: '42% increase in female security supervisors within 18 months..',
       content: `In an industry historically perceived as male-dominated, NEXAAGEN launched a proactive Women in Security initiative focused on inclusive recruitment, specialized PPE tailoring, and structured executive mentorship.
 
 Today, female security specialists lead major airport terminal checkpoints, data centre control rooms, and commercial retail estates. Their presence has fostered higher empathy in passenger handling, enhanced conflict de-escalation, and created inspiring role models for frontline apprentices.`
@@ -134,7 +133,7 @@ We introduced plant-rich chef-crafted menus, phased out single-use plastic cutle
     {
       id: 'story-5',
       category: 'Sustainability',
-      title: 'Improving sustainability at Greenham Business Park by focusing on CO2 reduction',
+      title: 'Improving sustainability at a commercial business park by focusing on CO2 reduction',
       excerpt: 'Smart HVAC energy telemetry, LED retrofits, and EV charging corridors driving down operational footprints across commercial business parks.',
       image: img.solarPanels,
       client: 'Commercial Business Parks',
@@ -149,12 +148,12 @@ NEXAAGEN installed building IoT telemetry sensors that automatically regulate ve
   const newsItems = [
     {
       id: 'news-1',
-      title: 'Sixty Years of Global Aviation Services: One Standard, Uncompromising Excellence',
+      title: 'Aviation Services Across India',
       author: 'NEXAAGEN Team',
       date: '24 Aug, 2026',
       image: img.airportApron,
       tag: 'Aviation',
-      excerpt: 'Celebrating decades of world-class terminal operations, PRM mobility assistance, and ground handling across premier international gateways.'
+      excerpt: 'Supporting terminal operations, PRM mobility assistance, and ground handling across premier international gateways.'
     },
     {
       id: 'news-2',
@@ -353,46 +352,6 @@ NEXAAGEN installed building IoT telemetry sensors that automatically regulate ve
               </div>
             );
           })}
-        </div>
-      </section>
-
-      {/* ========================================================================= */}
-      {/* SECTION 5: LEADERSHIP QUOTE BANNER (Screenshot 5)                         */}
-      {/* ========================================================================= */}
-      <section className="py-3 sm:py-5 container-custom">
-        <div className="relative rounded-3xl overflow-hidden shadow-2xl min-h-[300px] sm:min-h-[340px] flex items-center p-5 sm:p-8 lg:p-10">
-          {/* Background: People raising hands in audience */}
-          <img
-            src={img.presentation}
-            alt="Colleagues participating in workplace values workshop"
-            className="absolute inset-0 w-full h-full object-cover object-center"
-          />
-          <div className="absolute inset-0 bg-slate-950/40 backdrop-brightness-95" />
-
-          {/* Floating White Quote Card */}
-          <div className="relative z-10 max-w-xl bg-white/95 backdrop-blur-md rounded-3xl p-6 sm:p-8 shadow-2xl border border-white/60 space-y-5">
-            <p className="text-slate-800 text-sm sm:text-base leading-relaxed font-normal italic">
-              “Our values are in place to give our colleagues and customers an understanding of who we are and what we expect by way of behaviour and approach. They can help us in our decision making and will help towards us becoming the best operator in the business.”
-            </p>
-
-            <div className="flex items-center space-x-3.5 pt-2 border-t border-slate-100">
-              <div className="w-12 h-12 rounded-full overflow-hidden shadow-sm border border-slate-200 shrink-0">
-                <img
-                  src={img.emblem}
-                  alt="Val Dale - Group Chief People Officer"
-                  className="w-full h-full object-cover"
-                />
-              </div>
-              <div>
-                <h4 className="text-sm font-heading font-bold text-slate-900">
-                  Val Dale
-                </h4>
-                <p className="text-xs text-slate-500">
-                  Group Chief People Officer
-                </p>
-              </div>
-            </div>
-          </div>
         </div>
       </section>
 

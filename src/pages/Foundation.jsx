@@ -1,3 +1,4 @@
+import ESGMetrics from '../components/sections/ESGMetrics';
 import { img } from '../data/imageLibrary';
 import React, { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
@@ -13,10 +14,8 @@ import {
   ArrowRight,
   ExternalLink,
   CheckCircle2,
-  Quote,
   Calendar,
   MapPin,
-  Award,
   Sparkles,
   Briefcase,
   GraduationCap,
@@ -42,51 +41,14 @@ export default function Foundation() {
       { label: 'NEXAAGEN Foundation' }
     ];
 
-  const stats = [
-    {
-      icon: Target,
-      value: '25+',
-      label: 'People placed into sustainable work',
-      desc: 'Overcoming significant social and economic barriers to gain long-term, meaningful employment.'
-    },
-    {
-      icon: Clock,
-      value: '500hrs',
-      label: 'Coaching, mentoring and support given',
-      desc: 'One-on-one mentorship, career readiness, and vocational guidance delivered by NEXAAGEN colleagues.'
-    },
-    {
-      icon: Coins,
-      value: '₹10 Lakhs+',
-      subValue: '₹12 Lakhs+ equivalent',
-      label: 'Donated or raised by NEXAAGEN and colleagues',
-      desc: 'Direct fundraising, community matching initiatives, and grant disbursements to frontline partners.'
-    },
-    {
-      icon: TrendingUp,
-      value: '₹2 Cr',
-      subValue: '₹2.2 Cr+ equivalent',
-      label: 'Proxy social impact and legacy value',
-      desc: 'Quantified social return on investment (SROI) created across communities and local economies.'
-    }
-  ];
+
 
   const newsArticles = [
-    {
-      id: 'news-1',
-      category: 'Social Value',
-      title: 'NEXAAGEN receives social value commendation at ERSA Employability Awards',
-      excerpt: 'NEXAAGEN was honoured to receive top commendations for its transformative People into Work initiative, recognizing frontline placement excellence.',
-      author: 'DE&I Team',
-      date: '28 Nov, 2026',
-      image: img.oneToOne,
-      fullContent: 'The Employment Related Services Association (ERSA) recognized the NEXAAGEN Foundation for its pioneering partnership framework with local employment councils and charities, helping individuals facing acute barriers achieve long-term financial independence and career mobility.'
-    },
     {
       id: 'news-2',
       category: 'Social Value',
       title: 'NEXAAGEN Community: College student set to soar with life-changing grant',
-      excerpt: 'A passionate college student from an underprivileged rural area has been awarded the NEXAAGEN Foundation scholarship to complete sustainable facilities management training.',
+      excerpt: 'A passionate college student from an underprivileged rural area received a NEXAAGEN Foundation scholarship to complete sustainable facilities management training.',
       author: 'NEXAAGEN Foundation',
       date: '17 Nov, 2026',
       image: img.graduation,
@@ -102,16 +64,6 @@ export default function Foundation() {
       image: img.mentoring,
       fullContent: 'Our signature People into Work framework addresses the root causes of systemic underemployment. By offering guaranteed living wage contracts, personalized life-skills mentoring, and childcare transit vouchers, we ensure new joiners thrive permanently.'
     },
-    {
-      id: 'news-4',
-      category: 'Social Value',
-      title: 'NEXAAGEN welcomes Global Director of ESG & Social Responsibility',
-      excerpt: 'Appointed to accelerate our international decarbonisation and community legacy programmes across all operating territories.',
-      author: 'ESG Team',
-      date: '25 Oct, 2026',
-      image: img.boardroom,
-      fullContent: 'With over two decades of experience leading corporate social value and Net Zero operations, our new Director of ESG will steer the Foundation’s global initiatives toward deeper community impact and measurable SROI metrics.'
-    }
   ];
 
   return (
@@ -190,59 +142,7 @@ export default function Foundation() {
       </section>
 
       {/* ========================================================================= */}
-      {/* SECTION 3: NEXAAGEN FOUNDATION'S IMPACT - TO DATE (Screenshot 3)           */}
-      {/* ========================================================================= */}
-      <section className="py-4 sm:py-6 bg-transparent">
-        <div className="container-custom">
-          {/* Header */}
-          <div className="text-left space-y-2 mb-6 sm:mb-8">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-              NEXAAGEN Foundation’s impact – to date
-            </h2>
-            <p className="text-slate-500 text-xs sm:text-sm font-normal">
-              Whilst our mission continues we monitor and measure to ensure impact and legacy.
-            </p>
-          </div>
-
-          {/* 4 Stat Cards */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
-            {stats.map((stat, idx) => {
-              const Icon = stat.icon;
-              return (
-                <div
-                  key={idx}
-                  className="bg-white border border-slate-200/80 rounded-2xl p-6 sm:p-7 shadow-[0_2px_12px_rgba(0,0,0,0.03)] hover:shadow-md transition-all duration-300 flex flex-col justify-between"
-                >
-                  <div className="space-y-4">
-                    <div className="w-12 h-12 rounded-full bg-amber-100/80 text-brand-orange flex items-center justify-center">
-                      <Icon className="w-5 h-5" />
-                    </div>
-
-                    <div>
-                      <div className="text-3xl sm:text-4xl font-heading font-bold text-[#1E293B] tracking-tight">
-                        {stat.value}
-                      </div>
-                      {stat.subValue && (
-                        <div className="text-xs text-slate-400 font-medium mt-0.5">
-                          {stat.subValue}
-                        </div>
-                      )}
-                    </div>
-
-                    <p className="text-sm font-medium text-slate-700 leading-snug">
-                      {stat.label}
-                    </p>
-                  </div>
-
-                  <p className="text-xs text-slate-400 mt-4 pt-3 border-t border-slate-100 leading-relaxed">
-                    {stat.desc}
-                  </p>
-                </div>
-              );
-            })}
-          </div>
-        </div>
-      </section>
+      <ESGMetrics />
 
       {/* ========================================================================= */}
       {/* SECTION 4: REGIONAL FOUNDATION SPOTLIGHT - PCS FOUNDATION (Screenshot 4)   */}
@@ -262,7 +162,7 @@ export default function Foundation() {
 
             <div className="space-y-3.5 text-slate-600 text-xs sm:text-sm lg:text-[15px] leading-relaxed font-normal">
               <p>
-                NEXAAGEN India, with over 150 dedicated colleagues, established its community foundation initiatives to support local neighbourhoods through volunteer work, skilling programmes, and essential equipment donations.
+                NEXAAGEN India established its community foundation initiatives to support local neighbourhoods through volunteer work, skilling programmes, and essential equipment donations.
               </p>
 
               <p>
@@ -294,64 +194,24 @@ export default function Foundation() {
       </section>
 
       {/* ========================================================================= */}
-      {/* SECTION 5: EXECUTIVE LEADERSHIP QUOTE OVER SUNLIT CANOPY (Screenshot 5)   */}
-      {/* ========================================================================= */}
-      <section className="py-3 sm:py-5 container-custom">
-        <div className="relative rounded-[32px] sm:rounded-[40px] overflow-hidden shadow-xl min-h-[360px] sm:min-h-[400px] flex items-center p-6 sm:p-10 lg:p-12">
-          {/* Background: Sunlight through lush green tree canopy */}
-          <img
-            src={img.forestCanopy}
-            alt="Sunlight streaming through tall forest canopy"
-            className="absolute inset-0 w-full h-full object-cover"
-          />
-          <div className="absolute inset-0 bg-slate-900/35 backdrop-brightness-95 pointer-events-none" />
-
-          {/* Floating White Card */}
-          <div className="relative z-10 max-w-xl bg-white/95 backdrop-blur-md rounded-3xl p-6 sm:p-8 shadow-2xl border border-white/40 space-y-4">
-            <Quote className="w-7 h-7 text-brand-orange opacity-80" />
-
-            <p className="text-slate-800 text-xs sm:text-sm lg:text-base leading-relaxed font-normal">
-              “The NEXAAGEN and regional Foundations are a critical part of our business. Helping others and sharing success whilst doing good business is a win for everyone. I’m pleased with what we’ve achieved to date, and I’m looking forward to driving more good work and sound together.”
-            </p>
-
-            <div className="flex items-center space-x-3 pt-2 border-t border-slate-100">
-              <img
-                src={img.emblem}
-                alt="Bob Taylor"
-                className="w-10 h-10 rounded-full object-cover border-2 border-[#C59B27]"
-              />
-              <div>
-                <h4 className="text-xs sm:text-sm font-heading font-bold text-slate-900">
-                  Bob Taylor
-                </h4>
-                <p className="text-[11px] text-slate-500 font-medium">
-                  Group Chief Operating Officer
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ========================================================================= */}
-      {/* SECTION 6: VISIT OUR COUNTRY-SPECIFIC WEBSITES (Screenshot 6)              */}
+      {/* SECTION 6: COMMUNITY INVOLVEMENT ACROSS INDIA (Screenshot 6)              */}
       {/* ========================================================================= */}
       <section className="py-3 sm:py-5 container-custom">
         <div className="bg-[#F3F8F5] rounded-[28px] sm:rounded-[36px] p-6 sm:p-8 lg:p-10 text-center max-w-5xl mx-auto space-y-3.5 border border-emerald-100/60">
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
-            Visit our country-specific websites to learn more
+            Community involvement across India
           </h2>
 
           <p className="text-slate-600 text-xs sm:text-sm max-w-3xl mx-auto leading-relaxed font-normal">
-            Visit our dedicated country-specific websites to discover the unique Environmental, Social, and Governance (ESG) commitments and initiatives tailored to each region, showcasing our global impact with local relevance.
+            Explore our operating cities and contact our Hyderabad team about local community initiatives.
           </p>
 
           <div className="pt-2">
             <Link
-              to="/about/global-locations"
+              to="/about/india-office-locations"
               className="inline-flex items-center justify-center px-7 py-2.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/25 transition-all duration-300"
             >
-              <span>View Global Locations</span>
+              <span>View India Locations</span>
             </Link>
           </div>
         </div>

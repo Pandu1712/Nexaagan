@@ -660,3 +660,20 @@ p:not(.no-justify):not([class*="text-center"]):not([class*="text-right"]):not([c
   text-justify: inter-word;
   hyphens: auto;
 }
+
+/* "Nexaagen" in page text: logo gold, bold (applied by utils/brandHighlight.js) */
+.brand-word {
+  font-weight: 800;
+  color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+.brand-word--dark {
+  background-image: linear-gradient(180deg, #FFF1B8 0%, #F2CF63 35%, #E5C158 55%, #C59B27 80%, #A8771F 100%);
+  filter: drop-shadow(0 1px 0 rgba(0, 0, 0, 0.25));
+}
+.brand-word--light {
+  background-image: linear-gradient(180deg, #D9AE3E 0%, #C59B27 45%, #9C6E14 100%);
+}

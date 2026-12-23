@@ -408,7 +408,7 @@ const sectorDetails = [
     hiringLinkText: "NEXAAGEN Careers →",
     hiringLinkUrl: "/careers",
     tagline: "We empower secondary schools, colleges, and universities to unlock their potential through our innovative approach to creating energy-efficient environments for students and staff.",
-    heroImage: "/assets/sectors/sector-education.jpg",
+    heroImage: img.eduClassroomStudents,
     introImage: img.educationIntro,
     overview: "Universities are vibrant 24/7 micro-cities encompassing lecture halls, research laboratories, student residences, athletic grounds, and dining facilities. NEXAAGEN coordinates integrated services that foster vibrant student well-being and campus decarbonisation.",
     introHeading: "Empowering academic excellence through vibrant, sustainable campus spaces",

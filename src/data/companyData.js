@@ -44,10 +44,10 @@ export const companyData = {
     whatsappLink: "https://wa.me/919988331575",
     landline: "+91 4031 897 905",
     // Head office address
-    address: "#411, Flat No:201, Shree Nivasam, Mathrusri Nagar, Near Miyapur Metro Station, Miyapur",
+    address: "#411, Flat No:201, Near Miyapur Metro Station, Miyapur",
     postcode: "500 049",
-    fullAddress: "#411, Flat No:201, Shree Nivasam, Mathrusri Nagar, Near Miyapur Metro Station, Miyapur, Hyderabad, 500 049",
-    mapsUrl: "https://www.google.com/maps/search/?api=1&query=Shree+Nivasam+Mathrusri+Nagar+Miyapur+Hyderabad+500049",
+    fullAddress: "#411, Flat No:201, Near Miyapur Metro Station, Miyapur, Hyderabad, 500 049",
+    mapsUrl: "https://www.google.com/maps/search/?api=1&query=Miyapur+Metro+Station+Miyapur+Hyderabad+500049",
     email: "info@nexaagen.com",
     pressEmail: "info@nexaagen.com",
     careersEmail: "info@nexaagen.com"

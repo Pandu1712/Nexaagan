@@ -24,6 +24,8 @@ export default function PageHero({
           <div className="absolute inset-0 z-0">
             <img
               src={image}
+              fetchpriority="high"
+              decoding="async"
               alt={imageAlt || title}
               className="w-full h-full object-cover object-center scale-[1.01]"
             />

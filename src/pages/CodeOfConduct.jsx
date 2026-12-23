@@ -39,6 +39,8 @@ export default function CodeOfConduct() {
           {/* Background Image */}
           <div className="absolute inset-0 z-0">
             <img
+              loading="lazy"
+              decoding="async"
               src={codeHeroImg}
               alt="NEXAAGEN Pan-India Code of Conduct & Governance"
               className="w-full h-full object-cover object-center"

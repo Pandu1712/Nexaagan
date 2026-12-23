@@ -233,6 +233,8 @@ export default function Accreditations() {
           {/* Background Image */}
           <div className="absolute inset-0 z-0">
             <img
+              loading="lazy"
+              decoding="async"
               src={img.accreditationAudit}
               alt="NEXAAGEN Accreditations and Certification Audits"
               className="w-full h-full object-cover object-center"

@@ -96,6 +96,8 @@ export default function LandscapingContent({ service }) {
             {/* Background Image: Lush Garden Path & Modern Pavilion (Screenshot 1) */}
             <div className="absolute inset-0 z-0">
               <img
+                loading="lazy"
+                decoding="async"
                 src={img.gardenArch}
                 alt="Commercial Architectural Landscaping Pathway and Lush Foliage"
                 className="w-full h-full object-cover object-center scale-[1.02]"
@@ -143,6 +145,8 @@ export default function LandscapingContent({ service }) {
             <div className="lg:col-span-5">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100 aspect-[4/3] max-w-md mx-auto group">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   src={img.landscapePlanting}
                   alt="Gloved hands planting a seedling"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
@@ -259,6 +263,8 @@ export default function LandscapingContent({ service }) {
             <div className="lg:col-span-5 order-1 lg:order-2">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100 aspect-[4/3] max-w-md mx-auto group">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   src="/assets/library/photo-1485955900006-10f4d324d411.jpg"
                   alt="Specialist Care for Indoor Biophilic Plants"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -291,6 +297,8 @@ export default function LandscapingContent({ service }) {
               >
                 <div className="relative aspect-[16/10] overflow-hidden">
                   <img
+                    loading="lazy"
+                    decoding="async"
                     src={story.image}
                     alt={story.title}
                     className="w-full h-full object-cover card-img-zoom"
@@ -386,6 +394,8 @@ export default function LandscapingContent({ service }) {
             <div className="lg:col-span-5">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100 aspect-[4/3] max-w-md mx-auto group">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   src={img.landscapeLeader}
                   alt="NEXAAGEN Landscaping Operations Leader"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
@@ -406,6 +416,8 @@ export default function LandscapingContent({ service }) {
             <div className="lg:col-span-5">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100 aspect-[4/3] max-w-md mx-auto group">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   src={img.landscapeRideOn}
                   alt="NEXAAGEN Landscaping Operator on Commercial Ride-on Mower"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"

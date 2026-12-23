@@ -45,6 +45,8 @@ export default function ESG() {
         <div className="relative rounded-2xl sm:rounded-[24px] lg:rounded-[28px] overflow-hidden min-h-[220px] sm:min-h-[250px] lg:min-h-[280px] flex items-center p-3 sm:p-5 shadow-lg border border-slate-100">
           {/* Full-bleed Background Image of Lush Green Forest Canopy */}
           <img
+            loading="lazy"
+            decoding="async"
             src={img.solarFarm}
             alt="NEXAAGEN ESG Environmental Stewardship"
             className="absolute inset-0 w-full h-full object-cover object-center"
@@ -134,6 +136,8 @@ export default function ESG() {
             <div className="lg:col-span-5 flex justify-center lg:justify-end">
               <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-200/60 group">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   src={img.teamEducation}
                   alt="NEXAAGEN Colleague - Responsibility and Opportunity for Change"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
@@ -155,6 +159,8 @@ export default function ESG() {
             <div className="lg:col-span-5 flex justify-center lg:justify-start">
               <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-200/60 group">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   src={img.esgCanopy}
                   alt="NEXAAGEN Environmental Commitments"
                   className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
@@ -282,6 +288,8 @@ export default function ESG() {
             <div className="lg:col-span-5 flex justify-center lg:justify-end">
               <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-200/60 group">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   src={communityPhoto}
                   alt="Volunteers and residents planting a sapling together"
                   className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
@@ -301,6 +309,8 @@ export default function ESG() {
             <div className="lg:col-span-5 flex justify-center lg:justify-start">
               <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-200/60 group">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   src={img.boardroom}
                   alt="NEXAAGEN Governance Commitments"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"

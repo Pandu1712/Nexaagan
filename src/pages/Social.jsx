@@ -47,6 +47,8 @@ export default function Social() {
           {/* Background Image: Smiling Colleague in nature framing camera */}
           <div className="absolute inset-0 z-0">
             <img
+              loading="lazy"
+              decoding="async"
               src={img.socialCommunity}
               alt="Social ESG - Empowering colleagues and communities"
               className="w-full h-full object-cover object-center transform scale-105"
@@ -116,6 +118,8 @@ export default function Social() {
           <div className="lg:col-span-5">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100 group">
               <img
+                loading="lazy"
+                decoding="async"
                 src={img.socialLeaders}
                 alt="NEXAAGEN facilities leaders reviewing documents together"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -138,6 +142,8 @@ export default function Social() {
           <div className="lg:col-span-5">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100 group">
               <img
+                loading="lazy"
+                decoding="async"
                 src={img.socialSitePlans}
                 alt="A facilities team discusses site plans in an accessible workplace"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -207,6 +213,8 @@ export default function Social() {
           <div className="lg:col-span-5">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100 group">
               <img
+                loading="lazy"
+                decoding="async"
                 src={img.socialWorkforce}
                 alt="NEXAAGEN Colleagues representing multicultural workforce"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -270,6 +278,8 @@ export default function Social() {
           <div className="lg:col-span-5">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100 group">
               <img
+                loading="lazy"
+                decoding="async"
                 src={img.planting}
                 alt="NEXAAGEN Colleagues in community gardening outreach initiative"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -327,6 +337,8 @@ export default function Social() {
           <div className="lg:col-span-5 flex justify-center lg:justify-end">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
               <img
+                loading="lazy"
+                decoding="async"
                 src={img.socialEthicalLabour}
                 alt="NEXAAGEN Colleague championing ethical labour practices"
                 className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"

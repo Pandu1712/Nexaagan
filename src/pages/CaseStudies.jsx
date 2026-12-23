@@ -496,6 +496,8 @@ export default function CaseStudies() {
           {/* Right Side: Hospital Corridor Photo */}
           <div className="lg:col-span-6 relative aspect-[4/3] lg:aspect-auto overflow-hidden bg-slate-100">
             <img
+              loading="lazy"
+              decoding="async"
               src={featuredStory.image}
               alt={featuredStory.title}
               className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
@@ -732,6 +734,8 @@ export default function CaseStudies() {
             {/* Bounded Hero Banner Image with Overlay Badges */}
             <div className="relative h-44 sm:h-56 w-full shrink-0 overflow-hidden bg-slate-900">
               <img
+                loading="lazy"
+                decoding="async"
                 src={activeStory.image}
                 alt={activeStory.title}
                 className="absolute inset-0 w-full h-full object-cover object-center"

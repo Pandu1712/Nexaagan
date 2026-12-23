@@ -71,6 +71,8 @@ export default function NewsDetail() {
           {/* Main Hero Image */}
           <div className="rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl mb-8 sm:mb-10 aspect-[16/9] max-h-[480px]">
             <img
+              loading="lazy"
+              decoding="async"
               src={article.image}
               alt={article.title}
               className="w-full h-full object-cover"
@@ -137,6 +139,8 @@ export default function NewsDetail() {
                   <div>
                     <div className="relative aspect-[16/10] overflow-hidden">
                       <img
+                        loading="lazy"
+                        decoding="async"
                         src={item.image}
                         alt={item.title}
                         className="w-full h-full object-cover card-img-zoom"

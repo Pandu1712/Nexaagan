@@ -218,6 +218,8 @@ export default function CleaningContent({ service }) {
           {/* Background Photography with modern atrium colonnade */}
           <div className="absolute inset-0 z-0">
             <img
+              loading="lazy"
+              decoding="async"
               src="/assets/library/photo-1585421514738-01798e348b17.jpg"
               alt="NEXAAGEN Commercial Cleaning and Housekeeping Services"
               className="w-full h-full object-cover object-center"
@@ -273,6 +275,8 @@ export default function CleaningContent({ service }) {
           <div className="lg:col-span-5 flex">
             <div className="relative w-full h-full min-h-[300px] rounded-3xl overflow-hidden shadow-2xl border border-slate-100">
               <img
+                loading="lazy"
+                decoding="async"
                 src="/assets/library/photo-1583947215259-38e31be8751f.jpg"
                 alt="NEXAAGEN Cleaning Professional"
                 className="lg:absolute lg:inset-0 w-full h-full object-cover object-center"
@@ -383,6 +387,8 @@ export default function CleaningContent({ service }) {
           <div className="lg:col-span-6">
             <div className="relative rounded-3xl overflow-hidden shadow-xl border border-slate-200/80">
               <img
+                loading="lazy"
+                decoding="async"
                 src="/assets/library/photo-1585421514284-efb74c2b69ba.jpg"
                 alt="NEXAAGEN Sector Specialist Cleaning Colleagues"
                 className="w-full h-full object-cover object-center max-h-[440px]"
@@ -399,6 +405,8 @@ export default function CleaningContent({ service }) {
           <div className="lg:col-span-5 order-2 lg:order-1">
             <div className="relative rounded-3xl overflow-hidden shadow-xl border border-slate-100 max-h-[500px]">
               <img
+                loading="lazy"
+                decoding="async"
                 src="/assets/library/photo-1580894732444-8ecded7900cd.jpg"
                 alt="NEXAAGEN Dedicated Cleaning Colleague"
                 className="w-full h-full object-cover object-center"
@@ -453,6 +461,8 @@ export default function CleaningContent({ service }) {
           <div className="lg:col-span-5">
             <div className="relative rounded-3xl overflow-hidden shadow-xl border border-slate-100 max-h-[460px]">
               <img
+                loading="lazy"
+                decoding="async"
                 src="/assets/housekeeping/housekeeping-hospitality-prep.jpg"
                 alt="Frontline Training & Quality Outcomes in Housekeeping"
                 className="w-full h-full object-cover object-center"
@@ -482,6 +492,8 @@ export default function CleaningContent({ service }) {
             >
               <div className="relative h-56 overflow-hidden">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   src={story.image}
                   alt={story.title}
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -557,6 +569,8 @@ export default function CleaningContent({ service }) {
           <div className="lg:col-span-5">
             <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100 max-h-[500px]">
               <img
+                loading="lazy"
+                decoding="async"
                 src="/assets/library/photo-1518837695005-2083093ee35b.jpg"
                 alt="Environmental Sustainability at NEXAAGEN"
                 className="w-full h-full object-cover object-center"
@@ -573,6 +587,8 @@ export default function CleaningContent({ service }) {
           <div className="lg:col-span-5 order-2 lg:order-1">
             <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100 max-h-[500px]">
               <img
+                loading="lazy"
+                decoding="async"
                 src="/assets/library/photo-1582750433449-648ed127bb54.jpg"
                 alt="NEXAAGEN Technology & Smart Audits"
                 className="w-full h-full object-cover object-center"
@@ -714,6 +730,8 @@ export default function CleaningContent({ service }) {
               >
                 <div className="relative h-60 overflow-hidden">
                   <img
+                    loading="lazy"
+                    decoding="async"
                     src={item.image}
                     alt={item.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"

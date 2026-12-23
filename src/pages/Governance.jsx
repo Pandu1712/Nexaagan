@@ -44,6 +44,8 @@ export default function Governance() {
           {/* Background Image */}
           <div className="absolute inset-0 z-0">
             <img
+              loading="lazy"
+              decoding="async"
               src={img.govGlassTower}
               alt="NEXAAGEN Corporate Governance & Architectural Integrity"
               className="w-full h-full object-cover object-center"
@@ -144,6 +146,8 @@ export default function Governance() {
           <div className="lg:col-span-5">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100 group">
               <img
+                loading="lazy"
+                decoding="async"
                 src="/assets/sectors/sector-commercial.jpg"
                 alt="Governance and compliance"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -265,6 +269,8 @@ export default function Governance() {
           <div className="lg:col-span-5">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100 group">
               <img
+                loading="lazy"
+                decoding="async"
                 src={img.documentReview}
                 alt="NEXAAGEN Frontline Facilities Engineers upholding QHSE standards"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -287,6 +293,8 @@ export default function Governance() {
           <div className="lg:col-span-5">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100 group">
               <img
+                loading="lazy"
+                decoding="async"
                 src="/assets/sectors/esg-social-colleague.jpg"
                 alt="NEXAAGEN Colleague embodying TRUE Values"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -354,6 +362,8 @@ export default function Governance() {
           <div className="lg:col-span-5 flex justify-center lg:justify-end">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
               <img
+                loading="lazy"
+                decoding="async"
                 src="/assets/sectors/commercial-receptionist.jpg"
                 alt="Procurement and ethics"
                 className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
@@ -376,6 +386,8 @@ export default function Governance() {
           <div className="lg:col-span-5">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100 group">
               <img
+                loading="lazy"
+                decoding="async"
                 src="/assets/sectors/esg-environmental-forest.jpg"
                 alt="NEXAAGEN Community Garden Project - Social Value and Inclusion"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -403,6 +415,8 @@ export default function Governance() {
           {/* Background: Corporate governance architecture */}
           <div className="absolute inset-0 z-0">
             <img
+              loading="lazy"
+              decoding="async"
               src={img.govSigning}
               alt="NEXAAGEN Corporate Governance & Compliance Architecture"
               className="w-full h-full object-cover object-center"

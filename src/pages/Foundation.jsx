@@ -78,6 +78,8 @@ export default function Foundation() {
         <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden min-h-[260px] sm:min-h-[300px] flex items-center p-4 sm:p-6 shadow-lg bg-[#3B0764]">
           <div className="absolute inset-0 z-0">
             <img
+              loading="lazy"
+              decoding="async"
               src={img.foundationHero}
               alt="NEXAAGEN Foundation — A Force for Good"
               className="w-full h-full object-cover object-center"
@@ -110,6 +112,8 @@ export default function Foundation() {
           <div className="lg:col-span-6">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100 group">
               <img
+                loading="lazy"
+                decoding="async"
                 src={img.foundationGarden}
                 alt="Volunteers and colleagues working together in community garden"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
@@ -183,6 +187,8 @@ export default function Foundation() {
           <div className="lg:col-span-5 flex justify-center lg:justify-end">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
               <img
+                loading="lazy"
+                decoding="async"
                 src={img.foodDonation}
                 alt="NEXAAGEN Foundation India team and community volunteers"
                 className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
@@ -223,6 +229,8 @@ export default function Foundation() {
           <div className="bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-100 flex flex-col">
             <div className="relative aspect-[16/9] w-full">
               <img
+                loading="lazy"
+                decoding="async"
                 src={selectedArticle.image}
                 alt={selectedArticle.title}
                 className="w-full h-full object-cover"

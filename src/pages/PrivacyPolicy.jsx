@@ -14,6 +14,8 @@ export default function PrivacyPolicy() {
         <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden min-h-[220px] sm:min-h-[250px] flex items-center p-4 sm:p-6 shadow-lg bg-[#3B0764]">
           <div className="absolute inset-0 z-0">
             <img
+              loading="lazy"
+              decoding="async"
               src={img.privacyDocs}
               alt="NEXAAGEN Privacy Policy"
               className="w-full h-full object-cover object-center"

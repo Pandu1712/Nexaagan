@@ -20,6 +20,8 @@ export default function SpacesAndPlaces() {
           {/* Waterfront Skyline Background Photography */}
           <div className="absolute inset-0 z-0">
             <img
+              loading="lazy"
+              decoding="async"
               src="/assets/library/photo-1506973035872-a4ec16b8e8d9.jpg"
               alt="A-Z of Spaces and Places - Waterfront Skyline"
               className="w-full h-full object-cover object-center"

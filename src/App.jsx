@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, lazy, Suspense } from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import Navbar from './components/layout/Navbar';
 import Footer from './components/layout/Footer';
@@ -9,40 +9,40 @@ import ScrollRevealObserver from './components/common/ScrollRevealObserver';
 
 // Pages
 import Home from './pages/Home';
-import Sectors from './pages/Sectors';
-import SectorDetail from './pages/SectorDetail';
-import Services from './pages/Services';
-import ServiceDetail from './pages/ServiceDetail';
-import Technology from './pages/Technology';
-import ESG from './pages/ESG';
-import AboutUs from './pages/AboutUs';
-import NewsMedia from './pages/NewsMedia';
-import NewsDetail from './pages/NewsDetail';
-import ContactUs from './pages/ContactUs';
-import PrivacyPolicy from './pages/PrivacyPolicy';
-import TermsConditions from './pages/TermsConditions';
-import SpacesAndPlaces from './pages/SpacesAndPlaces';
-import QHSE from './pages/QHSE';
-import Environmental from './pages/Environmental';
-import Governance from './pages/Governance';
-import ModernSlaveryAct from './pages/ModernSlaveryAct';
-import DiversityInclusion from './pages/DiversityInclusion';
-import Apprenticeships from './pages/Apprenticeships';
-import CodeOfConduct from './pages/CodeOfConduct';
-import Social from './pages/Social';
-import Policies from './pages/Policies';
-import Foundation from './pages/Foundation';
-import PeopleIntoWork from './pages/PeopleIntoWork';
-import VisionMission from './pages/VisionMission';
-import LeadershipTeams from './pages/LeadershipTeams';
-import TrueValues from './pages/TrueValues';
-import Careers from './pages/Careers';
-import IndiaOfficeLocations from './pages/IndiaOfficeLocations';
-import HistoryHeritage from './pages/HistoryHeritage';
-import OurBrands from './pages/OurBrands';
-import Accreditations from './pages/Accreditations';
-import CaseStudies from './pages/CaseStudies';
-import NotFound from './pages/NotFound';
+const Sectors = lazy(() => import('./pages/Sectors'));
+const SectorDetail = lazy(() => import('./pages/SectorDetail'));
+const Services = lazy(() => import('./pages/Services'));
+const ServiceDetail = lazy(() => import('./pages/ServiceDetail'));
+const Technology = lazy(() => import('./pages/Technology'));
+const ESG = lazy(() => import('./pages/ESG'));
+const AboutUs = lazy(() => import('./pages/AboutUs'));
+const NewsMedia = lazy(() => import('./pages/NewsMedia'));
+const NewsDetail = lazy(() => import('./pages/NewsDetail'));
+const ContactUs = lazy(() => import('./pages/ContactUs'));
+const PrivacyPolicy = lazy(() => import('./pages/PrivacyPolicy'));
+const TermsConditions = lazy(() => import('./pages/TermsConditions'));
+const SpacesAndPlaces = lazy(() => import('./pages/SpacesAndPlaces'));
+const QHSE = lazy(() => import('./pages/QHSE'));
+const Environmental = lazy(() => import('./pages/Environmental'));
+const Governance = lazy(() => import('./pages/Governance'));
+const ModernSlaveryAct = lazy(() => import('./pages/ModernSlaveryAct'));
+const DiversityInclusion = lazy(() => import('./pages/DiversityInclusion'));
+const Apprenticeships = lazy(() => import('./pages/Apprenticeships'));
+const CodeOfConduct = lazy(() => import('./pages/CodeOfConduct'));
+const Social = lazy(() => import('./pages/Social'));
+const Policies = lazy(() => import('./pages/Policies'));
+const Foundation = lazy(() => import('./pages/Foundation'));
+const PeopleIntoWork = lazy(() => import('./pages/PeopleIntoWork'));
+const VisionMission = lazy(() => import('./pages/VisionMission'));
+const LeadershipTeams = lazy(() => import('./pages/LeadershipTeams'));
+const TrueValues = lazy(() => import('./pages/TrueValues'));
+const Careers = lazy(() => import('./pages/Careers'));
+const IndiaOfficeLocations = lazy(() => import('./pages/IndiaOfficeLocations'));
+const HistoryHeritage = lazy(() => import('./pages/HistoryHeritage'));
+const OurBrands = lazy(() => import('./pages/OurBrands'));
+const Accreditations = lazy(() => import('./pages/Accreditations'));
+const CaseStudies = lazy(() => import('./pages/CaseStudies'));
+const NotFound = lazy(() => import('./pages/NotFound'));
 
 export default function App() {
   useEffect(() => {
@@ -64,6 +64,7 @@ export default function App() {
 
         {/* Main Content Viewport */}
         <main className="w-full flex-1 flex flex-col">
+          <Suspense fallback={<div className="min-h-[70vh]" aria-busy="true" />}>
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/sectors" element={<Sectors />} />
@@ -216,6 +217,7 @@ export default function App() {
             <Route path="/terms" element={<TermsConditions />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
+          </Suspense>
         </main>
 
         {/* Footer */}

@@ -249,6 +249,8 @@ export default function HealthcareSectorContent() {
             <div className="lg:col-span-5 flex justify-center">
               <div className="rounded-3xl overflow-hidden shadow-lg border border-[#E5E7EB] max-w-md w-full">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   src="/assets/library/photo-1505751172876-fa1923c5c528.jpg"
                   alt="NEXAAGEN Clinical Healthcare Nursing Staff"
                   className="w-full h-auto object-cover rounded-3xl"
@@ -312,6 +314,8 @@ export default function HealthcareSectorContent() {
               <div className="lg:col-span-6 flex flex-col h-full min-h-[340px] sm:min-h-[400px]">
                 <div className="relative rounded-2xl overflow-hidden shadow-sm w-full h-full flex-1 group">
                   <img
+                    loading="lazy"
+                    decoding="async"
                     src={currentTab.image}
                     alt={currentTab.imageAlt}
                     className="absolute inset-0 w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"

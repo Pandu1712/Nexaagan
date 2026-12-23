@@ -87,6 +87,8 @@ export default function Environmental() {
         <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden min-h-[220px] sm:min-h-[260px] flex items-center p-4 sm:p-6 shadow-lg bg-[#3B0764]">
           <div className="absolute inset-0 z-0">
             <img
+              loading="lazy"
+              decoding="async"
               src={img.envForestAerial}
               alt="NEXAAGEN Environmental ESG & Sustainable Facility Operations"
               className="w-full h-full object-cover object-center"
@@ -159,6 +161,8 @@ export default function Environmental() {
           <div className="lg:col-span-5">
             <div className="card-fx relative rounded-3xl overflow-hidden shadow-xl h-full min-h-[240px] sm:min-h-[270px] group">
               <img
+                loading="lazy"
+                decoding="async"
                 src={img.evCharging}
                 alt="NEXAAGEN Sustainable Fleet Operations"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -188,6 +192,8 @@ export default function Environmental() {
           <div className="lg:col-span-5 order-2 lg:order-1">
             <div className="card-fx relative rounded-3xl overflow-hidden shadow-xl h-full min-h-[240px] sm:min-h-[270px] group">
               <img
+                loading="lazy"
+                decoding="async"
                 src={esgSolarImg}
                 alt="NEXAAGEN Renewable Solar Energy Infrastructure"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -250,6 +256,8 @@ export default function Environmental() {
           <div className="lg:col-span-5">
             <div className="card-fx relative rounded-3xl overflow-hidden shadow-xl h-full min-h-[230px] sm:min-h-[260px] group">
               <img
+                loading="lazy"
+                decoding="async"
                 src={gardenImg}
                 alt="Sustainable campus grounds and biodiversity care"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"

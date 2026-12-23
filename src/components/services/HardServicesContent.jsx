@@ -212,6 +212,8 @@ export default function HardServicesContent({ service }) {
             {/* Background Industrial MEP Infrastructure with Blue Cyan Overlay */}
             <div className="absolute inset-0 z-0">
               <img
+                loading="lazy"
+                decoding="async"
                 src="/assets/library/photo-1511632765486-a01980e01a18.jpg"
                 alt="Heavy Industrial MEP Chiller Infrastructure"
                 className="w-full h-full object-cover object-center scale-[1.03]"
@@ -309,6 +311,8 @@ export default function HardServicesContent({ service }) {
             <div className="lg:col-span-5">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100 aspect-[4/3] max-w-md mx-auto group">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   src="/assets/library/photo-1745910020846-3d4d0088d24d.jpg"
                   alt="NEXAAGEN Certified Hard Services Lead Engineer"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
@@ -474,6 +478,8 @@ export default function HardServicesContent({ service }) {
             <div className="lg:col-span-5">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100 aspect-[4/3] sm:aspect-[16/11] max-w-lg mx-auto group">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   src="/assets/library/photo-1743315712961-9826ef203c1e.jpg"
                   alt="Engineer inspecting mechanical equipment with digital twin tablet"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"

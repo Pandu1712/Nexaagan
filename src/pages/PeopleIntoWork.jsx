@@ -121,6 +121,8 @@ export default function PeopleIntoWork() {
         <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden min-h-[260px] sm:min-h-[320px] lg:min-h-[360px] flex items-center p-4 sm:p-6 shadow-lg bg-[#3B0764]">
           <div className="absolute inset-0 z-0">
             <img
+              loading="lazy"
+              decoding="async"
               src={img.piwHero}
               alt="NEXAAGEN Pioneering People into Work"
               className="w-full h-full object-cover object-[65%_30%]"
@@ -170,6 +172,8 @@ export default function PeopleIntoWork() {
           <div className="lg:col-span-5 flex justify-center lg:justify-end">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
               <img
+                loading="lazy"
+                decoding="async"
                 src={img.handsTogether}
                 alt="Community partners joining hands to open doors to employment"
                 className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
@@ -190,6 +194,8 @@ export default function PeopleIntoWork() {
             <div className="lg:col-span-5 order-2 lg:order-1 flex justify-center lg:justify-start">
               <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   src={img.piwApprentices}
                   alt="Mentored apprentices learning technical skills on the job"
                   className="w-full h-full object-cover object-[72%_center] group-hover:scale-105 transition-transform duration-700"
@@ -248,6 +254,8 @@ export default function PeopleIntoWork() {
           <div className="lg:col-span-5 flex justify-center lg:justify-end">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
               <img
+                loading="lazy"
+                decoding="async"
                 src={img.handshake}
                 alt="A new start: welcoming a programme candidate into work"
                 className="w-full h-full object-cover object-[60%_center] group-hover:scale-105 transition-transform duration-700"
@@ -409,6 +417,8 @@ export default function PeopleIntoWork() {
             >
               <div className="relative aspect-[16/9] w-full overflow-hidden bg-slate-100">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   src={item.image}
                   alt={item.title}
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -449,6 +459,8 @@ export default function PeopleIntoWork() {
           <div className="bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-100 flex flex-col">
             <div className="relative aspect-[16/9] w-full">
               <img
+                loading="lazy"
+                decoding="async"
                 src={selectedArticle.image}
                 alt={selectedArticle.title}
                 className="w-full h-full object-cover"

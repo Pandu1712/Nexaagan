@@ -210,6 +210,8 @@ NEXAAGEN installed building IoT telemetry sensors that automatically regulate ve
         <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden min-h-[260px] sm:min-h-[300px] flex items-center p-4 sm:p-6 shadow-lg bg-[#3B0764]">
           <div className="absolute inset-0 z-0">
             <img
+              loading="lazy"
+              decoding="async"
               src={trueValuesHeroImg}
               alt="NEXAAGEN TRUE Values"
               className="w-full h-full object-cover object-center"
@@ -263,6 +265,8 @@ NEXAAGEN installed building IoT telemetry sensors that automatically regulate ve
           <div className="lg:col-span-5 flex justify-center lg:justify-end">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
               <img
+                loading="lazy"
+                decoding="async"
                 src={img.frontlineColleagueB}
                 alt="NEXAAGEN Frontline Colleague living our TRUE Values"
                 className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
@@ -322,6 +326,8 @@ NEXAAGEN installed building IoT telemetry sensors that automatically regulate ve
                 }`}
               >
                 <img
+                  loading="lazy"
+                  decoding="async"
                   src={item.image}
                   alt={item.title}
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
@@ -363,6 +369,8 @@ NEXAAGEN installed building IoT telemetry sensors that automatically regulate ve
           <div className="bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-100 flex flex-col">
             <div className="relative aspect-[16/9] w-full">
               <img
+                loading="lazy"
+                decoding="async"
                 src={selectedStory.image}
                 alt={selectedStory.title}
                 className="w-full h-full object-cover"
@@ -434,6 +442,8 @@ NEXAAGEN installed building IoT telemetry sensors that automatically regulate ve
           <div className="bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-100 flex flex-col">
             <div className="relative aspect-[16/9] w-full">
               <img
+                loading="lazy"
+                decoding="async"
                 src={selectedNews.image}
                 alt={selectedNews.title}
                 className="w-full h-full object-cover"

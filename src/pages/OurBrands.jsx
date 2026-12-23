@@ -23,7 +23,7 @@ export default function OurBrands() {
               Explore our services <ArrowRight size={17} aria-hidden="true" />
             </Link>
           </div>
-          <img src={operations} alt="A facility manager and technician reviewing a site inspection" className="h-full max-h-[510px] w-full object-cover" />
+          <img loading="lazy" decoding="async" src={operations} alt="A facility manager and technician reviewing a site inspection" className="h-full max-h-[510px] w-full object-cover" />
         </section>
 
         <section className="py-10">

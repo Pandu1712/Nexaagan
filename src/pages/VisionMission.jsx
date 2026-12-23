@@ -135,6 +135,8 @@ export default function VisionMission() {
           <div className="lg:col-span-5">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/4] sm:aspect-[5/4] lg:aspect-[4/4] max-h-[440px] w-full border border-slate-100 group">
               <img
+                loading="lazy"
+                decoding="async"
                 src={img.visionBoardroom}
                 alt="Corporate boardroom"
                 className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
@@ -200,6 +202,8 @@ export default function VisionMission() {
             <div className="lg:col-span-5">
               <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/4] sm:aspect-[5/4] lg:aspect-[4/4] max-h-[440px] w-full border border-slate-100 group">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   src={img.visionFrontline}
                   alt="NEXAAGEN Frontline Colleague delivering excellence"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
@@ -218,6 +222,8 @@ export default function VisionMission() {
         <div className="relative rounded-3xl overflow-hidden shadow-2xl min-h-[280px] sm:min-h-[320px] flex items-center p-6 sm:p-8 lg:p-10">
           {/* Background: Wind Turbines and Solar Farm at sunset */}
           <img
+            loading="lazy"
+            decoding="async"
             src={img.visionBestStrategy}
             alt="NEXAAGEN BEST Strategy and Facility Operations"
             className="absolute inset-0 w-full h-full object-cover"
@@ -253,6 +259,8 @@ export default function VisionMission() {
           <div className="lg:col-span-5 flex justify-center lg:justify-start">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
               <img
+                loading="lazy"
+                decoding="async"
                 src={img.commercialKitchen}
                 alt="Positive workplace dining and hospitality experience"
                 className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
@@ -313,6 +321,8 @@ export default function VisionMission() {
             <div className="lg:col-span-5">
               <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl h-[260px] sm:h-[300px] lg:h-[340px] w-full border border-slate-100 group">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   src={img.factoryEngineer}
                   alt="Advanced productivity and engineering innovation"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
@@ -333,6 +343,8 @@ export default function VisionMission() {
           <div className="lg:col-span-5">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl h-[260px] sm:h-[300px] lg:h-[340px] w-full border border-slate-100 group">
               <img
+                loading="lazy"
+                decoding="async"
                 src={img.visionSafetyTeam}
                 alt="Safety team in hard hats inspecting an industrial site"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
@@ -396,6 +408,8 @@ export default function VisionMission() {
             <div className="lg:col-span-5 flex justify-center lg:justify-end">
               <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   src="/assets/sectors/sector-manufacturing.jpg"
                   alt="Operational resilience and foresight in action"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
@@ -416,6 +430,8 @@ export default function VisionMission() {
           <div className="lg:col-span-5 flex justify-center lg:justify-start">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
               <img
+                loading="lazy"
+                decoding="async"
                 src="/assets/sectors/education-team-highfive.jpg"
                 alt="Positive community outcomes and thriving learning environments"
                 className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
@@ -480,6 +496,8 @@ export default function VisionMission() {
               <div>
                 <div className="relative aspect-[16/10] w-full overflow-hidden bg-slate-100">
                   <img
+                    loading="lazy"
+                    decoding="async"
                     src={story.image}
                     alt={story.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -582,6 +600,8 @@ export default function VisionMission() {
           <div className="bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-100 flex flex-col">
             <div className="relative aspect-[16/9] w-full">
               <img
+                loading="lazy"
+                decoding="async"
                 src={selectedStory.image}
                 alt={selectedStory.title}
                 className="w-full h-full object-cover"

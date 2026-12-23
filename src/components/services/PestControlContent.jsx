@@ -208,7 +208,9 @@ export default function PestControlContent({ service }) {
         <div className="relative rounded-2xl sm:rounded-[24px] lg:rounded-[28px] overflow-hidden min-h-[220px] sm:min-h-[250px] lg:min-h-[280px] flex items-center shadow-lg bg-slate-950 border border-slate-800">
           {/* Background Photography: Technician in protective suit with sprayer */}
           <div className="absolute inset-0 z-0">
-            <img 
+            <img
+              loading="lazy"
+              decoding="async" 
               src={img.pestSprayHero} 
               alt="Pest Control Services - NEXAAGEN" 
               className="w-full h-full object-cover object-center"
@@ -264,6 +266,8 @@ export default function PestControlContent({ service }) {
           <div className="lg:col-span-6">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100">
               <img
+                loading="lazy"
+                decoding="async"
                 src={img.pestCorporate}
                 alt="Pest Control Services for Corporate Buildings"
                 className="w-full h-full object-cover"
@@ -348,6 +352,8 @@ export default function PestControlContent({ service }) {
           <div className="lg:col-span-6 order-1 lg:order-2">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100">
               <img
+                loading="lazy"
+                decoding="async"
                 src={img.pestEsg}
                 alt="Sustainable Pest Control with ESG Environmental Stewardship"
                 className="w-full h-full object-cover"
@@ -364,6 +370,8 @@ export default function PestControlContent({ service }) {
           <div className="lg:col-span-6">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100">
               <img
+                loading="lazy"
+                decoding="async"
                 src={img.analytics}
                 alt="Digital Smart Pest Control Technology"
                 className="w-full h-full object-cover"
@@ -478,6 +486,8 @@ export default function PestControlContent({ service }) {
                 <div>
                   <div className="relative aspect-[16/10] overflow-hidden bg-slate-100">
                     <img
+                      loading="lazy"
+                      decoding="async"
                       src={item.image}
                       alt={item.title}
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"

@@ -56,6 +56,8 @@ export default function ServiceDetailTemplate({ service }) {
 
           <div className="lg:hidden absolute inset-0 z-0 opacity-25">
             <img
+              loading="lazy"
+              decoding="async"
               src={heroImage}
               alt={service.imageAlt}
               className="w-full h-full object-cover object-center"

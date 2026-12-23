@@ -210,6 +210,8 @@ Vigil Mechanism desk (call/WhatsApp ${companyData.headquarters.phone}${companyDa
           {/* Background Image */}
           <div className="absolute inset-0 z-0">
             <img
+              loading="lazy"
+              decoding="async"
               src={img.policyDocs}
               alt="NEXAAGEN Policy Download Centre"
               className="w-full h-full object-cover object-center"

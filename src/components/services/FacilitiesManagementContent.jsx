@@ -172,6 +172,8 @@ export default function FacilitiesManagementContent({ service }) {
             {/* Background Image: Spiral Staircase with Motion Blur (Screenshot 1) */}
             <div className="absolute inset-0 z-0">
               <img
+                loading="lazy"
+                decoding="async"
                 src="/assets/library/photo-1506157786151-b8491531f063.jpg"
                 alt="Modern Atrium Architecture with Illuminated Spiral Stairs"
                 className="w-full h-full object-cover object-center scale-[1.02]"
@@ -221,6 +223,8 @@ export default function FacilitiesManagementContent({ service }) {
             <div className="lg:col-span-5 flex flex-col">
               <div className="relative rounded-3xl overflow-hidden shadow-xl w-full h-full flex-1 min-h-[320px] sm:min-h-[360px] group">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   src="/assets/library/photo-1519389950473-47ba0277781c.jpg"
                   alt="NEXAAGEN Senior Facilities Operations Director"
                   className="absolute inset-0 w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
@@ -324,6 +328,8 @@ export default function FacilitiesManagementContent({ service }) {
             <div className="lg:col-span-5 order-1 lg:order-2">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100 aspect-[4/3] max-w-md mx-auto group">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   src="/assets/library/photo-1503899036084-c55cdd92da26.jpg"
                   alt="NEXAAGEN Colleague Facilities Specialist"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
@@ -403,6 +409,8 @@ export default function FacilitiesManagementContent({ service }) {
                   >
                     <div className="relative aspect-[16/10] overflow-hidden">
                       <img
+                        loading="lazy"
+                        decoding="async"
                         src={card.image}
                         alt={card.title}
                         className="w-full h-full object-cover card-img-zoom"
@@ -495,6 +503,8 @@ export default function FacilitiesManagementContent({ service }) {
                   >
                     <div className="relative aspect-[16/10] overflow-hidden">
                       <img
+                        loading="lazy"
+                        decoding="async"
                         src={card.image}
                         alt={card.title}
                         className="w-full h-full object-cover card-img-zoom"
@@ -584,6 +594,8 @@ export default function FacilitiesManagementContent({ service }) {
             <div className="lg:col-span-5">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100 aspect-square max-w-md mx-auto group">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   src="/assets/library/photo-1513694203232-719a280e022f.jpg"
                   alt="Pristine Ocean Waters and Sustainable Environmental Management"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -604,6 +616,8 @@ export default function FacilitiesManagementContent({ service }) {
             <div className="lg:col-span-5">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100 aspect-[4/3] max-w-md mx-auto group">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   src="/assets/library/photo-1570129477492-45c003edd2be.jpg"
                   alt="Modern Glass Atrium with Smart Building Infrastructure"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -840,6 +854,8 @@ export default function FacilitiesManagementContent({ service }) {
                   >
                     <div className="relative aspect-[16/10] overflow-hidden">
                       <img
+                        loading="lazy"
+                        decoding="async"
                         src={srv.image}
                         alt={srv.title}
                         className="w-full h-full object-cover card-img-zoom"

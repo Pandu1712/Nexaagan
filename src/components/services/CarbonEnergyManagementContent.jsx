@@ -167,6 +167,8 @@ export default function CarbonEnergyManagementContent({ service }) {
             {/* Background Image: Solar Technician on Commercial Rooftop (Screenshot 1) */}
             <div className="absolute inset-0 z-0">
               <img
+                loading="lazy"
+                decoding="async"
                 src={img.carbonSolarEngineer}
                 alt="Commercial Rooftop Solar Panel Installation with Engineer"
                 className="w-full h-full object-cover object-center scale-[1.02]"
@@ -214,6 +216,8 @@ export default function CarbonEnergyManagementContent({ service }) {
             <div className="lg:col-span-5">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100 aspect-[4/3] sm:aspect-[16/11] max-w-md mx-auto group">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   src={img.evFleetCharging}
                   alt="NEXAAGEN Zero Emissions Sustainable Electric Fleet Vehicle"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -311,6 +315,8 @@ export default function CarbonEnergyManagementContent({ service }) {
               >
                 <div className="relative aspect-[16/10] overflow-hidden">
                   <img
+                    loading="lazy"
+                    decoding="async"
                     src={story.image}
                     alt={story.title}
                     className="w-full h-full object-cover card-img-zoom"
@@ -406,6 +412,8 @@ export default function CarbonEnergyManagementContent({ service }) {
             <div className="lg:col-span-5">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100 aspect-square max-w-md mx-auto group">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   src={img.biodiversityForest}
                   alt="Vibrant Biodiversity and Ecosystem Protection"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -426,6 +434,8 @@ export default function CarbonEnergyManagementContent({ service }) {
             <div className="lg:col-span-5">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100 aspect-[4/3] max-w-md mx-auto group">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   src={img.dcTelemetry}
                   alt="High-Tech Energy Telemetry in Hyperscale Data Centre"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -600,6 +610,8 @@ export default function CarbonEnergyManagementContent({ service }) {
                   >
                     <div className="relative aspect-[16/10] overflow-hidden">
                       <img
+                        loading="lazy"
+                        decoding="async"
                         src={srv.image}
                         alt={srv.title}
                         className="w-full h-full object-cover card-img-zoom"

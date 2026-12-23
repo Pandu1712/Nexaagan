@@ -347,6 +347,8 @@ export default function CommercialSectorContent() {
             <div className="lg:col-span-5 flex justify-center lg:justify-start">
               <div className="relative rounded-2xl overflow-hidden shadow-sm aspect-[4/3] sm:aspect-[16/10] lg:aspect-[4/3] max-h-[300px] w-full max-w-[420px]">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   src="/assets/sectors/commercial-grounds-maintenance.jpg"
                   alt="NEXAAGEN Commercial Grounds Maintenance Technician"
                   className="w-full h-full object-cover rounded-2xl"
@@ -391,6 +393,8 @@ export default function CommercialSectorContent() {
             <div className="lg:col-span-5 flex justify-center lg:justify-end">
               <div className="relative rounded-2xl overflow-hidden shadow-sm aspect-[4/3] sm:aspect-[16/10] lg:aspect-[4/3] max-h-[300px] w-full max-w-[420px]">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   src="/assets/library/photo-1577219491135-ce391730fb2c.jpg"
                   alt="NEXAAGEN Commercial Catering Team"
                   className="w-full h-full object-cover object-center rounded-2xl"
@@ -482,6 +486,8 @@ export default function CommercialSectorContent() {
             <div className="lg:col-span-5 flex justify-center lg:justify-end">
               <div className="relative rounded-2xl overflow-hidden shadow-sm aspect-[4/3] sm:aspect-[16/10] lg:aspect-[4/3] max-h-[340px] w-full max-w-[420px]">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   src="/assets/library/photo-1497366811353-6870744d04b2.jpg"
                   alt="NEXAAGEN Facilities Engineering & Maintenance Services"
                   className="w-full h-full object-cover object-center rounded-2xl border border-[#E5E7EB]"
@@ -515,6 +521,8 @@ export default function CommercialSectorContent() {
               >
                 <div className="h-60 overflow-hidden">
                   <img
+                    loading="lazy"
+                    decoding="async"
                     src={card.image}
                     alt={card.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -662,6 +670,8 @@ export default function CommercialSectorContent() {
               >
                 <div className="h-56 overflow-hidden">
                   <img
+                    loading="lazy"
+                    decoding="async"
                     src={story.image}
                     alt={story.title}
                     className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"

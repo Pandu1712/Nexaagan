@@ -40,6 +40,8 @@ export default function Apprenticeships() {
           {/* Background Image */}
           <div className="absolute inset-0 z-0">
             <img
+              loading="lazy"
+              decoding="async"
               src={apprenticeshipsHeroImg}
               alt="NEXAAGEN Apprenticeships & Career Pathways"
               className="w-full h-full object-cover object-top"
@@ -88,6 +90,8 @@ export default function Apprenticeships() {
           <div className="lg:col-span-5">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100 group">
               <img
+                loading="lazy"
+                decoding="async"
                 src="/assets/library/photo-1531482615713-2afd69097998.jpg"
                 alt="NEXAAGEN Colleague thriving through apprenticeship and career growth"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -160,6 +164,8 @@ export default function Apprenticeships() {
           <div className="lg:col-span-5 flex justify-center lg:justify-end">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
               <img
+                loading="lazy"
+                decoding="async"
                 src={img.apprentices}
                 alt="NEXAAGEN Colleague in technical high-vis vest participating in funded engineering training"
                 className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"

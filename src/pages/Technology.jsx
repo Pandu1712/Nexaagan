@@ -73,6 +73,8 @@ export default function Technology() {
 
           <div className="lg:hidden absolute inset-0 z-0 opacity-25">
             <img
+              loading="lazy"
+              decoding="async"
               src={TECH_IMAGES.hero}
               alt="Technology That Powers Smarter Operations"
               className="w-full h-full object-cover object-center"

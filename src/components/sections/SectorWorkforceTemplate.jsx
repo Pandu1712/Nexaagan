@@ -194,6 +194,8 @@ export default function SectorWorkforceTemplate({ sector }) {
           {/* Mobile/Tablet Subtle Background */}
           <div className="lg:hidden absolute inset-0 z-0 opacity-25">
             <img
+              loading="lazy"
+              decoding="async"
               src={model.heroImage}
               alt={model.heroTitle}
               className="w-full h-full object-cover object-center"

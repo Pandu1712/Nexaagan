@@ -84,6 +84,8 @@ export default function DiversityInclusion() {
         <div className="grid items-center overflow-hidden rounded-3xl bg-[#3B0764] shadow-lg md:grid-cols-2">
           <div className="aspect-[3/2] w-full md:order-last">
             <img
+              loading="lazy"
+              decoding="async"
               src={inclusionPhoto}
               alt="A colleague using a wheelchair leads a facilities planning discussion"
               className="w-full h-full object-cover object-center"
@@ -134,6 +136,8 @@ export default function DiversityInclusion() {
             <div className="lg:col-span-5 flex justify-center lg:justify-end">
               <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-200/60 group">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   src={img.frontlineColleagueA}
                   alt="NEXAAGEN Frontline Colleague"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
@@ -163,6 +167,8 @@ export default function DiversityInclusion() {
             <div className="lg:col-span-5 flex justify-center lg:justify-start">
               <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-200/60 group">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   src={img.teamRetail}
                   alt="NEXAAGEN Colleague Championing DE&I"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
@@ -283,6 +289,8 @@ export default function DiversityInclusion() {
             <div className="lg:col-span-5 flex justify-center lg:justify-end">
               <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-200/60 group">
                 <img
+                  loading="lazy"
+                  decoding="async"
                   src={img.controlRoom}
                   alt="NEXAAGEN Operations Supervisor in Control Room"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
@@ -353,6 +361,8 @@ export default function DiversityInclusion() {
                       {/* Card Thumbnail */}
                       <div className="aspect-[4/3] overflow-hidden relative">
                         <img
+                          loading="lazy"
+                          decoding="async"
                           src={card.image}
                           alt={card.title}
                           className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"

@@ -161,6 +161,8 @@ export default function NewsMedia() {
           {/* Right Column: Aviation Hero Photo Directly Related to Content */}
           <div className="lg:col-span-6 relative h-[240px] sm:h-[280px] lg:h-[320px] w-full overflow-hidden">
             <img
+              loading="lazy"
+              decoding="async"
               src={featuredArticle.image || img.newsFallbackAirport}
               alt={featuredArticle.title}
               className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
@@ -470,6 +472,8 @@ export default function NewsMedia() {
           <div className="bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-100 flex flex-col">
             <div className="relative aspect-[16/9] w-full">
               <img
+                loading="lazy"
+                decoding="async"
                 src={selectedArticle.image}
                 alt={selectedArticle.title}
                 className="w-full h-full object-cover"

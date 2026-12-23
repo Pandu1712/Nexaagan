@@ -221,6 +221,8 @@ export default function FrontOfHouseContent({ service }) {
           {/* Background Photography: Luxury corporate architectural atrium with parametric sculpted ceiling */}
           <div className="absolute inset-0 z-0">
             <img
+              loading="lazy"
+              decoding="async"
               src={img.fohConcierge}
               alt="Front of House & Concierge Services - NEXAAGEN"
               className="w-full h-full object-cover object-center"
@@ -276,6 +278,8 @@ export default function FrontOfHouseContent({ service }) {
           <div className="lg:col-span-6">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100">
               <img
+                loading="lazy"
+                decoding="async"
                 src={img.hotelConcierge}
                 alt="Professional Concierge and Reception Hospitality Staff"
                 className="w-full h-full object-cover"
@@ -339,6 +343,8 @@ export default function FrontOfHouseContent({ service }) {
           <div className="lg:col-span-6">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100">
               <img
+                loading="lazy"
+                decoding="async"
                 src={img.officeLounge}
                 alt="Front of House Collaborative Workplace and Visitors"
                 className="w-full h-full object-cover"
@@ -389,6 +395,8 @@ export default function FrontOfHouseContent({ service }) {
           <div className="lg:col-span-6 order-1 lg:order-2">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100">
               <img
+                loading="lazy"
+                decoding="async"
                 src={img.fohGreenFacade}
                 alt="Front of House Sustainable Environmental Governance"
                 className="w-full h-full object-cover"
@@ -405,6 +413,8 @@ export default function FrontOfHouseContent({ service }) {
           <div className="lg:col-span-6">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100">
               <img
+                loading="lazy"
+                decoding="async"
                 src={img.fohDigitalCheckin}
                 alt="Front of House Advanced Digital Experience & Biometric Check-in"
                 className="w-full h-full object-cover"
@@ -561,6 +571,8 @@ export default function FrontOfHouseContent({ service }) {
                 <div>
                   <div className="relative aspect-[16/10] overflow-hidden bg-slate-100">
                     <img
+                      loading="lazy"
+                      decoding="async"
                       src={item.image}
                       alt={item.title}
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"

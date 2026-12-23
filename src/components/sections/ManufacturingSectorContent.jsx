@@ -719,6 +719,8 @@ export default function ManufacturingSectorContent() {
           {/* Right Column: Equal Height Industrial Mechanic Wrench Photo */}
           <div className="relative min-h-[260px] sm:min-h-[320px] h-full overflow-hidden bg-slate-900 group">
             <img
+              loading="lazy"
+              decoding="async"
               src="/assets/library/photo-1616401784845-180882ba9ba8.jpg"
               alt="Industrial Plant Maintenance Mechanic"
               className="absolute inset-0 w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"

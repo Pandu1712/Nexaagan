@@ -32,7 +32,6 @@ export const companyData = {
   mission: "To deliver safe, efficient and dependable facility operations through skilled teams, structured processes and responsive management.",
   operatingLocations,
   // Single source of truth for contact details — every page reads from here.
-  // Street address intentionally removed until the new office address is confirmed.
   // Colleague count shown across the site (client-confirmed: 150+).
   colleagueCount: "150+",
   headquarters: {

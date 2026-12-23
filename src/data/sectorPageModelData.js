@@ -10,7 +10,6 @@ import workplaceTraining from '../assets/industry/sop.webp';
 import { img } from './imageLibrary';
 import healthcareHeroImg from '../assets/hero/hero-healthcare-active.jpg';
 import hospitalityHeroImg from '../assets/hero/hero-hotel-active.jpg';
-import educationHeroImg from '../assets/sectors/sector-education.jpg';
 
 import nurseCareImg from '../assets/nurses/nurse-patient-care.jpg';
 import nurseStethoscopeImg from '../assets/nurses/nurse-scrubs-stethoscope.jpg';
@@ -541,7 +540,7 @@ export const SECTOR_PAGE_MODELS = {
     heroTitle: 'Education Sector',
     heroSubtitle:
       'Background-verified campus housekeeping, hostel support, lab attendants and maintenance staff for institutions.',
-    heroImage: educationHeroImg,
+    heroImage: img.eduClassroomHero,
     housekeepingImage: img.campusSweeping,
     trustPillars: [
       'Verified Campus Sourcing',

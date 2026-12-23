@@ -428,4 +428,5 @@ export const img = {
   visionCctv: unsplash('1618482914248-29272d021005'),
   visionHealthcareFood: unsplash('1771574207826-02f0d845e3a7'),
   eduClassroomStudents: unsplash('1629306262232-1f854b4b0b13'),
+  eduClassroomHero: unsplash('1722573783625-eceb04251036'),
 };

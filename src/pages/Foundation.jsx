@@ -23,7 +23,6 @@ import {
   X
 } from 'lucide-react';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
-import foundationHeroImg from '../assets/sectors/education-garden-sustainable.jpg';
 
 export default function Foundation() {
   const location = useLocation();
@@ -61,7 +60,7 @@ export default function Foundation() {
       excerpt: 'People into Work is a unique community initiative providing training, paid internships, and wraparound support for marginalized jobseekers.',
       author: 'NEXAAGEN Foundation',
       date: '15 Nov, 2026',
-      image: img.mentoring,
+      image: img.foundationRegionalHubs,
       fullContent: 'Our signature People into Work framework addresses the root causes of systemic underemployment. By offering guaranteed living wage contracts, personalized life-skills mentoring, and childcare transit vouchers, we ensure new joiners thrive permanently.'
     },
   ];
@@ -78,7 +77,7 @@ export default function Foundation() {
         <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden min-h-[260px] sm:min-h-[300px] flex items-center p-4 sm:p-6 shadow-lg bg-[#3B0764]">
           <div className="absolute inset-0 z-0">
             <img
-              src={foundationHeroImg}
+              src={img.foundationHero}
               alt="NEXAAGEN Foundation — A Force for Good"
               className="w-full h-full object-cover object-center"
             />
@@ -110,7 +109,7 @@ export default function Foundation() {
           <div className="lg:col-span-6">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100 group">
               <img
-                src={img.communityGarden}
+                src={img.foundationGarden}
                 alt="Volunteers and colleagues working together in community garden"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
               />

@@ -131,21 +131,21 @@ export default function FrontOfHouseContent({ service }) {
     {
       id: 'hard-services',
       title: 'Hard Services',
-      image: img.electricianPanel,
+      image: img.fohHardServices,
       description: 'Planned and preventative maintenance (PPM), minor works and capital projects.',
       link: '/services/hard-services'
     },
     {
       id: 'facilities-management',
       title: 'Facilities Management',
-      image: img.fmWorkplace,
+      image: img.fohFm,
       description: 'Facilities Management of self-delivered services for the private and public sector.',
       link: '/services/facilities-management'
     },
     {
       id: 'cleaning',
       title: 'Cleaning',
-      image: img.surfaceCleaning,
+      image: img.fohCleaning,
       description: 'Cleaning services that deliver optimum health and hygiene for the best experiences and outcomes.',
       link: '/services/cleaning'
     },
@@ -159,14 +159,14 @@ export default function FrontOfHouseContent({ service }) {
     {
       id: 'landscaping',
       title: 'Landscaping',
-      image: img.groundsMower,
+      image: img.fohLandscaping,
       description: 'Commercial grounds maintenance, interior plants and biodiversity enhancements.',
       link: '/services/landscaping'
     },
     {
       id: 'carbon-energy',
       title: 'Carbon & Energy',
-      image: img.solarFarm,
+      image: img.fohCarbon,
       description: 'Working with you towards Net Zero and your broader ESG goals and commitments.',
       link: '/services/carbon-energy-management'
     }
@@ -221,7 +221,7 @@ export default function FrontOfHouseContent({ service }) {
           {/* Background Photography: Luxury corporate architectural atrium with parametric sculpted ceiling */}
           <div className="absolute inset-0 z-0">
             <img
-              src={img.receptionist}
+              src={img.fohConcierge}
               alt="Front of House & Concierge Services - NEXAAGEN"
               className="w-full h-full object-cover object-center"
             />
@@ -389,7 +389,7 @@ export default function FrontOfHouseContent({ service }) {
           <div className="lg:col-span-6 order-1 lg:order-2">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100">
               <img
-                src={img.atrium}
+                src={img.fohGreenFacade}
                 alt="Front of House Sustainable Environmental Governance"
                 className="w-full h-full object-cover"
               />
@@ -405,7 +405,7 @@ export default function FrontOfHouseContent({ service }) {
           <div className="lg:col-span-6">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100">
               <img
-                src={img.atriumLeaders}
+                src={img.fohDigitalCheckin}
                 alt="Front of House Advanced Digital Experience & Biometric Check-in"
                 className="w-full h-full object-cover"
               />

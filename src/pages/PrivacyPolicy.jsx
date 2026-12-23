@@ -3,7 +3,7 @@ import React from 'react';
 import { ShieldCheck, Calendar, Lock } from 'lucide-react';
 import { privacyPolicyData } from '../data/legalData';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
-import privacyHeroImg from '../assets/sectors/esg-governance-architecture.jpg';
+import { img } from '../data/imageLibrary';
 
 export default function PrivacyPolicy() {
   return (
@@ -14,7 +14,7 @@ export default function PrivacyPolicy() {
         <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden min-h-[220px] sm:min-h-[250px] flex items-center p-4 sm:p-6 shadow-lg bg-[#3B0764]">
           <div className="absolute inset-0 z-0">
             <img
-              src={privacyHeroImg}
+              src={img.privacyDocs}
               alt="NEXAAGEN Privacy Policy"
               className="w-full h-full object-cover object-center"
             />

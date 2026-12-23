@@ -1,19 +1,15 @@
 // Configurable Technology Page Data for NEXAAGEN
 // Presents practical operational technology capabilities without inventing proprietary software, AI claims, or unconfirmed tech partnerships.
 
-import heroTechImg from '../assets/library/server-aisle.jpg';
-import approachImg from '../assets/news/world-fm-day-2026.jpg';
-import smartInfraImg from '../assets/hero/hero-slide-5.jpg';
-import workforceTechImg from '../assets/sectors/commercial-receptionist.jpg';
-import ctaTechImg from '../assets/qhse/qhse-safety-audit.jpg';
+import { img } from './imageLibrary';
 
 
 export const TECH_IMAGES = {
-  hero: heroTechImg,
-  approach: approachImg,
-  smartInfra: smartInfraImg,
-  workforceTech: workforceTechImg,
-  cta: ctaTechImg,
+  hero: img.techHero,
+  approach: img.techApproach,
+  smartInfra: img.techSmartInfra,
+  workforceTech: img.techWorkforce,
+  cta: img.techCta,
 };
 
 export const TECH_APPROACH_PILLARS = [

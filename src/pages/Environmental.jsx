@@ -16,7 +16,6 @@ import {
 } from 'lucide-react';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
 import esgSolarImg from '../assets/esg/esg-solar-installation.jpg';
-import esgForestImg from '../assets/sectors/esg-environmental-forest.jpg';
 import { img } from '../data/imageLibrary';
 import gardenImg from '../assets/sectors/education-garden-sustainable.jpg';
 
@@ -87,7 +86,7 @@ export default function Environmental() {
         <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden min-h-[220px] sm:min-h-[260px] flex items-center p-4 sm:p-6 shadow-lg bg-[#3B0764]">
           <div className="absolute inset-0 z-0">
             <img
-              src={esgForestImg}
+              src={img.envForestAerial}
               alt="NEXAAGEN Environmental ESG & Sustainable Facility Operations"
               className="w-full h-full object-cover object-center"
             />

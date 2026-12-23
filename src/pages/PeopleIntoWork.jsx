@@ -18,7 +18,6 @@ import {
   MessageSquare
 } from 'lucide-react';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
-import peopleWorkHeroImg from '../assets/sectors/esg-social-colleague.jpg';
 
 export default function PeopleIntoWork() {
   const [openFaq, setOpenFaq] = useState(null);
@@ -77,7 +76,7 @@ export default function PeopleIntoWork() {
       title: 'The 60 Days That Decide a Data Centre’s Life: Why Pre-Commissioning FM Matters',
       author: 'NEXAAGEN Team',
       date: '16 Jul, 2026',
-      image: img.serverRacks,
+      image: img.piwDc60,
       tag: 'Critical Environments',
       excerpt: 'Why ISO 14644 cleanroom protocols and trained critical facilities teams are essential before servers go live.',
       fullContent: 'Critical infrastructure demands zero margin of error. Our specialized pre-commissioning teams, trained through dedicated technical academies, ensure spotless airborne particulate control, thermal calibration, and mechanical integrity.'
@@ -87,7 +86,7 @@ export default function PeopleIntoWork() {
       title: 'Inside India’s Airport Transformation: Why FM is Moving From Janitorial to Experience Design',
       author: 'NEXAAGEN Team',
       date: '09 Jul, 2026',
-      image: img.airportArrivals,
+      image: img.piwAirport,
       tag: 'Experience Design',
       excerpt: 'How modern Indian airports are utilizing intelligent sensors, customer care ambassadors, and inclusive hiring.',
       fullContent: 'India’s aviation hubs are now architectural marvels. NEXAAGEN provides seamless terminal experience management, combining IoT washroom sensors, baggage hospitality ambassadors, and inclusive employment tracks.'
@@ -97,7 +96,7 @@ export default function PeopleIntoWork() {
       title: 'Why Post-Construction Cleaning Is Critical for Data Centre Commissioning',
       author: 'NEXAAGEN Team',
       date: '06 Jul, 2026',
-      image: img.serverAisle,
+      image: img.piwPostConstruction,
       tag: 'Technical Hygiene',
       excerpt: 'Post-construction cleaning is a critical milestone before server rack loading and live facility handover.',
       fullContent: 'Microscopic construction debris can trigger catastrophic hardware failure. NEXAAGEN deploys HEPA-filtered cleanroom extraction, zinc-whisker remediation, and anti-static surface treatments tailored to site specifications and applicable Indian standards.'
@@ -122,7 +121,7 @@ export default function PeopleIntoWork() {
         <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden min-h-[260px] sm:min-h-[320px] lg:min-h-[360px] flex items-center p-4 sm:p-6 shadow-lg bg-[#3B0764]">
           <div className="absolute inset-0 z-0">
             <img
-              src={peopleWorkHeroImg}
+              src={img.piwHero}
               alt="NEXAAGEN Pioneering People into Work"
               className="w-full h-full object-cover object-[65%_30%]"
             />
@@ -191,7 +190,7 @@ export default function PeopleIntoWork() {
             <div className="lg:col-span-5 order-2 lg:order-1 flex justify-center lg:justify-start">
               <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
                 <img
-                  src={img.apprentices}
+                  src={img.piwApprentices}
                   alt="Mentored apprentices learning technical skills on the job"
                   className="w-full h-full object-cover object-[72%_center] group-hover:scale-105 transition-transform duration-700"
                 />

@@ -1,7 +1,7 @@
 import { companyData } from '../data/companyData';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
 import PageHero from '../components/layout/PageHero';
-import workplace from '../assets/sectors/sector-commercial.jpg';
+import { img } from '../data/imageLibrary';
 
 export default function LeadershipTeams() {
   return (
@@ -11,8 +11,8 @@ export default function LeadershipTeams() {
         badge={companyData.profileDate}
         title="NEXAAGEN Leadership"
         description="Meet the team behind our facility management services across India."
-        image={workplace}
-        imageAlt="Commercial workplace"
+        image={img.leadershipBoardroom}
+        imageAlt="Leadership boardroom"
       />
       <section className="container-custom py-10" aria-label="Leadership team">
         <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">

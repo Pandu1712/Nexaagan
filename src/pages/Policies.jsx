@@ -13,7 +13,7 @@ import {
   FileText
 } from 'lucide-react';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
-import policiesHeroImg from '../assets/sectors/esg-governance-architecture.jpg';
+import { img } from '../data/imageLibrary';
 
 export default function Policies() {
   const [selectedPolicy, setSelectedPolicy] = useState(null);
@@ -210,7 +210,7 @@ Vigil Mechanism desk (call/WhatsApp ${companyData.headquarters.phone}${companyDa
           {/* Background Image */}
           <div className="absolute inset-0 z-0">
             <img
-              src={policiesHeroImg}
+              src={img.policyDocs}
               alt="NEXAAGEN Policy Download Centre"
               className="w-full h-full object-cover object-center"
             />

@@ -22,7 +22,6 @@ import Breadcrumbs from '../components/layout/Breadcrumbs';
 import { newsData } from '../data/newsData';
 import esgEnvironmentalImg from '../assets/sectors/esg-environmental-forest.jpg';
 import esgSocialImg from '../assets/sectors/esg-social-colleague.jpg';
-import esgGovernanceImg from '../assets/sectors/esg-governance-architecture.jpg';
 
 export default function DiversityInclusion() {
   const location = useLocation();
@@ -60,7 +59,7 @@ export default function DiversityInclusion() {
       id: 'governance',
       title: 'Governance',
       description: 'Upholds robust governance, ensuring transparency, accountability, and ethical business conduct across India.',
-      image: esgGovernanceImg,
+      image: img.govBoardMeeting,
       link: '/governance'
     }
   ];
@@ -135,7 +134,7 @@ export default function DiversityInclusion() {
             <div className="lg:col-span-5 flex justify-center lg:justify-end">
               <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-200/60 group">
                 <img
-                  src={img.teamHealthcare}
+                  src={img.frontlineColleagueA}
                   alt="NEXAAGEN Frontline Colleague"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
                 />

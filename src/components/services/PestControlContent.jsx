@@ -126,35 +126,35 @@ export default function PestControlContent({ service }) {
     {
       id: 'cleaning',
       title: 'Cleaning',
-      image: img.surfaceCleaning,
+      image: img.pestCleaning,
       description: 'Cleaning services that deliver optimum health and hygiene for the best experiences and outcomes.',
       link: '/services/cleaning'
     },
     {
       id: 'facilities-management',
       title: 'Facilities Management',
-      image: img.fmWorkplace,
+      image: img.pestFm,
       description: 'Facilities Management of self-delivered services for the private and public sector.',
       link: '/services/facilities-management'
     },
     {
       id: 'carbon-energy',
       title: 'Carbon & Energy',
-      image: img.solarFarm,
+      image: img.pestCarbon,
       description: 'Working with you towards Net Zero and your broader ESG goals and commitments.',
       link: '/services/carbon-energy-management'
     },
     {
       id: 'hard-services',
       title: 'Hard Services',
-      image: img.electricianPanel,
+      image: img.pestHardServices,
       description: 'Planned and preventative maintenance (PPM), minor works and capital projects.',
       link: '/services/hard-services'
     },
     {
       id: 'landscaping',
       title: 'Landscaping',
-      image: img.groundsMower,
+      image: img.pestLandscaping,
       description: 'Commercial grounds maintenance, interior plants and biodiversity enhancements.',
       link: '/services/landscaping'
     }
@@ -209,7 +209,7 @@ export default function PestControlContent({ service }) {
           {/* Background Photography: Technician in protective suit with sprayer */}
           <div className="absolute inset-0 z-0">
             <img 
-              src={img.disinfection} 
+              src={img.pestSprayHero} 
               alt="Pest Control Services - NEXAAGEN" 
               className="w-full h-full object-cover object-center"
             />
@@ -264,7 +264,7 @@ export default function PestControlContent({ service }) {
           <div className="lg:col-span-6">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100">
               <img
-                src={img.teamCommercial}
+                src={img.pestCorporate}
                 alt="Pest Control Services for Corporate Buildings"
                 className="w-full h-full object-cover"
               />
@@ -348,7 +348,7 @@ export default function PestControlContent({ service }) {
           <div className="lg:col-span-6 order-1 lg:order-2">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100">
               <img
-                src={img.communityGarden}
+                src={img.pestEsg}
                 alt="Sustainable Pest Control with ESG Environmental Stewardship"
                 className="w-full h-full object-cover"
               />

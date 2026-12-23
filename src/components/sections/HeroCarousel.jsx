@@ -13,10 +13,8 @@ import {
 import { heroSlides } from '../../data/heroSlides';
 import { indiaMetrics } from '../../data/visionMetricsData';
 
-import collageManufacturing from '../../assets/workforce/workforce-manufacturing.jpg';
 import collageHospitality from '../../assets/workforce/workforce-hospitality.jpg';
-import collageInspection from '../../assets/workforce/workforce-healthcare.jpg';
-import collageDataCentre from '../../assets/workforce/workforce-data-centres.jpg';
+import { img } from '../../data/imageLibrary';
 
 const GOLD = '#E5C158';
 const VIOLET = '#8B5CF6';
@@ -136,10 +134,10 @@ const GoldText = ({ children }) => (
 /* ---------- Right-hand photo collage ---------- */
 // Positions are percentages of the square collage box.
 const collageCards = [
-  { img: collageManufacturing, alt: 'Nexaagen plant team in a pharmaceutical manufacturing facility', pos: 'left-[4%] top-[12%]', tilt: 'rotateY(10deg) rotateZ(-3deg)', float: 0 },
+  { img: img.heroPlantTeam, alt: 'Nexaagen plant team in a pharmaceutical manufacturing facility', pos: 'left-[4%] top-[12%]', tilt: 'rotateY(10deg) rotateZ(-3deg)', float: 0 },
   { img: collageHospitality, alt: 'Nexaagen hospitality team in a luxury hotel lobby', pos: 'right-[4%] top-[3%]', tilt: 'rotateY(-10deg) rotateZ(3deg)', float: 1.2 },
-  { img: collageInspection, alt: 'Nexaagen healthcare support team in a hospital', pos: 'left-[8%] bottom-[7%]', tilt: 'rotateY(10deg) rotateZ(3deg)', float: 2.1 },
-  { img: collageDataCentre, alt: 'Nexaagen technicians in a data centre server hall', pos: 'right-[2%] bottom-[17%]', tilt: 'rotateY(-10deg) rotateZ(-3deg)', float: 0.6 },
+  { img: img.heroHospitalTeam, alt: 'Nexaagen healthcare support team in a hospital', pos: 'left-[8%] bottom-[7%]', tilt: 'rotateY(10deg) rotateZ(3deg)', float: 2.1 },
+  { img: img.heroDcTechnician, alt: 'Nexaagen technicians in a data centre server hall', pos: 'right-[2%] bottom-[17%]', tilt: 'rotateY(-10deg) rotateZ(-3deg)', float: 0.6 },
 ];
 
 const netNodes = [

@@ -33,6 +33,7 @@ import techPeopleImg from '../assets/workforce/workforce-data-centres.jpg';
 import industrialPeopleImg from '../assets/workforce/workforce-manufacturing.jpg';
 import trainingPeopleImg from '../assets/sectors/education-classroom-teacher.jpg';
 import whyNexaagenImg from '../assets/qhse/qhse-safety-audit.jpg';
+import { img } from '../data/imageLibrary';
 
 
 const strategicPillars = [
@@ -188,7 +189,7 @@ export default function AboutUs() {
 
           <div className="lg:hidden absolute inset-0 z-0 opacity-25">
             <img
-              src={heroImg}
+              src={img.aboutHero}
               alt="About NEXAAGEN"
               className="w-full h-full object-cover object-center"
             />

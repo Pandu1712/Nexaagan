@@ -21,8 +21,8 @@ import {
 } from 'lucide-react';
 import { servicesData } from '../data/servicesData';
 
-import servicesHeroImg from '../assets/hero/hero-slide-1.jpg';
 import advisoryTeamImg from '../assets/workforce/workforce-commercial.jpg';
+import { img } from '../data/imageLibrary';
 
 
 const SERVICE_ICONS = {
@@ -81,8 +81,8 @@ export default function Services() {
           {/* Right-Side Active Team Photo with Curved Gold Edge */}
           <div className="hidden lg:block absolute top-0 right-0 bottom-0 w-[56%] z-0">
             <img
-              src={servicesHeroImg}
-              alt="Two professionals walking through a commercial atrium"
+              src={img.servicesHero}
+              alt="Modern commercial office corridor"
               loading="eager"
               fetchpriority="high"
               className="w-full h-full object-cover object-[center_22%]"
@@ -109,7 +109,7 @@ export default function Services() {
           {/* Mobile/Tablet Subtle Background */}
           <div className="lg:hidden absolute inset-0 z-0 opacity-25">
             <img
-              src={servicesHeroImg}
+              src={img.servicesHero}
               alt="NEXAAGEN Services"
               className="w-full h-full object-cover object-center"
             />

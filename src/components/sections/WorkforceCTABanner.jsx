@@ -1,6 +1,6 @@
 import React from 'react';
 import { ArrowRight } from 'lucide-react';
-import ctaTeamImg from '../../assets/sectors/commercial-receptionist.jpg';
+import { img } from '../../data/imageLibrary';
 
 export default function WorkforceCTABanner() {
   return (
@@ -13,7 +13,7 @@ export default function WorkforceCTABanner() {
           {/* Left Side Realistic Photo with Curved Gold Divider */}
           <div className="hidden md:block absolute top-0 left-0 bottom-0 w-[40%] z-0">
             <img
-              src={ctaTeamImg}
+              src={img.ctaWorkforceTeam}
               alt="NEXAAGEN Workforce Coordination Team"
               loading="lazy"
               className="w-full h-full object-cover object-center"

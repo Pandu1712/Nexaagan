@@ -155,7 +155,7 @@ export default function ESG() {
             <div className="lg:col-span-5 flex justify-center lg:justify-start">
               <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-200/60 group">
                 <img
-                  src={img.forest}
+                  src={img.esgCanopy}
                   alt="NEXAAGEN Environmental Commitments"
                   className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
                 />

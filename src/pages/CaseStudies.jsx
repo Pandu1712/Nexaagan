@@ -160,7 +160,7 @@ export default function CaseStudies() {
       excerpt: 'Synchronized critical facilities management covering 120MW of high-density computing across tier-one colocation and cloud campuses.',
       sector: 'Data Centres',
       service: 'Hard Services',
-      image: img.serverRacks,
+      image: img.caseDcTier3,
       challenge: 'Zero tolerance for power or thermal interruption across 20 hyperscale sites supporting mission-critical banking and cloud workloads.',
       solution: 'Certified Data Centre Engineers (CDCE) managing 2N electrical distribution, automated fuel polishing, thermal containment, and strict access security.',
       metrics: [
@@ -330,7 +330,7 @@ export default function CaseStudies() {
       excerpt: 'Transforming premium airline lounge experiences with five-star hospitality services, sensory cleanliness, and allergen-compliant catering management for over 1.2M annual business travelers.',
       sector: 'Aviation',
       service: 'Soft Services',
-      image: img.airportLounge,
+      image: img.caseLounge,
       challenge: 'Delivering boutique hotel-grade ambience and HACCP-certified food safety during rapid peak-wave flight departures with zero passenger disruption.',
       solution: 'Trained hospitality ambassadors, continuous washroom IoT replenishment, and discrete fragrance-free clinical sanitisation cycles.',
       metrics: [

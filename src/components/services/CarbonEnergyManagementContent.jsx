@@ -73,21 +73,21 @@ export default function CarbonEnergyManagementContent({ service }) {
       id: 'business-park-sustainability',
       tag: 'Commercial Estates',
       title: 'Improving sustainability at a commercial business park by focusing on CO2 reduction',
-      image: '/assets/library/photo-1542601906990-b4d3fb778b09.jpg',
+      image: img.carbonCommercialEstate,
       summary: 'Achieving a 38% reduction in annual scope 1 & 2 carbon emissions through heat pump retrofits and smart sub-metering.'
     },
     {
       id: 'ripple-retreat',
       tag: 'Healthcare & Wellness',
       title: 'Reducing carbon at a wellness retreat – positive customer impact and legacy',
-      image: img.solarPanels,
+      image: img.carbonWellnessRetreat,
       summary: 'Delivering an off-grid solar-thermal architecture with zero fossil fuel dependency for acute wellness facilities.'
     },
     {
       id: 'royal-parks',
       tag: 'Public Sector & Heritage',
       title: 'Driving sustainability goals to enhance urban green heritage across Hyderabad Parks',
-      image: img.gardenPath,
+      image: img.carbonParkLawn,
       summary: '100% green-waste diversion, organic soil micro-biome restoration, and closed-loop rainwater recycling across urban conservation estates.'
     }
   ];
@@ -97,14 +97,14 @@ export default function CarbonEnergyManagementContent({ service }) {
     {
       id: 'hard-services',
       title: 'Hard Services',
-      image: img.electricianPanel,
+      image: img.carbonHardServices,
       description: 'Planned and preventative maintenance (PPM), minor works and capital projects.',
       link: '/services/hard-services'
     },
     {
       id: 'facilities-management',
       title: 'Facilities Management',
-      image: img.fmWorkplace,
+      image: img.carbonFm,
       description: 'Facilities Management of self-delivered services for the private and public sector.',
       link: '/services/facilities-management'
     },
@@ -167,7 +167,7 @@ export default function CarbonEnergyManagementContent({ service }) {
             {/* Background Image: Solar Technician on Commercial Rooftop (Screenshot 1) */}
             <div className="absolute inset-0 z-0">
               <img
-                src={img.solarEngineers}
+                src={img.carbonSolarEngineer}
                 alt="Commercial Rooftop Solar Panel Installation with Engineer"
                 className="w-full h-full object-cover object-center scale-[1.02]"
               />
@@ -214,7 +214,7 @@ export default function CarbonEnergyManagementContent({ service }) {
             <div className="lg:col-span-5">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100 aspect-[4/3] sm:aspect-[16/11] max-w-md mx-auto group">
                 <img
-                  src="/assets/library/photo-1593941707882-a5bba14938c7.jpg"
+                  src={img.evFleetCharging}
                   alt="NEXAAGEN Zero Emissions Sustainable Electric Fleet Vehicle"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
@@ -406,7 +406,7 @@ export default function CarbonEnergyManagementContent({ service }) {
             <div className="lg:col-span-5">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100 aspect-square max-w-md mx-auto group">
                 <img
-                  src={img.forest}
+                  src={img.biodiversityForest}
                   alt="Vibrant Biodiversity and Ecosystem Protection"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
@@ -426,7 +426,7 @@ export default function CarbonEnergyManagementContent({ service }) {
             <div className="lg:col-span-5">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100 aspect-[4/3] max-w-md mx-auto group">
                 <img
-                  src={img.dataCentreTech}
+                  src={img.dcTelemetry}
                   alt="High-Tech Energy Telemetry in Hyperscale Data Centre"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />

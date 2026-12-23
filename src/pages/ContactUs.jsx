@@ -7,7 +7,7 @@ import PageHero from '../components/layout/PageHero';
 import SectionTitle from '../components/common/SectionTitle';
 import { telHref, whatsappHref } from '../components/common/ContactNumbers';
 import SocialLinks from '../components/common/SocialLinks';
-import contactHeroImg from '../assets/sectors/commercial-receptionist.jpg';
+import { img } from '../data/imageLibrary';
 
 export default function ContactUs() {
   const hq = companyData.headquarters;
@@ -49,7 +49,7 @@ export default function ContactUs() {
         badgeLinkUrl="#contact-form"
         title="Connect With Our Enterprise Advisory Team"
         description="Whether you are preparing a multi-site facility management tender, requesting emergency engineering support, or seeking Net Zero consulting, our team in India is ready to assist."
-        image={contactHeroImg}
+        image={img.contactReception}
         imageAlt="NEXAAGEN Enterprise Reception and India Client Service Hub"
         stats={[
           { value: "< 2 Hrs", label: "Response SLA" },

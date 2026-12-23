@@ -161,7 +161,7 @@ export default function NewsMedia() {
           {/* Right Column: Aviation Hero Photo Directly Related to Content */}
           <div className="lg:col-span-6 relative h-[240px] sm:h-[280px] lg:h-[320px] w-full overflow-hidden">
             <img
-              src={featuredArticle.image || img.airportApron}
+              src={featuredArticle.image || img.newsFallbackAirport}
               alt={featuredArticle.title}
               className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
             />

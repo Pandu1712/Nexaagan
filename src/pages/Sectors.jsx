@@ -7,7 +7,7 @@ import Breadcrumbs from '../components/layout/Breadcrumbs';
 import PageHero from '../components/layout/PageHero';
 import SectionTitle from '../components/common/SectionTitle';
 import MarketShiftSection from '../components/sections/MarketShiftSection';
-import sectorCommercialImg from '../assets/hero/hero-slide-1.jpg';
+import { img } from '../data/imageLibrary';
 
 export default function Sectors() {
   const [searchQuery, setSearchQuery] = useState('');
@@ -40,7 +40,7 @@ export default function Sectors() {
         badgeLinkUrl="#sectors-grid"
         title="Tailored Facilities Management Across Mission-Critical Sectors"
         description="Our priority sectors are Pharma, Hospitals and Hotel Industry. Explore facility management and workforce support for each industry."
-        image={sectorCommercialImg}
+        image={img.sectorsHero}
         imageAlt="Commercial facilities in India"
         stats={indiaMetrics}
         primaryCta={{

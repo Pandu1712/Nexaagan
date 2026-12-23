@@ -17,7 +17,6 @@ import {
   ExternalLink
 } from 'lucide-react';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
-import qhseAuditImg from '../assets/qhse/qhse-safety-audit.jpg';
 
 // Generic placeholder "logo" for sample entries — deliberately not styled after any real brand.
 function SamplePlaceholderLogo({ item, large = false }) {
@@ -234,7 +233,7 @@ export default function Accreditations() {
           {/* Background Image */}
           <div className="absolute inset-0 z-0">
             <img
-              src={qhseAuditImg}
+              src={img.accreditationAudit}
               alt="NEXAAGEN Accreditations and Certification Audits"
               className="w-full h-full object-cover object-center"
             />

@@ -7,8 +7,8 @@ const sectorDetails = [
     title: "Data Centre Services",
     shortTitle: "Data Centres",
     tagline: "Keeping critical environments operational, compliant, and energy-efficient around the clock.",
-    heroImage: img.dataCentreTech,
-    introImage: img.serverRacks,
+    heroImage: img.dcSectorsHero,
+    introImage: img.dcIntro,
     heroCtaText: "Connect with Our Data Centre Experts",
     heroCtaUrl: "#contact-form",
     performanceHeading: "Built for Performance",
@@ -17,7 +17,7 @@ const sectorDetails = [
     whyChooseSubtitle: "Human-Inspired, Data-Informed, Technology-Powered.",
     whyChooseCtaText: "Connect with our Team",
     whyChooseCtaUrl: "#contact-form",
-    whyChooseImage: img.controlRoom,
+    whyChooseImage: img.dcWhyChoose,
     whyChoosePillars: [
       {
         id: "trusted-execution",
@@ -55,7 +55,7 @@ const sectorDetails = [
         tabName: "Power Infrastructure",
         title: "Dual-Bus UPS, Switchgear & Generator Farms",
         description: "Complete lifecycle management of HV/LV switchgear, rotary and static UPS configurations, and multi-megawatt diesel/HVO backup generators.",
-        image: img.switchgear,
+        image: img.upsSwitchgear,
         deliverables: [
           "Quarterly thermal infrared scanning of all electrical busways",
           "Automated fuel polishing and storage testing for emergency generators",
@@ -69,7 +69,7 @@ const sectorDetails = [
         tabName: "Thermal Management & Cooling",
         title: "CRAH, Liquid Cooling & Chilled Water Loops",
         description: "Optimizing containment aisles, direct-to-chip liquid cooling loops, and variable-speed fan walls to maintain strict ASHRAE thermal envelopes.",
-        image: img.plantPump,
+        image: img.chilledWaterLoops,
         deliverables: [
           "Hot and cold aisle containment airflow velocity balancing",
           "Ultrasonic leak detection sensors throughout raised flooring",
@@ -80,7 +80,7 @@ const sectorDetails = [
       }
     ],
     esg: {
-      image: img.electricianPanel,
+      image: img.dcGreenCooling,
       environmental: {
         title: "Green Data Centre Leadership",
         description: "Transitioning backup generators from fossil diesel to Hydrotreated Vegetable Oil (HVO), reducing net greenhouse gas emissions by up to 90%."
@@ -100,7 +100,7 @@ const sectorDetails = [
         title: "Tier IV Colocation Campus Resilience",
         client: "EquiCloud Infrastructure",
         category: "Critical Engineering",
-        image: img.serverAisle,
+        image: img.dcColocationCampus,
         description: "Turnkey hard FM, black-start testing, and thermal management for an 80MW hyperscale facility.",
         results: ["Zero seconds of client downtime in 5 years", "18% annual energy efficiency savings"]
       }
@@ -114,8 +114,8 @@ const sectorDetails = [
     hiringLinkText: "NEXAAGEN Careers →",
     hiringLinkUrl: "/careers",
     tagline: "Facility services for airport terminals and passenger areas in India.",
-    heroImage: img.airportApron,
-    introImage: img.airportArrivals,
+    heroImage: img.aviationSectorsHero,
+    introImage: img.aviationIntro,
     overview: "Aviation environments operate under relentless scrutiny and strict Indian aviation safety and security requirements. NEXAAGEN delivers end-to-end facilities management, baggage system mechanics, critical terminal HVAC, and airside hygiene that enhance passenger experience while guaranteeing 24/7 operational continuity.",
     introHeading: "Delivering excellent passenger experiences with zero flight disruption",
     introParagraphs: [
@@ -136,7 +136,7 @@ const sectorDetails = [
         tabName: "Terminal Critical Engineering",
         title: "24/7 Mechanical, Electrical & Baggage Handling Engineering",
         description: "Comprehensive planned preventative maintenance (PPM) and reactive rapid-response teams ensuring uninterrupted power, baggage conveyor reliability, escalators, and building management systems.",
-        image: img.plantEngineers,
+        image: img.airportBaggage,
         deliverables: [
           "HVAC and central chiller plant management with redundant failovers",
           "Baggage handling system (BHS) mechanical support & motor servicing",
@@ -150,7 +150,7 @@ const sectorDetails = [
         tabName: "High-Traffic Terminal Hygiene",
         title: "Day & Night Specialist Terminal Sanitization & Cleaning",
         description: "Enterprise hygiene services deployed across departure gates, lounges, immigration halls, and retail zones using hospital-grade biocidal disinfectants and IoT-driven demand-based restocking.",
-        image: img.airportConcourse,
+        image: img.terminalSanitization,
         deliverables: [
           "IoT washroom sensor management for on-demand cleaning dispatch",
           "Autonomous robotic floor scrubbers operating safely among crowds",
@@ -178,7 +178,7 @@ const sectorDetails = [
         tabName: "Decarbonisation & Waste",
         title: "Zero-to-Landfill Aviation Waste & Energy Efficiency",
         description: "Empowering airport authorities and airlines to achieve Net Zero targets through organic waste composting, gate electrification optimization, and single-use plastic eradication.",
-        image: img.recyclingBins,
+        image: img.aviationZeroLandfill,
         deliverables: [
           "On-site organic waste dehydrators reducing volume by 80%",
           "LED conversion and intelligent terminal lighting zone control",
@@ -189,7 +189,7 @@ const sectorDetails = [
       }
     ],
     esg: {
-      image: img.solarEngineers,
+      image: img.envSolarFarm,
       environmental: {
         title: "Environmental Responsibility",
         description: "Implementing circular economy principles across terminal waste streams, phasing out diesel ground fleet in favor of electric maintenance vehicles, and achieving 100% LED intelligent lighting schedules."
@@ -209,7 +209,7 @@ const sectorDetails = [
         title: "Terminal 5 Operational Transformation",
         client: "Metropolitan International Airport",
         category: "Aviation & Engineering",
-        image: img.aircraftAtGate,
+        image: img.terminalTransformation,
         description: "Complete integration of mechanical maintenance, baggage line support, and smart sensor hygiene across a 350,000 m² international terminal.",
         results: ["42% drop in passenger washroom complaints", "99.98% baggage system operational uptime", "₹18 Cr in annual utility efficiency savings"]
       },
@@ -218,7 +218,7 @@ const sectorDetails = [
         title: "Airside Decarbonisation & Robotic Sanitization",
         client: "Metro Transit Hub Authority",
         category: "Sustainability & Robotics",
-        image: img.aircraftSunset,
+        image: img.airsideDecarb,
         description: "Fleet deployment of autonomous cleaning robots and smart energy management cutting nighttime energy consumption by 35%.",
         results: ["85% waste diversion from landfill", "Zero flight delays attributable to ground hygiene"]
       }
@@ -232,8 +232,8 @@ const sectorDetails = [
     hiringLinkText: "NEXAAGEN Careers →",
     hiringLinkUrl: "/careers",
     tagline: "Working with you and facing the modern-day challenges and creating efficient environments that are remarkable and help attract, retain and motivate your teams.",
-    heroImage: "/assets/sectors/sector-commercial.jpg",
-    introImage: img.fmWorkplace,
+    heroImage: img.commercialSectorsHero,
+    introImage: img.commercialIntro,
     overview: "As businesses navigate the complexities of bringing teams back to the office, facilities services play a critical role in the current commercial landscape. NEXAAGEN combines five-star concierge hospitality with intelligent BMS optimization that elevates asset values.",
     introHeading: "Driving the best productivity and outcomes for commerce",
     introParagraphs: [
@@ -254,7 +254,7 @@ const sectorDetails = [
         tabName: "Hospitality & Front of House",
         title: "Executive Reception, Guest Experience & Event Management",
         description: "Transforming the lobby into an inspiring corporate welcome with multilingual concierges, seamless badge management, and barista-grade executive lounge services.",
-        image: img.receptionist,
+        image: img.execReception,
         deliverables: [
           "Bespoke uniform styling aligned with corporate brand aesthetics",
           "Automated visitor kiosk check-in with facial recognition or QR code",
@@ -268,7 +268,7 @@ const sectorDetails = [
         tabName: "Smart Building Engineering",
         title: "Chiller Optimization, Air Filtration & BMS Tuning",
         description: "Continuous remote commissioning and predictive maintenance of HVAC, elevators, electrical risers, and life safety infrastructure.",
-        image: img.plantEngineers,
+        image: img.bmsThermostat,
         deliverables: [
           "MERV 14 / HEPA indoor air filtration ensuring optimal CO2 levels",
           "Automated temperature adjustments tracking solar gain patterns",
@@ -282,7 +282,7 @@ const sectorDetails = [
         tabName: "Green Janitorial Services",
         title: "Chemical-Free Cleaning & Zero-Plastics Facility Care",
         description: "Utilizing stabilized aqueous ozone (SAO) and plant-based cleaning solutions, micro-fiber technology, and smart waste sorting at every desk cluster.",
-        image: img.surfaceCleaning,
+        image: img.chemFreeCleaning,
         deliverables: [
           "Daytime unobtrusive cleaning reducing overnight lighting consumption",
           "Zero single-use plastic bin liners via washable recycled liners",
@@ -293,7 +293,7 @@ const sectorDetails = [
       }
     ],
     esg: {
-      image: img.officeLounge,
+      image: img.carbonNeutralWorkplace,
       environmental: {
         title: "Carbon-Neutral Workplace Pathways",
         description: "Detailed tenant energy dashboards, waste diversion tracking, and integration with LEED Platinum and WELL Platinum standards."
@@ -313,7 +313,7 @@ const sectorDetails = [
         title: "Financial District Tower",
         client: "Starlight Asset Management",
         category: "Commercial Real Estate",
-        image: img.towers,
+        image: img.financialTower,
         description: "Comprehensive Hard & Soft FM and front-of-house hospitality for a 52-storey landmark tower in the financial core.",
         results: ["Achieved BREEAM In-Use Outstanding", "Reduced tenant turnover to historical low of 1.2%", "28% peak electrical demand reduction"]
       }
@@ -327,8 +327,8 @@ const sectorDetails = [
     hiringLinkText: "Contact →",
     hiringLinkUrl: "#contact-form",
     tagline: "In manufacturing, every line has to keep running. We know your equipment has to perform, safety processes have to hold, and facilities have to be audit–ready at all times. NEXAAGEN manages these demands on site every day, so production stays steady, and targets stay on track.",
-    heroImage: img.smartFactory,
-    introImage: img.plantLaptop,
+    heroImage: img.mfgSectorsHero,
+    introImage: img.mfgIntro,
     overview: "Manufacturing environments require robust, safety-obsessed partners who understand the heavy financial cost of unexpected production line stoppages. NEXAAGEN provides industrial cleaning, hazardous materials management, boilerhouse maintenance, and plant engineering.",
     introHeading: "Maximizing industrial plant uptime through engineering precision and zero-harm safety",
     introParagraphs: [
@@ -349,7 +349,7 @@ const sectorDetails = [
         tabName: "Heavy Plant Maintenance",
         title: "Substation, Steam & Compressed Air Management",
         description: "Operating and maintaining steam boilers, high-pressure compressed air manifolds, cooling towers, and 11kV electrical substations.",
-        image: img.plantPump,
+        image: img.substationSteam,
         deliverables: [
           "Compressed air leak detection saving up to 20% in compressor load",
           "Water treatment and chemical dosing for steam boiler systems",
@@ -363,7 +363,7 @@ const sectorDetails = [
         tabName: "Specialist Industrial Cleaning",
         title: "Dry-Ice Blasting, Silo Cleaning & High-Pressure Jetting",
         description: "Heavy-duty cleaning for automotive stamping presses, paint booths, overhead crane gantries, and chemical reactor vessels.",
-        image: img.plantEngineers,
+        image: img.industrialSilos,
         deliverables: [
           "Dry-ice blast cleaning without dismantling delicate tooling",
           "High-pressure hydro-jetting up to 40,000 PSI for stubborn deposits",
@@ -374,7 +374,7 @@ const sectorDetails = [
       }
     ],
     esg: {
-      image: img.recyclingBins,
+      image: img.circularEcology,
       environmental: {
         title: "Circular Industrial Ecology",
         description: "Reclaiming industrial cutting fluids, recycling scrap metals and polymers, and heat recovery from compressor exhausts."
@@ -394,7 +394,7 @@ const sectorDetails = [
         title: "Automotive EV Gigafactory Maintenance",
         client: "NextGen Mobility Group",
         category: "Industrial Engineering",
-        image: img.smartFactory,
+        image: img.evGigafactory,
         description: "Turnkey plant facility management and dry-room climate control for a 1.2M sq ft lithium-ion battery plant.",
         results: ["Sub-1% relative humidity maintained flawlessly", "99.99% substation reliability", "Zero lost-time injuries over 1,500,000 man-hours"]
       }
@@ -409,7 +409,7 @@ const sectorDetails = [
     hiringLinkUrl: "/careers",
     tagline: "We empower secondary schools, colleges, and universities to unlock their potential through our innovative approach to creating energy-efficient environments for students and staff.",
     heroImage: "/assets/sectors/sector-education.jpg",
-    introImage: "/assets/library/photo-1523240795612-9a054b0db644.jpg",
+    introImage: img.educationIntro,
     overview: "Universities are vibrant 24/7 micro-cities encompassing lecture halls, research laboratories, student residences, athletic grounds, and dining facilities. NEXAAGEN coordinates integrated services that foster vibrant student well-being and campus decarbonisation.",
     introHeading: "Empowering academic excellence through vibrant, sustainable campus spaces",
     introParagraphs: [
@@ -444,7 +444,7 @@ const sectorDetails = [
         tabName: "Historic Estates & Grounds",
         title: "Heritage Building Preservation & Grounds Maintenance",
         description: "Specialist maintenance for historic sandstone lecture halls, modern STEM labs, synthetic sports pitches, and botanic grounds.",
-        image: img.groundsMower,
+        image: img.heritageGrounds,
         deliverables: [
           "Sympathetic masonry and slate roof maintenance on listed buildings",
           "Eco-friendly groundskeeping with electric mowers and wild meadow planting",
@@ -455,7 +455,7 @@ const sectorDetails = [
       }
     ],
     esg: {
-      image: img.solarPanels,
+      image: img.campusSolarRoof,
       environmental: {
         title: "Pioneering University Decarbonisation",
         description: "Assisting universities in achieving carbon-neutral campuses through solar PV installations, smart LED lighting, and comprehensive food waste biodigestion."
@@ -475,7 +475,7 @@ const sectorDetails = [
         title: "Major Collegiate Campus Net Zero Initiative",
         client: "Royal Russell University Network",
         category: "Higher Education",
-        image: img.trainingRoom,
+        image: img.campusNetZero,
         description: "Total campus facility management, student accommodation cleaning, and solar energy optimization across 180 acres.",
         results: ["45% reduction in campus scope 1 and 2 emissions", "12,000 student rooms turned around with zero handover delays", "Voted #1 Cleanest Campus in National Student Survey"]
       }

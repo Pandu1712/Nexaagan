@@ -36,7 +36,7 @@ export default function TrueValues() {
       title: 'Safety first',
       subtitle: 'We always prioritise safety.',
       description: 'From rigorous QHSE standards to frontline hazard reporting, safety is never compromised for speed or convenience. Every colleague is empowered with stop-work authority.',
-      image: img.safetyAudit
+      image: img.valuesSafety
     },
     {
       id: 2,
@@ -60,7 +60,7 @@ export default function TrueValues() {
       title: 'Operational excellence',
       subtitle: 'Consistent, measurable quality delivery.',
       description: 'Applying lean service frameworks, calibrated auditing, and predictive maintenance to ensure mission-critical infrastructure operates at peak resilience.',
-      image: img.controlRoom
+      image: img.valuesOpsExcellence
     },
     {
       id: 5,
@@ -68,7 +68,7 @@ export default function TrueValues() {
       title: 'Social value & community',
       subtitle: 'Creating lasting opportunities in local areas.',
       description: 'Supporting underrepresented job seekers through the NEXAAGEN Foundation and our People into Work programme, turning social mobility into a measurable reality.',
-      image: img.foodDonation
+      image: img.valuesCommunity
     },
     {
       id: 6,
@@ -76,7 +76,7 @@ export default function TrueValues() {
       title: 'Continuous learning',
       subtitle: 'Investing in our people’s personal growth.',
       description: 'Providing accredited career pathways, technical upskilling, and language workshops so every colleague has the opportunity to realize their full potential.',
-      image: img.trainingRoom
+      image: img.valuesLearning
     }
   ];
 
@@ -99,7 +99,7 @@ NEXAAGEN deployed PSARA-licensed security personnel trained in de-escalation, ra
       category: 'Security',
       title: 'Women in security and tackling gender disparity in a rapidly-evolving world.',
       excerpt: 'Promoting gender equity, leadership training, and inclusive career pathways across our pan-India physical guarding and surveillance teams.',
-      image: img.atriumLeaders,
+      image: img.valuesSecurity,
       client: 'Corporate Security Division',
       impact: '42% increase in female security supervisors within 18 months..',
       content: `In an industry historically perceived as male-dominated, NEXAAGEN launched a proactive Women in Security initiative focused on inclusive recruitment, specialized PPE tailoring, and structured executive mentorship.
@@ -135,7 +135,7 @@ We introduced plant-rich chef-crafted menus, phased out single-use plastic cutle
       category: 'Sustainability',
       title: 'Improving sustainability at a commercial business park by focusing on CO2 reduction',
       excerpt: 'Smart HVAC energy telemetry, LED retrofits, and EV charging corridors driving down operational footprints across commercial business parks.',
-      image: img.solarPanels,
+      image: img.valuesSolarRoof,
       client: 'Commercial Business Parks',
       impact: '310 tonnes of CO2 saved in year one; 24% net reduction in tenant energy expenditure.',
       content: `At multi-tenant business parks, decarbonization requires continuous energy monitoring and collaborative tenant engagement.
@@ -151,7 +151,7 @@ NEXAAGEN installed building IoT telemetry sensors that automatically regulate ve
       title: 'Aviation Services Across India',
       author: 'NEXAAGEN Team',
       date: '24 Aug, 2026',
-      image: img.airportApron,
+      image: img.valuesAviation,
       tag: 'Aviation',
       excerpt: 'Supporting terminal operations, PRM mobility assistance, and ground handling across premier international gateways.'
     },
@@ -160,7 +160,7 @@ NEXAAGEN installed building IoT telemetry sensors that automatically regulate ve
       title: 'The 60 Days That Decide a Data Centre’s Life: Why Pre-Commissioning FM Matters',
       author: 'NEXAAGEN Team',
       date: '16 Jul, 2026',
-      image: img.serverRacks,
+      image: img.valuesDc60,
       tag: 'Critical Facilities',
       excerpt: 'Why ISO 14644 cleanroom protocols and calibrated air handling teams are essential before servers go live.'
     },
@@ -169,7 +169,7 @@ NEXAAGEN installed building IoT telemetry sensors that automatically regulate ve
       title: 'Inside India’s Airport Transformation: Why FM is Moving From Janitorial to Experience Design',
       author: 'NEXAAGEN Team',
       date: '09 Jul, 2026',
-      image: img.airportArrivals,
+      image: img.valuesAirport,
       tag: 'Experience Design',
       excerpt: 'How modern Indian airports are utilizing intelligent sensors, customer care ambassadors, and inclusive hiring.'
     },
@@ -178,7 +178,7 @@ NEXAAGEN installed building IoT telemetry sensors that automatically regulate ve
       title: 'Why Post-Construction Cleaning Is Critical for Data Centre Commissioning',
       author: 'NEXAAGEN Team',
       date: '06 Jul, 2026',
-      image: img.serverAisle,
+      image: img.valuesPostConstruction,
       tag: 'Technical Hygiene',
       excerpt: 'Microscopic construction debris can trigger catastrophic hardware failure. How HEPA cleanroom protocols protect hyperscale operations.'
     }
@@ -263,7 +263,7 @@ NEXAAGEN installed building IoT telemetry sensors that automatically regulate ve
           <div className="lg:col-span-5 flex justify-center lg:justify-end">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
               <img
-                src={img.teamHealthcare}
+                src={img.frontlineColleagueB}
                 alt="NEXAAGEN Frontline Colleague living our TRUE Values"
                 className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
               />

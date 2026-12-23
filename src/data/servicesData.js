@@ -1,12 +1,3 @@
-import commercialPhoto from '../assets/industry/commercial.webp';
-import pharmaPhoto from '../assets/hero/hero-pharma-active.jpg';
-import hospitalPhoto from '../assets/hero/hero-healthcare-active.jpg';
-import hotelPhoto from '../assets/hero/hero-hotel-active.jpg';
-import industrialPhoto from '../assets/workforce/workforce-manufacturing.jpg';
-import housekeepingPhoto from '../assets/industry/industrial.webp';
-import hvacPhoto from '../assets/hero/hero-slide-5.jpg';
-import engineeringPhoto from '../assets/qhse/qhse-safety-audit.jpg';
-import cleaningPhoto from '../assets/housekeeping/housekeeping-commercial-cleaner.jpg';
 import { img } from './imageLibrary';
 export const servicesData = [
   {
@@ -16,7 +7,7 @@ export const servicesData = [
     shortTitle: "Integrated FM",
     category: "Turnkey Enterprise Operations",
     tagline: "Coordinate cleaning, maintenance, suppliers and site reporting through one facility management team.",
-    heroImage: commercialPhoto,
+    heroImage: img.ifmHero,
     imageAlt: "A facility manager and technician reviewing an inspection",
     overview: "NEXAAGEN brings daily workplace services and engineering support under one site plan. A designated lead coordinates shifts, follows up on service requests and reports outstanding issues.",
     benefits: [
@@ -57,7 +48,7 @@ export const servicesData = [
     shortTitle: "Pharmaceutical FM",
     category: "Life Sciences & Critical Environments",
     tagline: "Plan controlled-area cleaning, utility maintenance and documentation around production schedules.",
-    heroImage: pharmaPhoto,
+    heroImage: img.pharmaFmHero,
     imageAlt: "Technicians in protective clothing in a pharmaceutical production area",
     overview: "We coordinate work in production areas, laboratories and utilities with the site quality team. Staff follow approved cleaning procedures and maintain service records for review.",
     benefits: [
@@ -98,7 +89,7 @@ export const servicesData = [
     shortTitle: "Hospital FM",
     category: "Hospitals",
     tagline: "Support hospital wards with housekeeping, patient assistance and equipment maintenance.",
-    heroImage: hospitalPhoto,
+    heroImage: img.hospitalFmHero,
     imageAlt: "Hospital staff at a ward reception desk",
     overview: "We work with hospital teams to organise ward support, cleaning rounds and maintenance requests. Site supervisors coordinate tasks with clinical teams to minimise interruptions to patient care.",
     benefits: [
@@ -139,7 +130,7 @@ export const servicesData = [
     shortTitle: "Hotel FM",
     category: "Hotel Industry",
     tagline: "Coordinate guest arrivals, room preparation, banquet support and maintenance between stays.",
-    heroImage: hotelPhoto,
+    heroImage: img.hotelFmHero,
     imageAlt: "Hotel staff welcoming visitors in a lobby",
     overview: "Front desk, housekeeping and engineering teams plan work around arrivals and events. Supervisors check room readiness, coordinate repairs and follow up on guest requests.",
     benefits: [
@@ -180,7 +171,7 @@ export const servicesData = [
     shortTitle: "Industrial & Commercial FM",
     category: "Enterprise & Production Facilities",
     tagline: "Keep factories and offices running with scheduled inspections, housekeeping and repair coordination.",
-    heroImage: industrialPhoto,
+    heroImage: img.industrialFmHero,
     imageAlt: "Facility staff on a manufacturing floor",
     overview: "Our supervisors agree work zones and service windows with production and office managers. Teams coordinate equipment checks, cleaning rounds and repairs around working hours.",
     benefits: [
@@ -221,7 +212,7 @@ export const servicesData = [
     shortTitle: "Housekeeping & Maintenance",
     category: "Workplace & Asset Upkeep",
     tagline: "Combine routine housekeeping with checks for leaks, lighting faults and minor repairs.",
-    heroImage: housekeepingPhoto,
+    heroImage: img.housekeepingTechHero,
     imageAlt: "A housekeeping technician operating a floor scrubber",
     overview: "Housekeeping teams care for floors, washrooms and shared spaces. They flag defects during rounds so technicians can prioritise repairs and record completion.",
     benefits: [
@@ -262,7 +253,7 @@ export const servicesData = [
     shortTitle: "HVAC & Mechanical",
     category: "Critical Hard Engineering",
     tagline: "Schedule servicing and fault response for air conditioning, ventilation, electrical panels and pumps.",
-    heroImage: hvacPhoto,
+    heroImage: img.hvacServiceHero,
     imageAlt: "Maintenance engineers inspecting a plant room",
     overview: "Technicians inspect heating, ventilation and air conditioning systems alongside electrical and mechanical equipment. We plan maintenance windows, record readings and track faults through repair.",
     benefits: [
@@ -303,7 +294,7 @@ export const servicesData = [
     shortTitle: "Engineering & Projects",
     category: "Capital Projects & Modernisation",
     tagline: "Plan facility upgrades, coordinate contractors and check completed work before handover.",
-    heroImage: engineeringPhoto,
+    heroImage: img.engineeringHero,
     imageAlt: "Project team reviewing building plans",
     overview: "We help define the scope, schedule and responsibilities for fit-outs and plant upgrades. Project teams coordinate contractors, track open items and collect handover records.",
     benefits: [
@@ -350,7 +341,7 @@ export const servicesData = [
     shortTitle: "Cleaning & Sanitisation",
     category: "Specialist Hygiene",
     tagline: "Set cleaning schedules for busy areas, high-touch surfaces and spaces that need deeper cleaning.",
-    heroImage: cleaningPhoto,
+    heroImage: img.cleaningServiceHero,
     imageAlt: "A cleaner wiping a workplace window",
     overview: "We select cleaning methods for each surface and level of use. Teams follow site hygiene procedures, replenish supplies and document checks in shared areas.",
     benefits: [
@@ -397,7 +388,7 @@ export const servicesData = [
     shortTitle: "Consultancy & Operations",
     category: "Strategic Advisory & Auditing",
     tagline: "Review staffing, maintenance plans and supplier performance to identify gaps in site operations.",
-    heroImage: img.documentReview,
+    heroImage: img.consultancyHero,
     imageAlt: "A team reviewing operational documents",
     overview: "We compare site routines, staffing patterns and service records with client requirements. The review identifies practical changes, responsibilities and measures for tracking progress.",
     benefits: [

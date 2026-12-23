@@ -1,7 +1,4 @@
 import { img } from './imageLibrary';
-import worldFmDayImg from '../assets/news/world-fm-day-2026.jpg';
-import aviationServicesImg from '../assets/news/aviation-global-services.jpg';
-import sectorDataCentresImg from '../assets/sectors/sector-data-centres.jpg';
 
 export const newsData = [
   // ==========================================
@@ -20,7 +17,7 @@ export const newsData = [
     readTime: "5 min read",
     author: "NEXAAGEN Team",
     featured: true,
-    image: aviationServicesImg,
+    image: img.news60DaysDc,
     content: "NEXAAGEN delivers synchronized airside support, PRM assistance, aircraft turnaround sanitization, and baggage logistics across tier-one international gateways."
   },
   {
@@ -36,7 +33,7 @@ export const newsData = [
     readTime: "6 min read",
     author: "NEXAAGEN Team",
     featured: true,
-    image: sectorDataCentresImg,
+    image: img.newsDcRacks,
     content: "During the critical pre-commissioning window, hyperscale data centre facilities must transition from industrial construction zones to sub-micron particle-free operational zones."
   },
   {
@@ -81,7 +78,7 @@ export const newsData = [
     date: "05 Jun, 2026",
     readTime: "5 min read",
     author: "NEXAAGEN Team",
-    image: img.teamDataCentres,
+    image: img.newsFmDayTeam,
     content: "While AI algorithms and IoT sensors analyze millions of facility telemetry data points, the frontline engineering and hygiene team remains the true operational heartbeat of every complex estate."
   },
   {
@@ -96,7 +93,7 @@ export const newsData = [
     date: "13 May, 2026",
     readTime: "4 min read",
     author: "NEXAAGEN Team",
-    image: worldFmDayImg,
+    image: img.newsEvolve,
     content: "On World FM Day 2026, NEXAAGEN celebrates the dedication, skill, and vigilance of our colleagues who ensure hospitals remain sterile, airports operate on schedule, and corporate headquarters provide magnetic workplace experiences."
   },
   {
@@ -126,7 +123,7 @@ export const newsData = [
     date: "01 Feb, 2026",
     readTime: "4 min read",
     author: "Javed Qureshi",
-    image: img.safetyAudit,
+    image: img.newsDcResilience,
     content: "The STOP campaign reinforces a simple yet life-saving principle: every colleague has the unequivocal authority and duty to halt any work deemed unsafe."
   },
   {
@@ -141,7 +138,7 @@ export const newsData = [
     date: "02 Dec, 2025",
     readTime: "5 min read",
     author: "NEXAAGEN Team",
-    image: img.controlRoom,
+    image: img.newsDcEnergy,
     content: "Integrated Facilities Management ensures mechanical cooling, emergency generators, fire suppression, and physical security operate synchronously with zero downtime."
   },
   {
@@ -156,7 +153,7 @@ export const newsData = [
     date: "15 Nov, 2025",
     readTime: "5 min read",
     author: "NEXAAGEN Team",
-    image: img.serverAisle,
+    image: img.newsIsoStandards,
     content: "India's fast-growing data centre sector demands innovative chiller containment, free-cooling optimization, and power factor engineering to lower PUE below 1.25."
   },
   {
@@ -171,7 +168,7 @@ export const newsData = [
     date: "12 Nov, 2025",
     readTime: "4 min read",
     author: "NEXAAGEN Team",
-    image: img.documentReview,
+    image: img.newsComplianceNotes,
     content: "ISO standards form the backbone of audited quality, environmental compliance, information security, and worker occupational health across critical infrastructure."
   },
 
@@ -190,7 +187,7 @@ export const newsData = [
     date: "11 Nov, 2025",
     readTime: "6 min read",
     author: "NEXAAGEN Team",
-    image: img.solarEngineers,
+    image: img.newsWasteBales,
     content: "Unified FM contracts empower multinational occupiers to execute measurable Net Zero transitions with continuous carbon tracking and real-time utility telemetry."
   },
   {
@@ -220,7 +217,7 @@ export const newsData = [
     date: "13 Oct, 2025",
     readTime: "5 min read",
     author: "Girish A Sharmaa",
-    image: img.conferenceHall,
+    image: img.newsAuditReady,
     content: "Discover key takeaways on high-density liquid cooling, direct-to-chip heat extraction, and autonomous cleaning protocols for Indian mission-critical estates."
   },
   {
@@ -235,7 +232,7 @@ export const newsData = [
     date: "19 Sep, 2025",
     readTime: "4 min read",
     author: "NEXAAGEN Team",
-    image: img.smartFactory,
+    image: img.newsItiPartner,
     content: "Facilities management in Indian automotive manufacturing hubs keeps robotic assembly lines and paint shops pristine, minimizing micro-particulate defects."
   },
   {
@@ -250,7 +247,7 @@ export const newsData = [
     date: "09 Sep, 2025",
     readTime: "4 min read",
     author: "NEXAAGEN Team",
-    image: img.apprentices,
+    image: img.newsDataLedFm,
     content: "NEXAAGEN India signs MoU with Don Bosco ITI to provide specialized technical training, apprenticeships, and employment tracks for mission-critical data centre technicians."
   },
   {
@@ -265,7 +262,7 @@ export const newsData = [
     date: "07 Aug, 2025",
     readTime: "5 min read",
     author: "NEXAAGEN Team",
-    image: img.factoryEngineer,
+    image: img.newsSmartWorkspace,
     content: "Data-led facilities management in Indian manufacturing facilities converts telemetry into preventative actions, lowering unplanned motor outages by up to 34%."
   },
   {
@@ -280,7 +277,7 @@ export const newsData = [
     date: "07 Jul, 2025",
     readTime: "4 min read",
     author: "NEXAAGEN Team",
-    image: img.openOffice,
+    image: img.newsConductPrinciples,
     content: "Integrated Facility Management for modern corporate headquarters merges acoustic zoning, biophilic design, and concierge services to create magnetic workplaces."
   },
   {
@@ -295,7 +292,7 @@ export const newsData = [
     date: "30 Jun, 2025",
     readTime: "5 min read",
     author: "NEXAAGEN Team",
-    image: img.documentReview,
+    image: img.newsIso50001,
     content: "Compliance in Indian manufacturing environments requires daily toolbox talks, certified PPE standards, and zero-tolerance electrical isolation protocols."
   },
   {
@@ -310,7 +307,7 @@ export const newsData = [
     date: "19 Jun, 2025",
     readTime: "3 min read",
     author: "NEXAAGEN Team",
-    image: img.solarPanels,
+    image: img.newsSolarField,
     content: "Through ISO 50001 Energy Management compliance, NEXAAGEN helps clients achieve audited energy conservation and greenhouse gas emission monitoring."
   },
 
@@ -329,7 +326,7 @@ export const newsData = [
     date: "27 May, 2025",
     readTime: "5 min read",
     author: "NEXAAGEN Team",
-    image: img.airportArrivals,
+    image: img.newsAiDc,
     content: "Explore insights from Airport Show Dubai on automated boarding gates, passenger baggage robotics, and sustainable airfield maintenance."
   },
   {
@@ -344,7 +341,7 @@ export const newsData = [
     date: "22 May, 2025",
     readTime: "5 min read",
     author: "NEXAAGEN Team",
-    image: img.serverRacks,
+    image: img.newsUnifiedMep,
     content: "With the growth of AI in Data Centres, continuous power demand and liquid cooling management require real-time AI telemetry and precision mechanical oversight."
   },
   {
@@ -359,7 +356,7 @@ export const newsData = [
     date: "15 Apr, 2024",
     readTime: "4 min read",
     author: "NEXAAGEN Team",
-    image: img.plantEngineers,
+    image: img.newsListening,
     content: "Specialist mechanical and electrical engineering provider Arthur McKay completes full integration into NEXAAGEN Group, unifying technical capabilities."
   },
   {

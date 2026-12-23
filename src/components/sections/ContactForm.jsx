@@ -17,7 +17,7 @@ import { sectorsData } from '../../data/sectorsData';
 import { servicesData } from '../../data/servicesData';
 import { companyData } from '../../data/companyData';
 import ContactNumbers from '../common/ContactNumbers';
-import hqOperationsImg from '../../assets/sectors/esg-governance-architecture.jpg';
+import { img } from '../../data/imageLibrary';
 
 export default function ContactForm({
   title = "Request Trained Workforce & Facility Teams",
@@ -467,7 +467,7 @@ export default function ContactForm({
           <div className="lg:col-span-5 flex flex-col justify-between gap-4">
             <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg flex-1 min-h-[170px] group">
               <img
-                src={hqOperationsImg}
+                src={img.hqGlassBuilding}
                 alt="NEXAAGEN corporate operations and enterprise advisory"
                 className="absolute inset-0 w-full h-full object-cover card-img-zoom"
                 loading="lazy"

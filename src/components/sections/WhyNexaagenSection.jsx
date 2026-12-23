@@ -9,8 +9,7 @@ import {
   ArrowRight,
 } from 'lucide-react';
 
-import campusImg from '../../assets/workforce/workforce-education.jpg';
-import onSiteImg from '../../assets/hero/hero-slide-5.jpg';
+import { img } from '../../data/imageLibrary';
 
 const trustPillars = [
   {
@@ -54,7 +53,7 @@ export default function WhyNexaagenSection() {
           <div className="relative pt-4 pl-4 pb-8 sm:pb-10 pr-6 sm:pr-12">
             <div className="relative z-10 rounded-3xl overflow-hidden aspect-[4/3] lg:aspect-[5/4] shadow-[0_30px_60px_-30px_rgba(30,27,75,0.45)]">
               <img
-                src={campusImg}
+                src={img.whyCampus}
                 alt="Nexaagen recruits on a partner institution campus"
                 loading="lazy"
                 decoding="async"
@@ -66,7 +65,7 @@ export default function WhyNexaagenSection() {
             <div className="absolute z-20 right-0 bottom-0 w-[46%] rounded-2xl overflow-hidden border-4 border-white shadow-[0_24px_50px_-20px_rgba(30,27,75,0.55)]">
               <div className="relative aspect-[4/3]">
                 <img
-                  src={onSiteImg}
+                  src={img.whyOnSiteTech}
                   alt="Trained technicians working on an industrial site"
                   loading="lazy"
                   decoding="async"

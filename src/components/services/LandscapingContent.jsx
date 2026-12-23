@@ -34,14 +34,14 @@ export default function LandscapingContent({ service }) {
       id: 'corporate-parks',
       tag: 'Public Sector & Heritage',
       title: "Driving sustainability goals to enhance India's corporate park greenery & natural heritage",
-      image: img.gardenPath,
+      image: img.landscapePublicLawn,
       summary: 'Maintaining large corporate campus green spaces, integrating biodiversity planting, and establishing closed-loop composting cycles.'
     },
     {
       id: 'hospital-food',
       tag: 'Catering',
       title: 'Hospital food transformation that\'s having a positive environmental impact in Hyderabad',
-      image: img.communityGarden,
+      image: img.landscapeCatering,
       summary: 'Sustainable on-site herb gardens, community sensory allotments, and nutrient-rich organic waste recovery.'
     },
     {
@@ -143,7 +143,7 @@ export default function LandscapingContent({ service }) {
             <div className="lg:col-span-5">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100 aspect-[4/3] max-w-md mx-auto group">
                 <img
-                  src={img.planting}
+                  src={img.landscapePlanting}
                   alt="Gloved hands planting a seedling"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
                 />
@@ -386,7 +386,7 @@ export default function LandscapingContent({ service }) {
             <div className="lg:col-span-5">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100 aspect-[4/3] max-w-md mx-auto group">
                 <img
-                  src={img.teamEducation}
+                  src={img.landscapeLeader}
                   alt="NEXAAGEN Landscaping Operations Leader"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
                 />
@@ -406,7 +406,7 @@ export default function LandscapingContent({ service }) {
             <div className="lg:col-span-5">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100 aspect-[4/3] max-w-md mx-auto group">
                 <img
-                  src={img.groundsMower}
+                  src={img.landscapeRideOn}
                   alt="NEXAAGEN Landscaping Operator on Commercial Ride-on Mower"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />

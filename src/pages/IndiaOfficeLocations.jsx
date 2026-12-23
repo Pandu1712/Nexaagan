@@ -5,7 +5,7 @@ import { companyData } from '../data/companyData';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
 import PageHero from '../components/layout/PageHero';
 import ContactNumbers from '../components/common/ContactNumbers';
-import workplace from '../assets/sectors/sector-commercial.jpg';
+import { img } from '../data/imageLibrary';
 
 const { operatingLocations, headquarters } = companyData;
 
@@ -25,8 +25,8 @@ export default function IndiaOfficeLocations() {
         title="Pan-India Presence"
         badge={`${operatingLocations.length} operating cities`}
         description="Our teams deliver facility management services across India. Our Hyderabad head office coordinates enquiries for all operating locations."
-        image={workplace}
-        imageAlt="Commercial workplace"
+        image={img.indiaSkyline}
+        imageAlt="City skyline with residential and commercial buildings in India"
       />
       <section className="container-custom py-9">
         <div className="mb-6 flex flex-wrap items-center justify-between gap-4">

@@ -4,7 +4,7 @@ import { ArrowRight, MapPin } from 'lucide-react';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
 import PageHero from '../components/layout/PageHero';
 import { companyData } from '../data/companyData';
-import careersHero from '../assets/sectors/commercial-receptionist.jpg';
+import { img } from '../data/imageLibrary';
 
 const roles = [
   ['Housekeeping and hygiene', 'Keep workplaces and patient areas clean, follow hygiene procedures and restock supplies.'],
@@ -97,8 +97,8 @@ Availability:
         badge="Pan-India careers"
         title={title}
         description="Help hospitals, factories and offices run smoothly with NEXAAGEN’s facility management teams."
-        image={careersHero}
-        imageAlt="Front office professional at a reception desk"
+        image={img.careersHero}
+        imageAlt="NEXAAGEN colleagues in a team meeting"
         primaryCta={{ text: 'Explore roles', url: '#roles', isAnchor: true }}
         secondaryCta={{ text: 'Choose a location', url: '#locations', isAnchor: true }}
       />

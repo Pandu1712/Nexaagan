@@ -12,7 +12,6 @@ import {
   Sparkles
 } from 'lucide-react';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
-import qhseSafetyAuditImg from '../assets/qhse/qhse-safety-audit.jpg';
 import hvacEngineersImg from '../assets/hero/hero-slide-5.jpg';
 
 export default function QHSE() {
@@ -32,7 +31,7 @@ export default function QHSE() {
           <div className="lg:col-span-6">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100">
               <img 
-                src={qhseSafetyAuditImg} 
+                src={img.qhseAuditHero} 
                 alt="NEXAAGEN QHSE Specialist Conducting Facility Safety Audit" 
                 className="w-full h-full object-cover object-top"
               />
@@ -195,7 +194,7 @@ export default function QHSE() {
           <div className="lg:col-span-5">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100">
               <img 
-                src={img.solarEngineers} 
+                src={img.qhseSolarInstall} 
                 alt="NEXAAGEN Commitment to Environmental Sustainability & Solar Energy" 
                 className="w-full h-full object-cover object-center"
               />

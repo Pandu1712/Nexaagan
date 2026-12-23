@@ -2,7 +2,7 @@ import React from 'react';
 import { FileText, Calendar, AlertCircle } from 'lucide-react';
 import { termsConditionsData } from '../data/legalData';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
-import termsHeroImg from '../assets/sectors/esg-governance-architecture.jpg';
+import { img } from '../data/imageLibrary';
 
 export default function TermsConditions() {
   return (
@@ -13,7 +13,7 @@ export default function TermsConditions() {
         <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden min-h-[220px] sm:min-h-[250px] flex items-center p-4 sm:p-6 shadow-lg bg-[#3B0764]">
           <div className="absolute inset-0 z-0">
             <img
-              src={termsHeroImg}
+              src={img.termsDocs}
               alt="NEXAAGEN Terms and Conditions"
               className="w-full h-full object-cover object-center"
             />

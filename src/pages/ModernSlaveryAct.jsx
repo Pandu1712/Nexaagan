@@ -11,7 +11,7 @@ import {
   ExternalLink
 } from 'lucide-react';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
-import slaveryHeroImg from '../assets/qhse/qhse-safety-audit.jpg';
+import { img } from '../data/imageLibrary';
 
 export default function ModernSlaveryAct() {
   return (
@@ -29,7 +29,7 @@ export default function ModernSlaveryAct() {
         <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden min-h-[240px] sm:min-h-[280px] flex items-center p-4 sm:p-6 shadow-lg bg-[#3B0764]">
           <div className="absolute inset-0 z-0">
             <img
-              src={slaveryHeroImg}
+              src={img.modernSlaveryHero}
               alt="NEXAAGEN Modern Slavery Statement"
               className="w-full h-full object-cover object-center"
             />

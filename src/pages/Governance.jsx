@@ -20,7 +20,6 @@ import {
 } from 'lucide-react';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
 import { newsData } from '../data/newsData';
-import esgGovernanceImg from '../assets/sectors/esg-governance-architecture.jpg';
 
 export default function Governance() {
   const [showCodeModal, setShowCodeModal] = useState(false);
@@ -44,7 +43,7 @@ export default function Governance() {
           {/* Background Image */}
           <div className="absolute inset-0 z-0">
             <img
-              src={esgGovernanceImg}
+              src={img.govGlassTower}
               alt="NEXAAGEN Corporate Governance & Architectural Integrity"
               className="w-full h-full object-cover object-center"
             />
@@ -403,7 +402,7 @@ export default function Governance() {
           {/* Background: Corporate governance architecture */}
           <div className="absolute inset-0 z-0">
             <img
-              src={esgGovernanceImg}
+              src={img.govSigning}
               alt="NEXAAGEN Corporate Governance & Compliance Architecture"
               className="w-full h-full object-cover object-center"
             />

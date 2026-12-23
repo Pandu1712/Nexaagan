@@ -33,6 +33,8 @@ export const companyData = {
   operatingLocations,
   // Single source of truth for contact details — every page reads from here.
   // Street address intentionally removed until the new office address is confirmed.
+  // Colleague count shown across the site (client-confirmed: 150+).
+  colleagueCount: "150+",
   headquarters: {
     city: "Hyderabad",
     country: "India",

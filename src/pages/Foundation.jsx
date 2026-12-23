@@ -23,6 +23,7 @@ import {
   X
 } from 'lucide-react';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
+import { companyData } from '../data/companyData';
 
 export default function Foundation() {
   const location = useLocation();
@@ -161,7 +162,7 @@ export default function Foundation() {
 
             <div className="space-y-3.5 text-slate-600 text-xs sm:text-sm lg:text-[15px] leading-relaxed font-normal">
               <p>
-                NEXAAGEN India established its community foundation initiatives to support local neighbourhoods through volunteer work, skilling programmes, and essential equipment donations.
+                NEXAAGEN India, with {companyData.colleagueCount} colleagues, established its community foundation initiatives to support local neighbourhoods through volunteer work, skilling programmes, and essential equipment donations.
               </p>
 
               <p>

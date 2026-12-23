@@ -20,6 +20,7 @@ import {
 } from 'lucide-react';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
 import { newsData } from '../data/newsData';
+import { companyData } from '../data/companyData';
 
 export default function Governance() {
   const [showCodeModal, setShowCodeModal] = useState(false);
@@ -271,7 +272,7 @@ export default function Governance() {
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/40 via-transparent to-transparent" />
               <div className="absolute bottom-6 left-6 right-6 p-4 rounded-2xl bg-white/95 backdrop-blur-md shadow-lg border border-white/80">
                 <span className="text-xs font-bold text-slate-800">
-                  Consistent safety expectations across India.
+                  Consistent safety expectations for our {companyData.colleagueCount} colleagues across India.
                 </span>
               </div>
             </div>
@@ -456,7 +457,7 @@ export default function Governance() {
 
             <div className="space-y-4 text-sm text-slate-600 leading-relaxed">
               <p>
-                The NEXAAGEN Pan-India Code of Conduct establishes the foundational expectations for all colleagues, contractors, board members, and business partners.
+                The NEXAAGEN Pan-India Code of Conduct establishes the foundational expectations for all {companyData.colleagueCount} colleagues, contractors, board members, and business partners.
               </p>
               <h4 className="font-bold text-slate-900">Key Pillars of our Code:</h4>
               <ul className="space-y-2 list-disc pl-5">

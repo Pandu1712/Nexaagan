@@ -28,7 +28,7 @@ export default function OurBrands() {
 
         <section className="py-10">
           <h2 className="font-heading text-2xl font-bold text-[#3B0764]">Pan-India operations</h2>
-          <p className="mt-2 text-slate-600">NEXAAGEN serves {companyData.operatingLocations.length} cities under the same brand. Contact us to confirm the services available at your site.</p>
+          <p className="mt-2 text-slate-600">NEXAAGEN&apos;s {companyData.colleagueCount} colleagues serve {companyData.operatingLocations.length} cities under the same brand. Contact us to confirm the services available at your site.</p>
           <div className="mt-6 grid gap-5 md:grid-cols-3">
             {regions.map(region => (
               <div key={region} className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">

@@ -18,6 +18,7 @@ import Breadcrumbs from '../components/layout/Breadcrumbs';
 import esgSolarImg from '../assets/esg/esg-solar-installation.jpg';
 import { img } from '../data/imageLibrary';
 import gardenImg from '../assets/sectors/education-garden-sustainable.jpg';
+import { companyData } from '../data/companyData';
 
 const netZeroScopes = [
   {
@@ -104,7 +105,7 @@ export default function Environmental() {
             </h1>
 
             <p className="text-xs sm:text-sm text-[#4C2A69] leading-relaxed font-normal">
-              Across India, our teams prioritise energy efficiency, waste reduction, and safer chemistry into every facility we manage.
+              Across India, our {companyData.colleagueCount} colleagues prioritise energy efficiency, waste reduction and safer chemistry in every facility we manage.
             </p>
 
             <div className="pt-1 flex flex-wrap gap-2.5">

@@ -70,7 +70,7 @@ export default function Social() {
             </h1>
 
             <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
-              Our teams support local employment, workplace inclusion and community projects across India.
+              With {companyData.colleagueCount} colleagues, our teams support local employment, workplace inclusion and community projects across India.
             </p>
 
             <div className="pt-1 flex flex-wrap gap-2.5">

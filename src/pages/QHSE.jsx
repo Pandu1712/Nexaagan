@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 import Breadcrumbs from '../components/layout/Breadcrumbs';
 import hvacEngineersImg from '../assets/hero/hero-slide-5.jpg';
+import { companyData } from '../data/companyData';
 
 export default function QHSE() {
   return (
@@ -121,7 +122,7 @@ export default function QHSE() {
             </h2>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-              Our teams across India share responsibility for identifying hazards and reporting unsafe conditions.
+              Our {companyData.colleagueCount} colleagues across India share responsibility for identifying hazards and reporting unsafe conditions.
             </p>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">

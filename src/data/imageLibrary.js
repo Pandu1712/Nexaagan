@@ -354,7 +354,6 @@ export const img = {
   dcShiftHandover: unsplash('1758691736407-02406d18df6c'),
   passengerCare: unsplash('1534483650102-4796c5e8f822'),
   studentSupport: unsplash('1758270704226-db897b180243'),
-  pharmaDocumentation: unsplash('1664382953481-141e97ad9825'),
   residentialTrainingPartners: unsplash('1646579886135-068c73800308'),
   residentComms: unsplash('1666101043509-e9b60b6698d3'),
   hospitalFmHero: unsplash('1516841273335-e39b37888115'),

@@ -1,3 +1,4 @@
+import pharmaHandoverImg from '../assets/pharma/pharma-documentation-handover.jpg';
 import industrialHousekeeping from '../assets/industry/industrial.webp';
 import campusCanteen from '../assets/industry/canteen.webp';
 import banquetService from '../assets/industry/banquet.webp';
@@ -646,7 +647,7 @@ export const SECTOR_PAGE_MODELS = {
     trainingCards: [
       { title: 'Site procedures and hygiene', image: img.siteHygieneTraining },
       { title: 'Equipment maintenance', image: img.pharmaEquipMaint },
-      { title: 'Documentation and handovers', image: img.pharmaDocumentation },
+      { title: 'Documentation and handovers', image: pharmaHandoverImg },
     ],
   },
   'residential-gated-communities': {

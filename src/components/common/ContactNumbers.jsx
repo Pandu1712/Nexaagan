@@ -22,11 +22,19 @@ export default function ContactNumbers({
   iconClassName = 'w-3.5 h-3.5',
   labelClassName = 'opacity-80',
   showLabels = true,
+  iconWrapClassName,
+  groupClassName = 'gap-x-1.5',
 }) {
+  const icon = (Icon) =>
+    iconWrapClassName ? (
+      <span className={iconWrapClassName} aria-hidden="true"><Icon className={iconClassName} /></span>
+    ) : (
+      <Icon className={iconClassName} aria-hidden="true" />
+    );
   return (
     <div className={className}>
-      <span className="inline-flex flex-wrap items-center gap-x-1.5 gap-y-0.5">
-        <Phone className={iconClassName} aria-hidden="true" />
+      <span className={`inline-flex flex-wrap items-center gap-y-0.5 ${groupClassName}`}>
+        {icon(Phone)}
         {showLabels && <span className={labelClassName}>Call / WhatsApp:</span>}
         <a href={telHref(hq.phone)} className={linkClassName} aria-label={`Call ${hq.phone}`}>
           {hq.phone}
@@ -43,8 +51,8 @@ export default function ContactNumbers({
         </a>
       </span>
       {hq.landline && (
-        <span className="inline-flex items-center gap-x-1.5">
-          <Phone className={iconClassName} aria-hidden="true" />
+        <span className={`inline-flex items-center ${groupClassName}`}>
+          {icon(Phone)}
           {showLabels && <span className={labelClassName}>Landline:</span>}
           <a href={telHref(hq.landline)} className={linkClassName}>
             {hq.landline}

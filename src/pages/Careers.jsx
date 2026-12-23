@@ -17,7 +17,7 @@ export default function Careers({ locationFirst = false }) {
   const [role, setRole] = useState(roles[0][0]);
   const [city, setCity] = useState('');
   const email = companyData.headquarters.careersEmail;
-  const title = locationFirst ? 'Career Location' : 'Careers at NEXAAGEN';
+  const title = locationFirst ? 'Career' : 'Careers at NEXAAGEN';
   const preference = city.trim() || 'Anywhere in India';
   const subject = encodeURIComponent(`Career enquiry - ${role} - ${preference}`);
   const body = encodeURIComponent(`Hello NEXAAGEN,
@@ -92,7 +92,7 @@ Availability:
 
   return (
     <>
-      <Breadcrumbs items={locationFirst ? [{ label: 'Careers', link: '/careers' }, { label: title }] : [{ label: 'Careers' }]} />
+      <Breadcrumbs items={[{ label: title === 'Career' ? 'Career' : 'Careers' }]} />
       <PageHero
         badge="Pan-India careers"
         title={title}

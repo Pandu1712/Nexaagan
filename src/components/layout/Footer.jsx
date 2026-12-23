@@ -180,7 +180,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link to="/career-location" className="hover:text-[#E5C158] transition-colors">
-                  Career Location
+                  Career
                 </Link>
               </li>
               <li>

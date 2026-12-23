@@ -560,7 +560,7 @@ export default function Navbar({ showTopBar = true }) {
                   onClick={() => setActiveDropdown(null)}
                   className={navItemClass}
                 >
-                  Career Location
+                  Career
                 </NavLink>
 
                 {/* About Us Dropdown */}
@@ -976,7 +976,7 @@ export default function Navbar({ showTopBar = true }) {
                     onClick={() => setMobileMenuOpen(false)}
                     className={({ isActive }) => `block px-3 py-2.5 text-base font-semibold ${isActive ? 'text-brand-orange' : 'text-brand-navy'}`}
                   >
-                    Career Location
+                    Career
                   </NavLink>
 
                   {/* About Us Submenu */}

@@ -427,6 +427,5 @@ export const img = {
   socialWorkforce: unsplash('1651471239744-5ed82795d6a3'),
   visionCctv: unsplash('1618482914248-29272d021005'),
   visionHealthcareFood: unsplash('1771574207826-02f0d845e3a7'),
-  eduClassroomStudents: unsplash('1629306262232-1f854b4b0b13'),
   eduClassroomHero: unsplash('1722573783625-eceb04251036'),
 };

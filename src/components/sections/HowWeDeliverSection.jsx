@@ -91,7 +91,7 @@ export default function HowWeDeliverSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: false, amount: 0.25 }}
           transition={{ duration: 0.5, ease: 'easeOut' }}
-          className="space-y-2.5 max-w-4xl"
+          className="space-y-2.5"
         >
           <span className="inline-flex items-center px-3.5 py-1 rounded-full text-[11px] font-bold uppercase tracking-widest bg-gradient-to-r from-[#F3E2B8] to-[#D4AF37] text-[#240046]">
             Standardised Operating Cycle

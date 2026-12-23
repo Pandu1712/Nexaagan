@@ -192,7 +192,7 @@ export default function Technology() {
       {/* 3. DIGITAL FACILITY MANAGEMENT */}
       <section className="w-full py-10 sm:py-12 bg-[#FAF5EB]">
         <div className="container-custom space-y-6">
-          <div className="text-left max-w-3xl space-y-1.5">
+          <div className="text-left space-y-1.5">
             <div className="flex items-center gap-2.5">
               <span className="h-px w-6 bg-[#D4AF37]" />
               <span className="text-[11px] font-bold uppercase tracking-widest text-[#3B0764]">
@@ -348,7 +348,7 @@ export default function Technology() {
       {/* 6. DATA & REPORTING */}
       <section className="w-full py-10 sm:py-12 bg-white">
         <div className="container-custom space-y-6">
-          <div className="text-left max-w-3xl space-y-1.5">
+          <div className="text-left space-y-1.5">
             <div className="flex items-center gap-2.5">
               <span className="h-px w-6 bg-[#D4AF37]" />
               <span className="text-[11px] font-bold uppercase tracking-widest text-[#3B0764]">

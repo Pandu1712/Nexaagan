@@ -44,7 +44,7 @@ export default function NexaagenAtAGlance() {
           transition={{ duration: 0.5, ease: 'easeOut' }}
           className="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-7 sm:mb-9"
         >
-          <div className="space-y-2 max-w-3xl">
+          <div className="space-y-2">
             <span className="inline-flex items-center px-3.5 py-1 rounded-full text-[11px] font-bold uppercase tracking-widest bg-[#F5E7C6] text-[#3B0764]">
               Executive Snapshot
             </span>

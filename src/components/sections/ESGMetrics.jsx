@@ -5,7 +5,7 @@ export default function ESGMetrics() {
   return (
     <section id="esg-metrics" className="container-custom scroll-mt-32 py-9">
       <h2 className="font-heading text-2xl font-bold text-[#3B0764]">How we plan to measure ESG performance</h2>
-      <p className="my-4 max-w-4xl text-sm leading-relaxed text-slate-700">
+      <p className="my-4 text-sm leading-relaxed text-slate-700">
         NEXAAGEN operates in {companyData.operatingLocations.length} Indian cities. Our proposed annual reporting covers operations under our control. We will identify the reporting period, sites included, estimates and gaps, and report client savings separately.
       </p>
       <p className="mb-5 rounded-xl bg-[#FDF8EC] p-4 text-sm text-[#3B0764]">

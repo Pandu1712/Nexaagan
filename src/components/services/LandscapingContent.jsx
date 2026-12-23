@@ -274,7 +274,7 @@ export default function LandscapingContent({ service }) {
       {/* ============================================================== */}
       <section className="section-padding bg-transparent">
         <div className="container-custom">
-          <div className="max-w-3xl text-left mb-12">
+          <div className="text-left mb-12">
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
               NEXAAGEN Customer Stories
             </h2>
@@ -471,7 +471,7 @@ export default function LandscapingContent({ service }) {
       {/* ============================================================== */}
       <section className="py-4 sm:py-6 bg-transparent">
         <div className="container-custom">
-          <div className="max-w-3xl text-left mb-5 sm:mb-6">
+          <div className="text-left mb-5 sm:mb-6">
             <h3 className="text-xl sm:text-2xl font-heading font-bold text-brand-navy tracking-tight">
               Accreditations & Certifications
             </h3>

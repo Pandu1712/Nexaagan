@@ -28,7 +28,7 @@ export default function LeadershipTeams() {
         </ul>
         <div className="mt-10 rounded-2xl bg-[#FDF8EC] p-6 sm:p-8">
           <h2 className="font-heading text-2xl font-bold text-[#3B0764]">How our teams manage facilities across India</h2>
-          <p className="mt-3 max-w-3xl leading-relaxed text-slate-700">
+          <p className="mt-3 leading-relaxed text-slate-700">
             Our facility managers work with clients to plan cleaning schedules, preventive maintenance and safety checks. Engineering teams help site managers resolve equipment issues and plan repairs around the needs of each facility.
           </p>
         </div>

@@ -100,7 +100,7 @@ export default function WorkforcePipelineSection() {
           transition={{ duration: 0.5, ease: 'easeOut' }}
           className="flex flex-col lg:flex-row lg:items-end justify-between gap-4"
         >
-          <div className="space-y-2 max-w-3xl">
+          <div className="space-y-2">
             <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-[11px] font-bold uppercase tracking-widest bg-[#F5E7C6] text-[#3B0764]">
               <Sparkles className="w-3.5 h-3.5 text-[#C59B27]" />
               <span>How We Deliver Ready Talent</span>

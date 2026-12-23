@@ -87,7 +87,7 @@ export default function WhyNexaagenSection() {
             <h2 className="mt-3 text-3xl sm:text-4xl font-heading font-bold text-[#1E1B4B] tracking-tight leading-tight">
               Your Trusted <span className="text-[#A8771F]">Workforce Partner</span>
             </h2>
-            <p className="!text-left mt-4 max-w-xl text-sm sm:text-base text-slate-600 leading-relaxed">
+            <p className="!text-left mt-4 text-sm sm:text-base text-slate-600 leading-relaxed">
               Every person we deploy is sourced, screened, trained and supported through one accountable process.
             </p>
 

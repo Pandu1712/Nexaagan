@@ -34,7 +34,7 @@ export default function HistoryVisionMetrics() {
           transition={{ duration: 0.5, ease: 'easeOut' }}
           className="flex flex-col lg:flex-row lg:items-end justify-between gap-5 mb-8 sm:mb-10"
         >
-          <div className="space-y-2.5 max-w-3xl">
+          <div className="space-y-2.5">
             <span className="inline-flex items-center px-3.5 py-1 rounded-full text-[11px] font-bold uppercase tracking-widest bg-gradient-to-r from-[#F3E2B8] to-[#D4AF37] text-[#240046]">
               Heritage &amp; Enterprise Scale
             </span>

@@ -189,7 +189,7 @@ export default function Services() {
       {/* 2. OUR SERVICE PORTFOLIO (4-COLUMN PHOTO CARDS GRID) */}
       <section className="w-full py-8 sm:py-10 bg-white">
         <div className="container-custom space-y-7">
-          <div className="text-left max-w-3xl space-y-1.5">
+          <div className="text-left space-y-1.5">
             <div className="flex items-center gap-2.5">
               <span className="h-px w-6 bg-[#D4AF37]" />
               <span className="text-[11px] font-bold uppercase tracking-widest text-[#3B0764]">

@@ -116,7 +116,7 @@ export default function TalentSourcingSection() {
     >
       <div className="container-custom space-y-7 sm:space-y-9">
         {/* Left-Aligned Header */}
-        <div className="text-left max-w-3xl space-y-2.5">
+        <div className="text-left space-y-2.5">
           <div className="flex items-center gap-2.5">
             <span className="h-px w-6 bg-[#D4AF37]" />
             <span className="text-[11px] font-bold uppercase tracking-widest text-[#3B0764] inline-flex items-center gap-1.5">

@@ -59,7 +59,7 @@ export default function NewsDetail() {
             {article.title}
           </h1>
 
-          <p className="text-slate-200 text-sm sm:text-base leading-relaxed font-normal max-w-4xl">
+          <p className="text-slate-200 text-sm sm:text-base leading-relaxed font-normal">
             {article.excerpt}
           </p>
         </div>

@@ -75,7 +75,7 @@ export default function DataCentreAccreditations() {
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight whitespace-normal break-words xl:whitespace-nowrap">
             Proven, Trusted, Accredited
           </h2>
-          <p className="text-slate-600 text-xs sm:text-sm lg:text-base font-normal leading-relaxed max-w-4xl">
+          <p className="text-slate-600 text-xs sm:text-sm lg:text-base font-normal leading-relaxed">
             Our teams follow site procedures and applicable Indian safety and operating requirements for data centres.
           </p>
         </div>

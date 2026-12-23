@@ -50,7 +50,7 @@ export default function BusinessModelSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: false, amount: 0.25 }}
           transition={{ duration: 0.5, ease: 'easeOut' }}
-          className="space-y-2.5 mb-8 sm:mb-10 max-w-4xl"
+          className="space-y-2.5 mb-8 sm:mb-10"
         >
           <span className="inline-flex items-center px-3.5 py-1 rounded-full text-[11px] font-bold uppercase tracking-widest bg-[#F5E7C6] text-[#3B0764]">
             Commercial Architecture

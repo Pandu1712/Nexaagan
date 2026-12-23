@@ -342,7 +342,7 @@ export default function AboutUs() {
       {/* SECTION 3 – OUR APPROACH */}
       <section className="w-full py-10 sm:py-12 bg-[#FAF8FC] overflow-hidden">
         <div className="container-custom space-y-7">
-          <div className="text-left max-w-3xl space-y-2">
+          <div className="text-left space-y-2">
             <div className="flex items-center gap-2.5">
               <span className="h-px w-6 bg-[#D4AF37]" />
               <span className="text-[11px] font-bold uppercase tracking-widest text-[#3B0764]">
@@ -418,7 +418,7 @@ export default function AboutUs() {
       {/* SECTION 5 – OUR CORE VALUES */}
       <section className="w-full py-10 sm:py-12 bg-[#FAF8FC]">
         <div className="container-custom space-y-7">
-          <div className="text-left max-w-3xl space-y-1.5">
+          <div className="text-left space-y-1.5">
             <div className="flex items-center gap-2.5">
               <span className="h-px w-6 bg-[#D4AF37]" />
               <span className="text-[11px] font-bold uppercase tracking-widest text-[#3B0764]">
@@ -459,7 +459,7 @@ export default function AboutUs() {
       {/* SECTION 6 – OUR WORKFORCE & LEADERSHIP TEAM */}
       <section className="w-full py-10 sm:py-12 bg-white space-y-10">
         <div className="container-custom space-y-6">
-          <div className="text-left max-w-3xl space-y-2">
+          <div className="text-left space-y-2">
             <div className="flex items-center gap-2.5">
               <span className="h-px w-6 bg-[#D4AF37]" />
               <span className="text-[11px] font-bold uppercase tracking-widest text-[#3B0764]">

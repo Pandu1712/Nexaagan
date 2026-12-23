@@ -55,7 +55,7 @@ export default function IndiaOfficeLocations() {
         <div className="mt-8 grid gap-6 rounded-3xl bg-[#240046] p-7 text-white md:grid-cols-2">
           <div>
             <h2 className="font-heading text-2xl font-bold">Hyderabad head office</h2>
-            <p className="my-3 max-w-md">{headquarters.city}, {headquarters.country}</p>
+            <p className="my-3 max-w-md">{headquarters.fullAddress}</p>
           </div>
           <div className="flex flex-col items-start gap-3">
             <h3 className="text-lg font-bold">Enquiries for all cities</h3>

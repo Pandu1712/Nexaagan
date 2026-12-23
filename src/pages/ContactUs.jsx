@@ -13,6 +13,14 @@ export default function ContactUs() {
   const hq = companyData.headquarters;
   const waHref = whatsappHref('Hello NEXAAGEN Team, I would like to discuss a workforce requirement.');
   const channels = [
+    {
+      icon: MapPin,
+      label: 'Head office',
+      value: hq.fullAddress,
+      note: 'Open in Google Maps for directions.',
+      href: hq.mapsUrl,
+      external: true,
+    },
     ...(hq.landline
       ? [{
           icon: Phone,
@@ -92,6 +100,10 @@ export default function ContactUs() {
                   <span className="text-[11px] font-bold uppercase tracking-widest text-[#E5C158]">Registered Headquarters</span>
                   <h3 className="mt-1 text-xl sm:text-2xl font-heading font-bold text-white">Hyderabad, India</h3>
                 </div>
+                <a href={hq.mapsUrl} target="_blank" rel="noopener noreferrer" className="flex items-start gap-2.5 text-sm text-white/90 hover:text-[#F3E2B8] transition-colors">
+                  <MapPin className="w-4 h-4 text-[#E5C158] flex-shrink-0 mt-0.5" />
+                  <span>{hq.fullAddress}</span>
+                </a>
                 <p className="flex items-center gap-2.5 text-sm text-white/80">
                   <Clock className="w-4 h-4 text-[#E5C158] flex-shrink-0" />
                   <span>Operations desk: 24 hours, 7 days a week</span>
@@ -143,7 +155,7 @@ export default function ContactUs() {
                     <span className="mt-1 block text-xs text-slate-500">{note}</span>
                   </span>
                   <span className="mt-auto inline-flex items-center gap-1 text-xs font-bold text-[#3B0764] group-hover:text-brand-orange transition-colors">
-                    {label === 'Workforce request' ? 'Open the form' : 'Contact now'}
+                    {label === 'Workforce request' ? 'Open the form' : label === 'Head office' ? 'Get directions' : 'Contact now'}
                     <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" />
                   </span>
                 </a>

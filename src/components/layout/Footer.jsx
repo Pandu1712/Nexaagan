@@ -71,12 +71,17 @@ export default function Footer() {
 
             {/* Glassmorphism Headquarters & Direct Contact Card */}
             <div className="rounded-2xl bg-white/10 backdrop-blur-md border border-white/15 p-3.5 sm:p-4 space-y-2.5 max-w-md">
-              <div className="flex items-start gap-2.5">
+              <a
+                href={companyData.headquarters.mapsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-start gap-2.5 group/addr"
+              >
                 <MapPin className="w-4 h-4 text-[#E5C158] flex-shrink-0 mt-0.5" />
-                <span className="text-xs text-slate-100 leading-snug">
-                  Head office: {companyData.headquarters.city}, {companyData.headquarters.country}
+                <span className="text-xs text-slate-100 leading-snug group-hover/addr:text-[#F3E2B8] transition-colors">
+                  <span className="font-semibold">Head office:</span> {companyData.headquarters.fullAddress}
                 </span>
-              </div>
+              </a>
 
               <div className="flex flex-col gap-y-1.5 pt-1 border-t border-white/10 text-xs">
                 <ContactNumbers

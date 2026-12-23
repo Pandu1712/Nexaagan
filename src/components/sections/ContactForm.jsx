@@ -507,9 +507,9 @@ export default function ContactForm({
                     <span className="text-[10px] uppercase tracking-widest font-bold text-[#F3E2B8] block mb-0.5">
                       Head Office
                     </span>
-                    <span className="font-semibold text-[#FDF8EC] leading-relaxed block">
-                      {companyData.headquarters.city}, {companyData.headquarters.country}
-                    </span>
+                    <a href={companyData.headquarters.mapsUrl} target="_blank" rel="noopener noreferrer" className="font-semibold text-[#FDF8EC] leading-relaxed block hover:text-[#F3E2B8]">
+                      {companyData.headquarters.fullAddress}
+                    </a>
                   </div>
                 </div>
 

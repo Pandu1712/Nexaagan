@@ -687,3 +687,13 @@ span.brand-word,
 .brand-word--light {
   background-image: linear-gradient(180deg, #D9AE3E 0%, #C59B27 45%, #9C6E14 100%);
 }
+
+/* Website launch celebration */
+@keyframes launch-congrats-pop {
+  0% { opacity: 0; transform: scale(0.4); }
+  12% { opacity: 1; transform: scale(1.08); }
+  20% { transform: scale(1); }
+  82% { opacity: 1; transform: scale(1); }
+  100% { opacity: 0; transform: scale(0.96); }
+}
+.launch-congrats { animation: launch-congrats-pop 5.2s ease-out forwards; }

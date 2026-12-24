@@ -20,6 +20,7 @@ import hotelRoomTurndownImg from '../assets/housekeeping/housekeeping-hotel-room
 import ppeCleanerImg from '../assets/housekeeping/housekeeping-commercial-cleaner.jpg';
 
 import workforceAviationImg from '../assets/workforce/workforce-aviation.jpg';
+import aviationEngineImg from '../assets/sectors/aviation-engine-maintenance.jpg';
 
 export const SHARED_TRAINING_CARDS = [
   {
@@ -375,7 +376,8 @@ export const SECTOR_PAGE_MODELS = {
     heroTitle: 'Aviation Sector',
     heroSubtitle:
       'Security-vetted terminal housekeeping, VIP lounge hospitality and airside technical support for airports.',
-    heroImage: img.aviationHero,
+    heroImage: aviationEngineImg,
+    heroImagePosition: 'center 75%',
     housekeepingImage: img.retailCleaning,
     trustPillars: [
       'Accredited Institute Sourcing',

@@ -417,8 +417,8 @@ export default function Governance() {
             <img
               loading="lazy"
               decoding="async"
-              src={img.govSigning}
-              alt="NEXAAGEN Corporate Governance & Compliance Architecture"
+              src={img.govQuoteBoardroom}
+              alt="Leadership team meeting in a modern boardroom"
               className="w-full h-full object-cover object-center"
             />
             <div className="absolute inset-0 bg-slate-950/40" />

@@ -20,7 +20,7 @@ public/assets/library/photo-<id>.jpg
 Photos in public/assets/library (Unsplash licence, free to use commercially, no attribution required):
 photo-1573167507387-6b4b98cb7c13.jpg | Unsplash licence | unsplash | https://unsplash.com/photos/1573167507387-6b4b98cb7c13
 photo-1576731753569-3e93a228048c.jpg | Unsplash licence | unsplash | https://unsplash.com/photos/1576731753569-3e93a228048c
-photo-1763729805496-b5dbf7f00c79.jpg | Unsplash licence | unsplash | https://unsplash.com/photos/1763729805496-b5dbf7f00c79
+photo-1769740333462-9a63bfa914bc.jpg | Unsplash licence | unsplash | https://unsplash.com/photos/1769740333462-9a63bfa914bc
 photo-1450101499163-c8848c66ca85.jpg | Unsplash licence | unsplash | https://unsplash.com/photos/1450101499163-c8848c66ca85
 photo-1564846824194-346b7871b855.jpg | Unsplash licence | unsplash | https://unsplash.com/photos/1564846824194-346b7871b855
 photo-1521791055366-0d553872125f.jpg | Unsplash licence | unsplash | https://unsplash.com/photos/1521791055366-0d553872125f

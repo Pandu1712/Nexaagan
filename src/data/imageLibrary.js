@@ -156,7 +156,7 @@ export const img = {
   // Unique, section-matched photos (Unsplash licence) so no image repeats across live pages.
   govBoardMeeting: unsplash('1573167507387-6b4b98cb7c13'),
   govGlassTower: unsplash('1576731753569-3e93a228048c'),
-  govSigning: unsplash('1763729805496-b5dbf7f00c79'),
+  govQuoteBoardroom: unsplash('1769740333462-9a63bfa914bc'),
   policyDocs: unsplash('1450101499163-c8848c66ca85'),
   privacyDocs: unsplash('1564846824194-346b7871b855'),
   termsDocs: unsplash('1521791055366-0d553872125f'),

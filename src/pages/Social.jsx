@@ -75,17 +75,18 @@ export default function Social() {
 
           {/* Right Column: Corporate Colleagues Photo */}
           <div className="lg:col-span-5">
-            <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100 group">
-              <img
-                loading="lazy"
-                decoding="async"
-                src={img.socialLeaders}
-                alt="NEXAAGEN facilities leaders reviewing documents together"
-                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-slate-950/40 via-transparent to-transparent" />
-              <div className="absolute bottom-6 left-6 right-6 p-4 rounded-2xl bg-white/95 backdrop-blur-md shadow-lg border border-white/80">
-                <span className="text-xs font-bold text-slate-800">
+            <div className="rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl border border-slate-100 bg-white group">
+              <div className="relative aspect-[4/3] lg:aspect-[5/4] overflow-hidden">
+                <img
+                  loading="lazy"
+                  decoding="async"
+                  src={img.socialLeaders}
+                  alt="NEXAAGEN facilities leaders reviewing documents together"
+                  className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+              <div className="px-5 py-3 bg-white border-t border-slate-100">
+                <span className="text-xs font-bold text-[#3B0764]">
                   Inclusive recruitment and training across India
                 </span>
               </div>
@@ -100,13 +101,13 @@ export default function Social() {
           {/* Left Column: Colleagues Photo */}
           <div className="lg:col-span-5">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl aspect-[4/3] lg:aspect-[5/4] border border-slate-100 group">
-              <img
-                loading="lazy"
-                decoding="async"
-                src={img.socialSitePlans}
-                alt="A facilities team discusses site plans in an accessible workplace"
-                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-              />
+                <img
+                  loading="lazy"
+                  decoding="async"
+                  src={img.socialSitePlans}
+                  alt="A facilities team discusses site plans in an accessible workplace"
+                  className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/40 via-transparent to-transparent" />
             </div>
           </div>
@@ -124,7 +125,7 @@ export default function Social() {
             </p>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-              We provide sustainable career paths, training, and development for recruits joining our pan-India facilities services organisation. All colleagues have access to the correct information and proper training and development. Our online training capability (NEXAAGEN Academy) is available to all colleagues who join NEXAAGEN.
+              We provide sustainable career paths, training, and development for recruits joining our pan-India facilities services organisation. All colleagues have access to the correct information and proper training and development. Our online training capability (<BrandWordmark /> Academy) is available to all colleagues who join <BrandWordmark />.
             </p>
 
             <div className="pt-2">
@@ -310,7 +311,7 @@ export default function Social() {
 
       {/* SECTION 8: PAN-INDIA CAREERS CONTACT BANNER */}
       <section className="py-3 sm:py-5 container-custom">
-        <div className="relative rounded-3xl overflow-hidden bg-[#240046] text-white p-6 sm:p-10 lg:p-12 text-center shadow-2xl">
+        <div className="relative rounded-3xl overflow-hidden bg-[#240046] text-white p-6 sm:p-10 lg:p-12 flex flex-col items-center justify-center text-center shadow-2xl">
           {/* Subtle Dot Grid Pattern */}
           <div 
             className="absolute inset-0 opacity-20 pointer-events-none"
@@ -320,7 +321,7 @@ export default function Social() {
             }}
           />
 
-          <div className="relative z-10 max-w-3xl mx-auto space-y-5 flex flex-col items-center text-center">
+          <div className="relative z-10 w-full max-w-3xl mx-auto space-y-5 flex flex-col items-center text-center">
             <h2 className="w-full !text-center mx-auto text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-white tracking-tight leading-tight">
               Contact our Pan-India careers team
             </h2>

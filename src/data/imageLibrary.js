@@ -422,7 +422,7 @@ export const img = {
   commercialSectorsHero: unsplash('1560179707-f14e90ef3623'),
   foundationRegionalHubs: unsplash('1723564211731-21ceb97443a5'),
   piwHero: peopleIntoWorkHero,
-  socialSitePlans: unsplash('1742112125567-3e8967bad60f'),
+  socialSitePlans: teamManufacturing,
   visionBoardroom: unsplash('1431540015161-0bf868a2d407'),
   valuesCommunity: unsplash('1599059813005-11265ba4b4ce'),
   missionSiteCrew,

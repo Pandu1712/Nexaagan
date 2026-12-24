@@ -21,6 +21,7 @@ import ppeCleanerImg from '../assets/housekeeping/housekeeping-commercial-cleane
 
 import workforceAviationImg from '../assets/workforce/workforce-aviation.jpg';
 import aviationEngineImg from '../assets/sectors/aviation-engine-maintenance.jpg';
+import educationHeroImg from '../assets/sectors/education-hero-classroom.jpg';
 
 export const SHARED_TRAINING_CARDS = [
   {
@@ -543,7 +544,8 @@ export const SECTOR_PAGE_MODELS = {
     heroTitle: 'Education Sector',
     heroSubtitle:
       'Background-verified campus housekeeping, hostel support, lab attendants and maintenance staff for institutions.',
-    heroImage: img.eduClassroomHero,
+    heroImage: educationHeroImg,
+    heroImagePosition: 'center 40%',
     housekeepingImage: img.campusSweeping,
     trustPillars: [
       'Verified Campus Sourcing',

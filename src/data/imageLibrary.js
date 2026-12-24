@@ -423,6 +423,4 @@ export const img = {
   visionFrontline: unsplash('1779518083278-da160961732a'),
   socialWorkforce: unsplash('1651471239744-5ed82795d6a3'),
   visionCctv: unsplash('1618482914248-29272d021005'),
-  visionHealthcareFood: unsplash('1771574207826-02f0d845e3a7'),
-  eduClassroomHero: unsplash('1722573783625-eceb04251036'),
-};
+  visionHealthcareFood: unsplash('1771574207826-02f0d845e3a7'),};

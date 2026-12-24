@@ -666,8 +666,13 @@ p:not(.no-justify):not([class*="text-center"]):not([class*="text-right"]):not([c
 }
 
 /* "Nexaagen" in page text: logo gold, bold (applied by utils/brandHighlight.js) */
-.brand-word {
-  font-weight: 800;
+span.brand-word,
+.brand-word,
+.font-brandLogo {
+  font-family: 'Quicksand', system-ui, sans-serif !important;
+  font-weight: 700;
+  text-transform: lowercase !important;
+  letter-spacing: -0.02em;
   color: transparent;
   -webkit-background-clip: text;
   background-clip: text;

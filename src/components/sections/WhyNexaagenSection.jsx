@@ -1,4 +1,5 @@
 import React from 'react';
+import { BrandWordmark } from '../common/BrandWordmark';
 import {
   Building2,
   ClipboardCheck,
@@ -82,7 +83,7 @@ export default function WhyNexaagenSection() {
           <div>
             <div className="flex items-center gap-2.5">
               <span className="h-px w-8 bg-[#D4AF37]" />
-              <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#3B0764]">Why Nexaagen</span>
+              <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#3B0764]">Why <BrandWordmark /></span>
             </div>
             <h2 className="mt-3 text-3xl sm:text-4xl font-heading font-bold text-[#1E1B4B] tracking-tight leading-tight">
               Your Trusted <span className="text-[#A8771F]">Workforce Partner</span>

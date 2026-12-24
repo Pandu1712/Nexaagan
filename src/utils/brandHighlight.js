@@ -41,7 +41,7 @@ function shouldSkip(el) {
   for (let node = el; node && node.nodeType === 1; node = node.parentElement) {
     if (SKIP_TAGS.has(node.tagName)) return true;
     if (node.isContentEditable || node.hasAttribute('data-no-brand')) return true;
-    if (node.classList && node.classList.contains('brand-word')) return true;
+    if (node.classList && (node.classList.contains('brand-word') || node.classList.contains('font-brandLogo'))) return true;
   }
   return false;
 }
@@ -67,7 +67,7 @@ function buildPieces(wrapper, text, variant) {
     if (index > last) wrapper.appendChild(document.createTextNode(text.slice(last, index)));
     const span = document.createElement('span');
     span.className = `brand-word brand-word--${variant}`;
-    span.textContent = word;
+    span.textContent = 'nexaagen';
     wrapper.appendChild(span);
     last = index + word.length;
   }

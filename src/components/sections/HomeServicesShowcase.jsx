@@ -1,5 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import { BrandWordmark } from '../common/BrandWordmark';
 import { ArrowRight } from 'lucide-react';
 import { servicesData } from '../../data/servicesData';
 
@@ -26,7 +27,7 @@ export default function HomeServicesShowcase() {
               </h2>
 
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed text-left">
-                Explore NEXAAGEN services across India, from daily housekeeping to building maintenance and project management.
+                Explore <BrandWordmark /> services across India, from daily housekeeping to building maintenance and project management.
               </p>
 
               <div className="pt-1">

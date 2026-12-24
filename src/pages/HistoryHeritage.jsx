@@ -7,8 +7,8 @@ import workplace from '../assets/sectors/sector-commercial.jpg';
 export default function HistoryHeritage() {
   return (
     <>
-      <Breadcrumbs items={[{ label: 'About Us', link: '/about' }, { label: 'History and Heritage' }]} />
       <PageHero
+        breadcrumbs={[{ label: 'About Us', link: '/about' }, { label: 'History and Heritage' }]}
         badge={`Company profile · ${companyData.profileDate}`}
         title="History and heritage"
         description="NEXAAGEN India provides integrated facility management services from its head office in Hyderabad."

@@ -239,7 +239,7 @@ NEXAAGEN installed building IoT telemetry sensors that automatically regulate ve
       {/* SECTION 2: OUR GUIDING PRINCIPLES (Screenshot 2)                          */}
       {/* ========================================================================= */}
       <section className="py-4 sm:py-6 container-custom">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
           {/* Left Column: Narrative Copy */}
           <div className="lg:col-span-7 space-y-6">
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-navy tracking-tight leading-tight">
@@ -262,8 +262,8 @@ NEXAAGEN installed building IoT telemetry sensors that automatically regulate ve
           </div>
 
           {/* Right Column: Colleagues photo */}
-          <div className="lg:col-span-5 flex justify-center lg:justify-end">
-            <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
+          <div className="lg:col-span-5">
+            <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/3] sm:aspect-[5/4] w-full border border-slate-100 group">
               <img
                 loading="lazy"
                 decoding="async"

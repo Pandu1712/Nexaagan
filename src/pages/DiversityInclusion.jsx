@@ -18,7 +18,7 @@ import {
   Layers,
   HeartHandshake
 } from 'lucide-react';
-import Breadcrumbs from '../components/layout/Breadcrumbs';
+import PageHero from '../components/layout/PageHero';
 import { newsData } from '../data/newsData';
 import esgEnvironmentalImg from '../assets/sectors/esg-environmental-forest.jpg';
 import esgSocialImg from '../assets/sectors/esg-social-colleague.jpg';
@@ -76,38 +76,16 @@ export default function DiversityInclusion() {
 
   return (
     <div className="w-full flex flex-col flex-1 bg-transparent text-slate-900 font-sans overflow-hidden">
-      {/* BREADCRUMBS */}
-      <Breadcrumbs items={breadcrumbItems} />
-
       {/* SECTION 1: HERO BANNER */}
-      <section className="py-2 sm:py-3 container-custom">
-        <div className="grid items-center overflow-hidden rounded-3xl bg-[#3B0764] shadow-lg md:grid-cols-2">
-          <div className="aspect-[3/2] w-full md:order-last">
-            <img
-              loading="lazy"
-              decoding="async"
-              src={inclusionPhoto}
-              alt="A colleague using a wheelchair leads a facilities planning discussion"
-              className="w-full h-full object-cover object-center"
-            />
-          </div>
-
-          {/* Left-Side Floating Card */}
-          <div className="m-4 rounded-2xl bg-white p-5 sm:m-6 sm:p-6 shadow-xl space-y-2.5 text-left">
-            <span className="inline-flex items-center px-3 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-[#F5E7C6] text-[#3B0764]">
-              People &amp; Culture
-            </span>
-
-            <h1 className="text-xl sm:text-2xl lg:text-3xl font-heading font-extrabold text-[#3B0764] tracking-tight leading-tight">
-              Diversity, Equity and Inclusion
-            </h1>
-
-            <p className="text-xs sm:text-sm text-[#4C2A69] leading-relaxed font-normal">
-              Our colleagues represent diverse backgrounds, languages, and cultures — this diversity fuels our organisation and everyday excellence.
-            </p>
-          </div>
-        </div>
-      </section>
+      <PageHero
+        breadcrumbs={breadcrumbItems}
+        badge="People & Culture"
+        title="Diversity, Equity and Inclusion"
+        description="Our colleagues represent diverse backgrounds, languages, and cultures — this diversity fuels our organisation and everyday excellence."
+        image={inclusionPhoto}
+        imageAlt="A colleague using a wheelchair leads a facilities planning discussion"
+        imagePosition="center center"
+      />
 
       {/* SECTION 2: OUR DE&I STARTING POINT IS THAT EVERYBODY COUNTS (Reference Image 2) */}
       <section className="py-3 sm:py-5 container-custom">

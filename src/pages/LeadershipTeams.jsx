@@ -6,8 +6,8 @@ import { img } from '../data/imageLibrary';
 export default function LeadershipTeams() {
   return (
     <>
-      <Breadcrumbs items={[{ label: 'About Us', link: '/about' }, { label: 'Leadership' }]} />
       <PageHero
+        breadcrumbs={[{ label: 'About Us', link: '/about' }, { label: 'Leadership' }]}
         badge={companyData.profileDate}
         title="NEXAAGEN Leadership"
         description="Meet the team behind our facility management services across India."

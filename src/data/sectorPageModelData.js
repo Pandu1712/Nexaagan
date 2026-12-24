@@ -104,7 +104,7 @@ export const SECTOR_PAGE_MODELS = {
       title: 'Hospital Workforce & Branded Uniforms',
       subtitle:
         'Designed around the Nexaagen royal purple & metallic gold emblem, our clinical and hospital hygiene attire ensures instant role recognition, infection-control compliance, and patient confidence.',
-      image: img.hospitalUniformPair,
+      image: img.teamHealthcare,
       roles: [
         {
           role: 'Nurses & Clinical Technicians',
@@ -190,7 +190,7 @@ export const SECTOR_PAGE_MODELS = {
       title: 'Hotel Workforce & 5-Star Attire',
       subtitle:
         'Tailored in Nexaagen’s signature deep royal purple with brushed gold accents, our hospitality uniforms project understated luxury across lobbies, lounges, and guest floors.',
-      image: img.hotelUniformStaff,
+      image: img.teamHospitality,
       roles: [
         {
           role: 'Front-Desk Executives',
@@ -356,7 +356,7 @@ export const SECTOR_PAGE_MODELS = {
       title: 'Critical Environment & ESD-Safe Uniforms',
       subtitle:
         'Engineered for Tier III/IV white-space and power zones, our anti-static royal purple and gold uniforms meet strict data centre security and particle-control protocols.',
-      image: img.dcUniformTech,
+      image: img.teamDataCentres,
       roles: [
         {
           role: 'Critical Facility Engineers',
@@ -523,7 +523,7 @@ export const SECTOR_PAGE_MODELS = {
       title: 'Corporate & Grade-A Office Uniforms',
       subtitle:
         'Polished executive styling in Nexaagen’s royal purple and metallic gold palette, elevating front-of-house hospitality and workplace operations in corporate towers.',
-      image: img.officeUniform,
+      image: img.teamCommercial,
       roles: [
         {
           role: 'Corporate Concierge',
@@ -610,7 +610,7 @@ export const SECTOR_PAGE_MODELS = {
       title: 'Education Campus Workforce Uniforms',
       subtitle:
         'Approachable, durable, and instantly identifiable campus uniforms in royal purple and gold, ensuring student safety and well-maintained academic environments.',
-      image: img.campusCleaningCart,
+      image: img.teamEducation,
       roles: [
         {
           role: 'Campus Facility Coordinators',

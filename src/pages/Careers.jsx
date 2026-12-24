@@ -92,8 +92,8 @@ Availability:
 
   return (
     <>
-      <Breadcrumbs items={[{ label: title === 'Career' ? 'Career' : 'Careers' }]} />
       <PageHero
+        breadcrumbs={[{ label: title === 'Career' ? 'Career' : 'Careers' }]}
         badge="Pan-India careers"
         title={title}
         description="Help hospitals, factories and offices run smoothly with NEXAAGEN’s facility management teams."

@@ -77,7 +77,7 @@ export default function Services() {
     <div className="w-full flex flex-col flex-1 bg-white">
       {/* 1. SPLIT CURVED HERO + OVERLAPPING 4-PILLAR TRUST BAR */}
       <section className="w-full bg-white pb-6 sm:pb-8 overflow-visible">
-        <div className="relative w-full bg-[#3B0764] overflow-hidden min-h-[320px] sm:min-h-[360px] flex items-center">
+        <div className="relative w-full bg-[#3B0764] overflow-hidden min-h-0 lg:min-h-[360px] flex flex-col lg:flex-row lg:items-center">
           {/* Right-Side Active Team Photo with Curved Gold Edge */}
           <div className="hidden lg:block absolute top-0 right-0 bottom-0 w-[56%] z-0">
             <img
@@ -106,16 +106,31 @@ export default function Services() {
             </svg>
           </div>
 
-          {/* Mobile/Tablet Subtle Background */}
-          <div className="lg:hidden absolute inset-0 z-0 opacity-25">
+          {/* Mobile/Tablet Clear Photo + Curved Gold Edge */}
+          <div className="lg:hidden relative w-full h-48 sm:h-60 overflow-hidden">
             <img
-              loading="lazy"
+              loading="eager"
               decoding="async"
               src={img.servicesHero}
               alt="NEXAAGEN Services"
-              className="w-full h-full object-cover object-center"
+              className="w-full h-full object-cover object-[center_22%]"
             />
-            <div className="absolute inset-0 bg-gradient-to-r from-[#240046] via-[#3B0764]/90 to-[#3B0764]/75" />
+            <svg
+              viewBox="0 0 500 60"
+              preserveAspectRatio="none"
+              className="absolute -bottom-0.5 inset-x-0 w-full h-8 sm:h-10 z-10 pointer-events-none"
+            >
+              <path
+                d="M0,25 C160,65 340,-5 500,35 L500,60 L0,60 Z"
+                fill="#3B0764"
+              />
+              <path
+                d="M0,25 C160,65 340,-5 500,35"
+                fill="none"
+                stroke="#D4AF37"
+                strokeWidth="4"
+              />
+            </svg>
           </div>
 
           {/* Foreground Content */}

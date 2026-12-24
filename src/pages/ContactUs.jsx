@@ -48,10 +48,9 @@ export default function ContactUs() {
 
   return (
     <div className="w-full flex flex-col flex-1">
-      <Breadcrumbs items={[{ label: 'Contact Us' }]} />
-
-      {/* Enterprise Hero with Photography & Floating Card */}
+      {/* Enterprise Hero */}
       <PageHero
+        breadcrumbs={[{ label: 'Contact Us' }]}
         badge="India Operations Desk"
         badgeLinkText="Rapid 2-hr response"
         badgeLinkUrl="#contact-form"

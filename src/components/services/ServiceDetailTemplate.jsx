@@ -26,7 +26,7 @@ export default function ServiceDetailTemplate({ service }) {
     <div className="w-full flex flex-col flex-1 bg-white">
       {/* 1. HERO SECTION */}
       <section className="w-full bg-white pb-6 sm:pb-8 overflow-visible">
-        <div className="relative w-full bg-[#3B0764] overflow-hidden min-h-[300px] sm:min-h-[340px] flex items-center">
+        <div className="relative w-full bg-[#3B0764] overflow-hidden min-h-0 lg:min-h-[340px] flex flex-col lg:flex-row lg:items-center">
           <div className="hidden lg:block absolute top-0 right-0 bottom-0 w-[54%] z-0">
             <img
               src={heroImage}
@@ -55,15 +55,32 @@ export default function ServiceDetailTemplate({ service }) {
             </svg>
           </div>
 
-          <div className="lg:hidden absolute inset-0 z-0 opacity-25">
+          {/* Mobile/Tablet Clear Photo + Curved Gold Edge */}
+          <div className="lg:hidden relative w-full h-48 sm:h-60 overflow-hidden">
             <img
-              loading="lazy"
+              loading="eager"
               decoding="async"
               src={heroImage}
               alt={service.imageAlt}
-              className="w-full h-full object-cover object-center"
+              className="w-full h-full object-cover"
+              style={{ objectPosition: service.heroImagePosition || 'center 22%' }}
             />
-            <div className="absolute inset-0 bg-gradient-to-r from-[#240046] via-[#3B0764]/90 to-[#3B0764]/75" />
+            <svg
+              viewBox="0 0 500 60"
+              preserveAspectRatio="none"
+              className="absolute -bottom-0.5 inset-x-0 w-full h-8 sm:h-10 z-10 pointer-events-none"
+            >
+              <path
+                d="M0,25 C160,65 340,-5 500,35 L500,60 L0,60 Z"
+                fill="#3B0764"
+              />
+              <path
+                d="M0,25 C160,65 340,-5 500,35"
+                fill="none"
+                stroke="#D4AF37"
+                strokeWidth="4"
+              />
+            </svg>
           </div>
 
           <div className="container-custom relative z-20 py-8 sm:py-10">

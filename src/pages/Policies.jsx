@@ -12,7 +12,7 @@ import {
   Check,
   FileText
 } from 'lucide-react';
-import Breadcrumbs from '../components/layout/Breadcrumbs';
+import PageHero from '../components/layout/PageHero';
 import { img } from '../data/imageLibrary';
 
 export default function Policies() {
@@ -194,56 +194,22 @@ Vigil Mechanism desk (call/WhatsApp ${companyData.headquarters.phone}${companyDa
         </div>
       )}
 
-      {/* Breadcrumbs */}
-      <Breadcrumbs
-        items={[
-          { label: 'ESG', link: '/esg' },
-          { label: 'Policies' }
-        ]}
-      />
-
       {/* ========================================================================= */}
       {/* SECTION 1: HERO - POLICY DOWNLOAD CENTRE                                  */}
       {/* ========================================================================= */}
-      <section className="py-2 sm:py-3 container-custom">
-        <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden min-h-[260px] sm:min-h-[300px] flex items-center p-4 sm:p-6 shadow-lg bg-[#3B0764]">
-          {/* Background Image */}
-          <div className="absolute inset-0 z-0">
-            <img
-              loading="lazy"
-              decoding="async"
-              src={img.policyDocs}
-              alt="NEXAAGEN Policy Download Centre"
-              className="w-full h-full object-cover object-center"
-            />
-            <div className="absolute inset-0 bg-gradient-to-r from-[#240046]/80 via-[#3B0764]/45 to-transparent" />
-          </div>
-
-          {/* Left-Side Floating Card */}
-          <div className="relative z-10 bg-white/95 backdrop-blur-md rounded-2xl p-5 sm:p-6 max-w-lg shadow-xl space-y-3 text-left">
-            <span className="inline-flex items-center px-3 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-[#F5E7C6] text-[#3B0764]">
-              Governance &amp; Compliance
-            </span>
-
-            <h1 className="text-xl sm:text-2xl lg:text-3xl font-heading font-extrabold text-[#3B0764] tracking-tight leading-tight">
-              Policy Download Centre
-            </h1>
-
-            <p className="text-xs sm:text-sm text-[#4C2A69] leading-relaxed font-normal">
-              Essential governance policies on QHSE, ESG standards, Modern Slavery, and Code of Conduct, ensuring transparency across our operations.
-            </p>
-
-            <div className="pt-1">
-              <Link
-                to="/contact"
-                className="inline-flex items-center justify-center px-6 py-2 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#F3E2B8] to-[#D4AF37] hover:from-[#E5C158] hover:to-[#B8860B] shadow-md transition-all"
-              >
-                <span>Contact Us</span>
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
+      <PageHero
+        breadcrumbs={[
+          { label: 'ESG', link: '/esg' },
+          { label: 'Policies' }
+        ]}
+        badge="Governance & Compliance"
+        title="Policy Download Centre"
+        description="Essential governance policies on QHSE, ESG standards, Modern Slavery, and Code of Conduct, ensuring transparency across our operations."
+        image={img.policyDocs}
+        imageAlt="NEXAAGEN Policy Download Centre"
+        imagePosition="center center"
+        primaryCta={{ text: 'Contact Us', url: '/contact' }}
+      />
 
       {/* ========================================================================= */}
       {/* SECTION 2: POLICIES GRID                                                  */}

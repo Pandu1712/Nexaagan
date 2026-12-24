@@ -18,7 +18,7 @@ import {
   Download,
   X
 } from 'lucide-react';
-import Breadcrumbs from '../components/layout/Breadcrumbs';
+import PageHero from '../components/layout/PageHero';
 import { newsData } from '../data/newsData';
 import { companyData } from '../data/companyData';
 
@@ -31,60 +31,21 @@ export default function Governance() {
 
   return (
     <div className="w-full flex flex-col flex-1 bg-transparent text-slate-900 font-sans overflow-hidden">
-      <Breadcrumbs
-        items={[
+      {/* SECTION 1: HERO HEADER */}
+      <PageHero
+        breadcrumbs={[
           { label: 'ESG', link: '/esg' },
           { label: 'Governance' }
         ]}
+        badge="Governance Framework"
+        title="Governance (ESG)"
+        description="Learn more about our ethical framework, our commitment to responsible and sustainable management practices, and our governing initiatives."
+        image={img.govGlassTower}
+        imageAlt="NEXAAGEN Corporate Governance & Architectural Integrity"
+        imagePosition="center center"
+        primaryCta={{ text: 'Ethical Framework', url: '#transparency', isAnchor: true }}
+        secondaryCta={{ text: 'Pan-India Code of Conduct', url: '#code-of-conduct', isAnchor: true }}
       />
-
-      {/* SECTION 1: HERO HEADER */}
-      <section className="py-2 sm:py-3 container-custom">
-        <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden min-h-[240px] sm:min-h-[280px] flex items-center p-4 sm:p-6 shadow-lg bg-[#3B0764]">
-          {/* Background Image */}
-          <div className="absolute inset-0 z-0">
-            <img
-              loading="lazy"
-              decoding="async"
-              src={img.govGlassTower}
-              alt="NEXAAGEN Corporate Governance & Architectural Integrity"
-              className="w-full h-full object-cover object-center"
-            />
-            <div className="absolute inset-0 bg-gradient-to-r from-[#240046]/80 via-[#3B0764]/45 to-transparent" />
-          </div>
-
-          {/* Left-Side Floating Card */}
-          <div className="relative z-10 bg-white/95 backdrop-blur-md rounded-2xl p-5 sm:p-6 max-w-lg shadow-xl space-y-3 text-left">
-            <span className="inline-flex items-center px-3 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-[#F5E7C6] text-[#3B0764]">
-              Governance Framework
-            </span>
-
-            <h1 className="text-xl sm:text-2xl lg:text-3xl font-heading font-extrabold text-[#3B0764] tracking-tight leading-tight">
-              Governance (ESG)
-            </h1>
-
-            <p className="text-xs sm:text-sm text-[#4C2A69] leading-relaxed font-normal">
-              Learn more about our ethical framework, our commitment to responsible and sustainable management practices, and our governing initiatives.
-            </p>
-
-            <div className="pt-1 flex flex-wrap items-center gap-2.5">
-              <a
-                href="#transparency"
-                className="inline-flex items-center px-4 sm:px-5 py-2 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#F3E2B8] to-[#D4AF37] hover:from-[#E5C158] hover:to-[#B8860B] shadow-md transition-all group"
-              >
-                <span>Ethical Framework</span>
-                <ArrowRight className="w-3.5 h-3.5 ml-1.5 group-hover:translate-x-1 transition-transform" />
-              </a>
-              <a
-                href="#code-of-conduct"
-                className="inline-flex items-center px-4 sm:px-5 py-2 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#3B0764] bg-[#F3EAF3] hover:bg-[#E7D8E7] transition-all"
-              >
-                <span>Pan-India Code of Conduct</span>
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
 
       {/* SECTION 2: TRANSPARENCY, ACCOUNTABILITY AND ETHICAL BEHAVIOUR (Reference Image 2) */}
       <section id="transparency" className="py-4 sm:py-6 container-custom">

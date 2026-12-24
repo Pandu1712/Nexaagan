@@ -10,50 +10,26 @@ import {
   CheckCircle2,
   ExternalLink
 } from 'lucide-react';
-import Breadcrumbs from '../components/layout/Breadcrumbs';
+import PageHero from '../components/layout/PageHero';
 import { img } from '../data/imageLibrary';
 
 export default function ModernSlaveryAct() {
   return (
     <div className="w-full flex flex-col flex-1 bg-transparent text-slate-900 font-sans">
-      <Breadcrumbs
-        items={[
+      {/* Hero Banner */}
+      <PageHero
+        breadcrumbs={[
           { label: 'ESG', link: '/esg' },
           { label: 'Governance', link: '/governance' },
           { label: 'Modern Slavery Statement' }
         ]}
+        badge="ESG • Modern Slavery Statement"
+        title="Modern Slavery Statement"
+        description="Our commitment to ethical labour standards, human rights protection, and transparent supply chains across every site we operate."
+        image={img.modernSlaveryHero}
+        imageAlt="NEXAAGEN Modern Slavery Statement"
+        imagePosition="center center"
       />
-
-      {/* Hero Banner */}
-      <section className="py-2 sm:py-3 container-custom">
-        <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden min-h-[240px] sm:min-h-[280px] flex items-center p-4 sm:p-6 shadow-lg bg-[#3B0764]">
-          <div className="absolute inset-0 z-0">
-            <img
-              loading="lazy"
-              decoding="async"
-              src={img.modernSlaveryHero}
-              alt="NEXAAGEN Modern Slavery Statement"
-              className="w-full h-full object-cover object-center"
-            />
-            <div className="absolute inset-0 bg-gradient-to-r from-[#240046]/80 via-[#3B0764]/45 to-transparent" />
-          </div>
-
-          <div className="relative z-10 bg-white/95 backdrop-blur-md rounded-2xl p-5 sm:p-6 max-w-lg shadow-xl space-y-2.5 text-left">
-            <div className="inline-flex items-center space-x-1.5 px-3 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-[#F5E7C6] text-[#3B0764]">
-              <ShieldCheck className="w-3.5 h-3.5 text-[#3B0764]" />
-              <span>ESG • Modern Slavery Statement</span>
-            </div>
-
-            <h1 className="text-xl sm:text-2xl lg:text-3xl font-heading font-extrabold text-[#3B0764] tracking-tight leading-tight">
-              Modern Slavery Statement
-            </h1>
-
-            <p className="text-xs sm:text-sm text-[#4C2A69] leading-relaxed font-normal">
-              Our commitment to ethical labour standards, human rights protection, and transparent supply chains across every site we operate.
-            </p>
-          </div>
-        </div>
-      </section>
 
       {/* Main Statement Content Section */}
       <section className="py-6 sm:py-8 container-custom">

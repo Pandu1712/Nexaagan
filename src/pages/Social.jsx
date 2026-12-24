@@ -17,7 +17,8 @@ import {
   Heart,
   Mail
 } from 'lucide-react';
-import Breadcrumbs from '../components/layout/Breadcrumbs';
+import PageHero from '../components/layout/PageHero';
+import { BrandWordmark } from '../components/common/BrandWordmark';
 import ContactNumbers from '../components/common/ContactNumbers';
 import { companyData } from '../data/companyData';
 
@@ -34,65 +35,23 @@ export default function Social() {
 
   return (
     <div className="w-full flex flex-col flex-1 bg-transparent text-slate-900 font-sans overflow-hidden">
-      <Breadcrumbs
-        items={[
+      {/* SECTION 1: HERO BANNER */}
+      <PageHero
+        breadcrumbs={[
           { label: 'ESG', link: '/esg' },
           { label: 'Social' }
         ]}
+        badge="View India Sites"
+        badgeLinkText="NEXAAGEN Careers"
+        badgeLinkUrl="/contact"
+        title="Social (ESG)"
+        description={`With ${companyData.colleagueCount} colleagues, our teams support local employment, workplace inclusion and community projects across India.`}
+        image={img.socialCommunity}
+        imageAlt="Social ESG - Empowering colleagues and communities"
+        imagePosition="center center"
+        primaryCta={{ text: 'Widest Talent Pool', url: '#talent-pool', isAnchor: true }}
+        secondaryCta={{ text: 'Community Impact', url: '#community-outreach', isAnchor: true }}
       />
-
-      {/* SECTION 1: HERO BANNER (Reference Image 1) */}
-      <section className="py-1.5 sm:py-2.5 container-custom">
-        <div className="relative rounded-2xl sm:rounded-[24px] lg:rounded-[28px] overflow-hidden min-h-[220px] sm:min-h-[250px] lg:min-h-[280px] flex items-center p-3 sm:p-5 shadow-lg">
-          {/* Background Image: Smiling Colleague in nature framing camera */}
-          <div className="absolute inset-0 z-0">
-            <img
-              loading="lazy"
-              decoding="async"
-              src={img.socialCommunity}
-              alt="Social ESG - Empowering colleagues and communities"
-              className="w-full h-full object-cover object-center transform scale-105"
-            />
-            <div className="absolute inset-0 bg-gradient-to-r from-black/45 via-black/15 to-transparent" />
-          </div>
-
-          {/* Floating White Card on the Left */}
-          <div className="relative z-10 bg-white/95 backdrop-blur-md rounded-xl sm:rounded-2xl p-4 sm:p-5 max-w-lg shadow-xl border border-white/60 space-y-2 sm:space-y-2.5">
-            <div className="flex items-center space-x-2">
-              <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-amber-100 text-brand-orange">
-                View India Sites
-              </span>
-              <Link to="/contact" className="text-xs font-bold text-slate-700 hover:text-brand-orange transition-colors">
-                NEXAAGEN Careers →
-              </Link>
-            </div>
-
-            <h1 className="text-xl sm:text-2xl lg:text-3xl font-heading font-extrabold text-brand-navy tracking-tight leading-tight">
-              Social (ESG)
-            </h1>
-
-            <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
-              With {companyData.colleagueCount} colleagues, our teams support local employment, workplace inclusion and community projects across India.
-            </p>
-
-            <div className="pt-1 flex flex-wrap gap-2.5">
-              <a
-                href="#talent-pool"
-                className="inline-flex items-center px-4 sm:px-5 py-2 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-lg hover:shadow-amber-500/25 transition-all duration-300 group"
-              >
-                <span>Widest Talent Pool</span>
-                <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
-              </a>
-              <a
-                href="#community-outreach"
-                className="inline-flex items-center px-6 py-3 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-slate-700 bg-slate-100 hover:bg-slate-200 transition-all duration-300"
-              >
-                <span>Community Impact</span>
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
 
       {/* SECTION 2: RECRUIT FROM THE WIDEST POSSIBLE TALENT POOL (Reference Image 2) */}
       <section id="talent-pool" className="py-4 sm:py-6 container-custom">
@@ -361,13 +320,13 @@ export default function Social() {
             }}
           />
 
-          <div className="relative z-10 max-w-3xl mx-auto space-y-5">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-white tracking-tight leading-tight">
+          <div className="relative z-10 max-w-3xl mx-auto space-y-5 flex flex-col items-center text-center">
+            <h2 className="w-full !text-center mx-auto text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-white tracking-tight leading-tight">
               Contact our Pan-India careers team
             </h2>
 
-            <p className="text-slate-300 text-sm sm:text-base lg:text-lg font-normal max-w-2xl mx-auto leading-relaxed">
-              Looking for a role with NEXAAGEN? Our Hyderabad head office handles career enquiries for all our operating locations across India.
+            <p className="w-full !text-center text-slate-300 text-sm sm:text-base lg:text-lg font-normal max-w-2xl mx-auto leading-relaxed">
+              Looking for a role with <BrandWordmark />? Our Hyderabad head office handles career enquiries for all our operating locations across India.
             </p>
 
             {/* Career contact details */}

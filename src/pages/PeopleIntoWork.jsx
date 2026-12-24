@@ -17,7 +17,7 @@ import {
   Phone,
   MessageSquare
 } from 'lucide-react';
-import Breadcrumbs from '../components/layout/Breadcrumbs';
+import PageHero from '../components/layout/PageHero';
 
 export default function PeopleIntoWork() {
   const [openFaq, setOpenFaq] = useState(null);
@@ -105,46 +105,22 @@ export default function PeopleIntoWork() {
 
   return (
     <div className="w-full flex flex-col flex-1 bg-transparent text-slate-900 font-sans overflow-hidden">
-      {/* Breadcrumbs */}
-      <Breadcrumbs
-        items={[
+      {/* ========================================================================= */}
+      {/* SECTION 1: HERO - PIONEERING 'PEOPLE INTO WORK'                           */}
+      {/* ========================================================================= */}
+      <PageHero
+        breadcrumbs={[
           { label: 'ESG', link: '/esg' },
           { label: 'NEXAAGEN Foundation', link: '/foundation' },
           { label: 'People into Work' }
         ]}
+        badge="Workforce Empowerment"
+        title="Pioneering ‘People into Work’"
+        description="Launched by the NEXAAGEN Foundation, People into Work is a mentoring programme created to build skills and deliver lasting social value."
+        image={img.piwHero}
+        imageAlt="NEXAAGEN Pioneering People into Work"
+        imagePosition="65% 30%"
       />
-
-      {/* ========================================================================= */}
-      {/* SECTION 1: HERO - PIONEERING 'PEOPLE INTO WORK'                           */}
-      {/* ========================================================================= */}
-      <section className="py-2 sm:py-3 container-custom">
-        <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden min-h-[260px] sm:min-h-[320px] lg:min-h-[360px] flex items-center p-4 sm:p-6 shadow-lg bg-[#3B0764]">
-          <div className="absolute inset-0 z-0">
-            <img
-              loading="lazy"
-              decoding="async"
-              src={img.piwHero}
-              alt="NEXAAGEN Pioneering People into Work"
-              className="w-full h-full object-cover object-[65%_30%]"
-            />
-            <div className="absolute inset-0 bg-gradient-to-r from-[#240046]/80 via-[#3B0764]/45 to-transparent" />
-          </div>
-
-          <div className="relative z-10 bg-white/95 backdrop-blur-md rounded-2xl p-5 sm:p-6 max-w-lg shadow-xl space-y-2.5 text-left">
-            <span className="inline-flex items-center px-3 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-[#F5E7C6] text-[#3B0764]">
-              Workforce Empowerment
-            </span>
-
-            <h1 className="text-xl sm:text-2xl lg:text-3xl font-heading font-extrabold text-[#3B0764] tracking-tight leading-tight">
-              Pioneering ‘People into Work’
-            </h1>
-
-            <p className="text-xs sm:text-sm text-[#4C2A69] leading-relaxed font-normal">
-              Launched by the NEXAAGEN Foundation, People into Work is a mentoring programme created to build skills and deliver lasting social value.
-            </p>
-          </div>
-        </div>
-      </section>
 
       {/* ========================================================================= */}
       {/* SECTION 2: PEOPLE AND PURPOSE DELIVERING ON ALL FRONTS (Screenshot 2)     */}

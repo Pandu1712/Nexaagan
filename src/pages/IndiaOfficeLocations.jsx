@@ -20,8 +20,8 @@ export default function IndiaOfficeLocations() {
 
   return (
     <>
-      <Breadcrumbs items={[{ label: 'About Us', link: '/about' }, { label: 'Pan-India Presence' }]} />
       <PageHero
+        breadcrumbs={[{ label: 'About Us', link: '/about' }, { label: 'Pan-India Presence' }]}
         title="Pan-India Presence"
         badge={`${operatingLocations.length} operating cities`}
         description="Our teams deliver facility management services across India. Our Hyderabad head office coordinates enquiries for all operating locations."

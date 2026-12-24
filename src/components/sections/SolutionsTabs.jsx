@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { CheckCircle2, ArrowRight, ShieldCheck, Sparkles } from 'lucide-react';
 import SectionTitle from '../common/SectionTitle';
+import { BrandWordmark } from '../common/BrandWordmark';
 
 export default function SolutionsTabs({
   title = "Targeted Sector Solutions",
@@ -132,7 +133,7 @@ export default function SolutionsTabs({
                 <div className="absolute inset-0 bg-gradient-to-t from-brand-navy/70 via-transparent to-transparent opacity-80" />
                 <div className="absolute bottom-5 left-5 right-5 text-white">
                   <span className="text-[11px] uppercase tracking-wider font-semibold text-brand-orange block">
-                    NEXAAGEN Operational Delivery
+                    <BrandWordmark /> Operational Delivery
                   </span>
                   <span className="text-sm font-medium text-white/95 line-clamp-1">
                     {current.tabName} in action

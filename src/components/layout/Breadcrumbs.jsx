@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { ChevronRight, Home } from 'lucide-react';
+import { renderWithBrandWordmark } from '../common/BrandWordmark';
 
 export default function Breadcrumbs({ items = [] }) {
   return (
@@ -30,14 +31,14 @@ export default function Breadcrumbs({ items = [] }) {
                     aria-current={isLast ? 'page' : undefined}
                     className="truncate max-w-[14rem] sm:max-w-md font-semibold text-[#3B0764]"
                   >
-                    {item.label}
+                    {renderWithBrandWordmark(item.label)}
                   </span>
                 ) : (
                   <Link
                     to={item.link}
                     className="truncate font-medium transition-colors hover:text-[#3B0764]"
                   >
-                    {item.label}
+                    {renderWithBrandWordmark(item.label)}
                   </Link>
                 )}
               </li>

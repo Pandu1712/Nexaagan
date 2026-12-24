@@ -14,7 +14,7 @@ import {
   MapPin,
   TrendingDown,
 } from 'lucide-react';
-import Breadcrumbs from '../components/layout/Breadcrumbs';
+import PageHero from '../components/layout/PageHero';
 import esgSolarImg from '../assets/esg/esg-solar-installation.jpg';
 import { img } from '../data/imageLibrary';
 import gardenImg from '../assets/sectors/education-garden-sustainable.jpg';
@@ -75,59 +75,21 @@ const outcomes = [
 export default function Environmental() {
   return (
     <div className="w-full flex flex-col flex-1 bg-transparent text-[#2E1047] font-sans overflow-hidden">
-      <Breadcrumbs
-        items={[
+      {/* SECTION 1: HERO SECTION */}
+      <PageHero
+        breadcrumbs={[
           { label: 'ESG', link: '/esg' },
           { label: 'Environmental' },
         ]}
+        badge="Sustainability & Climate Action"
+        title="Environmental (ESG)"
+        description={`Across India, our ${companyData.colleagueCount} colleagues prioritise energy efficiency, waste reduction and safer chemistry in every facility we manage.`}
+        image={img.envForestAerial}
+        imageAlt="NEXAAGEN Environmental ESG & Sustainable Facility Operations"
+        imagePosition="center center"
+        primaryCta={{ text: 'Net Zero 2035–2040', url: '#net-zero-2040', isAnchor: true }}
+        secondaryCta={{ text: 'Protecting Resources', url: '#natural-resources', isAnchor: true }}
       />
-
-      {/* SECTION 1: HERO SECTION */}
-      <section className="py-2 sm:py-3 container-custom">
-        <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden min-h-[220px] sm:min-h-[260px] flex items-center p-4 sm:p-6 shadow-lg bg-[#3B0764]">
-          <div className="absolute inset-0 z-0">
-            <img
-              loading="lazy"
-              decoding="async"
-              src={img.envForestAerial}
-              alt="NEXAAGEN Environmental ESG & Sustainable Facility Operations"
-              className="w-full h-full object-cover object-center"
-            />
-            <div className="absolute inset-0 bg-gradient-to-r from-[#240046]/80 via-[#3B0764]/45 to-transparent" />
-          </div>
-
-          <div className="relative z-10 bg-white/95 backdrop-blur-md rounded-2xl p-4 sm:p-6 max-w-lg shadow-xl space-y-2.5">
-            <div className="inline-flex items-center space-x-2 px-3 py-0.5 rounded-full bg-[#F5E7C6] text-[#3B0764] text-[11px] font-bold tracking-wide">
-              <Leaf className="w-3.5 h-3.5 text-[#3B0764]" />
-              <span>Sustainability &amp; Climate Action</span>
-            </div>
-
-            <h1 className="text-xl sm:text-2xl lg:text-3xl font-heading font-extrabold text-[#3B0764] tracking-tight leading-tight">
-              Environmental (ESG)
-            </h1>
-
-            <p className="text-xs sm:text-sm text-[#4C2A69] leading-relaxed font-normal">
-              Across India, our {companyData.colleagueCount} colleagues prioritise energy efficiency, waste reduction and safer chemistry in every facility we manage.
-            </p>
-
-            <div className="pt-1 flex flex-wrap gap-2.5">
-              <a
-                href="#net-zero-2040"
-                className="inline-flex items-center px-4 sm:px-5 py-2 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#240046] bg-gradient-to-r from-[#F3E2B8] to-[#D4AF37] hover:from-[#E5C158] hover:to-[#B8860B] shadow-md transition-all group"
-              >
-                <span>Net Zero 2035–2040</span>
-                <ArrowRight className="w-3.5 h-3.5 ml-1.5 group-hover:translate-x-1 transition-transform" />
-              </a>
-              <a
-                href="#natural-resources"
-                className="inline-flex items-center px-4 sm:px-5 py-2 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-[#3B0764] bg-[#F3EAF3] hover:bg-[#E7D8E7] transition-all"
-              >
-                <span>Protecting Resources</span>
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
 
       {/* SECTION 2: NET ZERO TARGET */}
       <section id="net-zero-2040" className="py-4 sm:py-6 container-custom">

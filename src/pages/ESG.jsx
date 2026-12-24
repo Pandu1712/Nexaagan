@@ -16,7 +16,7 @@ import {
   Download,
   Globe2
 } from 'lucide-react';
-import Breadcrumbs from '../components/layout/Breadcrumbs';
+import PageHero from '../components/layout/PageHero';
 
 export default function ESG() {
   const location = useLocation();
@@ -37,66 +37,19 @@ export default function ESG() {
 
   return (
     <div className="w-full flex flex-col flex-1 bg-transparent text-slate-900 font-sans overflow-hidden">
-      {/* BREADCRUMBS */}
-      <Breadcrumbs items={breadcrumbItems} />
-
-      {/* SECTION 1: HERO BANNER (Reference Image 1) */}
-      <section className="py-1.5 sm:py-2.5 container-custom">
-        <div className="relative rounded-2xl sm:rounded-[24px] lg:rounded-[28px] overflow-hidden min-h-[220px] sm:min-h-[250px] lg:min-h-[280px] flex items-center p-3 sm:p-5 shadow-lg border border-slate-100">
-          {/* Full-bleed Background Image of Lush Green Forest Canopy */}
-          <img
-            loading="lazy"
-            decoding="async"
-            src={img.solarFarm}
-            alt="NEXAAGEN ESG Environmental Stewardship"
-            className="absolute inset-0 w-full h-full object-cover object-center"
-          />
-          {/* Subtle overlay gradient */}
-          <div className="absolute inset-0 bg-slate-950/20" />
-
-          {/* Floating White Card on the Left (Exactly matching Screenshot 1) */}
-          <div className="relative z-10 bg-white/95 backdrop-blur-md rounded-xl sm:rounded-2xl p-4 sm:p-5 max-w-lg shadow-xl border border-white/80 space-y-2.5">
-            {/* Subtle dot-matrix pattern on card */}
-            <div
-              className="absolute inset-0 opacity-15 pointer-events-none rounded-xl sm:rounded-2xl overflow-hidden"
-              style={{
-                backgroundImage: 'radial-gradient(#C59B27 1.2px, transparent 1.2px)',
-                backgroundSize: '20px 20px'
-              }}
-            />
-
-            <div className="relative z-10 space-y-2 sm:space-y-2.5">
-              {/* Badge + Policy Link */}
-              <div className="flex items-center space-x-3">
-                <button
-                  type="button"
-                  onClick={() => setShowPolicyModal(true)}
-                  className="px-2.5 py-0.5 rounded-full text-[11px] font-heading font-bold text-[#240046] bg-gradient-to-r from-[#E5C158] to-[#C59B27] hover:shadow-md transition-all cursor-pointer"
-                >
-                  View ESG Policy
-                </button>
-                <Link
-                  to="/policies"
-                  className="text-xs font-semibold text-slate-700 hover:text-brand-orange transition-colors flex items-center group"
-                >
-                  <span>NEXAAGEN Policies</span>
-                  <ArrowRight className="w-3.5 h-3.5 ml-1 group-hover:translate-x-0.5 transition-transform" />
-                </Link>
-              </div>
-
-              {/* Big Title */}
-              <h1 className="text-xl sm:text-2xl lg:text-3xl font-heading font-extrabold text-brand-navy tracking-tight leading-tight">
-                ESG
-              </h1>
-
-              {/* Subtitle */}
-              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
-                We’re doing the right things at the right time in business, with the highest environmental, social, and governance responsibility standards.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
+      {/* SECTION 1: HERO BANNER */}
+      <PageHero
+        breadcrumbs={breadcrumbItems}
+        badge="View ESG Policy"
+        onBadgeClick={() => setShowPolicyModal(true)}
+        badgeLinkText="NEXAAGEN Policies"
+        badgeLinkUrl="/policies"
+        title="ESG"
+        description="We’re doing the right things at the right time in business, with the highest environmental, social, and governance responsibility standards."
+        image={img.solarFarm}
+        imageAlt="NEXAAGEN ESG Environmental Stewardship"
+        imagePosition="center center"
+      />
 
       {/* SECTION 2: RESPONSIBILITY AND OPPORTUNITY FOR CHANGE (Reference Image 2) */}
       <section className="py-3 sm:py-5 container-custom">

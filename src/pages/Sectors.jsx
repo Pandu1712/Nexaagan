@@ -31,10 +31,9 @@ export default function Sectors() {
 
   return (
     <div className="w-full flex flex-col flex-1">
-      <Breadcrumbs items={[{ label: 'Our Sectors' }]} />
-
-      {/* Signature Enterprise Hero with Premium Photography & Floating Card */}
+      {/* Signature Enterprise Hero */}
       <PageHero
+        breadcrumbs={[{ label: 'Our Sectors' }]}
         badge="Specialized Industry Practices"
         badgeLinkText={`Explore ${sectorsData.length} sectors`}
         badgeLinkUrl="#sectors-grid"

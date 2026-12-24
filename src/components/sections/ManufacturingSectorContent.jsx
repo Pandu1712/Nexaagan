@@ -1,5 +1,6 @@
 import { companyData } from '../../data/companyData';
 import React, { useState } from 'react';
+import { BrandWordmark } from '../common/BrandWordmark';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Check, ChevronLeft, ChevronRight, CheckCircle2, ArrowRight, MessageCircle, Leaf, Users, ShieldCheck, Activity } from 'lucide-react';
@@ -337,7 +338,7 @@ export default function ManufacturingSectorContent() {
                 {/* Why NEXAAGEN? */}
                 <div className="space-y-2.5">
                   <h4 className="text-slate-900 font-bold text-xs sm:text-sm uppercase tracking-wider text-brand-orange">
-                    Why NEXAAGEN?
+                    Why <BrandWordmark />?
                   </h4>
                   <ul className="space-y-2">
                     {currentTab.whyList.map((item, idx) => (

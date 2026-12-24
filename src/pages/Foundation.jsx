@@ -22,7 +22,8 @@ import {
   Leaf,
   X
 } from 'lucide-react';
-import Breadcrumbs from '../components/layout/Breadcrumbs';
+import PageHero from '../components/layout/PageHero';
+import { BrandWordmark } from '../components/common/BrandWordmark';
 import { companyData } from '../data/companyData';
 
 export default function Foundation() {
@@ -68,40 +69,26 @@ export default function Foundation() {
 
   return (
     <div className="w-full flex flex-col flex-1 bg-transparent text-slate-900 font-sans overflow-hidden">
-      {/* Dynamic Breadcrumbs */}
-      <Breadcrumbs items={breadcrumbItems} />
-
       {/* ========================================================================= */}
       {/* SECTION 1: HERO - NEXAAGEN FOUNDATION A FORCE FOR GOOD                    */}
       {/* ========================================================================= */}
-      <section className="py-2 sm:py-3 container-custom">
-        <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden min-h-[260px] sm:min-h-[300px] flex items-center p-4 sm:p-6 shadow-lg bg-[#3B0764]">
-          <div className="absolute inset-0 z-0">
-            <img
-              loading="lazy"
-              decoding="async"
-              src={img.foundationHero}
-              alt="NEXAAGEN Foundation — A Force for Good"
-              className="w-full h-full object-cover object-center"
-            />
-            <div className="absolute inset-0 bg-gradient-to-r from-[#240046]/80 via-[#3B0764]/45 to-transparent" />
-          </div>
-
-          <div className="relative z-10 bg-white/95 backdrop-blur-md rounded-2xl p-5 sm:p-6 max-w-lg shadow-xl space-y-2.5 text-left">
-            <span className="inline-flex items-center px-3 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-[#F5E7C6] text-[#3B0764]">
-              Social Impact &amp; Communities
-            </span>
-
-            <h1 className="text-xl sm:text-2xl lg:text-3xl font-heading font-extrabold text-[#3B0764] tracking-tight leading-tight">
-              NEXAAGEN Foundation – a force for good
-            </h1>
-
-            <p className="text-xs sm:text-sm text-[#4C2A69] leading-relaxed font-normal">
-              Making people and places the best they can be, driven by our six foundational pillars and the impactful legacy of the NEXAAGEN Foundation.
-            </p>
-          </div>
-        </div>
-      </section>
+      <PageHero
+        breadcrumbs={breadcrumbItems}
+        badge="Social Impact & Communities"
+        title={
+          <>
+            <BrandWordmark /> Foundation – a force for good
+          </>
+        }
+        description={
+          <>
+            Making people and places the best they can be, driven by our six foundational pillars and the impactful legacy of the <BrandWordmark /> Foundation.
+          </>
+        }
+        image={img.foundationHero}
+        imageAlt="NEXAAGEN Foundation — A Force for Good"
+        imagePosition="center center"
+      />
 
       {/* ========================================================================= */}
       {/* SECTION 2: ABOUT THE NEXAAGEN FOUNDATION (Screenshot 2)                    */}

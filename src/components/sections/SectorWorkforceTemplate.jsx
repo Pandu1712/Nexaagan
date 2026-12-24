@@ -21,6 +21,7 @@ import {
 } from '../../data/sectorPageModelData';
 
 import { sectorCards } from '../../data/sectorsData';
+import { BrandWordmark, renderWithBrandWordmark } from '../common/BrandWordmark';
 
 const PILLAR_ICONS = [GraduationCap, Presentation, Users, ShieldCheck];
 
@@ -162,7 +163,7 @@ export default function SectorWorkforceTemplate({ sector }) {
     <div className="w-full flex flex-col flex-1 bg-white">
       {/* 1. SPLIT CURVED HERO + OVERLAPPING 4-PILLAR TRUST BAR */}
       <section className="w-full bg-white pb-6 sm:pb-8 overflow-visible">
-        <div className="relative w-full bg-[#3B0764] overflow-hidden min-h-[320px] sm:min-h-[360px] flex items-center">
+        <div className="relative w-full bg-[#3B0764] overflow-hidden min-h-0 lg:min-h-[360px] flex flex-col lg:flex-row lg:items-center">
           {/* Right-Side Sector Photo with Curved Gold Edge */}
           <div className="hidden lg:block absolute top-0 right-0 bottom-0 w-[56%] z-0">
             <img
@@ -192,16 +193,32 @@ export default function SectorWorkforceTemplate({ sector }) {
             </svg>
           </div>
 
-          {/* Mobile/Tablet Subtle Background */}
-          <div className="lg:hidden absolute inset-0 z-0 opacity-25">
+          {/* Mobile/Tablet Clear Photo + Curved Gold Edge */}
+          <div className="lg:hidden relative w-full h-48 sm:h-60 overflow-hidden">
             <img
-              loading="lazy"
+              loading="eager"
               decoding="async"
               src={model.heroImage}
               alt={model.heroTitle}
-              className="w-full h-full object-cover object-center"
+              className="w-full h-full object-cover"
+              style={{ objectPosition: model.heroImagePosition || 'center 22%' }}
             />
-            <div className="absolute inset-0 bg-gradient-to-r from-[#240046] via-[#3B0764]/90 to-[#3B0764]/75" />
+            <svg
+              viewBox="0 0 500 60"
+              preserveAspectRatio="none"
+              className="absolute -bottom-0.5 inset-x-0 w-full h-8 sm:h-10 z-10 pointer-events-none"
+            >
+              <path
+                d="M0,25 C160,65 340,-5 500,35 L500,60 L0,60 Z"
+                fill="#3B0764"
+              />
+              <path
+                d="M0,25 C160,65 340,-5 500,35"
+                fill="none"
+                stroke="#D4AF37"
+                strokeWidth="4"
+              />
+            </svg>
           </div>
 
           {/* Foreground Content */}
@@ -341,7 +358,7 @@ export default function SectorWorkforceTemplate({ sector }) {
                 />
                 <div className="absolute top-3 left-3 inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#240046]/90 border border-[#D4AF37]/70 text-[#F3E2B8] text-[11px] font-bold uppercase tracking-wider backdrop-blur-sm">
                   <span className="w-2.5 h-2.5 rounded-full bg-[#D4AF37]" />
-                  <span>Nexaagen Branded Uniform</span>
+                  <span><BrandWordmark /> Branded Uniform</span>
                 </div>
               </div>
             </div>
@@ -580,7 +597,7 @@ export default function SectorWorkforceTemplate({ sector }) {
                         <Icon className="w-5 h-5" />
                       </div>
                       <div className="text-xs sm:text-sm font-bold text-[#1E1B4B]">
-                        {st.title}
+                        {renderWithBrandWordmark(st.title)}
                       </div>
                       <div className="text-[11px] text-slate-600">
                         {st.subtitle}

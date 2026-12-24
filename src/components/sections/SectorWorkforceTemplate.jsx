@@ -170,7 +170,7 @@ export default function SectorWorkforceTemplate({ sector }) {
               src={model.heroImage}
               alt={model.heroTitle}
               loading="eager"
-              fetchpriority="high"
+              decoding="sync"
               className="w-full h-full object-cover"
               style={{ objectPosition: model.heroImagePosition || 'center 22%' }}
             />

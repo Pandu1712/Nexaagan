@@ -32,7 +32,7 @@ export default function ServiceDetailTemplate({ service }) {
               src={heroImage}
               alt={service.imageAlt}
               loading="eager"
-              fetchpriority="high"
+              decoding="sync"
               className="w-full h-full object-cover"
               style={{ objectPosition: service.heroImagePosition || 'center 22%' }}
             />

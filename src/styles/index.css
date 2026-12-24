@@ -671,8 +671,9 @@ span.brand-word,
 .font-brandLogo {
   font-family: 'Quicksand', system-ui, sans-serif !important;
   font-weight: 700;
+  font-size: 1.12em;
   text-transform: lowercase !important;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.01em;
   color: transparent;
   -webkit-background-clip: text;
   background-clip: text;

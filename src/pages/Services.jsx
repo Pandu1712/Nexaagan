@@ -84,7 +84,7 @@ export default function Services() {
               src={img.servicesHero}
               alt="Modern commercial office corridor"
               loading="eager"
-              fetchpriority="high"
+              decoding="sync"
               className="w-full h-full object-cover object-[center_22%]"
             />
             <div className="absolute inset-0 bg-gradient-to-r from-[#3B0764]/45 via-transparent to-transparent" />

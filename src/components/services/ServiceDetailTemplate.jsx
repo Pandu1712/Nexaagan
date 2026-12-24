@@ -33,7 +33,8 @@ export default function ServiceDetailTemplate({ service }) {
               alt={service.imageAlt}
               loading="eager"
               fetchpriority="high"
-              className="w-full h-full object-cover object-[center_22%]"
+              className="w-full h-full object-cover"
+              style={{ objectPosition: service.heroImagePosition || 'center 22%' }}
             />
             <div className="absolute inset-0 bg-gradient-to-r from-[#3B0764]/50 via-transparent to-transparent" />
             <svg

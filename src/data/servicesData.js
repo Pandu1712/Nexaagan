@@ -1,4 +1,5 @@
 import { img } from './imageLibrary';
+import industrialCommercialHeroImg from '../assets/services/industrial-commercial-fm-hero.jpg';
 export const servicesData = [
   {
     id: "integrated-facility-management",
@@ -171,7 +172,8 @@ export const servicesData = [
     shortTitle: "Industrial & Commercial FM",
     category: "Enterprise & Production Facilities",
     tagline: "Keep factories and offices running with scheduled inspections, housekeeping and repair coordination.",
-    heroImage: img.industrialFmHero,
+    heroImage: industrialCommercialHeroImg,
+    heroImagePosition: 'center 40%',
     imageAlt: "Facility staff on a manufacturing floor",
     overview: "Our supervisors agree work zones and service windows with production and office managers. Teams coordinate equipment checks, cleaning rounds and repairs around working hours.",
     benefits: [

@@ -1,17 +1,17 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
-import { Lock, Rocket } from 'lucide-react';
+import { Rocket } from 'lucide-react';
 
 /**
  * Website launch gate.
- * - Before LAUNCH_AT: full-screen countdown, Launch button locked, site not rendered.
- * - From LAUNCH_AT: Launch button works. Clicking it fires a burst + "Congratulations"
- *   and opens the site. The click is remembered in this browser (localStorage), so the
- *   gate never shows again here, even after reload.
- * - From GATE_OFF_AT: the gate is switched off for every visitor.
+ * - Before LAUNCH_AT: full-screen countdown with a Launch button that works at any time.
+ *   Clicking it fires a burst + "Congratulations" and opens the site. The click is
+ *   remembered in this browser (localStorage), so the gate never shows again here,
+ *   even after reload.
+ * - From LAUNCH_AT: the gate is switched off for every visitor; the site opens directly.
  * Times are absolute IST instants, so they are correct in any visitor time zone.
  */
 const LAUNCH_AT = new Date('2026-12-24T18:30:00+05:30').getTime();
-const GATE_OFF_AT = new Date('2026-12-25T00:00:00+05:30').getTime();
+const GATE_OFF_AT = LAUNCH_AT;
 const STORAGE_KEY = 'nexaagen-site-launched';
 
 const readLaunched = () => {
@@ -141,10 +141,8 @@ export default function LaunchGate({ children }) {
     };
   }, [gated]);
 
-  const ready = now >= LAUNCH_AT;
 
   const launch = () => {
-    if (Date.now() < LAUNCH_AT) return;
     try {
       localStorage.setItem(STORAGE_KEY, '1');
     } catch {
@@ -179,7 +177,7 @@ export default function LaunchGate({ children }) {
             />
             <p className="mb-3 text-xs font-semibold uppercase tracking-[0.35em] text-[#E5C158] sm:text-sm">Website Launch</p>
             <h1 className="mb-8 w-full !text-center text-3xl font-extrabold leading-tight sm:text-5xl">
-              {ready ? 'The moment is here' : 'Launching today at 6:30 PM'}
+              The moment is here
             </h1>
 
             <div className="mb-10 flex items-center justify-center gap-3 sm:gap-5" aria-live="polite">
@@ -201,18 +199,13 @@ export default function LaunchGate({ children }) {
             <button
               type="button"
               onClick={launch}
-              disabled={!ready}
-              className={`inline-flex items-center gap-3 rounded-full px-10 py-4 text-lg font-bold transition-all sm:px-14 sm:py-5 sm:text-xl ${
-                ready
-                  ? 'animate-pulse bg-gradient-to-r from-[#F2CF63] via-[#E5C158] to-[#C59B27] text-[#2A0650] shadow-[0_0_45px_rgba(229,193,88,0.6)] hover:scale-105 hover:animate-none'
-                  : 'cursor-not-allowed border border-white/15 bg-white/10 text-white/50'
-              }`}
+              className="inline-flex items-center gap-3 rounded-full bg-gradient-to-r from-[#F2CF63] via-[#E5C158] to-[#C59B27] px-10 py-4 text-lg font-bold text-[#2A0650] shadow-[0_0_45px_rgba(229,193,88,0.6)] transition-all animate-pulse hover:scale-105 hover:animate-none sm:px-14 sm:py-5 sm:text-xl"
             >
-              {ready ? <Rocket className="h-6 w-6" /> : <Lock className="h-5 w-5" />}
+              <Rocket className="h-6 w-6" />
               Launch
             </button>
             <p className="mt-4 text-sm text-white/55">
-              {ready ? 'Click Launch to open the website' : 'The Launch button unlocks at exactly 6:30 PM IST'}
+              Click Launch to open the website
             </p>
           </div>
         </div>

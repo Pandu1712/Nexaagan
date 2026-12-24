@@ -2,6 +2,8 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import {
   ArrowRight,
+  ChevronLeft,
+  ChevronRight,
   Download,
   GraduationCap,
   Presentation,
@@ -158,6 +160,20 @@ export default function SectorWorkforceTemplate({ sector }) {
   const otherSectors = sectorCards.filter(
     (s) => s.id !== normalizedKey
   );
+  const sectorsRef = React.useRef(null);
+
+  function scrollSectors(direction) {
+    const row = sectorsRef.current;
+    const [first, second] = row.children;
+    if (!second) return;
+
+    const step = second.offsetLeft - first.offsetLeft;
+    const end = row.scrollWidth - row.clientWidth;
+    let left = row.scrollLeft + direction * step;
+    if (direction < 0 && row.scrollLeft <= 1) left = end;
+    if (direction > 0 && row.scrollLeft >= end - 1) left = 0;
+    row.scrollTo({ left });
+  }
 
   return (
     <div className="w-full flex flex-col flex-1 bg-white">
@@ -617,8 +633,8 @@ export default function SectorWorkforceTemplate({ sector }) {
       {/* 7. OTHER SECTORS WE SERVE */}
       <section className="w-full py-8 sm:py-10 bg-white">
         <div className="container-custom space-y-5">
-          <div className="flex items-center justify-between gap-4">
-            <h2 className="text-xl sm:text-2xl font-heading font-extrabold text-[#1E1B4B] tracking-tight">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <h2 className="w-full sm:w-auto sm:mr-auto whitespace-nowrap text-xl sm:text-2xl font-heading font-extrabold text-[#1E1B4B] tracking-tight">
               Other Sectors We Serve
             </h2>
             <Link
@@ -628,14 +644,36 @@ export default function SectorWorkforceTemplate({ sector }) {
               <span>View All Sectors</span>
               <ArrowRight className="w-4 h-4 ml-1" />
             </Link>
+            <div className="flex gap-2">
+              <button
+                type="button"
+                aria-label="Previous sector"
+                onClick={() => scrollSectors(-1)}
+                className="grid h-10 w-10 place-items-center rounded-full bg-[#3B0764] text-white hover:bg-[#240046]"
+              >
+                <ChevronLeft size={18} />
+              </button>
+              <button
+                type="button"
+                aria-label="Next sector"
+                onClick={() => scrollSectors(1)}
+                className="grid h-10 w-10 place-items-center rounded-full bg-[#3B0764] text-white hover:bg-[#240046]"
+              >
+                <ChevronRight size={18} />
+              </button>
+            </div>
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3.5">
+          <div
+            key={normalizedKey}
+            ref={sectorsRef}
+            className="grid grid-flow-col auto-cols-[calc((100%_-_1rem)/2)] sm:auto-cols-[calc((100%_-_2rem)/3)] lg:auto-cols-[calc((100%_-_5rem)/6)] gap-4 overflow-x-auto no-scrollbar snap-x snap-mandatory motion-safe:scroll-smooth py-2"
+          >
             {otherSectors.map((os) => (
               <Link
                 key={os.id}
                 to={`/sectors/${os.id}`}
-                className="group relative rounded-2xl overflow-hidden aspect-[4/4.5] shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1 bg-[#1E1B4B]"
+                className="group relative snap-start rounded-2xl overflow-hidden aspect-[4/4.5] shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1 bg-[#1E1B4B]"
               >
                 <img
                   src={os.image}

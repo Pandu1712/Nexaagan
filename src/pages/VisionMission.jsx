@@ -198,14 +198,14 @@ export default function VisionMission() {
               </div>
             </div>
 
-            {/* Right Column: Frontline Colleague Photo */}
+            {/* Right Column: Site crew photo */}
             <div className="lg:col-span-5">
               <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/4] sm:aspect-[5/4] lg:aspect-[4/4] max-h-[440px] w-full border border-slate-100 group">
                 <img
                   loading="lazy"
                   decoding="async"
-                  src={img.visionFrontline}
-                  alt="NEXAAGEN Frontline Colleague delivering excellence"
+                  src={img.missionSiteCrew}
+                  alt="Site crew in hard hats on a facility job"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/20 via-transparent to-transparent pointer-events-none" />

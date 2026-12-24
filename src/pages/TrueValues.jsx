@@ -261,14 +261,14 @@ NEXAAGEN installed building IoT telemetry sensors that automatically regulate ve
             </div>
           </div>
 
-          {/* Right Column: Frontline Colleague with Cap & Uniform */}
+          {/* Right Column: Colleagues photo */}
           <div className="lg:col-span-5 flex justify-center lg:justify-end">
             <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-xl aspect-[4/5] max-h-[440px] w-full max-w-[360px] sm:max-w-[380px] border border-slate-100 group">
               <img
                 loading="lazy"
                 decoding="async"
-                src={img.frontlineColleagueB}
-                alt="NEXAAGEN Frontline Colleague living our TRUE Values"
+                src={img.valuesWomenWorkforce}
+                alt="Two smiling colleagues in hard hats and workwear"
                 className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/20 via-transparent to-transparent pointer-events-none" />

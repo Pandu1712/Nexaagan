@@ -314,7 +314,7 @@ export const img = {
   visionSafetyTeam: mfgUniformTeam,
   newsDcResilience: teamDataCentres,
   safetyAssistant: valuesWomenWorkforce,
-  engineeringHero: unsplash('1778074762022-c33cc42f79ae'),
+  engineeringHero: '/assets/library/nexaagen-engineering-team.jpg',
   techCta: unsplash('1714596282575-82d224db8c70'),
   valuesOpsExcellence: unsplash('1764195287345-2086f504cb0b'),
   newsDcEnergy: unsplash('1561233835-f937539b95b9'),

@@ -41,7 +41,7 @@ export const companyData = {
     phone: "+91 99 88 33 1575",
     whatsapp: "+91 99 88 33 1575",
     whatsappLink: "https://wa.me/919988331575",
-    landline: "+91 4031 897 905",
+    landline: "+91 40 31 897 905",
     // Head office address
     address: "Near Miyapur Metro Station, Miyapur",
     postcode: "500 049",

@@ -4,25 +4,21 @@ import { Rocket } from 'lucide-react';
 /**
  * Website launch gate.
  * - Before LAUNCH_AT: full-screen countdown with a Launch button that works at any time.
- *   Clicking it fires a burst + "Congratulations" and opens the site. The click is
- *   remembered in this browser (localStorage), so the gate never shows again here,
- *   even after reload.
+ *   Clicking it fires a burst + "Congratulations" and opens the site for this visit.
+ *   The click is not remembered: every reload before LAUNCH_AT shows the gate again.
  * - From LAUNCH_AT: the gate is switched off for every visitor; the site opens directly.
  * Times are absolute IST instants, so they are correct in any visitor time zone.
  */
 const LAUNCH_AT = new Date('2026-12-24T18:30:00+05:30').getTime();
 const GATE_OFF_AT = LAUNCH_AT;
-const STORAGE_KEY = 'nexaagen-site-launched';
+// Clear the flag an earlier version stored, so browsers that clicked before see the gate again.
+try {
+  localStorage.removeItem('nexaagen-site-launched');
+} catch {
+  /* storage unavailable */
+}
 
-const readLaunched = () => {
-  try {
-    return localStorage.getItem(STORAGE_KEY) === '1';
-  } catch {
-    return false;
-  }
-};
-
-const gateNeeded = () => !readLaunched() && Date.now() < GATE_OFF_AT;
+const gateNeeded = () => Date.now() < GATE_OFF_AT;
 
 const pad = (n) => String(n).padStart(2, '0');
 
@@ -143,11 +139,6 @@ export default function LaunchGate({ children }) {
 
 
   const launch = () => {
-    try {
-      localStorage.setItem(STORAGE_KEY, '1');
-    } catch {
-      /* private mode: launch still works for this visit */
-    }
     setGated(false);
     setCelebrating(true);
   };
